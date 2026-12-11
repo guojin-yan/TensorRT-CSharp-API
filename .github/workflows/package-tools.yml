@@ -89,7 +89,12 @@ jobs:
           path: |
             artifacts/tools/*.nupkg
             artifacts/tools/*.snupkg
-            artifacts/tools-tests/*.trx
+          if-no-files-found: error
+      - uses: actions/upload-artifact@v7
+        with:
+          name: optional-tools-static-tests
+          path: artifacts/tools-tests/*.trx
+          if-no-files-found: error
 
   publish-nuget:
     if: ${{ inputs.publish_to_nuget && inputs.owner_publish_approved && github.repository_owner == 'guojin-yan' }}

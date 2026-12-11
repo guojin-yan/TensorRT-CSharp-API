@@ -8,6 +8,7 @@
 - [Tools 合成七任务](tools-controls.json)完成 81 次 GPU 执行、128 次上传前拒绝及违规输出恢复；[严格预算](budget-diagnostics.json)完成 12 条诊断检查。这些是正式版本号的合成模型回归，不是新的官方模型精度矩阵。
 - [发布合同测试](release-contracts.trx)为 87 通过、0 失败、0 跳过。[初轮](release-contracts-initial.trx)保留工程脚本数量说明过期导致的一项失败；修正说明后完整定向套件通过。
 - [工作流检查](workflow-contract-report.json)为 300/300 通过。Core/Bridge 正式发布入口也验证相同提交的 4.0.1 readiness artifact。
+- Tools 包与静态测试报告分别上传为独立 artifact，包下载后保持发布步骤使用的平铺路径；[相关 readiness 合同回归](tools-publication-path.trx)为 19/19 通过、0 跳过。云端实际打包与上传结果随后另行记录。
 - [编译 XML 与 DocFX](documentation/documentation-and-cleanup.json)通过，包含正式版本说明、中英文 API 页面和 Tools API；零警告、零错误，临时站点已删除。[包 README 检查](package-readmes.json)通过。
 - [源码连续性](source-continuity.json)逐一绑定原候选的 942 个产品输入和 425 个 native 输入；只允许根 README 与 Tools 包 README 的发布文档变化。171 项文本输入在 Git 检出时规范化 CRLF 为 LF，单独记录规范化哈希。历史验收证据通过 `.gitattributes` 保持原始字节，原候选清单与原结果未被改写。
 - [本地 readiness 校验](readiness-verifier-local.json)为 21 项通过、1 项明确用户豁免，共校验 361 条门禁证据引用；导出器另验证当前产品与 native 源码连续性。第二物理 GPU 子项仍是用户豁免、未执行。
