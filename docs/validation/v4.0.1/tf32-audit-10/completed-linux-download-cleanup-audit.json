@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "approvedPaths": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\downloads",
+      "files": 5,
+      "logicalBytes": 3384562896.0,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "reparsePoints": 0,
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\apt",
+      "files": 55,
+      "logicalBytes": 149891548.0,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "reparsePoints": 0,
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\vendor\\nvidia",
+      "files": 129,
+      "logicalBytes": 108440208.0,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "reparsePoints": 0,
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\vendor\\nvidia_cuda_nvcc_cu12-12.9.86.dist-info",
+      "files": 5,
+      "logicalBytes": 64593.0,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "reparsePoints": 0,
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\vendor\\nvidia_cuda_runtime_cu12-12.9.79.dist-info",
+      "files": 5,
+      "logicalBytes": 72113.0,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "reparsePoints": 0,
+      "workCompleted": true
+    }
+  ],
+  "note": "All archives verified and extracted; actual Linux runtime, compiled Bridge and SDK retained; original signed compiler package SHA report retained"
+}

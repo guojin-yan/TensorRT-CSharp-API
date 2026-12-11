@@ -2,7 +2,7 @@
 
 `eng` 不是面向最终用户的命令集合。它同时承载构建编排、资产获取、CI 验证、证据导出、Owner 回填模板和发布前只读门禁，因此文件数量很大。不能因为脚本存在，就认为它是日常支持入口，也不能直接批量删除或移动，否则会破坏 workflow、测试、文章和脚本之间的调用关系。
 
-2026-08-12 复查时目录保留 623 个 PowerShell 脚本、9 个 Python 辅助脚本和 1 个 Shell 脚本。已删除确认重复、失效或与当前交付边界冲突的入口，并移除了退役 full-runtime/vendor 包项目。`New-SourceArchive.ps1` 等脚本由 workflow 调用，不能只按普通文档引用统计误判。这里记录的是工程资产，不是对外命令数量。
+2026-12-11 复查时目录保留 643 个 PowerShell 脚本（顶层）、36 个 Python 辅助脚本和 1 个 Shell 脚本（含子目录）。已删除确认重复、失效或与当前交付边界冲突的入口，并移除了退役 full-runtime/vendor 包项目。`New-SourceArchive.ps1` 等脚本由 workflow 调用，不能只按普通文档引用统计误判。这里记录的是工程资产，不是对外命令数量。
 
 | PowerShell 类型 | 数量 | 定位 |
 | --- | ---: | --- |
@@ -51,6 +51,7 @@ Classification 与 YoloVision 现在是 `IsPackable=false` 的案例，不再发
 
 ## 内部脚本
 
+- `Test-V401PublicApiCompatibility.ps1` 从冻结候选源码重建 Core，使用当前 SDK 的 ApiCompat 将 15 个框架、45 个程序集与实际 `4.0.0` 包比较，检查公开签名、参数名及属性。内置删除属性的负向样例必须触发 `CP0002`；不使用抑制文件、不执行 GPU 或发布。临时目录须在仓库所在盘，用完按归属清理；基线包与参考包缓存只读。实际验证及命令见 [API 基线报告](../docs/validation/v4.0.1/api-baseline-10/README.md)。此入口服务 4.0.0 → 4.0.1 迁移；基线策略更换后评估替换或移除。
 - `Test-*` 通常是可执行验证器，但很多只服务特定证据 schema，不是用户功能。
 - `Export-*` 通常只生成 JSON/Markdown/模板。名字含 `Export` 不表示导出模型，也不表示上传或发布。
 - `Owner*`、`*Proof*`、`*Candidate*`、`*Readiness*` 多数是发布治理或真实证据回填工具，缺少 Owner 输入时会保持 blocked/non-proof。

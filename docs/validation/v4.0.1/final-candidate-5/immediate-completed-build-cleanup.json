@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T05:43:18.0578127+00:00",
+  "ownerVerified": true,
+  "reason": "User requested immediate removal of completed local build intermediates; actual package/XML/source evidence already preserved",
+  "records": [
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\source",
+      "removedFiles": 1897,
+      "removedBytes": 319085794.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\packages",
+      "removedFiles": 2883,
+      "removedBytes": 1189211045.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\sdk-feed",
+      "removedFiles": 9,
+      "removedBytes": 162796083.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\docs-assemblies",
+      "removedFiles": 8,
+      "removedBytes": 7142683.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\consumer-packages-core",
+      "removedFiles": 103,
+      "removedBytes": 113287011.0,
+      "removed": true
+    }
+  ],
+  "activeRuntimeOutputsAndOnlyNeededToolsCompileCachePreserved": true,
+  "noNewTemporaryLocationsCreated": true
+}

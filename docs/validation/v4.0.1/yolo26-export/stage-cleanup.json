@@ -1,0 +1,20 @@
+{
+  "stage": "WP0",
+  "protectedCopiesUnchanged": true,
+  "protectedCopyCount": 6,
+  "temporaryRoot": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208",
+  "removedCompletedDirectories": [
+    "uv-cache",
+    "engines",
+    "first-import-generated-config"
+  ],
+  "retainedForActiveWp2": [
+    "onnx",
+    "cases",
+    "venv",
+    "models",
+    "upstream"
+  ],
+  "releaseGatesPromoted": false,
+  "gitDiffCheckPassed": true
+}

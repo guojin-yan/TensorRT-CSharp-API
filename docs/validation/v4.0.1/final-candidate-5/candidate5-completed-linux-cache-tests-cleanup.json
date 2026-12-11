@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:37:31.039614+00:00",
+  "ownershipScope": "Task container label verified by caller, work-root GUID checked",
+  "records": [
+    {
+      "absolutePath": "/opt/jyppx-candidate5-cache-matrix",
+      "removedFiles": 48,
+      "removedBytes": 89787507,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-linux-quality-5",
+      "removedFiles": 132,
+      "removedBytes": 77211385,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-linux-core-consumer-5",
+      "removedFiles": 19,
+      "removedBytes": 5946493,
+      "removed": true
+    }
+  ],
+  "remainingToolsPerformanceAndVendorRuntimePreserved": true
+}

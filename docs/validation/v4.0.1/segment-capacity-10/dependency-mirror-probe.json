@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T14:37:49.383293+00:00",
+  "scope": "Bounded range probes; no payload persisted; original install remains active; only lock-hash-identical wheel admissible",
+  "probes": [
+    {
+      "index": "https://pypi.tuna.tsinghua.edu.cn/simple/torch/",
+      "status": "range-read-passed",
+      "wheel": "https://pypi.tuna.tsinghua.edu.cn/packages/af/8a/5c87f08e3abd825c7dfecef5a0f1d9aa5df5dd0e3fd1fa2f490a8e512402/torch-2.8.0-cp312-cp312-win_amd64.whl#sha256=2f4ac52f0130275d7517b03a33d2493bab3693c83dcfadf4f81688ea82147d2e",
+      "size": "65536",
+      "contentRange": "bytes 0-65535/241326087",
+      "readBytes": 65536,
+      "elapsedSeconds": 1.8130000000237487
+    },
+    {
+      "index": "https://mirrors.aliyun.com/pypi/simple/torch/",
+      "status": "range-read-passed",
+      "wheel": "https://mirrors.aliyun.com/pypi/packages/af/8a/5c87f08e3abd825c7dfecef5a0f1d9aa5df5dd0e3fd1fa2f490a8e512402/torch-2.8.0-cp312-cp312-win_amd64.whl#sha256=2f4ac52f0130275d7517b03a33d2493bab3693c83dcfadf4f81688ea82147d2e",
+      "size": "65536",
+      "contentRange": "bytes 0-65535/241326087",
+      "readBytes": 65536,
+      "elapsedSeconds": 8.78200000000652
+    }
+  ]
+}

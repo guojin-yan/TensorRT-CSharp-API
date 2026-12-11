@@ -1,0 +1,8 @@
+{
+  "status": "private-orchestration-failed-before-gpu",
+  "productChanged": false,
+  "schemaVersion": 1,
+  "buildSucceeded": true,
+  "gpuExecuted": false,
+  "reason": "Native package basename incorrectly written as jyppx_tensorrt_bridge.dll instead of jyppxtrtbridge.dll"
+}

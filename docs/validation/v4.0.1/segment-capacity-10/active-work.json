@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 2,
+  "status": "completed-local-capacity-stage",
+  "recordedAtUtc": "2026-12-09T15:26:10.246079+00:00",
+  "activeSession": null,
+  "activeContainer": null,
+  "taskRootRemoved": true,
+  "remainingLocal": [],
+  "remainingExternal": "Second physical CUDA device pending per user confirmation",
+  "productSourceUnchanged": true,
+  "summary": "stage-summary.json",
+  "formalGates": "24 pending",
+  "noPublish": true
+}

@@ -1,0 +1,102 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T10:49:12.389282+00:00",
+  "status": "passed-targeted-runtime-validation",
+  "candidate": "4.0.1-dev.20261210.15",
+  "platform": "Actual Ubuntu22.04.5 x64 container on WSL GPU",
+  "scope": "Independent local-feed Core/Tools/private Ubuntu22.04 Bridge PackageReference consumers, empty caches, network disabled, readonly root and product repository",
+  "core": {
+    "pinnedPayloads": 4,
+    "pinnedFloat32TemporaryAllocatedBytes": 0,
+    "hostShapeCases": 16,
+    "legacyAndV2ValueProfiles": true,
+    "namedAddSubMixedBothDirections": true,
+    "sameDeviceForeignContextAndBorrowedMemoryStreamRejected": true,
+    "actualBlockedGpuLifetimeAndConcurrentDispose": true,
+    "dynamicSteadyIterations": 1000,
+    "actualAllocatorCallbackCounts": {
+      "Synchronous": 0,
+      "Asynchronous": 1005,
+      "NondefaultAsyncStreams": 1005
+    },
+    "liveOutputBytesAfterDispose": 0
+  },
+  "controls": {
+    "syntheticTaskLayouts": 7,
+    "graphControlKinds": 5,
+    "gpuRuns": 81,
+    "preflightRejections": 128,
+    "graphResultViolationsAndRecovery": [
+      "score-threshold",
+      "requested-max-detections",
+      "top-k"
+    ],
+    "combinedInputExactBytes": 788,
+    "smallerInputBudgetRejectedBytes": 787,
+    "targetProfileCacheIdentityAndReloadVerified": true,
+    "hostAndBorrowedDeviceImages": true
+  },
+  "strictBudgetCases": 12,
+  "missingByteDiagnostics": 0,
+  "resultValidationFailures": 128,
+  "resultRecoveries": 128,
+  "blockedGpuConcurrentDisposePassed": true,
+  "focusedQualityPassed": 186,
+  "matchingPackageBinaryChecks": 13,
+  "windowsManagedAssembliesByteIdentical": true,
+  "secondPhysicalDevice": {
+    "status": "waived-by-explicit-user-instruction",
+    "testExecuted": false,
+    "testPassed": false,
+    "releaseBlocking": false,
+    "waiver": {
+      "path": "docs/validation/v4.0.1/completion-audit/second-device-user-waiver.json",
+      "sha256": "980e450eb7855e29165ccd65b785af3c9cfed67fdab90aa570a1d60477d48e5b"
+    }
+  },
+  "officialSevenTaskAccuracyRerun": false,
+  "formalGatesPromoted": false,
+  "sourceAndPackagesFrozen": true,
+  "evidence": [
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/core-numeric.json",
+      "sha256": "1ebf5a253a40cbc46a42225d2a2397a16e1d11c908c6ad651aa7e2a230a6c674"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/core-mixed.json",
+      "sha256": "2a1188a5768525d8bd370efb405c12e75b9ac3dc46fd9952808fe22485a8ecfd"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/core-dynamic.json",
+      "sha256": "d9e125348be630f5eb7eee6ccbbb70f32acbd3f771c1e4eb1318b7035fe0275f"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/core-host-shapes.json",
+      "sha256": "7b7cb7ebbf16987eb2367db40372e5a675b88e26d8e972cf26dc932695e46619"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/controls.json",
+      "sha256": "7bbf2c22ce8c15b3a10bc3390197b369d5f6f541c8c11d3d5ab92061850720ef"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/budget-diagnostics.json",
+      "sha256": "98221f836fceb0f0f41f54f0a37c0d281a2a34b1d611c7b2a2453d7f384ad852"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/result-validation-recovery.json",
+      "sha256": "66aa671afd55410b74ae8258737b874425b69073cba62c50d4923c7d2ebd256b"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/focused-quality-summary.json",
+      "sha256": "d8b1ae2b3ca939105f374cddba69eb648a3d90dfa679128ec8bf2fce7b9f494e"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/package-binary-provenance.json",
+      "sha256": "9b53f177ef5cdbdd2c243b501d5a0a0e1076f81f933a6b23898f8f0b3f3b1ca0"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/product-source-continuity.json",
+      "sha256": "5daed2b348db90d4e4fc11fe8839e7a5967c194ed74d77e37d1b47af0c3c3641"
+    }
+  ]
+}

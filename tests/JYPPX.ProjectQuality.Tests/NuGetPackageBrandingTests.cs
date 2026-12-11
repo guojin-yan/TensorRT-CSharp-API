@@ -40,7 +40,13 @@ public sealed class NuGetPackageBrandingTests
         Assert.Empty(project.Descendants("PackageId"));
         Assert.Empty(project.Descendants("PackageReadmeFile"));
         Assert.Empty(project.Descendants("PackageIcon"));
-        Assert.Empty(project.Descendants("ProjectReference"));
+        if (projectPath == "applications/YoloVision/YoloVision.csproj")
+        {
+            XElement reference = Assert.Single(project.Descendants("ProjectReference"));
+            Assert.Equal("../../src/JYPPX.TensorRtSharp.Tools/JYPPX.TensorRtSharp.Tools.csproj", NormalizePath((string?)reference.Attribute("Include")));
+            Assert.Equal("'$(JYPPXYolo26ToolsPackageVersion)' == ''", (string?)reference.Parent!.Attribute("Condition"));
+        }
+        else Assert.Empty(project.Descendants("ProjectReference"));
     }
 
     [Theory]

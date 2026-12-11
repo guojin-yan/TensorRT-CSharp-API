@@ -31,7 +31,7 @@
 [![文档](https://img.shields.io/badge/docs-DocFX-2f80ed)](https://guojin-yan.github.io/TensorRT-CSharp-API/)
 [![许可证](https://img.shields.io/github/license/guojin-yan/TensorRT-CSharp-API.svg)](LICENSE)
 
-TensorRT CSharp API v4.0 是面向 .NET 的 TensorRT / CUDA 桥接项目，包含推理执行、CUDA 运行时编译、显存、流与事件、回调、分配器以及 TensorRtExec 桌面工具。`4.0.0` 正式稳定版已经发布，当前开发重点转向使用公开包的系列案例、完整应用和配套技术文章。
+TensorRT CSharp API v4.0 是面向 .NET 的 TensorRT / CUDA 桥接项目，包含推理执行、CUDA 运行时编译、显存、流与事件、回调、分配器以及 TensorRtExec 桌面工具。`4.0.1` 改进通用张量 I/O 与动态输出所有权，并提供可选 YOLO26 Tools、包消费示例和应用。
 
 ## 📖 项目简介
 
@@ -49,7 +49,18 @@ CUDA、cuDNN、TensorRT 和 NVRTC 由使用者自行安装。仓库不重新分�
 - NuGet 包固定使用 nuget/logo.jpg，并嵌入当前英文 README。
 - 许可证为 Apache-2.0。
 
-## 📢 本次更新：4.0.0
+## 📢 本次更新：4.0.1
+
+- 增加 UInt8、Int32、Float32 类型化传输、可复用 Host 目标和动态输出 Session，并保留现有托管 API 与目标框架。
+- 通用 Core 包不依赖模型专用 Tools；使用动态 Shape 的命名多输入数值模型完成验证。
+- 新增可选 .NET 8 Tools 包，提供 YOLO26 七任务完整 ONNX、资源有界的合同检查、经过校验的 Engine/Timing Cache 和结构化结果。
+- YoloVision 支持已解码 UInt8 图像输入；YOLO26 预处理和任务语义在合同 ONNX 图内完成。
+- TensorRT 10.11 的记录验证环境为 Windows x64 与 Ubuntu 22.04.5 WSL GPU。NVIDIA 运行库和模型资产由部署方另行提供。
+- FP32 验证关闭 TF32；显式混合 FP16 通过记录的任务矩阵。可选 TF32 模式在固定精度阈值下未获验证资格。
+
+查看 [4.0.1 发行说明](docs/releases/4.0.1.md)、[API 用法](docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md)和[全部版本列表](docs/releases/README.md)。
+
+## 📢 上一个稳定版本：4.0.0
 
 - 固定 `JYPPX.TensorRtSharp` 与 `JYPPX.CudaSharp` 顶层命名空间及 4.0 托管 API。
 - 发布 1 个托管包、6 个 Windows Bridge 包和 12 个 Linux Bridge 包，匹配的 NVIDIA 运行时仍由用户自行安装。
@@ -65,11 +76,11 @@ CUDA、cuDNN、TensorRT 和 NVRTC 由使用者自行安装。仓库不重新分�
 ~~~powershell
 dotnet new console -n TrtQuickstart
 cd TrtQuickstart
-dotnet add package JYPPX.TensorRT.CSharp.API --version 4.0.0
-dotnet add package JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge --version 4.0.0
+dotnet add package JYPPX.TensorRT.CSharp.API --version 4.0.1
+dotnet add package JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge --version 4.0.1
 ~~~
 
-精确 `4.0.0` 可以避免恢复结果随时间变化，也不会误选 API 不兼容的历史 4.x 包（例如 `4.0.6170`）。请根据目标机器安装的 RID 和 NVIDIA 运行时矩阵替换 Bridge 包 ID。
+精确 `4.0.1` 可以避免恢复结果随时间变化，也不会误选 API 不兼容的历史 4.x 包（例如 `4.0.6170`）。请根据目标机器安装的 RID 和 NVIDIA 运行时矩阵替换 Bridge 包 ID。
 
 程序创建 runtime、加载 engine、绑定输入输出并执行推理。bridge 包不包含 CUDA、cuDNN 或 TensorRT。请先阅读 [推理绑定教程](docs/articles/zh-cn/inference-bindings-tutorial.md) 和 [Windows 安装排错](docs/articles/zh-cn/windows-installation-and-troubleshooting-guide.md)。
 
@@ -79,6 +90,7 @@ dotnet add package JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.c
 | --- | --- |
 | JYPPX.TensorRT.CSharp.API | TensorRT/CUDA 托管 API |
 | JYPPX.TensorRT.CSharp.API.Runtime.*.Bridge | 仅项目自有原生桥接库，按 RID/TensorRT/CUDA/cuDNN 选择一个 |
+| JYPPX.TensorRT.CSharp.API.Tools | 版本 `4.0.1` 提供的可选 .NET 8 ONNX/YOLO26 工具，独立发布 |
 
 位于 `samples/ComputerVision/01.Classification` 的 `Classification` 和位于 `applications/YoloVision` 的 `YoloVision` 都是可运行案例。它们使用已发布的 4 系列托管包，但自身不进入任何公开包源或 Release 资产。
 
@@ -98,10 +110,12 @@ CUDA RTC 路线图：[English](docs/articles/en/cuda-runtime-compilation-roadmap
 
 ## 🌐 公开包与 Release 资产
 
-`4.0.0` 正式版已经在 GitHub Release、NuGet.org 和 GitHub Packages 公开；兼容的托管包维护版本为 `4.0.0.1`，Bridge 矩阵仍为 `4.0.0`。NuGet 包 README 使用根目录英文 README，包图标固定为 <code>nuget/logo.jpg</code>，核心托管包使用 Apache-2.0 SPDX 许可证表达式。
+`4.0.1` 发布流程通过 GitHub Release、NuGet.org 和 GitHub Packages 交付版本一致的 Core 与 Bridge 包；Tools 使用独立的可选包 ID 和 NuGet.org 发布流程。实际发布状态见对应包源和 Release 页面。Core 与 Bridge 包嵌入根目录英文 README，Tools 使用自己的包 README；包图标固定为 <code>nuget/logo.jpg</code>，托管包使用 Apache-2.0 SPDX 许可证表达式。
 
 | 包 | 版本 | NuGet.org | GitHub Packages | 用途 |
 | --- | --- | --- | --- | --- |
+| Core 托管 API | `4.0.1` | [NuGet](https://www.nuget.org/packages/JYPPX.TensorRT.CSharp.API/4.0.1) | GitHub Packages | 通用 TensorRT/CUDA 托管 API |
+| 可选 Tools | `4.0.1` | [NuGet](https://www.nuget.org/packages/JYPPX.TensorRT.CSharp.API.Tools/4.0.1) | 独立发布到 NuGet.org | ONNX 构建/缓存工具及可选 YOLO26 |
 | <code>JYPPX.TensorRT.CSharp.API</code> | [![版本](https://img.shields.io/nuget/v/JYPPX.TensorRT.CSharp.API.svg?label=version)](https://www.nuget.org/packages/JYPPX.TensorRT.CSharp.API/) | [包页面](https://www.nuget.org/packages/JYPPX.TensorRT.CSharp.API/) | [包源](https://github.com/users/guojin-yan/packages/nuget/package/jyppx.tensorrt.csharp.api) | 核心 TensorRT/CUDA 托管 API |
 
 | 发布渠道 | 链接 | 资产 |

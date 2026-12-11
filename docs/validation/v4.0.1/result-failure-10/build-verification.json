@@ -1,0 +1,43 @@
+{
+  "nativeBridgeBytes": 1210368,
+  "nativeBridgeSha256": "7d688b44c5af5e726338b77a2d69b73a793b49aff5251c8d1eb6bb2ba0921869",
+  "schemaVersion": 1,
+  "cuda": "12.9",
+  "productionFaultHookAbsent": true,
+  "managedBuildLastLines": [
+    "已成功生成。",
+    "    0 个警告",
+    "    0 个错误",
+    "",
+    "已用时间 00:00:03.51"
+  ],
+  "targetFramework": "net8.0",
+  "nativeGenerator": "Visual Studio 17 2022 x64",
+  "tensorRt": "10.11.0.33",
+  "managedBuildLogSha256": "2595edfd9c74b85f892c0f2cb1a9e7525ad0a1ee41b8fa3e2dbb36dfa25c773b",
+  "sdk": "10.0.401",
+  "nativeWarnings": [
+    {
+      "Name": "C4100",
+      "Count": 5
+    },
+    {
+      "Name": "C4127",
+      "Count": 228
+    },
+    {
+      "Name": "C4244",
+      "Count": 9
+    },
+    {
+      "Name": "C4702",
+      "Count": 18
+    },
+    {
+      "Name": "C4996",
+      "Count": 6
+    }
+  ],
+  "status": "passed",
+  "nativeBuildLogSha256": "c51e33ea3597cc7a22405e8d5d9fd3cc447e9cf7e56062011a755baffeeecde6"
+}

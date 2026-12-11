@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "status": "failed-stale-index-references",
+  "mismatches": [
+    {
+      "source": "current-requirements-audit.json",
+      "path": "docs/validation/v4.0.1/completion-audit/plan-requirements-evidence-map.json",
+      "stored": "8e8ed4b63afdca828aea6fdd2d06185e12da87a5767b2e55bc13ca3c56557abc",
+      "actual": "1392e7b2316242ddd404ea84a79e85f21af9dd8c8fee048d0169c666221e6cee"
+    },
+    {
+      "source": "current-requirements-audit.json",
+      "path": "docs/validation/v4.0.1/completion-audit/risk-decision-evidence-map.json",
+      "stored": "f7837197ca0b677698490a0b49fb4b592c3bed293b4230520ad06315dd196ad0",
+      "actual": "3c9884ea1c8d3d51e0e414ef3e7eddb247ce9563bd996ba17165bf4848515e76"
+    },
+    {
+      "source": "current-requirements-audit.json",
+      "path": "docs/validation/v4.0.1/completion-audit/yolo26-release-gate-summary.json",
+      "stored": "ea5924b4e994283b5a5b57b83789e564e4778f06ca8cda0cc45328216272e7ad",
+      "actual": "83da6c7388efd2224057980fede78c1b12763018f2a19cb187852984dd553377"
+    }
+  ]
+}

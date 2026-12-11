@@ -1,0 +1,109 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T10:08:13.9146066+00:00",
+  "taskRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8",
+  "owner": "02f9a59994774d2d840b266850c87472",
+  "approvedPaths": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\downloads",
+      "relativePath": "linux\\downloads",
+      "directory": true,
+      "files": 5,
+      "logicalBytes": 3384562896.0,
+      "reparsePoints": 0,
+      "taskOwner": "02f9a59994774d2d840b266850c87472",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\apt",
+      "relativePath": "linux\\apt",
+      "directory": true,
+      "files": 55,
+      "logicalBytes": 149891548.0,
+      "reparsePoints": 0,
+      "taskOwner": "02f9a59994774d2d840b266850c87472",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\vendor\\tensorrt_libs\\libnvinfer_builder_resource_win.so.10.11.0",
+      "relativePath": "linux\\vendor\\tensorrt_libs\\libnvinfer_builder_resource_win.so.10.11.0",
+      "directory": false,
+      "files": 1,
+      "logicalBytes": 1791133216.0,
+      "reparsePoints": 0,
+      "taskOwner": "02f9a59994774d2d840b266850c87472",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\venv",
+      "relativePath": "venv",
+      "directory": true,
+      "files": 27146,
+      "logicalBytes": 1791542823.0,
+      "reparsePoints": 0,
+      "taskOwner": "02f9a59994774d2d840b266850c87472",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\profile",
+      "relativePath": "profile",
+      "directory": true,
+      "files": 61,
+      "logicalBytes": 35310491.0,
+      "reparsePoints": 0,
+      "taskOwner": "02f9a59994774d2d840b266850c87472",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\extended",
+      "relativePath": "extended",
+      "directory": true,
+      "files": 30,
+      "logicalBytes": 11990164.0,
+      "reparsePoints": 0,
+      "taskOwner": "02f9a59994774d2d840b266850c87472",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\assets\\models",
+      "relativePath": "assets\\models",
+      "directory": true,
+      "files": 1,
+      "logicalBytes": 5544453.0,
+      "reparsePoints": 0,
+      "taskOwner": "02f9a59994774d2d840b266850c87472",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\assets\\upstream",
+      "relativePath": "assets\\upstream",
+      "directory": true,
+      "files": 378,
+      "logicalBytes": 4308864.0,
+      "reparsePoints": 0,
+      "taskOwner": "02f9a59994774d2d840b266850c87472",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\assets\\ultralytics-8.4.120-py3-none-any.whl",
+      "relativePath": "assets\\ultralytics-8.4.120-py3-none-any.whl",
+      "directory": false,
+      "files": 1,
+      "logicalBytes": 1424205.0,
+      "reparsePoints": 0,
+      "taskOwner": "02f9a59994774d2d840b266850c87472",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\assets\\onnx\\detect.native.onnx",
+      "relativePath": "assets\\onnx\\detect.native.onnx",
+      "directory": false,
+      "files": 1,
+      "logicalBytes": 9903054.0,
+      "reparsePoints": 0,
+      "taskOwner": "02f9a59994774d2d840b266850c87472",
+      "workCompleted": true
+    }
+  ],
+  "note": "Archive signatures/hashes, export environment and all nine ORT/direct .pt reference reports are retained outside temporary root"
+}

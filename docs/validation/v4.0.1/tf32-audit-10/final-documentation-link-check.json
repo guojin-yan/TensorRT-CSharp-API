@@ -1,0 +1,253 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T13:19:38.228205+00:00",
+  "status": "passed",
+  "files": [
+    {
+      "path": "docs/validation/v4.0.1/README.md",
+      "sha256": "3fae9a0d599ff51ca806e50416ee81bc05195c54fb40a8b1228b947069e3a679"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "sha256": "655552941069946042c7f4f4879c8ab30dd5ff3201c2621324b85e02f1fccb3c"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/upstream-asset-owner-review.md",
+      "sha256": "7cbf469e252b52034aed2b01949212a5bb1b7713e1e350d08adc838f5b522c7a"
+    },
+    {
+      "path": "docs/releases/4.0.1-unreleased.md",
+      "sha256": "0cafb5cbf3d1b449f1d1c920d1835c969ad9a24363743c1e48688ebed65f8d2f"
+    },
+    {
+      "path": "smoke/README.md",
+      "sha256": "1ca7915331e3acc485ee46aaea38fdcd9ae4163db0e5c18dd8678c1845703721"
+    }
+  ],
+  "checkedLinks": 44,
+  "links": [
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "dynamic-output/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "borrowed-inputs/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "output-faults/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-export/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-contract/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "linux-runtime/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-precision/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-scale-preflight/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-input-matrix/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "tf32-audit-10/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "final-candidate-5/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "cache-compatibility/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "cache-retirement/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "offline-candidate-8/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "offline-consumer-diagnostics.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "candidate-build.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "precision-matrix-summary.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "windows-core-numeric.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "linux-core-numeric.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "project-quality-summary.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "project-quality-final.trx",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "windows-override-cache-summary.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "linux-override-cache-summary.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "linux-runtime-and-cache-summary.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "../offline-consumer-diagnostics.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "reference-provenance-audit.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "../tf32-audit-9/stage-summary.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "historical-source-continuity.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "upstream-asset-owner-review.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "project-quality-original-artifact-restoration.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "final-owned-root-cleanup.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "target": "final-source-git-and-preservation-audit.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/upstream-asset-owner-review.md",
+      "target": "upstream-asset-owner-review.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/upstream-asset-owner-review.md",
+      "target": "package-license-readiness.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/upstream-asset-owner-review.md",
+      "target": "package-provenance-audit.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/tf32-audit-10/upstream-asset-owner-review.md",
+      "target": "reference-provenance-audit.json",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/final-candidate-5/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/cache-compatibility/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/cache-retirement/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/offline-candidate-8/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/tf32-audit-10/README.md",
+      "exists": true
+    }
+  ],
+  "missing": [],
+  "scope": "Final acceptance notes and smoke command documentation added after the successful compiled XML/DocFX build; API sources unchanged",
+  "sitePublished": false
+}

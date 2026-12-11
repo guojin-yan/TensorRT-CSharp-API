@@ -6,8 +6,10 @@ using JYPPX.TensorRtSharp;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Specifies builder tactics, memory, precision, device and serialization controls.</summary>
 public sealed partial class TrtexecLikeDeploymentOptions
 {
+    /// <summary>Formats the configured deployment controls as command arguments.</summary>
     public IReadOnlyList<string> ToArgumentSegments()
     {
         List<string> args = new List<string>();

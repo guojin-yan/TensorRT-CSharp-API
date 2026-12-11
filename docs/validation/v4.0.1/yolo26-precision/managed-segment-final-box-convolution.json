@@ -1,0 +1,50 @@
+{
+  "status": "passed",
+  "tasks": [
+    {
+      "task": "segment",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "31eda40e5910dba2dd0c85bc7bb146a6bab3582e24cad5f8aaabb7a446b32e44",
+      "EngineSha256": "68e1c54e47fa7753940298c65a500874d274bb970769c7cc079028430cd80e20",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              810
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9999964425057178,
+              "maximumScoreError": 4.172325134277344E-06,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "shape": [
+              359,
+              641
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9999957566468811,
+              "maximumScoreError": 7.569789886474609E-06,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    }
+  ],
+  "canPromoteReleaseGate": false
+}

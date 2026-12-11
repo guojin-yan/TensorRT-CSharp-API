@@ -8,6 +8,7 @@ namespace JYPPX.TensorRtSharp.Tools;
 /// </summary>
 public sealed class OnnxEngineLayerInfoArtifact
 {
+    /// <summary>Creates onnx engine layer info artifact from the supplied values.</summary>
     public OnnxEngineLayerInfoArtifact(
         bool requested,
         bool collected,
@@ -44,6 +45,7 @@ public sealed class OnnxEngineLayerInfoArtifact
         EvidenceBoundary = evidenceBoundary ?? string.Empty;
     }
 
+    /// <summary>Gets an empty record with no observed execution evidence.</summary>
     public static OnnxEngineLayerInfoArtifact Empty { get; } = new OnnxEngineLayerInfoArtifact(
         requested: false,
         collected: false,
@@ -62,41 +64,60 @@ public sealed class OnnxEngineLayerInfoArtifact
         diagnostics: Array.Empty<string>(),
         evidenceBoundary: "Layer inspector output is optional copied engine metadata. It cannot promote runtime, model, package-consumer, or release proof.");
 
+    /// <summary>Gets requested.</summary>
     public bool Requested { get; }
 
+    /// <summary>Gets collected.</summary>
     public bool Collected { get; }
 
+    /// <summary>Gets source.</summary>
     public string Source { get; }
 
+    /// <summary>Gets state.</summary>
     public string State { get; }
 
+    /// <summary>Gets information format.</summary>
     public string InformationFormat { get; }
 
+    /// <summary>Gets content kind.</summary>
     public string ContentKind { get; }
 
+    /// <summary>Gets requested profiling verbosity.</summary>
     public string RequestedProfilingVerbosity { get; }
 
+    /// <summary>Gets layer count.</summary>
     public int LayerCount { get; }
 
+    /// <summary>Gets dump requested.</summary>
     public bool DumpRequested { get; }
 
+    /// <summary>Gets export requested.</summary>
     public bool ExportRequested { get; }
 
+    /// <summary>Gets export written.</summary>
     public bool ExportWritten { get; }
 
+    /// <summary>Gets export path.</summary>
     public string ExportPath { get; }
 
+    /// <summary>Gets length bytes.</summary>
     public long LengthBytes { get; }
 
+    /// <summary>Gets sha256.</summary>
     public string Sha256 { get; }
 
+    /// <summary>Gets diagnostics.</summary>
     public IReadOnlyList<string> Diagnostics { get; }
 
+    /// <summary>Gets the limits on claims supported by these observations.</summary>
     public string EvidenceBoundary { get; }
 
+    /// <summary>Gets whether the record contains copied metadata without native pointers.</summary>
     public bool PointerFreeCopiedSnapshot => true;
 
+    /// <summary>Gets can promote runtime proof.</summary>
     public bool CanPromoteRuntimeProof => false;
 
+    /// <summary>Gets can promote release proof.</summary>
     public bool CanPromoteReleaseProof => false;
 }

@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "assets": [
+    {
+      "package": "cmake",
+      "version": "3.31.10",
+      "url": "https://files.pythonhosted.org/packages/f4/2e/cefc60143950ca1a8dda26d4c8484e6fc406db16e7ca098ebae549de35f9/cmake-3.31.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sha256": "2f766bb46367e5e0559fa33184653754bce044583a06014dcaebf8e6dff8a1f1",
+      "file": "cmake-3.31.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "sizeBytes": 27808794,
+      "verified": true,
+      "downloadedBytes": 27808794,
+      "elapsedSeconds": 13.25,
+      "attempts": 1
+    },
+    {
+      "package": "nvidia-cuda-runtime-cu12",
+      "version": "12.9.79",
+      "url": "https://files.pythonhosted.org/packages/bc/46/a92db19b8309581092a3add7e6fceb4c301a3fd233969856a8cbf042cd3c/nvidia_cuda_runtime_cu12-12.9.79-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sha256": "25bba2dfb01d48a9b59ca474a1ac43c6ebf7011f1b0b8cc44f54eb6ac48a96c3",
+      "file": "nvidia_cuda_runtime_cu12-12.9.79-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "sizeBytes": 3493179,
+      "verified": true,
+      "downloadedBytes": 3493179,
+      "elapsedSeconds": 1.875,
+      "attempts": 1
+    },
+    {
+      "package": "nvidia-cuda-nvcc-cu12",
+      "version": "12.9.86",
+      "url": "https://files.pythonhosted.org/packages/25/48/b54a06168a2190572a312bfe4ce443687773eb61367ced31e064953dd2f7/nvidia_cuda_nvcc_cu12-12.9.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+      "sha256": "5d6a0d32fdc7ea39917c20065614ae93add6f577d840233237ff08e9a38f58f0",
+      "file": "nvidia_cuda_nvcc_cu12-12.9.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+      "sizeBytes": 40546229,
+      "verified": true,
+      "downloadedBytes": 40546229,
+      "elapsedSeconds": 13.235000000000582,
+      "attempts": 1
+    },
+    {
+      "package": "TensorRT-Linux-libs",
+      "version": "10.11.0.33",
+      "url": "https://pypi.nvidia.com/tensorrt-cu12-libs/tensorrt_cu12_libs-10.11.0.33-py2.py3-none-manylinux_2_28_x86_64.whl",
+      "sha256": "81ace8d3284fdbef0804c444a4d7555343ee079370e79c93cb328c7d9b08f968",
+      "file": "tensorrt_cu12_libs-10.11.0.33-py2.py3-none-manylinux_2_28_x86_64.whl",
+      "sizeBytes": 3095447966,
+      "verified": true,
+      "downloadedBytes": 3095447966,
+      "elapsedSeconds": 635.9069999999992,
+      "attempts": 1
+    },
+    {
+      "package": ".NET-SDK-Linux",
+      "version": "8.0.428",
+      "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-linux-x64.tar.gz",
+      "sha512": "33212bb99a2bf003973d41106c7e8fe94208a12958ff601d4a476be379403c85a7dc9183a6ec64dfb44ded7102965be09f35add1758e68e9251bae7891d7b7bf",
+      "file": "dotnet-sdk-8.0.428-linux-x64.tar.gz",
+      "sizeBytes": 217266728,
+      "verified": true,
+      "downloadedBytes": 217266728,
+      "elapsedSeconds": 285.6869999999981,
+      "attempts": 1
+    }
+  ]
+}

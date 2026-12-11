@@ -2,6 +2,22 @@
 
 English | [简体中文](README.zh-CN.md)
 
+## YOLO26 contract ONNX (4.0.1)
+
+`--yolo26` selects the optional Tools seven-task pipeline. Provide a self-contained contract ONNX with RGB UInt8 NHWC input; the graph owns preprocessing, filtering and source-space outputs. This path accepts detect, segment, semantic, depth, classify, pose and obb and performs no host model postprocessing or additional NMS.
+
+```powershell
+dotnet run --project ./applications/YoloVision -- --yolo26 `
+  --onnx trusted.e2e.onnx --image source.jpg --cache engine-cache `
+  --output result.json --visualization result.svg
+```
+
+Use `--input-data pixels.rgb --width W --height H` for decoded RGB bytes. `--preflight` inspects only the graph contract; runtime validation remains separate. Dense map/mask payloads are written beside the result JSON with dtype, size and SHA256. SVG generation draws the final Tools results. Controls fixed by the ONNX cannot be changed through host filtering.
+
+The default build references the real Tools source project. The published Tools package can be selected with `-p:JYPPXYolo26ToolsPackageVersion=4.0.1` and restored from the normal NuGet sources. The general Core package remains usable without Tools. See the [seven-task result examples](../../docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md). Candidate `.15` passed the recorded Windows/Linux FP32 and explicit mixed-FP16 matrices. TF32 retains separate accuracy failures, and the second physical GPU negative-affinity subcase was waived because no second device was available. See the [current release evidence](../../docs/validation/v4.0.1/official-matrix-15/README.md) and [candidate `.15` image-decoding evidence](../../docs/validation/v4.0.1/official-matrix-15/yolovision-seven-runtime.json).
+
+The following existing commands use the explicitly logged `legacy-host-postprocess` pipeline.
+
 This sample runs a user-provided float YOLO-family ONNX model through TensorRT, including strict named multi-input models, then decodes common output layouts and task profiles. The managed postprocess base now has a unified `YoloVisionResult` path for detection, classification, segmentation, OBB, pose, and semantic segmentation. Detection-style tasks share box decode and score filtering; ordinary boxes use axis-aligned NMS while OBB uses probabilistic-IoU rotated Fast-NMS. Classification and semantic segmentation have primary-output decoders; segmentation, OBB, and pose also have pure managed helpers for embedded or separate auxiliary tensors.
 
 - `[1, 84, 8400]` style channel-first output

@@ -1,0 +1,371 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-07T07:03:53.9134494+00:00",
+  "status": "passed",
+  "dynamicOutputs": {
+    "schemaVersion": 1,
+    "status": "passed",
+    "recordedAtUtc": "2026-12-07T15:05:26.8900791+08:00",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "tensorRt": "10.11.0",
+    "model": "data-dependent-nonzero",
+    "engineSha256": "af66d42525a62c5fea2bc6152a80625f7814c06b8f6256fa365df25f33a7122e",
+    "cases": [
+      {
+        "inputLength": 8,
+        "actualShape": [
+          1,
+          3
+        ],
+        "count": 3,
+        "AllocationCount": 1,
+        "ReuseCount": 0,
+        "LiveAllocationBytes": 1023,
+        "PeakLiveAllocationBytes": 1023,
+        "exact": true
+      },
+      {
+        "inputLength": 32,
+        "actualShape": [
+          1,
+          11
+        ],
+        "count": 11,
+        "AllocationCount": 1,
+        "ReuseCount": 1,
+        "LiveAllocationBytes": 1023,
+        "PeakLiveAllocationBytes": 1023,
+        "exact": true
+      },
+      {
+        "inputLength": 1024,
+        "actualShape": [
+          1,
+          341
+        ],
+        "count": 341,
+        "AllocationCount": 2,
+        "ReuseCount": 1,
+        "LiveAllocationBytes": 4607,
+        "PeakLiveAllocationBytes": 5630,
+        "exact": true
+      },
+      {
+        "inputLength": 8,
+        "actualShape": [
+          1,
+          3
+        ],
+        "count": 3,
+        "AllocationCount": 2,
+        "ReuseCount": 2,
+        "LiveAllocationBytes": 4607,
+        "PeakLiveAllocationBytes": 5630,
+        "exact": true
+      },
+      {
+        "inputLength": 8,
+        "actualShape": [
+          1,
+          0
+        ],
+        "count": 0,
+        "AllocationCount": 2,
+        "ReuseCount": 3,
+        "LiveAllocationBytes": 4607,
+        "PeakLiveAllocationBytes": 5630,
+        "exact": true
+      }
+    ],
+    "nativeOwnedReadbackPassed": true,
+    "priorResultsSurviveDispose": true,
+    "steadyIterations": 1000,
+    "steadyLiveBytes": 4607,
+    "steadyAllocationCount": 2,
+    "validationFailures": {
+      "missingDuplicateUnknownInputs": "passed",
+      "dtype": "passed",
+      "profile": "passed",
+      "inputBudget": "passed",
+      "hostBudgetBeforeResultAllocation": "passed",
+      "deviceBudgetIncludingPadding": "passed",
+      "faultedSessionRejection": "passed"
+    },
+    "affinity": {
+      "status": "passed",
+      "sameDeviceDifferentContextRejected": true,
+      "validRunAfterRejection": true,
+      "disposeRestoresCallerContext": true,
+      "wrongDeviceCase": "pending-single-gpu"
+    },
+    "concurrency": {
+      "status": "passed",
+      "actualGpuWorkBlocked": true,
+      "concurrentRunRejected": true,
+      "disposeWaitedForRun": true,
+      "completedOutputExact": true,
+      "postDisposeLiveBytes": 0
+    },
+    "borrowed": {
+      "status": "passed",
+      "runs": [
+        {
+          "length": 8,
+          "exact": true,
+          "producerStreamNotManuallySynchronized": true
+        },
+        {
+          "length": 32,
+          "exact": true,
+          "producerStreamNotManuallySynchronized": true
+        },
+        {
+          "length": 1024,
+          "exact": true,
+          "producerStreamNotManuallySynchronized": true
+        },
+        {
+          "length": 8,
+          "exact": true,
+          "producerStreamNotManuallySynchronized": true
+        }
+      ],
+      "missingAndDuplicateRejected": true,
+      "dtypeAndCapacityRejected": true,
+      "disposedInputsAndStreamsRejected": true,
+      "capturingStreamRejected": true,
+      "unifiedMemoryRejected": true,
+      "foreignContexts": {
+        "status": "passed",
+        "sameDeviceForeignMemoryRejected": true,
+        "sameDeviceForeignStreamRejected": true,
+        "sessionUsableAfterRejection": true,
+        "wrongGpu": "pending-single-gpu"
+      },
+      "callerMemoryAndStreamRemainUsable": true
+    },
+    "borrowedLifetime": {
+      "status": "passed",
+      "disposedCallerMemoryAndStreamWhileRunActive": true,
+      "actualGpuWorkBlocked": true,
+      "independentResultExact": true,
+      "postDisposeLiveOutputBytes": 0
+    },
+    "typedControls": {
+      "uint8": "passed",
+      "int32": "passed",
+      "float32Scalar": "passed",
+      "repeatedRuns": 2,
+      "dynamicReadback": true,
+      "borrowedDeviceEquivalent": true
+    },
+    "namedNumeric": {
+      "status": "passed",
+      "lengths": [
+        1,
+        2,
+        8,
+        1
+      ],
+      "inputOrder": [
+        "right",
+        "left"
+      ],
+      "exact": true,
+      "outputCount": 2,
+      "hostAndDeviceEquivalent": true,
+      "queuedH2DOnCallerStream": true,
+      "callerResourcesSurviveSessionDispose": true
+    },
+    "engineLeasePassed": true,
+    "AllocationCount": 2,
+    "ReleaseCount": 2,
+    "LiveAllocationCount": 0,
+    "LiveAllocationBytes": 0,
+    "fullOwnershipGatePassed": false
+  },
+  "corePackage": {
+    "sha256": "e87b9881e267cd608fe1fe563469f4eaad01f1f2b842ac992f2e8c35f13b8fc1",
+    "version": "4.0.1-dev.20261207.3",
+    "id": "JYPPX.TensorRT.CSharp.API"
+  },
+  "managedPackageContentGate": "passed-all-15-frameworks",
+  "compilerDocumentation": {
+    "generatedOn": "2026-12-07 15:04:49",
+    "projectSummaries": [],
+    "warningCount": 0,
+    "fileSummaries": [],
+    "warnings": []
+  },
+  "bilingualDocumentation": {
+    "generatedOn": "2026-12-07 15:04:51",
+    "findingCount": 0,
+    "projectSummaries": [],
+    "findings": []
+  },
+  "bridgePackage": {
+    "sha256": "d73edb9b156da97dae1b8a8ccf07e06639c433225353722bcad1d3a7a42281cb",
+    "version": "4.0.1-dev.20261207.3"
+  },
+  "dependencies": [
+    "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261207.3",
+    "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261207.3"
+  ],
+  "emptyPackageCache": true,
+  "onlyLocalFeed": true,
+  "projectReferences": false,
+  "toolsRequired": false,
+  "numeric": {
+    "status": "passed",
+    "tensorRt": "10.11.0",
+    "cuda": "12.9",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cudaRuntimeVersion": 12090,
+    "cudaDriverApiVersion": 12090,
+    "engineSha256": "5199a85f56ea953a3dcfbc588175ab54988eb3694248c967bad915d39a9fdcfc",
+    "controlTensors": {
+      "uint8": "passed",
+      "int32": "passed",
+      "float32Scalar": "passed",
+      "repeatedRuns": 2,
+      "dynamicReadback": false,
+      "borrowedDeviceEquivalent": false
+    },
+    "model": "core-builder-named-add-sub-fp32-no-tf32",
+    "profileL": {
+      "min": 1,
+      "opt": 2,
+      "max": 8
+    },
+    "allocationMeasurementBoundary": "Current-thread managed bytes for two typed H2D copies, synchronous enqueue/readiness, two typed D2H reads and exact CPU checks; not a zero-allocation inference claim.",
+    "submissionOrder": [
+      "right",
+      "left"
+    ],
+    "runs": [
+      {
+        "length": 1,
+        "elementCount": 4,
+        "shape": [
+          1,
+          4
+        ],
+        "activeBytesPerTensor": 16,
+        "capacityBytesPerTensor": 16,
+        "allocationCount": 4,
+        "inferenceWarmup": 8,
+        "inferenceIterations": 64,
+        "managedAllocatedBytes": 1523712,
+        "managedBytesPerInference": 23808,
+        "exact": true,
+        "inactiveTailUnchanged": true,
+        "synchronized": true
+      },
+      {
+        "length": 2,
+        "elementCount": 8,
+        "shape": [
+          2,
+          4
+        ],
+        "activeBytesPerTensor": 32,
+        "capacityBytesPerTensor": 32,
+        "allocationCount": 8,
+        "inferenceWarmup": 8,
+        "inferenceIterations": 64,
+        "managedAllocatedBytes": 1523712,
+        "managedBytesPerInference": 23808,
+        "exact": true,
+        "inactiveTailUnchanged": true,
+        "synchronized": true
+      },
+      {
+        "length": 8,
+        "elementCount": 32,
+        "shape": [
+          8,
+          4
+        ],
+        "activeBytesPerTensor": 128,
+        "capacityBytesPerTensor": 128,
+        "allocationCount": 12,
+        "inferenceWarmup": 8,
+        "inferenceIterations": 64,
+        "managedAllocatedBytes": 1523712,
+        "managedBytesPerInference": 23808,
+        "exact": true,
+        "inactiveTailUnchanged": true,
+        "synchronized": true
+      },
+      {
+        "length": 1,
+        "elementCount": 4,
+        "shape": [
+          1,
+          4
+        ],
+        "activeBytesPerTensor": 16,
+        "capacityBytesPerTensor": 128,
+        "allocationCount": 12,
+        "inferenceWarmup": 8,
+        "inferenceIterations": 64,
+        "managedAllocatedBytes": 1523712,
+        "managedBytesPerInference": 23808,
+        "exact": true,
+        "inactiveTailUnchanged": true,
+        "synchronized": true
+      }
+    ],
+    "exact": true,
+    "gpuSkipped": false,
+    "missingDynamicAbiRejected": false,
+    "checks": [
+      "typed-device-byte-int32-float32",
+      "wrong-dtype",
+      "short-source",
+      "short-destination",
+      "missing-input",
+      "profile-out-of-range",
+      "shape-shrink-no-stale-tail",
+      "borrowed-buffer-preserved",
+      "disposed-buffer",
+      "disposed-bindings"
+    ]
+  },
+  "pinnedMeasurements": [
+    {
+      "elementCount": 1,
+      "payloadBytes": 4,
+      "iterations": 256,
+      "allocatedBytes": 0,
+      "bytesPerRoundTrip": 0,
+      "exact": true
+    },
+    {
+      "elementCount": 256,
+      "payloadBytes": 1024,
+      "iterations": 256,
+      "allocatedBytes": 0,
+      "bytesPerRoundTrip": 0,
+      "exact": true
+    },
+    {
+      "elementCount": 16384,
+      "payloadBytes": 65536,
+      "iterations": 256,
+      "allocatedBytes": 0,
+      "bytesPerRoundTrip": 0,
+      "exact": true
+    },
+    {
+      "elementCount": 262144,
+      "payloadBytes": 1048576,
+      "iterations": 256,
+      "allocatedBytes": 0,
+      "bytesPerRoundTrip": 0,
+      "exact": true
+    }
+  ],
+  "evidenceBoundary": "Local candidate core-and-Bridge consumer only; not post-publish or Tools/seven-task evidence.",
+  "temporaryDirectoryRemoved": true
+}

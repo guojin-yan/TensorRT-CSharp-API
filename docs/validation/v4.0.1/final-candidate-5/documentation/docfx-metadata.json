@@ -1,0 +1,9 @@
+{"severity":"info","message":"Loading assembly C:/Users/guoji/AppData/Local/Temp/TensorRtSharp401-candidate-20261209-5/docfx-final-site/assemblies/JYPPX.CudaSharp.dll","date_time":"2026-12-09T05:17:48.3092854Z"}
+{"severity":"info","message":"Loading assembly C:/Users/guoji/AppData/Local/Temp/TensorRtSharp401-candidate-20261209-5/docfx-final-site/assemblies/JYPPX.Shared.dll","date_time":"2026-12-09T05:17:49.8116219Z"}
+{"severity":"info","message":"Loading assembly C:/Users/guoji/AppData/Local/Temp/TensorRtSharp401-candidate-20261209-5/docfx-final-site/assemblies/JYPPX.TensorRtSharp.dll","date_time":"2026-12-09T05:17:49.977849Z"}
+{"severity":"info","message":"Loading assembly C:/Users/guoji/AppData/Local/Temp/TensorRtSharp401-candidate-20261209-5/docfx-final-site/assemblies/JYPPX.TensorRtSharp.Tools.dll","date_time":"2026-12-09T05:17:50.3141194Z"}
+{"severity":"info","message":"Processing JYPPX.CudaSharp","date_time":"2026-12-09T05:17:50.7524871Z"}
+{"severity":"info","message":"Processing JYPPX.Shared","date_time":"2026-12-09T05:17:53.4709137Z"}
+{"severity":"info","message":"Processing JYPPX.TensorRtSharp","date_time":"2026-12-09T05:17:53.6127534Z"}
+{"severity":"info","message":"Processing JYPPX.TensorRtSharp.Tools","date_time":"2026-12-09T05:17:59.3263295Z"}
+{"severity":"info","message":"Creating output...","date_time":"2026-12-09T05:17:59.8970431Z"}

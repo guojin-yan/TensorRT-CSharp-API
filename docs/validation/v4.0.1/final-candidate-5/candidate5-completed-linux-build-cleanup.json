@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T05:54:19.401305+00:00",
+  "reason": "All Linux managed test hosts compiled; remaining validation executes dotnet DLLs using the retained runtime only",
+  "ownershipScope": "Task container label verified by caller and task work-root GUID checked here",
+  "records": [
+    {
+      "absolutePath": "/opt/jyppx-offline-core-packages-5",
+      "removedFiles": 101,
+      "removedBytes": 114058088,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-offline-tools-packages-5",
+      "removedFiles": 109,
+      "removedBytes": 115214220,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-candidate-feed-5",
+      "removedFiles": 5,
+      "removedBytes": 17265929,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-linux-core-consumer-5/obj",
+      "removedFiles": 20,
+      "removedBytes": 194533,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-linux-tools-consumer-5/obj",
+      "removedFiles": 20,
+      "removedBytes": 238763,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-linux-performance-5/obj",
+      "removedFiles": 20,
+      "removedBytes": 248187,
+      "removed": true
+    },
+    {
+      "absolutePath": "/work/linux/dotnet/sdk",
+      "removedFiles": 3658,
+      "removedBytes": 412075468,
+      "removed": true
+    },
+    {
+      "absolutePath": "/work/linux/dotnet/packs",
+      "removedFiles": 1153,
+      "removedBytes": 162878075,
+      "removed": true
+    },
+    {
+      "absolutePath": "/work/linux/dotnet/templates",
+      "removedFiles": 7,
+      "removedBytes": 10628733,
+      "removed": true
+    },
+    {
+      "absolutePath": "/work/linux/dotnet/sdk-manifests",
+      "removedFiles": 111,
+      "removedBytes": 203605,
+      "removed": true
+    },
+    {
+      "absolutePath": "/work/linux/dotnet/shared/Microsoft.AspNetCore.App",
+      "removedFiles": 144,
+      "removedBytes": 27020984,
+      "removed": true
+    }
+  ],
+  "dotnetHostAndRuntimeAndNativeLibrariesPreserved": true,
+  "existingUserImagesAndOtherContainersUnchanged": true
+}

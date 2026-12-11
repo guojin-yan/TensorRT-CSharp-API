@@ -952,6 +952,7 @@ internal static class GeneratedEntryPointNames
     public const string Trt10ConstantLayerGetDimensions = "jyppx_trt10_constant_layer_get_dimensions";
     public const string Trt10ConstantLayerGetWeightsInfo = "jyppx_trt10_constant_layer_get_weights_info";
     public const string Trt10ConstantLayerSetDimensions = "jyppx_trt10_constant_layer_set_dimensions";
+    public const string Trt10ConvolutionLayerCopyWeights = "jyppx_trt10_convolution_layer_copy_weights";
     public const string Trt10ConvolutionLayerGetBiasWeightsInfo = "jyppx_trt10_convolution_layer_get_bias_weights_info";
     public const string Trt10ConvolutionLayerGetDilationNd = "jyppx_trt10_convolution_layer_get_dilation_nd";
     public const string Trt10ConvolutionLayerGetKernelWeightsInfo = "jyppx_trt10_convolution_layer_get_kernel_weights_info";
@@ -970,6 +971,7 @@ internal static class GeneratedEntryPointNames
     public const string Trt10ConvolutionLayerSetPostPadding = "jyppx_trt10_convolution_layer_set_post_padding";
     public const string Trt10ConvolutionLayerSetPrePadding = "jyppx_trt10_convolution_layer_set_pre_padding";
     public const string Trt10ConvolutionLayerSetStrideNd = "jyppx_trt10_convolution_layer_set_stride_nd";
+    public const string Trt10ConvolutionLayerSetWeights = "jyppx_trt10_convolution_layer_set_weights";
     public const string Trt10CudaEngineGetErrorRecorderDeferred = "jyppx_trt10_cuda_engine_get_error_recorder_deferred";
     public const string Trt10CudaEngineGetMinimumWeightStreamingBudgetDeferred = "jyppx_trt10_cuda_engine_get_minimum_weight_streaming_budget_deferred";
     public const string Trt10CudaEngineGetProfileTensorValuesDeferred = "jyppx_trt10_cuda_engine_get_profile_tensor_values_deferred";
@@ -1136,6 +1138,7 @@ internal static class GeneratedEntryPointNames
     public const string Trt10ExecutionContextSetDeviceMemoryV2Deferred = "jyppx_trt10_execution_context_set_device_memory_v2_deferred";
     public const string Trt10ExecutionContextSetEnqueueEmitsProfile = "jyppx_trt10_execution_context_set_enqueue_emits_profile";
     public const string Trt10ExecutionContextSetErrorRecorderDeferred = "jyppx_trt10_execution_context_set_error_recorder_deferred";
+    public const string Trt10ExecutionContextSetHostShapeInput = "jyppx_trt10_execution_context_set_host_shape_input";
     public const string Trt10ExecutionContextSetInputConsumedEvent = "jyppx_trt10_execution_context_set_input_consumed_event";
     public const string Trt10ExecutionContextSetInputShape = "jyppx_trt10_execution_context_set_input_shape";
     public const string Trt10ExecutionContextSetInputTensorAddress = "jyppx_trt10_execution_context_set_input_tensor_address";
@@ -1261,10 +1264,12 @@ internal static class GeneratedEntryPointNames
     public const string Trt10LayerGetOutputType = "jyppx_trt10_layer_get_output_type";
     public const string Trt10LayerGetPrecision = "jyppx_trt10_layer_get_precision";
     public const string Trt10LayerGetType = "jyppx_trt10_layer_get_type";
+    public const string Trt10LayerInputHasTensor = "jyppx_trt10_layer_input_has_tensor";
     public const string Trt10LayerOutputTypeIsSet = "jyppx_trt10_layer_output_type_is_set";
     public const string Trt10LayerPrecisionIsSet = "jyppx_trt10_layer_precision_is_set";
     public const string Trt10LayerResetOutputType = "jyppx_trt10_layer_reset_output_type";
     public const string Trt10LayerResetPrecision = "jyppx_trt10_layer_reset_precision";
+    public const string Trt10LayerSetInput = "jyppx_trt10_layer_set_input";
     public const string Trt10LayerSetMetadata = "jyppx_trt10_layer_set_metadata";
     public const string Trt10LayerSetName = "jyppx_trt10_layer_set_name";
     public const string Trt10LayerSetOutputType = "jyppx_trt10_layer_set_output_type";
@@ -1452,9 +1457,19 @@ internal static class GeneratedEntryPointNames
     public const string Trt10OutputAllocatorGetInterfaceInfoDeferred = "jyppx_trt10_output_allocator_get_interface_info_deferred";
     public const string Trt10OutputAllocatorNotifyShapeDeferred = "jyppx_trt10_output_allocator_notify_shape_deferred";
     public const string Trt10OutputAllocatorOwnerAttach = "jyppx_trt10_output_allocator_owner_attach";
+    public const string Trt10OutputAllocatorOwnerBeginReadbackRun = "jyppx_trt10_output_allocator_owner_begin_readback_run";
+    public const string Trt10OutputAllocatorOwnerCompleteReadbackRun = "jyppx_trt10_output_allocator_owner_complete_readback_run";
+    public const string Trt10OutputAllocatorOwnerConfigureReadback = "jyppx_trt10_output_allocator_owner_configure_readback";
+    public const string Trt10OutputAllocatorOwnerCopyReadback = "jyppx_trt10_output_allocator_owner_copy_readback";
     public const string Trt10OutputAllocatorOwnerCreate = "jyppx_trt10_output_allocator_owner_create";
     public const string Trt10OutputAllocatorOwnerDetach = "jyppx_trt10_output_allocator_owner_detach";
     public const string Trt10OutputAllocatorOwnerGetInfo = "jyppx_trt10_output_allocator_owner_get_info";
+    public const string Trt10OutputAllocatorOwnerGetReadbackCallbackCounts = "jyppx_trt10_output_allocator_owner_get_readback_callback_counts";
+    public const string Trt10OutputAllocatorOwnerGetReadbackShape = "jyppx_trt10_output_allocator_owner_get_readback_shape";
+    public const string Trt10OutputAllocatorOwnerPopReadbackContext = "jyppx_trt10_output_allocator_owner_pop_readback_context";
+    public const string Trt10OutputAllocatorOwnerPushReadbackContext = "jyppx_trt10_output_allocator_owner_push_readback_context";
+    public const string Trt10OutputAllocatorOwnerValidateReadbackInput = "jyppx_trt10_output_allocator_owner_validate_readback_input";
+    public const string Trt10OutputAllocatorOwnerValidateReadbackStream = "jyppx_trt10_output_allocator_owner_validate_readback_stream";
     public const string Trt10OutputAllocatorReallocateOutputDeferred = "jyppx_trt10_output_allocator_reallocate_output_deferred";
     public const string Trt10PaddingLayerGetPostPaddingNd = "jyppx_trt10_padding_layer_get_post_padding_nd";
     public const string Trt10PaddingLayerGetPrePaddingNd = "jyppx_trt10_padding_layer_get_pre_padding_nd";

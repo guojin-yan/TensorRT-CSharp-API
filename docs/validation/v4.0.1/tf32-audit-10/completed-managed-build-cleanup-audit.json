@@ -1,0 +1,96 @@
+{
+  "schemaVersion": 1,
+  "approvedPaths": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate",
+      "relativePath": "candidate",
+      "files": 319,
+      "logicalBytes": 256677317.0,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "reparsePoints": 0,
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\windows-cache",
+      "relativePath": "windows-cache",
+      "files": 157,
+      "logicalBytes": 314849277.0,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "reparsePoints": 0,
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\package-static-tests",
+      "relativePath": "package-static-tests",
+      "files": 113,
+      "logicalBytes": 9229995.0,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "reparsePoints": 0,
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\static-packages",
+      "relativePath": "static-packages",
+      "files": 646,
+      "logicalBytes": 217408859.0,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "reparsePoints": 0,
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\documentation-assemblies",
+      "relativePath": "documentation-assemblies",
+      "files": 8,
+      "logicalBytes": 7153271.0,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "reparsePoints": 0,
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate10\\source",
+      "relativePath": "candidate10\\source",
+      "files": 1897,
+      "logicalBytes": 319085867.0,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "reparsePoints": 0,
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate10\\sdk-feed",
+      "relativePath": "candidate10\\sdk-feed",
+      "files": 17,
+      "logicalBytes": 194183819.0,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "reparsePoints": 0,
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate10\\packages",
+      "relativePath": "candidate10\\packages",
+      "files": 2883,
+      "logicalBytes": 1189213006.0,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "reparsePoints": 0,
+      "workCompleted": true
+    }
+  ],
+  "productSourceMatchesCandidate10": true,
+  "packLogs": [
+    {
+      "name": "core-pack.log",
+      "sha256": "558bf29a3a5e1241dfe7f84e24285c6da70f918ac812bc4691a3be9686d48f68",
+      "warningLines": 0
+    },
+    {
+      "name": "tools-pack.log",
+      "sha256": "ab1f8b80c5ba5af47738a3d43dfd48633e07d28bcb0db41ff8891d0edb3b4755",
+      "warningLines": 0
+    },
+    {
+      "name": "windows-bridge-pack.log",
+      "sha256": "732057ad51670b14c672dd105149fc7e0143b3a486eb4ecc98eb5dd69d751c70",
+      "warningLines": 0
+    }
+  ],
+  "retained": "Candidate10 feed, current consumers/SDK caches, documentation DLL/XML, actual runtime dependencies, ONNX and raw references"
+}

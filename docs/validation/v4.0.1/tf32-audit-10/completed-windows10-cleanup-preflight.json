@@ -1,0 +1,99 @@
+{
+  "schemaVersion": 1,
+  "owner": "9d3c2175d7994731b3e78f246f26df04",
+  "recordedAtUtc": "2026-12-09T12:37:45.4491502+00:00",
+  "reason": "Completed Windows consumers/static workers and caches; package/host provenance and validation JSON retained",
+  "preservedActiveLinuxRuntime": true,
+  "preservedCandidateFeed": true,
+  "preservedProjectQualityInputs": true,
+  "targets": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate10\\consumer-core",
+      "relativePath": "candidate10\\consumer-core",
+      "files": 41,
+      "logicalBytes": 5656406.0,
+      "links": 0,
+      "removed": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate10\\consumer-tools",
+      "relativePath": "candidate10\\consumer-tools",
+      "files": 47,
+      "logicalBytes": 6537198.0,
+      "links": 0,
+      "removed": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate10\\consumer-packages-core",
+      "relativePath": "candidate10\\consumer-packages-core",
+      "files": 103,
+      "logicalBytes": 113290846.0,
+      "links": 0,
+      "removed": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate10\\consumer-packages-tools",
+      "relativePath": "candidate10\\consumer-packages-tools",
+      "files": 111,
+      "logicalBytes": 114463188.0,
+      "links": 0,
+      "removed": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\package-static-tests10",
+      "relativePath": "package-static-tests10",
+      "files": 113,
+      "logicalBytes": 9235460.0,
+      "links": 0,
+      "removed": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\static-packages10",
+      "relativePath": "static-packages10",
+      "files": 646,
+      "logicalBytes": 217409502.0,
+      "links": 0,
+      "removed": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\static-sdk-feed",
+      "relativePath": "static-sdk-feed",
+      "files": 40,
+      "logicalBytes": 79160963.0,
+      "links": 0,
+      "removed": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\timing-worker10",
+      "relativePath": "timing-worker10",
+      "files": 34,
+      "logicalBytes": 5916867.0,
+      "links": 0,
+      "removed": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\timing-worker-packages10",
+      "relativePath": "timing-worker-packages10",
+      "files": 111,
+      "logicalBytes": 114463188.0,
+      "links": 0,
+      "removed": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\windows-assets",
+      "relativePath": "windows-assets",
+      "files": 1,
+      "logicalBytes": 1190912.0,
+      "links": 0,
+      "removed": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\windows10-cache",
+      "relativePath": "windows10-cache",
+      "files": 242,
+      "logicalBytes": 479125114.0,
+      "links": 0,
+      "removed": false
+    }
+  ]
+}

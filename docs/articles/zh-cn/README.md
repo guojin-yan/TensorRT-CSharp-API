@@ -56,7 +56,7 @@
 | `draft-needs-runtime-or-images` | 教程骨架存在，但缺真实执行或配图 | 否 |
 | `owner-input-template` | 等待外部/Owner 回填的模板 | 否 |
 
-本目录盘点到 419 个 Markdown 文件。真实模型文章的机器可读完整性目录位于 `publication-catalog.json`；新模块长文的 canonical 与发布冻结状态位于 `article-index.json`。未进入任何公开索引的历史文件默认归类为 `project-documentation-not-publication-ready`，只作为项目文档或迁移素材，不因 DocFX 能构建就自动成为公开文章。
+本目录公开素材盘点到 420 个 Markdown 文件，个人“副本”文件保留在本地并排除出公开站点与此计数。真实模型文章的机器可读完整性目录位于 `publication-catalog.json`；新模块长文的 canonical 与发布冻结状态位于 `article-index.json`。未进入任何公开索引的历史文件默认归类为 `project-documentation-not-publication-ready`，只作为项目文档或迁移素材，不因 DocFX 能构建就自动成为公开文章。
 
 当前严格目录 10/10 通过的文章有：
 

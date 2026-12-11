@@ -1,0 +1,633 @@
+{
+  "schemaVersion": 1,
+  "status": "payload-exclusion-passed-owner-license-review-pending",
+  "recordedAtUtc": "2026-12-09T06:12:02.4794038+00:00",
+  "sourceUpstreamCommit": "b103ba8d0944bfd8de69bfded9778ac5daadd956",
+  "models": [
+    {
+      "model": "yolo26n.pt",
+      "task": "detect",
+      "scale": "n",
+      "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26n-seg.pt",
+      "task": "segment",
+      "scale": "n",
+      "sha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26n-sem.pt",
+      "task": "semantic",
+      "scale": "n",
+      "sha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-sem.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26n-depth.pt",
+      "task": "depth",
+      "scale": "n",
+      "sha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-depth.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26n-cls.pt",
+      "task": "classify",
+      "scale": "n",
+      "sha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-cls.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26n-pose.pt",
+      "task": "pose",
+      "scale": "n",
+      "sha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-pose.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26n-obb.pt",
+      "task": "obb",
+      "scale": "n",
+      "sha256": "6f51c78197aacda4a33be77294065a9001675fb893f56227a179731b53dbd2b0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-obb.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26s.pt",
+      "task": "detect",
+      "scale": "s",
+      "sha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26s-seg.pt",
+      "task": "segment",
+      "scale": "s",
+      "sha256": "3da1d83e31caec96f9300eb4064f4f62882c133c7c264d63dfe61a7c197837a4",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-seg.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26s-sem.pt",
+      "task": "semantic",
+      "scale": "s",
+      "sha256": "bc3e2152329831303de83e1af91d4b57d547e8794de8bb6edb1f2a622d1d5435",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-sem.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26s-depth.pt",
+      "task": "depth",
+      "scale": "s",
+      "sha256": "0ab8fa24504a5efa8dd8dd46870c25146ebd22508c64f5e29656e17c59bc24dd",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-depth.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26s-cls.pt",
+      "task": "classify",
+      "scale": "s",
+      "sha256": "816790029d5df3fef358f03c8144b96339d8824ee25577aeda8be0963e5c5f09",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-cls.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26s-pose.pt",
+      "task": "pose",
+      "scale": "s",
+      "sha256": "a083adb42303728ae14c4bd6bd56d80da46f82fb2564dbd6f31dcc92ea321646",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-pose.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26s-obb.pt",
+      "task": "obb",
+      "scale": "s",
+      "sha256": "38dbd72ef6804f9bbbea7ad20f486e6ca6e093c8cd9bc857207a846565bd6e0b",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26s-obb.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26m.pt",
+      "task": "detect",
+      "scale": "m",
+      "sha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26m-seg.pt",
+      "task": "segment",
+      "scale": "m",
+      "sha256": "16b636f04e8fb6a325b3370f22dc5e5535ff473e384f4d041fd28d788f6ee9f5",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-seg.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26m-sem.pt",
+      "task": "semantic",
+      "scale": "m",
+      "sha256": "3de52574cf1b18e38d32d9e51fc57135abc4f8dda37ff13ccbf44dcf99986233",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-sem.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26m-depth.pt",
+      "task": "depth",
+      "scale": "m",
+      "sha256": "c0ff310571f0f159436e95a2a4fa3f8c40e1fbf36fac66a211347bd189990165",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-depth.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26m-cls.pt",
+      "task": "classify",
+      "scale": "m",
+      "sha256": "9f6546f33a70d910e2cd6dcca5265c4617b5670b19a1f287c39e99258bade01a",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-cls.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26m-pose.pt",
+      "task": "pose",
+      "scale": "m",
+      "sha256": "2fbf16367022256a226035695c5c389384c6706e8bb8ab8fcd0e7976f05443c4",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-pose.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26m-obb.pt",
+      "task": "obb",
+      "scale": "m",
+      "sha256": "23e0630f66857cf4b87535f6e705b065f1e8a33603640b8e61ace85b75312903",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26m-obb.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26l.pt",
+      "task": "detect",
+      "scale": "l",
+      "sha256": "9fe3c544f2b19bebad7ea41e76d7ad3d88b7c2f10d11d24430c5311f6b32db26",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26l-seg.pt",
+      "task": "segment",
+      "scale": "l",
+      "sha256": "636024306410afa1732692322fba57d22ea2b1c2f07613fcee131a93d7dd380c",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-seg.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26l-sem.pt",
+      "task": "semantic",
+      "scale": "l",
+      "sha256": "e4dfbd78b4bd54cbcb984aef035248af7e2559d227dc8fbf41b4f1864bc2cd21",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-sem.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26l-depth.pt",
+      "task": "depth",
+      "scale": "l",
+      "sha256": "8d6210f3d17c7633cd3fbf02436265d9006cd72a67f4b43c08e762397aa3ad7e",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-depth.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26l-cls.pt",
+      "task": "classify",
+      "scale": "l",
+      "sha256": "7a3aebb7de6f5d79f0153da627a5f68bd3d7df30e648c0fdb7f9217986ee129e",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-cls.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26l-pose.pt",
+      "task": "pose",
+      "scale": "l",
+      "sha256": "ad33da8a29ea5772318c4c980844e47b56792d2b63815ad4e8e09c078c7d1abf",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-pose.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26l-obb.pt",
+      "task": "obb",
+      "scale": "l",
+      "sha256": "8674b0c24bf68aab5eb45009e0ac3808ce432237edf8cb5c50ae2191cb263a2b",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26l-obb.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26x.pt",
+      "task": "detect",
+      "scale": "x",
+      "sha256": "9fdd44a31c504547ffb81d2c6d9e6dac3493c8eaa8b0398d3f43bae6c7003e92",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26x-seg.pt",
+      "task": "segment",
+      "scale": "x",
+      "sha256": "92b3de0065766a17180d6219858717dc9d03cdce8a3ca9576c97fd75aabb64f3",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-seg.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26x-sem.pt",
+      "task": "semantic",
+      "scale": "x",
+      "sha256": "eae8ff0d95bf96863c59c40bade61037870c7a39f2c53a8c49fd1b5022ed331d",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-sem.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26x-depth.pt",
+      "task": "depth",
+      "scale": "x",
+      "sha256": "a01d5e38f66db8617720d7765ef6228343e75c49b2790fbeb10316c5b8db817c",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-depth.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26x-cls.pt",
+      "task": "classify",
+      "scale": "x",
+      "sha256": "ee88a0c71e9596cdfdbb71892725929cb4489b874d24fb581d20bffe79724386",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-cls.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26x-pose.pt",
+      "task": "pose",
+      "scale": "x",
+      "sha256": "08ed9e01d22a6f248b04f2f9992016aca9a32250b9ab57057d886a09d026700d",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-pose.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    },
+    {
+      "model": "yolo26x-obb.pt",
+      "task": "obb",
+      "scale": "x",
+      "sha256": "d7b1d805b0ec149890efde89119ef9d60481566ec83166052c04b5d89d9e3cb7",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26x-obb.pt",
+      "upstreamTerms": "Ultralytics AGPL-3.0 or separately obtained commercial license; commercial entitlement not audited",
+      "disposition": {
+        "gitPayload": false,
+        "nugetPayload": false,
+        "ciArtifactPayload": false,
+        "releaseAssetPayload": false,
+        "localValidationOnly": true
+      },
+      "reviewState": "owner-review-pending"
+    }
+  ],
+  "images": [
+    {
+      "file": "bus.jpg",
+      "sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+      "source": "pinned ultralytics 8.4.120 wheel assets",
+      "assetSpecificRedistributionRights": "not approved by this validation",
+      "gitPayload": false,
+      "nugetPayload": false,
+      "ciArtifactPayload": false,
+      "releaseAssetPayload": false
+    },
+    {
+      "file": "zidane.jpg",
+      "sha256": "16d73869e3267a7d4ed00de8e860833bd1657c1b252e94c0c348277adc7b6edb",
+      "source": "pinned ultralytics 8.4.120 wheel assets",
+      "assetSpecificRedistributionRights": "not approved by this validation",
+      "gitPayload": false,
+      "nugetPayload": false,
+      "ciArtifactPayload": false,
+      "releaseAssetPayload": false
+    },
+    {
+      "file": "boats.jpg",
+      "sha256": "8c5ada657cf8110a9f8aaac954c1dd96cde0187315b581276c32b0d1863e756f",
+      "source": "ultralytics/assets fixed commit 428939c3e501f70ab2a0ded889663efcf5bfbe6c/im/boats.jpg",
+      "assetSpecificRedistributionRights": "not approved by this validation",
+      "gitPayload": false,
+      "nugetPayload": false,
+      "ciArtifactPayload": false,
+      "releaseAssetPayload": false
+    }
+  ],
+  "actualPackageScans": [
+    {
+      "file": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261209.5.nupkg",
+      "sha256": "2d7b3f7fbba3a440fbc1c23146629a5cda5a31f2cef5bb2973848b5141992535",
+      "modelOrTestImageEntries": [],
+      "status": "passed"
+    },
+    {
+      "file": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1-dev.20261209.5.nupkg",
+      "sha256": "9a3726672cc4b219f3da7e3edf07c1baa398dab71511b30ecae7b3c47a4c4052",
+      "modelOrTestImageEntries": [],
+      "status": "passed"
+    },
+    {
+      "file": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1-dev.20261209.5.nupkg",
+      "sha256": "7920581d56ef267224aaf4f68004aab9c7b582e4b0a2a6c20d620c8664738e72",
+      "modelOrTestImageEntries": [],
+      "status": "passed"
+    },
+    {
+      "file": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261209.5.nupkg",
+      "sha256": "6e65dc59585228a5d1ac1da3207ebb8644f938e15c808946bdf9661ee140c1b9",
+      "modelOrTestImageEntries": [],
+      "status": "passed"
+    }
+  ],
+  "packageDeclarationAudit": "license.json",
+  "vendorPolicyAudit": "vendor-allowlist.json",
+  "codePackageLicense": "Apache-2.0 per repository approved policy",
+  "modelOrImageRedistributionAuthorized": false,
+  "commercialRightsApproved": false,
+  "requiredOwnerAction": "Review upstream/model/image terms and the no-asset-redistribution disposition before closing R-010; this record grants no distribution or commercial license",
+  "releaseGatesPromoted": false
+}

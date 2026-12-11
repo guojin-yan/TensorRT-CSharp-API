@@ -1,0 +1,6 @@
+{
+  "path": "eng/yolo26/result_failure_processes.py",
+  "scope": "Driver as executed for bounded-exit-convergence process matrix; later guard strengthening independently checks all retained samples",
+  "schemaVersion": 1,
+  "sha256": "a0a1be47fb9059b57b67e825f1e4b471f6a695c384ab815a1292a264170bd99d"
+}

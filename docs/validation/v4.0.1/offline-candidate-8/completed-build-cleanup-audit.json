@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T09:56:20.8918970+00:00",
+  "owner": "02f9a59994774d2d840b266850c87472",
+  "taskRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8",
+  "approvedPaths": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\native",
+      "relativePath": "native",
+      "files": 89,
+      "logicalBytes": 23350773.0,
+      "owner": "02f9a59994774d2d840b266850c87472",
+      "reparsePointCount": 0,
+      "hardLinkedFiles": 0,
+      "usedWorkFinished": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\candidate\\source",
+      "relativePath": "candidate\\source",
+      "files": 1897,
+      "logicalBytes": 319072757.0,
+      "owner": "02f9a59994774d2d840b266850c87472",
+      "reparsePointCount": 0,
+      "hardLinkedFiles": 0,
+      "usedWorkFinished": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\candidate\\sdk-feed",
+      "relativePath": "candidate\\sdk-feed",
+      "files": 17,
+      "logicalBytes": 194183819.0,
+      "owner": "02f9a59994774d2d840b266850c87472",
+      "reparsePointCount": 0,
+      "hardLinkedFiles": 0,
+      "usedWorkFinished": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\candidate\\packages",
+      "relativePath": "candidate\\packages",
+      "files": 2883,
+      "logicalBytes": 1189213088.0,
+      "owner": "02f9a59994774d2d840b266850c87472",
+      "reparsePointCount": 0,
+      "hardLinkedFiles": 0,
+      "usedWorkFinished": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\documentation-assemblies",
+      "relativePath": "documentation-assemblies",
+      "files": 8,
+      "logicalBytes": 7148030.0,
+      "owner": "02f9a59994774d2d840b266850c87472",
+      "reparsePointCount": 0,
+      "hardLinkedFiles": 0,
+      "usedWorkFinished": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\uv-cache",
+      "relativePath": "uv-cache",
+      "files": 27259,
+      "logicalBytes": 1812166661.0,
+      "owner": "02f9a59994774d2d840b266850c87472",
+      "reparsePointCount": 0,
+      "hardLinkedFiles": 26952,
+      "usedWorkFinished": true
+    }
+  ],
+  "EFreeBefore": 34030170112,
+  "note": "Hard links are files inside the owned E cache; removing these links preserves installed venv links. Logical size is not claimed as physical disk recovery."
+}

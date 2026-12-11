@@ -1,0 +1,15 @@
+test_equivalent_numbers_and_order (test_contract.CanonicalizationTests.test_equivalent_numbers_and_order) ... ok
+test_ordinal_utf16_order (test_contract.CanonicalizationTests.test_ordinal_utf16_order) ... ok
+test_reject_duplicates_nonfinite_limits_and_surrogates (test_contract.CanonicalizationTests.test_reject_duplicates_nonfinite_limits_and_surrogates) ... ok
+test_contiguous_half_weights_and_invalid_sizes (test_precision_weights.PrecisionWeightCopyTests.test_contiguous_half_weights_and_invalid_sizes) ... ok
+test_zero_stride_sdk_view_does_not_repeat_the_first_weight (test_precision_weights.PrecisionWeightCopyTests.test_zero_stride_sdk_view_does_not_repeat_the_first_weight) ... ok
+test_opencv_integer_path_and_border_rows (test_preprocess.PreprocessTests.test_opencv_integer_path_and_border_rows) ... ok
+test_pillow_antialias_and_center_crop (test_preprocess.PreprocessTests.test_pillow_antialias_and_center_crop) ... ok
+test_known_axis_aligned_intersection_and_equivalent_angle (test_rotated_iou.RotatedBoxComparisonTests.test_known_axis_aligned_intersection_and_equivalent_angle) ... ok
+test_large_source_translation_does_not_drop_nearly_identical_corners (test_rotated_iou.RotatedBoxComparisonTests.test_large_source_translation_does_not_drop_nearly_identical_corners) ... ok
+test_rotated_square_analytic_intersection_and_containment (test_rotated_iou.RotatedBoxComparisonTests.test_rotated_square_analytic_intersection_and_containment) ... ok
+
+----------------------------------------------------------------------
+Ran 10 tests in 4.543s
+
+OK

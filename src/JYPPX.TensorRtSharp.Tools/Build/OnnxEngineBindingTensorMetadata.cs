@@ -54,44 +54,64 @@ public sealed class OnnxEngineBindingTensorMetadata
         Diagnostics = diagnostics ?? Array.Empty<string>();
     }
 
+    /// <summary>Gets index.</summary>
     public int Index { get; }
 
+    /// <summary>Gets name.</summary>
     public string Name { get; }
 
+    /// <summary>Gets io mode.</summary>
     public string IOMode { get; }
 
+    /// <summary>Gets data type.</summary>
     public string DataType { get; }
 
+    /// <summary>Gets the engine-declared tensor dimensions, including dynamic extents.</summary>
     public IReadOnlyList<int> EngineShape { get; }
 
+    /// <summary>Gets location.</summary>
     public string Location { get; }
 
+    /// <summary>Gets is shape inference io.</summary>
     public bool IsShapeInferenceIO { get; }
 
+    /// <summary>Gets bytes per component.</summary>
     public int BytesPerComponent { get; }
 
+    /// <summary>Gets components per element.</summary>
     public int ComponentsPerElement { get; }
 
+    /// <summary>Gets effective bytes per component.</summary>
     public int EffectiveBytesPerComponent { get; }
 
+    /// <summary>Gets the scalar/vector component count after supported metadata fallbacks.</summary>
     public int EffectiveComponentsPerElement { get; }
 
+    /// <summary>Gets whether component size was resolved using a supported data-type fallback.</summary>
     public bool UsesDataTypeSizeFallback { get; }
 
+    /// <summary>Gets format.</summary>
     public string Format { get; }
 
+    /// <summary>Gets format description.</summary>
     public string FormatDescription { get; }
 
+    /// <summary>Gets the vectorized tensor dimension, or -1 for scalar components.</summary>
     public int VectorizedDimension { get; }
 
+    /// <summary>Gets profile index.</summary>
     public int ProfileIndex { get; }
 
+    /// <summary>Gets the optimization profile minimum shape.</summary>
     public IReadOnlyList<int>? ProfileMinShape { get; }
 
+    /// <summary>Gets the optimization profile optimum shape.</summary>
     public IReadOnlyList<int>? ProfileOptShape { get; }
 
+    /// <summary>Gets the optimization profile maximum shape.</summary>
     public IReadOnlyList<int>? ProfileMaxShape { get; }
 
+    /// <summary>Gets diagnostics.</summary>
     public IReadOnlyList<string> Diagnostics { get; }
 
     internal static OnnxEngineBindingTensorMetadata FromBinding(TensorRtEngineTensorBinding binding)

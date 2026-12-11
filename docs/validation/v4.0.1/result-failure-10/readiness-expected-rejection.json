@@ -1,0 +1,11 @@
+{
+  "readinessAccepted": false,
+  "invocation": "Actual readiness validator called in current PowerShell; terminating error caught for evidence retention",
+  "exactArtifact": "artifacts/v4.0.1/yolo26-release-gate-summary.json",
+  "status": "passed-expected-rejection",
+  "allGateStates": "24 pending",
+  "evidenceSnapshot": "docs/validation/v4.0.1/completion-audit/yolo26-release-gate-summary.json",
+  "schemaVersion": 1,
+  "publicationAttempted": false,
+  "message": "Required gate is pending, failed or lacks evidence: GATE-UPSTREAM-PIN"
+}

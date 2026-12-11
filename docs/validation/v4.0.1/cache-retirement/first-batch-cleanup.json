@@ -1,0 +1,31 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T08:45:26.7578636+00:00",
+  "status": "passed",
+  "scope": "Completed before/after cache payloads and standalone reproduction/test build outputs",
+  "paths": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\before-cache",
+      "files": 26,
+      "bytes": 5245265
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\after-cache",
+      "files": 7,
+      "bytes": 1049117
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\reproduction-managed",
+      "files": 24,
+      "bytes": 403860
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\focused-managed",
+      "files": 107,
+      "bytes": 5017527
+    }
+  ],
+  "bytesRemoved": 11715769,
+  "taskRootRetainedOnlyForNextPackageValidation": true,
+  "forceUsed": false
+}

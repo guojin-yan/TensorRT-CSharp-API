@@ -1,0 +1,52 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="da80210c-6e17-40c1-9e69-19aad25a29d5" name="guoji@JYPPX 2026-12-07 11:35:30" runUser="JYPPX\guoji" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-07T11:35:30.4063214+08:00" queuing="2026-12-07T11:35:30.4063219+08:00" start="2026-12-07T11:35:28.9695150+08:00" finish="2026-12-07T11:35:30.4146072+08:00" />
+  <TestSettings name="default" id="8f1ca13f-9eea-4797-b740-d13103bd2d48">
+    <Deployment runDeploymentRoot="guoji_JYPPX_2026-12-07_11_35_30" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="c712abd0-7960-47be-ba78-d17c77576599" testId="00ced92a-5179-3b1d-4541-0ea21d21332c" testName="JYPPX.ProjectQuality.Tests.PublicApiDocumentationClosureTests.ContinuousGateRunsCompilerAndBilingualAuditsWithoutSkippingBuild" computerName="JYPPX" duration="00:00:00.0586372" startTime="2026-12-07T11:35:29.9537831+08:00" endTime="2026-12-07T11:35:29.9537835+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="c712abd0-7960-47be-ba78-d17c77576599" />
+    <UnitTestResult executionId="afd6f6ef-ec20-43da-9ce8-43a1d536c090" testId="35ba4eee-4ab1-915c-81b3-be7d2efb2a01" testName="JYPPX.ProjectQuality.Tests.PublicApiDocumentationClosureTests.ClosureEvidenceRecordsBothZeroFindingTransitionsWithoutProofPromotion" computerName="JYPPX" duration="00:00:00.0435786" startTime="2026-12-07T11:35:29.8955724+08:00" endTime="2026-12-07T11:35:29.8955871+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="afd6f6ef-ec20-43da-9ce8-43a1d536c090" />
+    <UnitTestResult executionId="b31db773-dd62-472c-9931-e3fdc8600a1b" testId="af5a7c69-78c6-7f1a-955f-fbcdf6297092" testName="JYPPX.ProjectQuality.Tests.PublicApiHandleExposureAuditTests.HighLevelPublicApiDoesNotExposePluginCreatorBorrowedPointers" computerName="JYPPX" duration="00:00:00.3300344" startTime="2026-12-07T11:35:30.2856805+08:00" endTime="2026-12-07T11:35:30.2856809+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="b31db773-dd62-472c-9931-e3fdc8600a1b" />
+    <UnitTestResult executionId="3841dffb-8481-41a1-9f21-317cc79fd80d" testId="19b5ec7a-12ed-8d6b-7c4e-744fabd32511" testName="JYPPX.ProjectQuality.Tests.PublicApiHandleExposureAuditTests.PluginInventoryArticlesAndWrappersDocumentPointerFreeSurface" computerName="JYPPX" duration="00:00:00.0164254" startTime="2026-12-07T11:35:30.3022074+08:00" endTime="2026-12-07T11:35:30.3022077+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="3841dffb-8481-41a1-9f21-317cc79fd80d" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="JYPPX.ProjectQuality.Tests.PublicApiHandleExposureAuditTests.PluginInventoryArticlesAndWrappersDocumentPointerFreeSurface" storage="c:\users\guoji\appdata\local\temp\tensorrtsharp401-io-20261207\tests-run\bin\jyppx.projectquality.tests\release\jyppx.projectquality.tests.dll" id="19b5ec7a-12ed-8d6b-7c4e-744fabd32511">
+      <Execution id="3841dffb-8481-41a1-9f21-317cc79fd80d" />
+      <TestMethod codeBase="C:\Users\guoji\AppData\Local\Temp\TensorRtSharp401-io-20261207\tests-run\bin\JYPPX.ProjectQuality.Tests\release\JYPPX.ProjectQuality.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="JYPPX.ProjectQuality.Tests.PublicApiHandleExposureAuditTests" name="PluginInventoryArticlesAndWrappersDocumentPointerFreeSurface" />
+    </UnitTest>
+    <UnitTest name="JYPPX.ProjectQuality.Tests.PublicApiHandleExposureAuditTests.HighLevelPublicApiDoesNotExposePluginCreatorBorrowedPointers" storage="c:\users\guoji\appdata\local\temp\tensorrtsharp401-io-20261207\tests-run\bin\jyppx.projectquality.tests\release\jyppx.projectquality.tests.dll" id="af5a7c69-78c6-7f1a-955f-fbcdf6297092">
+      <Execution id="b31db773-dd62-472c-9931-e3fdc8600a1b" />
+      <TestMethod codeBase="C:\Users\guoji\AppData\Local\Temp\TensorRtSharp401-io-20261207\tests-run\bin\JYPPX.ProjectQuality.Tests\release\JYPPX.ProjectQuality.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="JYPPX.ProjectQuality.Tests.PublicApiHandleExposureAuditTests" name="HighLevelPublicApiDoesNotExposePluginCreatorBorrowedPointers" />
+    </UnitTest>
+    <UnitTest name="JYPPX.ProjectQuality.Tests.PublicApiDocumentationClosureTests.ContinuousGateRunsCompilerAndBilingualAuditsWithoutSkippingBuild" storage="c:\users\guoji\appdata\local\temp\tensorrtsharp401-io-20261207\tests-run\bin\jyppx.projectquality.tests\release\jyppx.projectquality.tests.dll" id="00ced92a-5179-3b1d-4541-0ea21d21332c">
+      <Execution id="c712abd0-7960-47be-ba78-d17c77576599" />
+      <TestMethod codeBase="C:\Users\guoji\AppData\Local\Temp\TensorRtSharp401-io-20261207\tests-run\bin\JYPPX.ProjectQuality.Tests\release\JYPPX.ProjectQuality.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="JYPPX.ProjectQuality.Tests.PublicApiDocumentationClosureTests" name="ContinuousGateRunsCompilerAndBilingualAuditsWithoutSkippingBuild" />
+    </UnitTest>
+    <UnitTest name="JYPPX.ProjectQuality.Tests.PublicApiDocumentationClosureTests.ClosureEvidenceRecordsBothZeroFindingTransitionsWithoutProofPromotion" storage="c:\users\guoji\appdata\local\temp\tensorrtsharp401-io-20261207\tests-run\bin\jyppx.projectquality.tests\release\jyppx.projectquality.tests.dll" id="35ba4eee-4ab1-915c-81b3-be7d2efb2a01">
+      <Execution id="afd6f6ef-ec20-43da-9ce8-43a1d536c090" />
+      <TestMethod codeBase="C:\Users\guoji\AppData\Local\Temp\TensorRtSharp401-io-20261207\tests-run\bin\JYPPX.ProjectQuality.Tests\release\JYPPX.ProjectQuality.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="JYPPX.ProjectQuality.Tests.PublicApiDocumentationClosureTests" name="ClosureEvidenceRecordsBothZeroFindingTransitionsWithoutProofPromotion" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="00ced92a-5179-3b1d-4541-0ea21d21332c" executionId="c712abd0-7960-47be-ba78-d17c77576599" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="35ba4eee-4ab1-915c-81b3-be7d2efb2a01" executionId="afd6f6ef-ec20-43da-9ce8-43a1d536c090" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="af5a7c69-78c6-7f1a-955f-fbcdf6297092" executionId="b31db773-dd62-472c-9931-e3fdc8600a1b" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestEntry testId="19b5ec7a-12ed-8d6b-7c4e-744fabd32511" executionId="3841dffb-8481-41a1-9f21-317cc79fd80d" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="列表中未列出的结果" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="所有已加载的结果" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="4" executed="4" passed="4" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.4.1+b9eacec401 (64-bit .NET 8.0.31)&#xD;
+[xUnit.net 00:00:00.10]   Discovering: JYPPX.ProjectQuality.Tests&#xD;
+[xUnit.net 00:00:00.37]   Discovered:  JYPPX.ProjectQuality.Tests&#xD;
+[xUnit.net 00:00:00.38]   Starting:    JYPPX.ProjectQuality.Tests&#xD;
+[xUnit.net 00:00:00.86]   Finished:    JYPPX.ProjectQuality.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

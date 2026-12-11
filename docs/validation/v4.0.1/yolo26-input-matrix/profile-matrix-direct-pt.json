@@ -1,0 +1,464 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "records": [
+    {
+      "task": "detect",
+      "fixture": "detect.00.min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "modelSha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "referenceManifestSha256": "8afbdadf272b4b54c5744dbf821a5fa6dbfe4ffda561018b07b409956d2373c7"
+    },
+    {
+      "task": "detect",
+      "fixture": "detect.01.opt.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "modelSha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "referenceManifestSha256": "8a2b7df18bd81d1398e76b3d1eaaed6b10c926afe0338c42a68b983f6daf5fd2"
+    },
+    {
+      "task": "detect",
+      "fixture": "detect.02.max.json",
+      "inputShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "inputSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1",
+      "modelSha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "referenceManifestSha256": "2cfb12f6525f63b9a4664131b3423412a49d5800ff684398e6fdd6416da20413"
+    },
+    {
+      "task": "detect",
+      "fixture": "detect.03.return-min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "modelSha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "referenceManifestSha256": "0245dd59f296859ef3aa2a140191eaa16833cc47d7963991a0418c009fbb0ea1"
+    },
+    {
+      "task": "detect",
+      "fixture": "detect.04.zero.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c",
+      "modelSha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "referenceManifestSha256": "6f7ffa14bb1c364a6f7c040f6900f3a4e16905373d688fca5395f8b8cd62962e"
+    },
+    {
+      "task": "segment",
+      "fixture": "segment.00.min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "modelSha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+      "referenceManifestSha256": "bc7084080c859d6604b5c02a2eb62e4066ec386c48dd4e7fd6177b2b11df574e"
+    },
+    {
+      "task": "segment",
+      "fixture": "segment.01.opt.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "modelSha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+      "referenceManifestSha256": "0d034fd431a47ced81250f363c48c320e6baf950526db0c089685ff0cdcfe3d4"
+    },
+    {
+      "task": "segment",
+      "fixture": "segment.02.max.json",
+      "inputShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "inputSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1",
+      "modelSha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+      "referenceManifestSha256": "56d7e33eaaa012bd8a2542f764e5d684e8357293177981aed973b86475254f91"
+    },
+    {
+      "task": "segment",
+      "fixture": "segment.03.return-min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "modelSha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+      "referenceManifestSha256": "a13210446009dd579abe17b25efa0bff03260a977423c857ad9d38733b76ab0a"
+    },
+    {
+      "task": "segment",
+      "fixture": "segment.04.zero.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c",
+      "modelSha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+      "referenceManifestSha256": "bd9c8b17dba13f26c2083d534e0661a60dea9f0c25b9a9a802fbbca74bcf96a0"
+    },
+    {
+      "task": "semantic",
+      "fixture": "semantic.00.min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "modelSha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+      "referenceManifestSha256": "c022fcceaeb65362593a046fbfc66b09548717a6d6eb090b2450c16be4a59128"
+    },
+    {
+      "task": "semantic",
+      "fixture": "semantic.01.opt.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "modelSha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+      "referenceManifestSha256": "0ccddea7a31cd8f765bfabe8374afd23c98cffc74e3047acc707305da3a3d18c"
+    },
+    {
+      "task": "semantic",
+      "fixture": "semantic.02.max.json",
+      "inputShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "inputSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1",
+      "modelSha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+      "referenceManifestSha256": "f4a33ce74e24b432b95f4b7b8871a9893834fd069726825916505b8a19b710a5"
+    },
+    {
+      "task": "semantic",
+      "fixture": "semantic.03.return-min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "modelSha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+      "referenceManifestSha256": "ea1515e47628436a9a412260ade9b004b087d8237403a6ada40e46c7788f46f2"
+    },
+    {
+      "task": "semantic",
+      "fixture": "semantic.04.zero.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c",
+      "modelSha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+      "referenceManifestSha256": "109afeea7d45c047a9d8301b6339c40323f5fc5a49c083e746765e73e648267d"
+    },
+    {
+      "task": "depth",
+      "fixture": "depth.00.min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "modelSha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+      "referenceManifestSha256": "1862c01ac45e6d5d377093a069f5f88e7aa5b403cb8be75c472b4d49848dbbff"
+    },
+    {
+      "task": "depth",
+      "fixture": "depth.01.opt.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "modelSha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+      "referenceManifestSha256": "9fd4e4eca6de24da51d9265846ca623a2bc8065691b6be6dd4fa107c48f43f60"
+    },
+    {
+      "task": "depth",
+      "fixture": "depth.02.max.json",
+      "inputShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "inputSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1",
+      "modelSha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+      "referenceManifestSha256": "588ed5d56dd591c46aa21a57452d4c319674a1277b641b14ce12a584edc7b381"
+    },
+    {
+      "task": "depth",
+      "fixture": "depth.03.return-min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "modelSha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+      "referenceManifestSha256": "5cb419f26d83d13ebf7e59c667444eaa69e7077733ba86469bbbba6b1d6ad21a"
+    },
+    {
+      "task": "depth",
+      "fixture": "depth.04.zero.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c",
+      "modelSha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+      "referenceManifestSha256": "82d6ffbea07a19628e31c1a89de106d66b70839dae6cb031ee73631bcb97dfbf"
+    },
+    {
+      "task": "classify",
+      "fixture": "classify.00.min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "modelSha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+      "referenceManifestSha256": "098664fc3730f3c6b40fde30420918a3f95f3bf30afc2ae86b37c397322d7707"
+    },
+    {
+      "task": "classify",
+      "fixture": "classify.01.opt.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "modelSha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+      "referenceManifestSha256": "df40e5a9a55916486cb7c368a4b18d2d054a0b74e82441bd9f360710d67200c0"
+    },
+    {
+      "task": "classify",
+      "fixture": "classify.02.max.json",
+      "inputShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "inputSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1",
+      "modelSha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+      "referenceManifestSha256": "48ca184419d697660b66371345d38b8bf6f751d972a37b907c398cdef24aa7bc"
+    },
+    {
+      "task": "classify",
+      "fixture": "classify.03.return-min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "modelSha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+      "referenceManifestSha256": "359310884dea577bce673d771666a15dc5ce6039c613f315d9cca8891d9009a8"
+    },
+    {
+      "task": "classify",
+      "fixture": "classify.04.zero.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c",
+      "modelSha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+      "referenceManifestSha256": "c5c2171bb2d56bbe82c670bdeb5212fabeacbded79f58d4e38880ae69edba80a"
+    },
+    {
+      "task": "pose",
+      "fixture": "pose.00.min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "modelSha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+      "referenceManifestSha256": "eac7b446b2b84c9da520d123c022cfcaccff8d7d5e0215279f46efd4bd21e017"
+    },
+    {
+      "task": "pose",
+      "fixture": "pose.01.opt.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "modelSha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+      "referenceManifestSha256": "44a0f3156510d56f0cd79913944bb6bffb4888a3e855a2504a3437866d1e5b60"
+    },
+    {
+      "task": "pose",
+      "fixture": "pose.02.max.json",
+      "inputShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "inputSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1",
+      "modelSha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+      "referenceManifestSha256": "293f2ddcd540d53b11c5bb4586260af36a11065f123ffa333aade6012878a621"
+    },
+    {
+      "task": "pose",
+      "fixture": "pose.03.return-min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "modelSha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+      "referenceManifestSha256": "e84f9e34af47ef6d52c9563aa1e0077cbf3af24faf11a2eec04386179afa5dd0"
+    },
+    {
+      "task": "pose",
+      "fixture": "pose.04.zero.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c",
+      "modelSha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+      "referenceManifestSha256": "ba459b6480d6441c9b330f816fc64ae53805e7ed09570ee11f8d8dced9538785"
+    },
+    {
+      "task": "obb",
+      "fixture": "obb.00.min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "e8dedd0f84c133bd75d2ede62a11a30fa68ccb12db61e6789d9fab4f7b2daa17",
+      "modelSha256": "6f51c78197aacda4a33be77294065a9001675fb893f56227a179731b53dbd2b0",
+      "referenceManifestSha256": "f170045771eb9de96831c92cda27ac2d2cd08c3cc313f8513e0a0e92d873e9eb"
+    },
+    {
+      "task": "obb",
+      "fixture": "obb.01.opt.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "6a959800780f2d5d8c45dffb0a67c66fb491b57881682694650535010bee8989",
+      "modelSha256": "6f51c78197aacda4a33be77294065a9001675fb893f56227a179731b53dbd2b0",
+      "referenceManifestSha256": "6ca15a24c68f677333c1a01602cedc58b11c717e6607a4d783af98a1f7508d3b"
+    },
+    {
+      "task": "obb",
+      "fixture": "obb.02.max.json",
+      "inputShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "inputSha256": "969b5a44aea9814beb3906d290637f5cc7be4cbee17047d3e0174ea5cf6c2c9e",
+      "modelSha256": "6f51c78197aacda4a33be77294065a9001675fb893f56227a179731b53dbd2b0",
+      "referenceManifestSha256": "067d598342e172de93c00c5da949ec400b0f108109154a3f8fdeae88bf413a86"
+    },
+    {
+      "task": "obb",
+      "fixture": "obb.03.return-min.json",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "inputSha256": "e8dedd0f84c133bd75d2ede62a11a30fa68ccb12db61e6789d9fab4f7b2daa17",
+      "modelSha256": "6f51c78197aacda4a33be77294065a9001675fb893f56227a179731b53dbd2b0",
+      "referenceManifestSha256": "47a19011b9886c38e58a2604a4d9b94590096f52ba556c7f2da7418c4339daf0"
+    },
+    {
+      "task": "obb",
+      "fixture": "obb.04.zero.json",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "inputSha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c",
+      "modelSha256": "6f51c78197aacda4a33be77294065a9001675fb893f56227a179731b53dbd2b0",
+      "referenceManifestSha256": "3848c1cdfa186571940b5476d132a46863243ad73884df916c622de7d71ab1cf"
+    }
+  ],
+  "gpuExecuted": false,
+  "releaseGatesPromoted": false,
+  "purpose": "Direct TensorRT-to-.pt accuracy comparisons; does not replace the independent ORT comparison"
+}

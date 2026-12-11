@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T17:04:34.2920235+08:00",
+  "status": "host-environment-diagnosed",
+  "secondAttemptContainerId": "e3fd3f42e38a917ad70341fabca64d1c73d943db2c028bcc5a395370ea93a4a0",
+  "secondAttemptExitCode": 1,
+  "writableLayerBytes": 20480,
+  "actualCause": "The .NET 8.0.34 named-mutex implementation creates /root/.dotnet even when DOTNET_CLI_HOME and TMPDIR are configured; the container root is read-only",
+  "systemCallEvidence": [
+    "15    lstat(\"/root/.dotnet\", 0x7ffe4b590370) = -1 ENOENT (No such file or directory)",
+    "15    mkdir(\"/root/.dotnet\", 0700)      = -1 EROFS (Read-only file system)"
+  ],
+  "correction": "Add a bounded RAM tmpfs at the existing /root directory; retain E: bind mounts for SDK, NuGet and build outputs; no HOME override",
+  "productTestsExecuted": false,
+  "removed": true
+}

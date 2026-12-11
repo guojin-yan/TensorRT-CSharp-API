@@ -1,0 +1,26 @@
+{
+  "state": {
+    "Status": "running",
+    "Running": true,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 64667,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-10T10:33:18.985564023Z",
+    "FinishedAt": "0001-01-01T00:00:00Z"
+  },
+  "schemaVersion": 1,
+  "owner": "48f40ef27f8c48e1be021ade71c59f6b",
+  "name": "/jyppx-v40115-gpu",
+  "processInventory": [
+    "PID                 COMMAND",
+    "64667               tail"
+  ],
+  "metadataWritableLayerBytes": 98304,
+  "containerId": "a2dff440e9e95d18480f90f49737fcb45f4241de5111df62e2ece251c97a5422",
+  "validationProcessesFinished": true,
+  "recordedAtUtc": "2026-12-10T10:48:35.8548135+00:00"
+}

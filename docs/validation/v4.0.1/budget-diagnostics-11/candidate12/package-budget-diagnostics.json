@@ -1,0 +1,204 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T04:02:54.6728323+00:00",
+  "status": "passed",
+  "strict": true,
+  "scope": "real synthetic UInt8 semantic graph; Tools preflight, Core Host/Device inputs, D2H payload and native alignment/growth allocation budgets",
+  "platform": "Microsoft Windows 10.0.26300",
+  "processId": 31496,
+  "records": [
+    {
+      "check": "real-parser-builder",
+      "status": "passed",
+      "onnxSha256": "f686861e2612f44933dc6daa11a3deeb5bea8c80d0ee5c19f5de22e1ab7fec1d",
+      "CacheKey": "a63e7eeab5202c8542f020b0fe5cbc0b80fe20737cbabbef6290ed59b45410d5",
+      "EngineSha256": "3a08939150bddfd95b7e57ddaa7be78c79c0c77419f2c0b2ff9927af49bec05b"
+    },
+    {
+      "check": "exact-input-host-and-estimated-device-boundaries",
+      "status": "passed",
+      "inputBytes": 49152,
+      "hostBytes": 65536,
+      "deviceEstimateBytes": 66560
+    },
+    {
+      "check": "tools-input",
+      "status": "passed",
+      "rejectedBeforeEnqueue": true,
+      "smallerRunRecovered": true,
+      "ownedOutputsReleased": true
+    },
+    {
+      "check": "tools-host-output",
+      "status": "passed",
+      "rejectedBeforeEnqueue": true,
+      "smallerRunRecovered": true,
+      "ownedOutputsReleased": true
+    },
+    {
+      "check": "tools-device-output",
+      "status": "passed",
+      "rejectedBeforeEnqueue": true,
+      "smallerRunRecovered": true,
+      "ownedOutputsReleased": true
+    },
+    {
+      "check": "core-d2h-budget-before-managed-result",
+      "status": "passed",
+      "realGpuCompleted": true,
+      "outputsReleased": true
+    },
+    {
+      "check": "native-growth-includes-old-output",
+      "status": "passed",
+      "liveBefore": 4607,
+      "liveAfterRejectedGrowth": 4607,
+      "outputsReleased": true
+    }
+  ],
+  "observations": [
+    {
+      "Name": "tools-constructor-reservation",
+      "ExceptionType": "System.ArgumentOutOfRangeException",
+      "Code": null,
+      "Message": "Output budgets leave no space for the largest tensor \u0027boxes\u0027: reservedBytes=26184, MaxDeviceOutputBytes=26184. (Parameter \u0027options\u0027)",
+      "RequiredMessageParts": [
+        "reservedBytes=26184",
+        "MaxDeviceOutputBytes=26184",
+        "\u0027boxes\u0027"
+      ],
+      "ByteDiagnosticsComplete": true
+    },
+    {
+      "Name": "tools-input-host",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Decoded image exceeds MaxInputBytes before upload: requiredBytes=49152, MaxInputBytes=49151, images=[1,128,128,3].",
+      "RequiredMessageParts": [
+        "requiredBytes=49152",
+        "MaxInputBytes=49151"
+      ],
+      "ByteDiagnosticsComplete": true
+    },
+    {
+      "Name": "tools-input-device",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Decoded image exceeds MaxInputBytes before upload: requiredBytes=49152, MaxInputBytes=49151, images=[1,128,128,3].",
+      "RequiredMessageParts": [
+        "requiredBytes=49152",
+        "MaxInputBytes=49151"
+      ],
+      "ByteDiagnosticsComplete": true
+    },
+    {
+      "Name": "tools-host-output-host",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Final graph output exceeds Device/Host budgets before enqueue: outputPayloadBytes=65536, MaxHostResultBytes=65535, minimumDeviceBytes=66560, MaxDeviceOutputBytes=536870912, images=[1,128,128,3].",
+      "RequiredMessageParts": [
+        "outputPayloadBytes=65536",
+        "MaxHostResultBytes=65535"
+      ],
+      "ByteDiagnosticsComplete": true
+    },
+    {
+      "Name": "tools-host-output-device",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Final graph output exceeds Device/Host budgets before enqueue: outputPayloadBytes=65536, MaxHostResultBytes=65535, minimumDeviceBytes=66560, MaxDeviceOutputBytes=536870912, images=[1,128,128,3].",
+      "RequiredMessageParts": [
+        "outputPayloadBytes=65536",
+        "MaxHostResultBytes=65535"
+      ],
+      "ByteDiagnosticsComplete": true
+    },
+    {
+      "Name": "tools-device-output-host",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Final graph output exceeds Device/Host budgets before enqueue: outputPayloadBytes=65536, MaxHostResultBytes=536870912, minimumDeviceBytes=66560, MaxDeviceOutputBytes=66559, images=[1,128,128,3].",
+      "RequiredMessageParts": [
+        "minimumDeviceBytes=66560",
+        "MaxDeviceOutputBytes=66559"
+      ],
+      "ByteDiagnosticsComplete": true
+    },
+    {
+      "Name": "tools-device-output-device",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Final graph output exceeds Device/Host budgets before enqueue: outputPayloadBytes=65536, MaxHostResultBytes=536870912, minimumDeviceBytes=66560, MaxDeviceOutputBytes=66559, images=[1,128,128,3].",
+      "RequiredMessageParts": [
+        "minimumDeviceBytes=66560",
+        "MaxDeviceOutputBytes=66559"
+      ],
+      "ByteDiagnosticsComplete": true
+    },
+    {
+      "Name": "core-host-input",
+      "ExceptionType": "System.ArgumentOutOfRangeException",
+      "Code": null,
+      "Message": "Host input payload budget exceeded: requiredBytes=49152, MaxInputBytes=49151. (Parameter \u0027inputs\u0027)",
+      "RequiredMessageParts": [
+        "requiredBytes=49152",
+        "MaxInputBytes=49151"
+      ],
+      "ByteDiagnosticsComplete": true
+    },
+    {
+      "Name": "core-device-input",
+      "ExceptionType": "System.ArgumentOutOfRangeException",
+      "Code": null,
+      "Message": "Input payload budget exceeded: requiredBytes=49152, MaxInputBytes=49151. (Parameter \u0027inputs\u0027)",
+      "RequiredMessageParts": [
+        "requiredBytes=49152",
+        "MaxInputBytes=49151"
+      ],
+      "ByteDiagnosticsComplete": true
+    },
+    {
+      "Name": "core-host-output",
+      "ExceptionType": "System.InvalidOperationException",
+      "Code": null,
+      "Message": "Synchronous dynamic inference failed; session is faulted. Host output budget exceeded before allocating result arrays: requiredAtLeastBytes=65536, MaxHostOutputBytes=65535, tensor=\u0027class_map\u0027. TensorRT invoked IOutputAllocator::notifyShape; copied shape metadata reached the managed callback. ",
+      "RequiredMessageParts": [
+        "requiredAtLeastBytes=65536",
+        "MaxHostOutputBytes=65535"
+      ],
+      "ByteDiagnosticsComplete": true
+    },
+    {
+      "Name": "core-native-alignment",
+      "ExceptionType": "System.InvalidOperationException",
+      "Code": null,
+      "Message": "Synchronous dynamic inference failed; session is faulted. IExecutionContext::enqueueV3 returned false. Native output allocator CUDA allocation failed: Dynamic output device budget exceeded, including alignment and growth peak: requestedBytes=65536, alignmentBytes=512, allocationBytes=66047, liveBytes=0, peakBytes=66047, limitBytes=65536. ",
+      "RequiredMessageParts": [
+        "requestedBytes=65536",
+        "limitBytes=65536",
+        "alignmentBytes=",
+        "allocationBytes=",
+        "liveBytes=0",
+        "peakBytes="
+      ],
+      "ByteDiagnosticsComplete": true
+    },
+    {
+      "Name": "tools-native-growth",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Synchronous dynamic inference failed; session is faulted. IExecutionContext::enqueueV3 returned false. Native output allocator CUDA allocation failed: Dynamic output device budget exceeded, including alignment and growth peak: requestedBytes=65536, alignmentBytes=512, allocationBytes=66047, liveBytes=4607, peakBytes=70654, limitBytes=66560. ",
+      "RequiredMessageParts": [
+        "requestedBytes=65536",
+        "limitBytes=66560",
+        "liveBytes=4607",
+        "peakBytes="
+      ],
+      "ByteDiagnosticsComplete": true
+    }
+  ],
+  "missingByteDiagnostics": 0,
+  "failure": null,
+  "officialModelAccuracyClaimed": false,
+  "canPromoteReleaseGate": false
+}

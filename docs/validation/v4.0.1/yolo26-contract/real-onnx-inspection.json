@@ -1,0 +1,99 @@
+{
+  "status": "passed",
+  "tasks": [
+    {
+      "task": "detect",
+      "IsCompatible": true,
+      "exactTask": true,
+      "OnnxSha256": "12a91291ee9136a32fbb38f409ef16e93f704a8b595c914e258ccfa79e4fdc52",
+      "contractSha256": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4",
+      "Diagnostics": [],
+      "Opsets": {
+        "": 20
+      },
+      "operatorCount": 42,
+      "maximumOutputBytes": 2404
+    },
+    {
+      "task": "classify",
+      "IsCompatible": true,
+      "exactTask": true,
+      "OnnxSha256": "2856526c0cfd97094caf2f1fdf75a42324fea20ae03739a0d7bafc7458ac917c",
+      "contractSha256": "087f49b533caddb892763c0f3447cb21659963c6ec517bb8f4241ab9063daaac",
+      "Diagnostics": [],
+      "Opsets": {
+        "": 20
+      },
+      "operatorCount": 30,
+      "maximumOutputBytes": 44
+    },
+    {
+      "task": "semantic",
+      "IsCompatible": true,
+      "exactTask": true,
+      "OnnxSha256": "441b47b60ddb35091a817b3af15b928984d89934d1aeeb70cef5f878d3949bc8",
+      "contractSha256": "2c325fc83fe00058292be2291beaec20bea75606f5793b41ce73b8513eeb2a2e",
+      "Diagnostics": [],
+      "Opsets": {
+        "": 20
+      },
+      "operatorCount": 32,
+      "maximumOutputBytes": 16777216
+    },
+    {
+      "task": "depth",
+      "IsCompatible": true,
+      "exactTask": true,
+      "OnnxSha256": "05fecb7f32caa97d387fef71d6b5326f7a32d82bc5d8d8882fb98fdb4d087ab1",
+      "contractSha256": "dbedb09bdf9de989694d1d3fea6ac9b5c2dc4cee14890bbe0a7d8e1771ec8835",
+      "Diagnostics": [],
+      "Opsets": {
+        "": 20
+      },
+      "operatorCount": 36,
+      "maximumOutputBytes": 16777216
+    },
+    {
+      "task": "pose",
+      "IsCompatible": true,
+      "exactTask": true,
+      "OnnxSha256": "e9669a14199a5014854d86e90da65da96522ad625ba7458331d4b55f30872a12",
+      "contractSha256": "711b616f66ae052ab287d7738a436277dbb18d1b1c7f5d00a3d527117ee97aff",
+      "Diagnostics": [],
+      "Opsets": {
+        "": 20
+      },
+      "operatorCount": 42,
+      "maximumOutputBytes": 22804
+    },
+    {
+      "task": "obb",
+      "IsCompatible": true,
+      "exactTask": true,
+      "OnnxSha256": "3e9e50de2a587bebe92cf9f230659b9b3b60b6762efb68daf84cfbccd3082022",
+      "contractSha256": "27f98832113185fbe91068d9f5d77850b0830030c51d059195367446463b024f",
+      "Diagnostics": [],
+      "Opsets": {
+        "": 20
+      },
+      "operatorCount": 44,
+      "maximumOutputBytes": 2804
+    },
+    {
+      "task": "segment",
+      "IsCompatible": true,
+      "exactTask": true,
+      "OnnxSha256": "0ab88ec43c823e482410b76596bc5de3e0bf933dd2fdef273bf7eb3b331d9067",
+      "contractSha256": "e612482086ab270e1d55bf24566ee7f60e5d63a3e0228b4a2982b83da50388a1",
+      "Diagnostics": [],
+      "Opsets": {
+        "": 20
+      },
+      "operatorCount": 44,
+      "maximumOutputBytes": 419432804
+    }
+  ],
+  "nativeParserExecuted": false,
+  "pythonRequiredByInspector": false,
+  "canPromoteReleaseGate": false
+}

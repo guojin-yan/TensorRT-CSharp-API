@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T09:03:41.500069+00:00",
+  "status": "passed",
+  "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-host-shapes-14",
+  "owner": "80213e0815bf4116a4a4d3df42f8dc0e",
+  "removed": true,
+  "removedFiles": 9211,
+  "removedLogicalBytes": 2562709358.0,
+  "apiTemporaryRootAlreadyCleaned": true,
+  "apiRemovedFiles": 4626,
+  "apiRemovedLogicalBytes": 1445992530.0,
+  "totalRemovedFiles": 13837,
+  "totalRemovedLogicalBytes": 4008701888.0,
+  "remainingTemporaryEntries": [],
+  "allNewTaskArtifactsConfiguredOnE": true,
+  "absolutePathOwnerAndNoLinksOrProcessesCheckedBeforeDelete": true,
+  "originalEvidenceAndSixUserCopiesHashChecked": true,
+  "sharedCachesOrSdkDeleted": false,
+  "newTaskDockerContainersCreated": false,
+  "packagesEnginesLogsLoaderFixturesAndBuildOutputsDeleted": true
+}

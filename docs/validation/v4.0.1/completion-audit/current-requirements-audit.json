@@ -1,0 +1,544 @@
+{
+  "schemaVersion": 3,
+  "recordedAtUtc": "2026-12-11T02:23:47.710863+00:00",
+  "completionProven": false,
+  "lastGoalTurnClassification": "progress: user-requested same-drive move into one delete bundle; regular file/byte/link inventory and product/native/six-copy preservation verified",
+  "latestRuntimeCodeCandidate": "4.0.1-dev.20261210.15",
+  "runtimeCodeUnchangedAfterCandidate": true,
+  "productSourceMatchesCandidate": true,
+  "packagedReadmesMatchCurrentSource": true,
+  "acceptanceNotesAddedAfterDocfxBuild": true,
+  "documentationLinksChecked": true,
+  "namedEngineeringReports": [
+    "tensor-io-reuse.json",
+    "runtime-soak.json",
+    "offline-consumer-diagnostics.json"
+  ],
+  "scopeAssessment": [
+    {
+      "requirement": "Core typed/pinned I/O and named Add/Sub",
+      "state": "Candidate15 exact Core packages passed on Windows and actual Ubuntu22.04.5: named dynamic Add/Sub, Host/Device/mixed both directions, 16 Host-shape legacy/V2 cases and zero pinned-copy temporary managed bytes."
+    },
+    {
+      "requirement": "Dynamic outputs, caller Device/Stream, context, budgets and fault ownership",
+      "state": "Candidate15 actual Windows/Linux borrowed Device/Stream, same-device foreign context, blocked GPU completion/Dispose, real nondefault Stream allocator callbacks and CUDA API-boundary fault tests passed. Second physical device is user-waived, not executed or passed."
+    },
+    {
+      "requirement": "Seven official tasks and precision",
+      "state": "Candidate15 Windows/Ubuntu22.04.5 official FP32-no-TF32 and explicit mixed-FP16 matrix passed252/252 fixed ORT/directPT cases; Host/Device/padded paths match. 28 raw Inspector artifacts retain actual Half/Float layers; optional TF32 remains unqualified."
+    },
+    {
+      "requirement": "Cache, independent packages and WP9",
+      "state": "Candidate15 exact Windows/Linux packages passed 15 real cache checks each: four-process single publication, corruption/read-only/rebuild, key invalidation and real timing import/export. Current unit suite also covers interrupted staging and recovery; original crash/retirement evidence retains its recorded versions. Existing current independent package/offline evidence remains recorded."
+    },
+    {
+      "requirement": "Soak, scale and YoloVision migration",
+      "state": "Candidate15 Windows/Linux each passed four public Session1000-iteration shape-switching soaks and two explicit-buffer10000-iteration workloads;28 seven-task/precision performance cells separate H2D/execution/D2H/materialization/host timing and report P50/P90/P99. Owned outputs/transfers are zero after Dispose; vendor whole-GPU leak freedom is not inferred. Current exact-package YoloVision passed28 real GPU runs: seven tasks x two precisions x raw/actual OpenCV PNG;14pairs exact, fixed ORT/directPT thresholds, cache hits, synchronous completion and SVG checks passed. Larger scales keep original native preflight scope."
+    },
+    {
+      "requirement": "Quality and documentation",
+      "state": "Exact candidate15 DLL/XML and22 bilingual package examples passed; final DocFX site refreshed current release/validation pages with zero warnings/errors. Updated recorded-user-waiver metadata verifier passed18 tests. Earlier complete suite2396passed/0failed/6GPUoptinskips; same six separately passed on Linux."
+    },
+    {
+      "requirement": "Additional manual asset review",
+      "state": "Waived by direct user instruction 无需评审; project package declaration/payload checks passed; manual review not claimed performed"
+    },
+    {
+      "requirement": "Tag/formal upload/post-publish consumers",
+      "state": "Not executed; separate authorization required"
+    },
+    {
+      "requirement": "Explicit Segment capacity/memory and D2H R005",
+      "state": "Nine officialCPU/PT/ORT + nativeGPUcases with finalMaskBytes/pinnedDeviceCounters/CudaEventP99passed; original300x2048refused; additional1280Profile independently identified; default unchanged"
+    },
+    {
+      "requirement": "Real GPU result-validation failures and recovery",
+      "state": "Windows unchanged candidate10 source, raw GPU/D2H control plus 5 measured processes/640 expected public failures/640 recoveries and blocked GPU concurrent Dispose passed; immediate whole-device sample failure retained separately, later matrix passed same 64 MiB limit"
+    },
+    {
+      "requirement": "Budget expected/limit byte diagnostics",
+      "state": "Current exact Windows/Linux packages passed the12strict byte-budget paths; native/core/Tools owned outputs and recovery paths passed."
+    },
+    {
+      "requirement": "Current diagnostic candidate Linux",
+      "state": "Candidate15 Linux independent consumers ran with network none, read-only root/repository, single local feed and empty caches; Windows uses explicitly configured installed-vendor DLL directories. No bare Windows loader startup, other distro or public-package qualification inferred."
+    }
+  ],
+  "openLocalWork": [],
+  "externalPending": [
+    "Awaiting user manual deletion of E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15; 13263126473 logical bytes remain in v401-controls-linux-15 (64429 regular files; 150 link entries not followed). v401-tools-controls-15 and both original temporary paths are absent."
+  ],
+  "knownQualificationLimitations": [
+    "Optional TF32-enabled mode failed fixed numeric thresholds on six tasks per recorded platform"
+  ],
+  "userInstructionOverrides": [
+    {
+      "instruction": "无需评审",
+      "effect": "Additional manual asset-license review not required for this task",
+      "evidence": "docs/validation/v4.0.1/tf32-audit-10/upstream-asset-owner-review.json",
+      "formalPublicationAuthorized": false
+    },
+    {
+      "instruction": "目前这个第二块GPU测试条件没有，就先不管了，放行这一块，做好记录",
+      "effect": "Second physical CUDA device negative-affinity subcase waived; not executed or passed",
+      "evidence": "docs/validation/v4.0.1/completion-audit/second-device-user-waiver.json",
+      "formalPublicationAuthorized": false
+    }
+  ],
+  "evidence": [
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/stage-summary.json",
+      "sha256": "f7d27ca1a6f787cd4440ef82511c1fa31d849cc36363cb5cd75f037b969992e4"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/final-source-git-and-preservation-audit.json",
+      "sha256": "0ffc5ebfdbd055aa1cde63b64c752103c84f49b71be5d26a520aeb61880ea6f4"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/final-owned-root-cleanup.json",
+      "sha256": "7f891f9320a8bea4cfd97dfb293f08dbcb380c467f4b1011a95c2c8749695e9d"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/project-quality-summary.json",
+      "sha256": "7a0fe30d6b7f64491c1523fbd67ff14df6ea7263845c58e32417a6cd7f44ccb1"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/precision-matrix-summary.json",
+      "sha256": "a85c0d990deaf6dd9b340e9e2c360fc24e5568c1cb97897c2a9aefeaa7877bd6"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-consumer-diagnostics.json",
+      "sha256": "4c641b2105279bd13a3e0b24daa8916bee825e0e412992afd0b69c10726a3539"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/historical-source-continuity.json",
+      "sha256": "9d03a7ec286e748ac31c288bf63dbfc6b12ffc707ccfb7ac4e93dff93df903ee"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/upstream-asset-owner-review.json",
+      "sha256": "49b1b7d4eb57032c5b05bf85bca6f5a947d0600f0e0540208efe08b69837f8e1"
+    },
+    {
+      "path": "docs/validation/v4.0.1/api-baseline-10/public-api-compatibility.json",
+      "sha256": "5a79c9f5dbb9690647d87298820a20a1e982abdba3d071d4b0ba81e413d9a318"
+    },
+    {
+      "path": "docs/validation/v4.0.1/api-baseline-10/seven-task-documentation-examples.json",
+      "sha256": "7d5fbc4626c3781aff99fc46271d2accaea9ee98a1a9d82f3edced34b3ae2410"
+    },
+    {
+      "path": "docs/validation/v4.0.1/segment-capacity-10/stage-summary.json",
+      "sha256": "c967fe70d668808804604a8c8d18b3a8e71ebc710d66170f92b75685cbcd1801"
+    },
+    {
+      "path": "docs/validation/v4.0.1/segment-capacity-10/csharp-inspector-capacity.json",
+      "sha256": "d43d6b239d684972e0fc297bdabd664a69c3d11eb667abf8eec767c0dfcaea4e"
+    },
+    {
+      "path": "docs/validation/v4.0.1/segment-capacity-10/native-runtime-summary.json",
+      "sha256": "d41b5df79f964bbca1127b1393026ac119c27a117c79c4ccd2a5af252ef520e5"
+    },
+    {
+      "path": "docs/validation/v4.0.1/segment-capacity-10/final-preservation-audit.json",
+      "sha256": "22f9cc15ef73fe3a2b508c741a3db79bd0566156e8d2cb8f1b2269958287ed15"
+    },
+    {
+      "path": "docs/validation/v4.0.1/api-baseline-10/stage-summary.json",
+      "sha256": "fceed5f32b01112561286dd65d14e109193a07cd905f61dfe7b68e8862da56c5"
+    },
+    {
+      "path": "docs/validation/v4.0.1/completion-audit/plan-requirements-evidence-map.json",
+      "sha256": "0ddb54ea94e1c915c0a725a2cd8800a0a0872d13f3770693fe08c63ab71c4498"
+    },
+    {
+      "path": "docs/validation/v4.0.1/completion-audit/risk-decision-evidence-map.json",
+      "sha256": "080fb762ffc4a04dc286478623d3c7fbfe3619744fffa6c1359e2d04a8d07cd6"
+    },
+    {
+      "path": "docs/validation/v4.0.1/completion-audit/yolo26-release-gate-summary.json",
+      "sha256": "f9fd2b3c8e4192992b44613db8be9f2d6db8d2df2dd5e4f51fe534dd4b2c3b32"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/stage-summary.json",
+      "sha256": "75ac7a90dce79bb36f0cf9b20443c782e867b06fac87b7c260f77c1c7bf40fdf"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/final-cleanup.json",
+      "sha256": "9391f73bd166af7d49dd49d000df774aaa86f748e25fc65c2d3ca4e95c281030"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/final-guard-tests-cleanup.json",
+      "sha256": "6bbbd1c2a2e2a4dda53b3b2f4bcc7301b098d709f7d46d3f68521690e1ec6370"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/final-preservation-audit.json",
+      "sha256": "a8cd0d04f1b6231e4a21361033626d97e28c92fe960002e4304cda8631caff02"
+    },
+    {
+      "path": "docs/validation/v4.0.1/budget-diagnostics-11/stage-summary.json",
+      "sha256": "5b85e25899a7a8177c27ab4a91590d3c495d2f60442f441af97d076d8b7c13c4"
+    },
+    {
+      "path": "docs/validation/v4.0.1/budget-diagnostics-11/final-windows-cleanup.json",
+      "sha256": "1061bbe7675260bbc617b2b44fcdbfe382cc79b9cc91563d21cd5190513c97db"
+    },
+    {
+      "path": "docs/validation/v4.0.1/budget-diagnostics-11/final-preservation-audit.json",
+      "sha256": "1e9579bb67940a3f8095208b81e6f585e3274a0ea3cfe6ff64cb0e67b057389d"
+    },
+    {
+      "path": "docs/validation/v4.0.1/budget-linux-12/stage-summary.json",
+      "sha256": "c68cb577499c389d9c75d867b5f2e631579fea9ec815dad73646eae0d4ebc800"
+    },
+    {
+      "path": "docs/validation/v4.0.1/budget-linux-12/final-host-cleanup.json",
+      "sha256": "cacc13f42d999a49794e13ae9a802ec235a8fdad7fcc0246cbd4078c7519f16f"
+    },
+    {
+      "path": "docs/validation/v4.0.1/budget-linux-12/final-preservation-audit.json",
+      "sha256": "67b24c1c84ac70beadb2b1033afc6c1b5e45c49e4e8158a56b36a0f1e89c110d"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/stage-summary.json",
+      "sha256": "1de06fff1def5d0bab24f587ac89451c0d38da23d1d6803998595c119767e523"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/final-cleanup.json",
+      "sha256": "9f99ebdd0bc16edf136d9e3a6df0daa57d0d4fe17eadde95ce633413708b03fb"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/declared-control-gap.json",
+      "sha256": "89a20ef1de5876797c6bbf3f7c12a3f47344053c18acdc31b4e1f88032053845"
+    },
+    {
+      "path": "docs/validation/v4.0.1/host-shapes-14/stage-summary.json",
+      "sha256": "092910bdda9c7e3c50845210b2461fb09c001979dcb69ef9ce1b46c7b3349041"
+    },
+    {
+      "path": "docs/validation/v4.0.1/host-shapes-14/final-cleanup.json",
+      "sha256": "8c273e240b3ef40b149e8e4849585e50be41960e35d69ae3f83d12699e137b80"
+    },
+    {
+      "path": "docs/validation/v4.0.1/host-shapes-14/declared-controls-remaining.json",
+      "sha256": "666298ab0b55deac29e4c141ba7cd60cb012d56a06243c80013ab32517a6471e"
+    },
+    {
+      "path": "docs/validation/v4.0.1/completion-audit/second-device-user-waiver.json",
+      "sha256": "980e450eb7855e29165ccd65b785af3c9cfed67fdab90aa570a1d60477d48e5b"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/stage-summary.json",
+      "sha256": "5167e093d24a0a479084c996baf76bc082f6f1a828c2f5567a257ff610dee599"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/package-core-numeric.json",
+      "sha256": "771abb65049e3d19433f2a93d23c9169ba5ec5e35c48631035ccc50b891ab42a"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/package-core-mixed.json",
+      "sha256": "5189ee9f1bd102e2b6357511ba5e55e293cce209ece57330c4d89d3b0cfe3cc3"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/package-core-dynamic.json",
+      "sha256": "848e652b51cbe15b5c1c31e91709cae55deea85336efaa60cf2433d71fc73c38"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/package-core-host-shapes.json",
+      "sha256": "2f97e021e30e31eb0474854acaccbe9c8bc5a01281b17e47101cdff61f460ed1"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/package-controls.json",
+      "sha256": "1377790aa890309eee6638e7da0633b5a6830b019cb807e9d94d7ed731bf2628"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/package-consumer-runtime-summary.json",
+      "sha256": "954fd34d21ee2897664ba207141a1a28892ec4648908edc658a0c0992171a399"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/package-binary-provenance.json",
+      "sha256": "b51e80ba65497a73402d20f76b3300ffb5b3522d169e0742d3dd039643b0d3d2"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/focused-quality-summary.json",
+      "sha256": "fcdc380a6024e67785186e61ddf79664e01aaed5f4a2fef96f2c43a726ff1199"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/core-source-continuity.json",
+      "sha256": "07c59b68f9b57f2a9ca0905516d083d334dab7ef4d965501e95ddd63ef1fa978"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/final-preservation-audit.json",
+      "sha256": "bdf34975f902eab222c1bc4d2a338a0900428c09da182137aabb148f5b537f52"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/final-cleanup.json",
+      "sha256": "1609b263fcecdadfa6eeeb31a07631a2a675ce1379dcb5a17e912d32c8de7352"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/stage-summary.json",
+      "sha256": "bc6641f6e23034ebebb1b2ade6a15d1922afc7009a10a1f4d1e403f36c0177fc"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/full-project-quality-summary.json",
+      "sha256": "5ce5557e3af7b42c220bc64cba47a77b12560548f18e9bb584b67c42771d1a70"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/documentation-summary.json",
+      "sha256": "53d28dbb641272fa550109b2afbfb20b959853925444eb2e158bc58d54704e2a"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/documentation-examples-summary.json",
+      "sha256": "17ff5e5029ae6ac02a169a7899e90a88b999f562c29428461ade8d0883540c3b"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/stage-summary.json",
+      "sha256": "a546d9d2d5178c12076fa434a3bf437d4d5a24728a36300c32636948a37055fe"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/final-runtime-summary.json",
+      "sha256": "579c3329af1729724145fa709e7093bce848584d9ec775f3c40d2880fc0d670e"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/current-scope-assessment.json",
+      "sha256": "6a5bb65aa96bc18d5465cd37286af697b1f41848d5bdf731dfc1cfbfb27f3104"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/documentation-final-summary.json",
+      "sha256": "5f6d7191a8c19c49d550128e6c4d118ffdef5344d1ce3e24593bfb6027dc1ba5"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/final-cleanup.json",
+      "sha256": "8e4bc20aade758270e308b53f7f858ca5f64a3bdf265e0d2a7f89d15e5214b4b"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/final-host-retention-preflight.json",
+      "sha256": "d8310987d12d39cb0ee044a0d94b95ffa1249378e1259d9aced9a27a3eb3f24d"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/final-preservation-and-evidence.json",
+      "sha256": "4f45953a22d42f61e9fa345bf74e6b881a0ff70bcfaf31ef23cd7cd14f765214"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/release-readiness-verifier.json",
+      "sha256": "2ab8e66b7d9a7e991bd917f3ee5945ff1e6f2ccd4b27c1dab7bb1c9b2b9c2597"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/manual-delete-bundle.json",
+      "sha256": "38bc2fcb8d6acbdf6fca04b28e8a6e0e3700e3dfd96e7f74f224acf667ebac1c"
+    }
+  ],
+  "formalGateStates": [
+    {
+      "id": "GATE-UPSTREAM-PIN",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-M0-OPEN-DECISIONS-CLOSED",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-SEVEN-E2E-ONNX-CONTRACTS",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-TENSORRT-1011-PARSE-BUILD-RELOAD",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-TYPED-UINT8-INT32-FLOAT32-IO",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-DYNAMIC-OUTPUT-OWNERSHIP",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-CONTRACT-CANONICALIZATION-RESOURCE-LIMITS",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-EXECUTION-COMPLETION-DEVICE-AFFINITY",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-OUTPUT-MEMORY-BUDGETS",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-ENGINE-CACHE-INTEGRITY-CONCURRENCY",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-PRECISION-INSPECTOR-EVIDENCE",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-MODEL-TRUST-ABI-FINGERPRINT",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-NO-CPU-MODEL-SEMANTIC-POSTPROCESS",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-WINDOWS-FP32-FP16-ALL-TASKS",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-LINUX-FP32-FP16-ALL-TASKS",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-N-X-SCALE-COVERAGE",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-YOLOVISION-TOOLS-MIGRATION",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-TOOLS-NUGET-PACK",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-LOCAL-FEED-PACKAGE-CONSUMER",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-LICENSE-AND-REDISTRIBUTION-REVIEW",
+      "phase": "pre-release",
+      "required": true,
+      "status": "waived-by-user"
+    },
+    {
+      "id": "GATE-DOCUMENTATION",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-NO-OPEN-P0-P1",
+      "phase": "pre-release",
+      "required": true,
+      "status": "passed"
+    },
+    {
+      "id": "GATE-POST-PUBLISH-CONSUMER",
+      "phase": "post-publish",
+      "required": true,
+      "status": "pending"
+    },
+    {
+      "id": "GATE-POST-PUBLISH-ALL-TASK-SMOKE",
+      "phase": "post-publish",
+      "required": true,
+      "status": "pending"
+    }
+  ],
+  "canCreateReleaseTag": false,
+  "allTaskBuildOutputsRemoved": false,
+  "allKnownTaskContainersRemoved": true,
+  "preservedUserCopies": 6,
+  "noTagsOrFormalPackagesPublished": true,
+  "blockedAudit": {
+    "status": "manual-cleanup-handoff-awaiting-user-action",
+    "condition": "User will manually remove the verified single delete bundle",
+    "historicalAutomaticDeletionRefusalPreserved": true,
+    "deleteDirectory": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15",
+    "requestedMoveCompleted": true
+  },
+  "currentValidationStatus": "pre-release-technical-gates-qualified-with-recorded-user-waiver-cleanup-policy-blocked",
+  "goalTracking": {
+    "lastToolReportedStatus": "active-after-user-resume",
+    "userResumedWork": true,
+    "workPerformedAfterResume": true,
+    "statusNotMarkedComplete": true,
+    "noDuplicateGoalCreated": true,
+    "blockedConditionRepeatedThreeTurns": false,
+    "resumedAuditObservations": 1
+  },
+  "secondPhysicalDeviceWaiver": {
+    "path": "docs/validation/v4.0.1/completion-audit/second-device-user-waiver.json",
+    "sha256": "980e450eb7855e29165ccd65b785af3c9cfed67fdab90aa570a1d60477d48e5b"
+  },
+  "currentLinuxControlsAndQualityStage": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/stage-summary.json",
+    "sha256": "bc6641f6e23034ebebb1b2ade6a15d1922afc7009a10a1f4d1e403f36c0177fc"
+  },
+  "cleanupPolicyBlocked": true,
+  "preReleaseImplementationAndScopedTechnicalValidationComplete": true,
+  "remainingGoalWork": "Await the user manual removal of the consolidated temporary bundle, then verify absence without recreating the removed roots.",
+  "currentOfficialStage": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/stage-summary.json",
+    "sha256": "a546d9d2d5178c12076fa434a3bf437d4d5a24728a36300c32636948a37055fe"
+  },
+  "currentRuntimeStage": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/final-runtime-summary.json",
+    "sha256": "579c3329af1729724145fa709e7093bce848584d9ec775f3c40d2880fc0d670e"
+  },
+  "currentScopeAssessment": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/current-scope-assessment.json",
+    "sha256": "6a5bb65aa96bc18d5465cd37286af697b1f41848d5bdf731dfc1cfbfb27f3104"
+  },
+  "finalCleanup": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/final-cleanup.json",
+    "sha256": "8e4bc20aade758270e308b53f7f858ca5f64a3bdf265e0d2a7f89d15e5214b4b"
+  },
+  "finalRetentionInventory": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/final-host-retention-preflight.json",
+    "sha256": "d8310987d12d39cb0ee044a0d94b95ffa1249378e1259d9aced9a27a3eb3f24d"
+  },
+  "finalPreservationAudit": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/final-preservation-and-evidence.json",
+    "sha256": "4f45953a22d42f61e9fa345bf74e6b881a0ff70bcfaf31ef23cd7cd14f765214"
+  },
+  "finalBookkeepingAtUtc": "2026-12-11T09:29:59.759599+08:00",
+  "manualDeleteBundle": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/manual-delete-bundle.json",
+    "sha256": "38bc2fcb8d6acbdf6fca04b28e8a6e0e3700e3dfd96e7f74f224acf667ebac1c"
+  },
+  "cleanupHandoffComplete": true,
+  "manualDeleteBundleRecheck": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/manual-delete-bundle-recheck-20261211.json",
+    "sha256": "7b7ca99f15bf9a4f43bea885d5187d99784257164d48dd0b571c758333ba0557"
+  },
+  "lastResumedCheckAtUtc": "2026-12-11T03:30:08.2331417Z"
+}

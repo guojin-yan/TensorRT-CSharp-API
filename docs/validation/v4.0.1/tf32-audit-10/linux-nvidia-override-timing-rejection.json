@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "stage": "TimingCacheValidation",
+  "sourceOverride": null,
+  "requestedOverride": "0",
+  "Code": "EngineCacheIncompatible",
+  "Message": "Timing cache environment/hash mismatch; ignoreMismatch is false.",
+  "cacheUnchanged": true,
+  "timingSha256": "fca68e10c23a4479a5a6743dd7d2d760ef787c8e0c7b33b930293b2a2268a493",
+  "sourceIdentity": {
+    "contractSha256": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4",
+    "environment": {
+      "architecture": "X64",
+      "bridgeAbiVersion": 1,
+      "builderOptimizationLevel": 3,
+      "coreAssemblySha256": "49a1522ae6fb16c3388754929660bc166dffefb7cd338a2ebadaf13476cd84b5",
+      "coreVersion": "4.0.1-dev.20261209.10",
+      "cudaDriver": 12090,
+      "cudaRuntime": 12090,
+      "cudaVersion": "4.0.1-dev.20261209.10",
+      "fp16ConvolutionLayers": [],
+      "fp16LayerSelection": "none",
+      "gpu": {
+        "Major": 8,
+        "Minor": 6,
+        "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+        "TotalGlobalMemory": 6441926656
+      },
+      "nativeBridgeSha256": "32d4f6390d41c3c10b250ccc03dd5360e9ac10e04010ee10d7e193ac054bd4b2",
+      "os": "Ubuntu 22.04.5 LTS",
+      "plugins": [],
+      "precision": "fp32",
+      "precisionPolicy": {
+        "nvidiaTf32Override": null,
+        "schemaVersion": 1,
+        "tf32Allowed": true
+      },
+      "tacticSources": "TensorRT-default",
+      "tensorRt": {
+        "apiLine": "TensorRt10",
+        "build": 33,
+        "inferLibVersion": 101100,
+        "major": 10,
+        "minor": 11,
+        "onnxParserVersion": 100,
+        "patch": 0
+      },
+      "tf32": true,
+      "toolsAssemblySha256": "1d98601b3f9b2ebde05e2ed0493b1ffa6b63be03dc6fd0e87617d8befd59c703",
+      "toolsVersion": "4.0.1-dev.20261209.10",
+      "workspaceBytes": 536870912
+    },
+    "onnxSha256": "c97fbf3d4fe4462a52d3f16f5afc81e081e15917797bc710efd8a73f703456e3",
+    "profile": {
+      "max": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "min": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "opt": [
+        1,
+        640,
+        640,
+        3
+      ]
+    },
+    "schemaVersion": 2,
+    "timingCacheInputSha256": ""
+  },
+  "freshProcessId": 10693,
+  "containsInputPayload": false,
+  "precisionQualification": false,
+  "nextAction": "Use a Timing Cache matching this process precision policy, or build a fresh cache.",
+  "releaseGatesPromoted": false
+}

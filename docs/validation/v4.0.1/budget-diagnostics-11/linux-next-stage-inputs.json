@@ -1,0 +1,30 @@
+{
+  "linuxToolsAndVendorLibrariesNotYetPrepared": true,
+  "sourceManifest": "docs/validation/v4.0.1/budget-diagnostics-11/candidate12/candidate-build.json",
+  "owner": "4205a09685184ca5882b509f44e8ebe1",
+  "existingImage": "ubuntu22.04 0e0a0fc6d18f",
+  "schemaVersion": 1,
+  "noDownloadsStarted": true,
+  "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-linux-12",
+  "newArtifactsOnlyOnE": true,
+  "status": "required-inputs-staged-not-a-linux-validation-pass",
+  "packages": [
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.12.nupkg",
+      "sha256": "1afe4fdf7341961c6c3d19cc6b2a10bf9d59cc9f4a9ab280a966a9fa2070e52a",
+      "bytes": 15908927,
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-linux-12\\feed\\JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.12.nupkg"
+    },
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261210.12.nupkg",
+      "sha256": "a239b49db3bbdb782311dc5188a6702efd17d8c2e57b56789dd12e53c773800c",
+      "bytes": 276009,
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-linux-12\\feed\\JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261210.12.nupkg"
+    }
+  ],
+  "formalGatesPromoted": false,
+  "sourceManifestSha256": "312565d9e585e27208259a653e94ed843b645121db5917d7cc1dec214d6a8897",
+  "candidate": "4.0.1-dev.20261210.12",
+  "purpose": "Next authorized Linux native build and independent package budget/runtime regression. Preserve exact Windows-tested managed package bytes until Linux checks finish.",
+  "recordedAtUtc": "2026-12-10T04:06:42.0717811+00:00"
+}

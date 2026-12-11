@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T07:36:49.026577+00:00",
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.13",
+  "productSourceFiles": 940,
+  "productSourcesMatchManifest": true,
+  "packages": [
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.13.nupkg",
+      "sizeBytes": 15916819,
+      "sha256": "1ac781f5bc5dd5df5b391b332395765142a5e40fa08a5afb594b19d9800917d7"
+    },
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1-dev.20261210.13.nupkg",
+      "sizeBytes": 485466,
+      "sha256": "d21662c2d6377830bb407d50e1b7ef77481846dbb4db729029d1172a739fc689"
+    },
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261210.13.nupkg",
+      "sizeBytes": 276018,
+      "sha256": "1adc85bb7092505449be8ac42f842e1baf8269adedbdd64de66439e18ec24eb2"
+    },
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261210.13.snupkg",
+      "sizeBytes": 56443,
+      "sha256": "dc497acdb8808f37666e28a065db0e5b7c241ab538a4fdb8152a6a3f18c74edb"
+    }
+  ],
+  "consumerChecks": [
+    {
+      "consumer": "core",
+      "assembly": "JYPPX.Shared.dll",
+      "sha256": "b820d250fccc954a36b86a3ee4df5b5bbd1b2029b705f3c8607da29dffeb06f6",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "core",
+      "assembly": "JYPPX.CudaSharp.dll",
+      "sha256": "cfc4a132fc17ee083a96057310b96fb5aa9565c96a91b1091601cf72dd1c6873",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "core",
+      "assembly": "JYPPX.TensorRtSharp.dll",
+      "sha256": "d9fba59369473ac00b650c2e9b76a959737a4dff6f81dfef8dc8ab6c38024e4a",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "core",
+      "native": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "sha256": "804a4f54783d1b6dd311a428079fb258b94e66b2a2c0842e58162d35dbf31203",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "tools",
+      "assembly": "JYPPX.Shared.dll",
+      "sha256": "b820d250fccc954a36b86a3ee4df5b5bbd1b2029b705f3c8607da29dffeb06f6",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "tools",
+      "assembly": "JYPPX.CudaSharp.dll",
+      "sha256": "cfc4a132fc17ee083a96057310b96fb5aa9565c96a91b1091601cf72dd1c6873",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "tools",
+      "assembly": "JYPPX.TensorRtSharp.dll",
+      "sha256": "d9fba59369473ac00b650c2e9b76a959737a4dff6f81dfef8dc8ab6c38024e4a",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "tools",
+      "assembly": "JYPPX.TensorRtSharp.Tools.dll",
+      "sha256": "ae276e1d2bf1b52c63b2d6a17321790effebc7eee58214563b93262bf8fe867e",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "tools",
+      "native": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "sha256": "804a4f54783d1b6dd311a428079fb258b94e66b2a2c0842e58162d35dbf31203",
+      "exactPackageBytes": true
+    }
+  ],
+  "onlyPackageReferences": true,
+  "productProjectReferences": false,
+  "nativeOverrideDuringConsumerRuntime": false,
+  "developmentProbingDuringConsumerRuntime": false,
+  "loaderSetup": "Task-owned .NET startup hook calls SetDefaultDllDirectories(LOAD_LIBRARY_SEARCH_DEFAULT_DIRS) and AddDllDirectory for explicitly configured installed TRT/CUDA/cuDNN bin/lib. It neither changes product assemblies nor ships vendor binaries.",
+  "loaderHookSource": "using System.Runtime.InteropServices;\ninternal static class StartupHook\n{\n    [DllImport(\"kernel32.dll\", SetLastError=true)] private static extern bool SetDefaultDllDirectories(uint flags);\n    [DllImport(\"kernel32.dll\", CharSet=CharSet.Unicode, SetLastError=true)] private static extern IntPtr AddDllDirectory(string path);\n    public static void Initialize()\n    {\n        if (!OperatingSystem.IsWindows()) return;\n        if (!SetDefaultDllDirectories(0x1000)) throw new InvalidOperationException(\"Fixture loader configuration failed.\");\n        foreach(string name in new[]{\"JYPPX_TENSORRT_ROOT\",\"JYPPX_CUDA_ROOT\",\"JYPPX_CUDNN_ROOT\"})\n        {\n            string? root=Environment.GetEnvironmentVariable(name);\n            if(string.IsNullOrWhiteSpace(root))continue;\n            foreach(string leaf in new[]{\"bin\",\"lib\"})\n            {\n                string directory=Path.Combine(root,leaf);\n                if(Directory.Exists(directory)&&AddDllDirectory(directory)==IntPtr.Zero)throw new InvalidOperationException(\"Fixture dependency directory failed: \"+directory);\n            }\n        }\n    }\n}",
+  "loaderHookSourceSha256": "b94d76388cbc55ddb690d447293cd18031953852a43428eb5f2b7acc4052513c",
+  "loaderHookDllSha256": "fa6218bee6ed228bcb0d590c90fee05200df3780184dc70434d351fda2bd7c70",
+  "initialUnconfiguredLoaderFailureRetained": true,
+  "networkRequiredForRestore": false,
+  "allNewArtifactsOnE": true
+}

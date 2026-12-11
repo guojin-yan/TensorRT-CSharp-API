@@ -11,6 +11,7 @@ namespace JYPPX.TensorRtSharp.Tools;
 /// </summary>
 public sealed class MnistOnnxRuntimeOptions
 {
+    /// <summary>Creates mnist onnx runtime options from the supplied values.</summary>
     public MnistOnnxRuntimeOptions(
         TensorRtApiLine tensorRtLine,
         string onnxPath,
@@ -35,26 +36,37 @@ public sealed class MnistOnnxRuntimeOptions
         MinimumConfidence = minimumConfidence;
     }
 
+    /// <summary>Gets tensor rt line.</summary>
     public TensorRtApiLine TensorRtLine { get; }
 
+    /// <summary>Gets onnx path.</summary>
     public string OnnxPath { get; }
 
+    /// <summary>Gets input pgm path.</summary>
     public string InputPgmPath { get; }
 
+    /// <summary>Gets expected digit.</summary>
     public int ExpectedDigit { get; }
 
+    /// <summary>Gets save engine path.</summary>
     public string SaveEnginePath { get; }
 
+    /// <summary>Gets export report path.</summary>
     public string ExportReportPath { get; }
 
+    /// <summary>Gets export output path.</summary>
     public string ExportOutputPath { get; }
 
+    /// <summary>Gets export preprocessed input path.</summary>
     public string ExportPreprocessedInputPath { get; }
 
+    /// <summary>Gets the builder workspace limit in bytes.</summary>
     public ulong WorkspaceBytes { get; }
 
+    /// <summary>Gets minimum confidence.</summary>
     public float MinimumConfidence { get; }
 
+    /// <summary>Formats supported normalized options as a command line.</summary>
     public string ToCommandLine()
     {
         return string.Join(" ", new[]

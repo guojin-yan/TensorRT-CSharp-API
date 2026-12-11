@@ -1,0 +1,118 @@
+{
+  "task": "detect",
+  "status": "onnx-checked-reference-not-requested",
+  "modelSha256": "9fdd44a31c504547ffb81d2c6d9e6dac3493c8eaa8b0398d3f43bae6c7003e92",
+  "opset": 20,
+  "upstreamAutomaticOpset": 22,
+  "opsetSelectionReason": "TorchScript supported-symbolic ceiling 20",
+  "onnxSha256": "262eae23021ad7eb1d1e2d97fec1cd435f30456d728dc4e4af720d4c69aea375",
+  "sizeBytes": 223236532,
+  "contractSha256": "8b6bec5c6ec47ce9f8e58fee25360abf40d5286c3b2e4be0cfb83d506c3673d6",
+  "graphSignatureSha256": "6d1639e49b8d965ba1185bc3f10bd41885202aaffbfd8c834401490d54025757",
+  "operators": [
+    "ai.onnx::Add",
+    "ai.onnx::Cast",
+    "ai.onnx::Concat",
+    "ai.onnx::Constant",
+    "ai.onnx::ConstantOfShape",
+    "ai.onnx::Conv",
+    "ai.onnx::Div",
+    "ai.onnx::Equal",
+    "ai.onnx::Expand",
+    "ai.onnx::Flatten",
+    "ai.onnx::Floor",
+    "ai.onnx::Gather",
+    "ai.onnx::GatherElements",
+    "ai.onnx::Greater",
+    "ai.onnx::GreaterOrEqual",
+    "ai.onnx::Identity",
+    "ai.onnx::Less",
+    "ai.onnx::MatMul",
+    "ai.onnx::Max",
+    "ai.onnx::MaxPool",
+    "ai.onnx::Min",
+    "ai.onnx::Mod",
+    "ai.onnx::Mul",
+    "ai.onnx::Or",
+    "ai.onnx::Pad",
+    "ai.onnx::Range",
+    "ai.onnx::ReduceMax",
+    "ai.onnx::ReduceMin",
+    "ai.onnx::ReduceSum",
+    "ai.onnx::Reshape",
+    "ai.onnx::Resize",
+    "ai.onnx::Round",
+    "ai.onnx::Shape",
+    "ai.onnx::Sigmoid",
+    "ai.onnx::Slice",
+    "ai.onnx::Softmax",
+    "ai.onnx::Split",
+    "ai.onnx::Sub",
+    "ai.onnx::TopK",
+    "ai.onnx::Transpose",
+    "ai.onnx::Unsqueeze",
+    "ai.onnx::Where"
+  ],
+  "nodeCount": 928,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "num_detections",
+      "dtype": "INT32",
+      "shape": [
+        1
+      ],
+      "maximumElements": 1,
+      "maximumBytes": 4
+    },
+    {
+      "name": "boxes",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        100,
+        4
+      ],
+      "maximumElements": 400,
+      "maximumBytes": 1600
+    },
+    {
+      "name": "scores",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        100
+      ],
+      "maximumElements": 100,
+      "maximumBytes": 400
+    },
+    {
+      "name": "class_ids",
+      "dtype": "INT32",
+      "shape": [
+        1,
+        100
+      ],
+      "maximumElements": 100,
+      "maximumBytes": 400
+    }
+  ],
+  "onnxChecker": "passed",
+  "references": [],
+  "tensorrt": {
+    "status": "pending"
+  },
+  "operatorConclusion": "pending-parser-preflight",
+  "referenceNotRequiredForScalePreflight": true
+}

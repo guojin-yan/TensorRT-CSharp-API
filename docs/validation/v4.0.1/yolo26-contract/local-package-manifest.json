@@ -1,0 +1,32 @@
+{
+  "candidateVersion": "4.0.1-dev.20261208.1",
+  "status": "local-seven-task-package-consumer-passed",
+  "packages": [
+    {
+      "file": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261208.1.nupkg",
+      "sizeBytes": 15873998,
+      "sha256": "11fc26d25710c2b5efed8fa5354185e004a7e6e396d4b2f3fe450012eea77093"
+    },
+    {
+      "file": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1-dev.20261208.1.nupkg",
+      "sizeBytes": 473510,
+      "sha256": "269c16a4406682f533754d0942b703f9c29a14a8de0898e45d0a579ee3a1c4b5"
+    },
+    {
+      "file": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261208.1.nupkg",
+      "sizeBytes": 248431,
+      "sha256": "7c8a0811ec42bdb3fdd9255dbee7ce3c3c950814e46aebfc48d99bb4b7e92a24"
+    },
+    {
+      "file": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261208.1.snupkg",
+      "sizeBytes": 54439,
+      "sha256": "6522b05a793b98f9a9664578e97eee8b8d5ea05b825c66ac74a80a7c037ad957"
+    }
+  ],
+  "sourceProjectReferences": false,
+  "feedCount": 1,
+  "consumerDependencyCount": 3,
+  "vendorLibrariesBundled": false,
+  "modelsOrImagesBundled": false,
+  "canPromoteReleaseGate": false
+}

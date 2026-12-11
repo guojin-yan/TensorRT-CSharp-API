@@ -1,0 +1,2703 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T12:45:27.370377+00:00",
+  "status": "passed",
+  "precision": "tf32",
+  "nvidiaTf32Override": "0",
+  "platform": "Ubuntu 22.04.5 LTS",
+  "networkInterfaces": [
+    "lo"
+  ],
+  "coreAssemblySha256": "49a1522ae6fb16c3388754929660bc166dffefb7cd338a2ebadaf13476cd84b5",
+  "toolsAssemblySha256": "1d98601b3f9b2ebde05e2ed0493b1ffa6b63be03dc6fd0e87617d8befd59c703",
+  "expectedTasks": 1,
+  "completedTasks": 1,
+  "tasks": [
+    {
+      "task": "detect",
+      "infrastructureSucceeded": true,
+      "allFixedAccuracyThresholdsPassed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "3c39ac94ab1e1ebc980954cbab105870a90c144c779923e06720b60ccd9cf620",
+      "EngineSha256": "708514ed2d80741d683b9106e209a45fd7582dea8967d6fe9ced12b4c8a0f496",
+      "identity": {
+        "contractSha256": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "49a1522ae6fb16c3388754929660bc166dffefb7cd338a2ebadaf13476cd84b5",
+          "coreVersion": "4.0.1-dev.20261209.10",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.10",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "32d4f6390d41c3c10b250ccc03dd5360e9ac10e04010ee10d7e193ac054bd4b2",
+          "os": "Ubuntu 22.04.5 LTS",
+          "plugins": [],
+          "precision": "fp32",
+          "precisionPolicy": {
+            "nvidiaTf32Override": "0",
+            "schemaVersion": 1,
+            "tf32Allowed": true
+          },
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": true,
+          "toolsAssemblySha256": "1d98601b3f9b2ebde05e2ed0493b1ffa6b63be03dc6fd0e87617d8befd59c703",
+          "toolsVersion": "4.0.1-dev.20261209.10",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "c97fbf3d4fe4462a52d3f16f5afc81e081e15917797bc710efd8a73f703456e3",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "build": {
+        "State": "external-onnx-build-only",
+        "ParserPreflightSnapshot": {
+          "Line": 10,
+          "ParseAttempted": true,
+          "ParseSucceeded": true,
+          "DiagnosticsState": "copied-readback",
+          "ErrorCount": 0,
+          "CopiedDiagnosticCount": 0,
+          "DiagnosticSummary": "ONNX parser reported no errors.",
+          "IdentityOperatorSupported": true,
+          "ModelSupportAttempted": true,
+          "ModelSupportState": "copied-readback",
+          "ModelSupported": false,
+          "SupportedSubgraphCount": 0,
+          "UnsupportedSubgraphCount": 1,
+          "CopiedSubgraphCount": 1,
+          "CopiedSupportedSubgraphCount": 0,
+          "CopiedUnsupportedSubgraphCount": 1,
+          "CopiedNodeCount": 702,
+          "EvidenceKind": "copied-parser-preflight",
+          "EvidenceBoundary": "copied parser diagnostics and support counters are build/preflight evidence only; they do not prove real-model-runtime or package-consumer-runtime.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false,
+          "CanDeleteDeferredRecord": false
+        },
+        "BindingMetadata": {
+          "Attempted": true,
+          "Succeeded": true,
+          "State": "build-engine-readback",
+          "EngineName": "Unnamed Network 0",
+          "ProfileIndex": 0,
+          "ContextReadinessAttached": false,
+          "IsReadyForEnqueue": false,
+          "TensorCount": 5,
+          "InputCount": 1,
+          "OutputCount": 4,
+          "Tensors": [
+            {
+              "Index": 0,
+              "Name": "images",
+              "IOMode": "Input",
+              "DataType": "UInt8",
+              "EngineShape": [
+                1,
+                -1,
+                -1,
+                3
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 1,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear UINT8 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": [
+                1,
+                32,
+                32,
+                3
+              ],
+              "ProfileOptShape": [
+                1,
+                640,
+                640,
+                3
+              ],
+              "ProfileMaxShape": [
+                1,
+                2048,
+                2048,
+                3
+              ],
+              "Diagnostics": []
+            },
+            {
+              "Index": 1,
+              "Name": "num_detections",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            },
+            {
+              "Index": 2,
+              "Name": "boxes",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100,
+                4
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            },
+            {
+              "Index": 3,
+              "Name": "scores",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            },
+            {
+              "Index": 4,
+              "Name": "class_ids",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            }
+          ],
+          "Diagnostics": [
+            "num_detections: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "num_detections: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "num_detections: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "boxes: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "boxes: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "boxes: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "scores: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "scores: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "scores: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "class_ids: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "class_ids: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "class_ids: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+          ],
+          "EvidenceKind": "copied-pointer-free-TensorRtEngineBindingReport",
+          "EvidenceBoundary": "Copied pointer-free engine binding metadata is deployment diagnostics only. It does not validate tensor semantics, output correctness, real-model-runtime, package-consumer-runtime, or release readiness.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "LayerInfoArtifact": {
+          "Requested": true,
+          "Collected": true,
+          "Source": "Build",
+          "State": "export-written",
+          "InformationFormat": "Json",
+          "ContentKind": "json-document",
+          "RequestedProfilingVerbosity": "detailed",
+          "LayerCount": 330,
+          "DumpRequested": false,
+          "ExportRequested": true,
+          "ExportWritten": true,
+          "ExportPath": "/work/linux/cache10/detect/.3c39ac94ab1e1ebc980954cbab105870a90c144c779923e06720b60ccd9cf620.build-1f6b39c436694251bea3e63540893a3f/layer-info.json",
+          "LengthBytes": 512482,
+          "Sha256": "4947a90a5ef3bbdb43b8398da6744144bdb943d63fa7e8f7e75cbfa7e26d4b7a",
+          "Diagnostics": [],
+          "EvidenceBoundary": "Copied TensorRT engine-inspector layer metadata only. It cannot promote runtime, model, package-consumer, or release proof.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "TimingCacheArtifact": {
+          "InputRequested": false,
+          "InputApplied": true,
+          "InputPath": "",
+          "InputLengthBytes": 0,
+          "InputSha256": "",
+          "OutputRequested": true,
+          "OutputWritten": true,
+          "OutputPath": "/work/linux/cache10/detect/.3c39ac94ab1e1ebc980954cbab105870a90c144c779923e06720b60ccd9cf620.build-1f6b39c436694251bea3e63540893a3f/timing.cache",
+          "OutputLengthBytes": 465829,
+          "OutputSha256": "d69cc51a799d775006154d25969c8ab318cd0d031696968a915e9c5548d38b0e",
+          "State": "imported-and-exported",
+          "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+        },
+        "fingerprint": {
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "patch": 0,
+            "build": 33,
+            "onnxParserVersion": 100
+          },
+          "cudaRuntime": 12090,
+          "cudaDriver": 12090,
+          "gpu": {
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "Major": 8,
+            "Minor": 6,
+            "TotalGlobalMemory": 6441926656
+          },
+          "os": "Ubuntu 22.04.5 LTS",
+          "architecture": "X64",
+          "coreVersion": "4.0.1-dev.20261209.10",
+          "cudaVersion": "4.0.1-dev.20261209.10",
+          "toolsVersion": "4.0.1-dev.20261209.10",
+          "coreAssemblySha256": "49a1522ae6fb16c3388754929660bc166dffefb7cd338a2ebadaf13476cd84b5",
+          "toolsAssemblySha256": "1d98601b3f9b2ebde05e2ed0493b1ffa6b63be03dc6fd0e87617d8befd59c703",
+          "nativeBridgeSha256": "32d4f6390d41c3c10b250ccc03dd5360e9ac10e04010ee10d7e193ac054bd4b2",
+          "bridgeAbiVersion": 1,
+          "precision": "fp32",
+          "tf32": true,
+          "workspaceBytes": 536870912,
+          "builderOptimizationLevel": 3,
+          "precisionPolicy": {
+            "schemaVersion": 1,
+            "tf32Allowed": true,
+            "nvidiaTf32Override": "0"
+          },
+          "fp16LayerSelection": "none",
+          "fp16ConvolutionLayers": [],
+          "tacticSources": "TensorRT-default",
+          "plugins": []
+        },
+        "precisionEvidence": {
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 328,
+          "integerOrOtherOutputLayers": 2,
+          "fp16Convolutions": [],
+          "fp32Layers": [
+            {
+              "name": "[ShapeHostToDeviceCopy 0]",
+              "type": "ShapeHostToDevice",
+              "formats": "Int64 Int64 Int64 Int64 Int64 Float Int64",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_MoveMoveMoveMoveIotaCastIotaCastMulAddMulAddMulSubCastMulSubCastMulDivCastMulSubCastCastDivEtc_myl1_2",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.0/act/Sigmoid), PWN(/model.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.0/act/Sigmoid), PWN(/model.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.1/act/Sigmoid), PWN(/model.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.2/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.2/cv1/act/Sigmoid), PWN(/model.2/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.2/m.0/cv1/conv/Conv",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.2/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.2/m.0/cv1/act/Sigmoid), PWN(/model.2/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.2/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.2/m.0/cv2/act/Sigmoid), PWN(/model.2/m.0/cv2/act/Mul)), PWN(/model.2/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.2/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.2/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.2/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.2/cv2/act/Sigmoid), PWN(/model.2/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.2/cv2/act/Sigmoid), PWN(/model.2/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.3/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.3/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.3/act/Sigmoid), PWN(/model.3/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.4/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.4/cv1/act/Sigmoid), PWN(/model.4/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.4/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.4/m.0/cv1/act/Sigmoid), PWN(/model.4/m.0/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.4/m.0/cv1/act/Sigmoid), PWN(/model.4/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.4/m.0/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.4/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.4/m.0/cv2/act/Sigmoid), PWN(/model.4/m.0/cv2/act/Mul)), PWN(/model.4/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.4/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.4/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.4/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.4/cv2/act/Sigmoid), PWN(/model.4/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.5/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.5/act/Sigmoid), PWN(/model.5/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.6/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.6/cv1/act/Sigmoid), PWN(/model.6/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.6/m.0/cv2/conv/Conv || /model.6/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.6/m.0/cv2/conv/Conv || /model.6/m.0/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.6/m.0/cv1/act/Sigmoid), PWN(/model.6/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.6/m.0/m/m.0/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.6/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.6/m.0/m/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.6/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.0/cv2/act/Mul)), PWN(/model.6/m.0/m/m.0/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.6/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.0/cv2/act/Mul)), PWN(/model.6/m.0/m/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.6/m.0/m/m.1/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.1/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.6/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.6/m.0/m/m.1/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.1/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.6/m.0/cv2/act/Sigmoid), PWN(/model.6/m.0/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.6/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.1/cv2/act/Mul)), PWN(/model.6/m.0/m/m.1/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.6/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.1/cv2/act/Mul)), PWN(/model.6/m.0/m/m.1/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.6/m.0/cv3/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.6/m.0/cv3/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.6/m.0/cv3/act/Sigmoid), PWN(/model.6/m.0/cv3/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.6/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.6/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.6/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.6/cv2/act/Sigmoid), PWN(/model.6/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.6/cv2/act/Sigmoid), PWN(/model.6/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.7/conv/Conv",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.7/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.7/act/Sigmoid), PWN(/model.7/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.7/act/Sigmoid), PWN(/model.7/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.8/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.8/cv1/act/Sigmoid), PWN(/model.8/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.8/cv1/act/Sigmoid), PWN(/model.8/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.8/cv1/act/Sigmoid), PWN(/model.8/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.8/m.0/cv2/conv/Conv || /model.8/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.8/m.0/cv2/conv/Conv || /model.8/m.0/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.8/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.8/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.8/m.0/m/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.8/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.8/m.0/m/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.8/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.0/cv2/act/Mul)), PWN(/model.8/m.0/m/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.8/m.0/m/m.1/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.8/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.8/m.0/m/m.1/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.8/m.0/cv2/act/Sigmoid), PWN(/model.8/m.0/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.8/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv2/act/Mul)), PWN(/model.8/m.0/m/m.1/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.8/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv2/act/Mul)), PWN(/model.8/m.0/m/m.1/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.8/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv2/act/Mul)), PWN(/model.8/m.0/m/m.1/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.0/cv3/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.8/m.0/cv3/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.8/m.0/cv3/act/Sigmoid), PWN(/model.8/m.0/cv3/act/Mul))",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.8/m.0/cv3/act/Sigmoid), PWN(/model.8/m.0/cv3/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.8/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.8/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.8/cv2/conv/Conv",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.8/cv2/act/Sigmoid), PWN(/model.8/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.8/cv2/act/Sigmoid), PWN(/model.8/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.8/cv2/act/Sigmoid), PWN(/model.8/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.9/cv1/conv/Conv",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.9/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.9/m/MaxPool",
+              "type": "CaskPooling",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.9/m_1/MaxPool",
+              "type": "CaskPooling",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.9/m_2/MaxPool",
+              "type": "CaskPooling",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.9/cv1/conv/Conv_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.9/m/MaxPool_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.9/m_1/MaxPool_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.9/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.9/cv2/conv/Conv",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.9/cv2/act/Sigmoid), PWN(/model.9/cv2/act/Mul)), PWN(/model.9/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/cv1/conv/Conv",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.10/cv1/act/Sigmoid), PWN(/model.10/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.10/cv1/act/Sigmoid), PWN(/model.10/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/Split_375",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/qkv/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/Reshape",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/Split_381",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/Reshape_2",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/pe/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_MoveSlicSlicTran_myl118_0",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model_10/m/m_0/attn/MatMul_myl118_1",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_MaxrSubExpSum_myl118_2",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_DivMulTran_myl118_3",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model_10/m/m_0/attn/MatMul_1_myl118_4",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_Add_myl118_5",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/proj/conv/Conv \u002B /model.10/m/m.0/Add",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.10/m/m.0/attn/proj/conv/Conv \u002B /model.10/m/m.0/Add",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/m/m.0/ffn/ffn.0/conv/Conv",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.10/m/m.0/ffn/ffn.0/act/Sigmoid), PWN(/model.10/m/m.0/ffn/ffn.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.10/m/m.0/ffn/ffn.0/act/Sigmoid), PWN(/model.10/m/m.0/ffn/ffn.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.10/m/m.0/ffn/ffn.1/conv/Conv \u002B /model.10/m/m.0/Add_1",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/m/m.0/ffn/ffn.1/conv/Conv \u002B /model.10/m/m.0/Add_1",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/Split_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/m/m.0/Add_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.10/cv2/act/Sigmoid), PWN(/model.10/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.10/cv2/act/Sigmoid), PWN(/model.10/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.10/cv2/act/Sigmoid), PWN(/model.10/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.11/Resize",
+              "type": "Resize",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.11/Resize_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.13/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.13/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.13/cv1/act/Sigmoid), PWN(/model.13/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.13/m.0/cv2/conv/Conv || /model.13/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.13/m.0/cv2/conv/Conv || /model.13/m.0/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.13/m.0/cv1/act/Sigmoid), PWN(/model.13/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.13/m.0/m/m.0/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.13/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.13/m.0/m/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.13/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.0/cv2/act/Mul)), PWN(/model.13/m.0/m/m.0/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.13/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.0/cv2/act/Mul)), PWN(/model.13/m.0/m/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.13/m.0/m/m.1/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.1/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.13/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.13/m.0/m/m.1/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.1/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.13/m.0/cv2/act/Sigmoid), PWN(/model.13/m.0/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.13/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.1/cv2/act/Mul)), PWN(/model.13/m.0/m/m.1/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.13/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.1/cv2/act/Mul)), PWN(/model.13/m.0/m/m.1/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.13/m.0/cv3/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.13/m.0/cv3/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.13/m.0/cv3/act/Sigmoid), PWN(/model.13/m.0/cv3/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.13/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.13/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.13/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.13/cv2/act/Sigmoid), PWN(/model.13/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.13/cv2/act/Sigmoid), PWN(/model.13/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.14/Resize",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.14/Resize",
+              "type": "Resize",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.14/Resize_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.16/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.16/cv1/act/Sigmoid), PWN(/model.16/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.16/m.0/cv2/conv/Conv || /model.16/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.16/m.0/cv1/act/Sigmoid), PWN(/model.16/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.16/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.16/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.16/m.0/m/m.0/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.16/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv2/act/Mul)), PWN(/model.16/m.0/m/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.1/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.16/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.16/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.16/m.0/m/m.1/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.1/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.16/m.0/cv2/act/Sigmoid), PWN(/model.16/m.0/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.16/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv2/act/Mul)), PWN(/model.16/m.0/m/m.1/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.1/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.16/m.0/cv3/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.16/m.0/cv3/act/Sigmoid), PWN(/model.16/m.0/cv3/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.16/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.16/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.16/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.16/cv2/act/Sigmoid), PWN(/model.16/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.17/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.17/act/Sigmoid), PWN(/model.17/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.13/cv2/act/Mul_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.19/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.19/cv1/act/Sigmoid), PWN(/model.19/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.19/m.0/cv2/conv/Conv || /model.19/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.19/m.0/cv2/conv/Conv || /model.19/m.0/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.19/m.0/cv1/act/Sigmoid), PWN(/model.19/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.19/m.0/m/m.0/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.19/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.19/m.0/m/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.19/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.19/m.0/m/m.0/cv2/act/Mul)), PWN(/model.19/m.0/m/m.0/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.19/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.19/m.0/m/m.0/cv2/act/Mul)), PWN(/model.19/m.0/m/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.19/m.0/m/m.1/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.1/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.19/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.19/m.0/m/m.1/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.1/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.19/m.0/cv2/act/Sigmoid), PWN(/model.19/m.0/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.19/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.19/m.0/m/m.1/cv2/act/Mul)), PWN(/model.19/m.0/m/m.1/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.19/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.19/m.0/m/m.1/cv2/act/Mul)), PWN(/model.19/m.0/m/m.1/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.19/m.0/cv3/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.19/m.0/cv3/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.19/m.0/cv3/act/Sigmoid), PWN(/model.19/m.0/cv3/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.19/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.19/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.19/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.19/cv2/act/Sigmoid), PWN(/model.19/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.20/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.20/act/Sigmoid), PWN(/model.20/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.20/act/Sigmoid), PWN(/model.20/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.10/cv2/act/Mul_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.22/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.22/cv1/act/Sigmoid), PWN(/model.22/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.22/cv1/act/Sigmoid), PWN(/model.22/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.22/m.0/m.0.0/cv1/conv/Conv",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.22/m.0/m.0.0/cv1/act/Sigmoid), PWN(/model.22/m.0/m.0.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.22/m.0/m.0.0/cv2/act/Sigmoid), PWN(/model.22/m.0/m.0.0/cv2/act/Mul)), PWN(/model.22/m.0/m.0.0/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.22/m.0/m.0.0/cv2/act/Sigmoid), PWN(/model.22/m.0/m.0.0/cv2/act/Mul)), PWN(/model.22/m.0/m.0.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.22/m.0/m.0.0/cv2/act/Sigmoid), PWN(/model.22/m.0/m.0.0/cv2/act/Mul)), PWN(/model.22/m.0/m.0.0/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/qkv/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/Reshape",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/Split_656",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/Reshape_2",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/pe/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_MoveSlicSlicTran_myl236_0",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model_22/m_0/m_0_1/attn/MatMul_myl236_1",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_MaxrSubExpSum_myl236_2",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_DivMulTran_myl236_3",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model_22/m_0/m_0_1/attn/MatMul_1_myl236_4",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_Add_myl236_5",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.0/one2one_cv2.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv2.0/one2one_cv2.0.0/act/Sigmoid), PWN(/model.23/one2one_cv2.0/one2one_cv2.0.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv2.0/one2one_cv2.0.0/act/Sigmoid), PWN(/model.23/one2one_cv2.0/one2one_cv2.0.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv2.0/one2one_cv2.0.1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.0/one2one_cv2.0.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv2.0/one2one_cv2.0.1/act/Sigmoid), PWN(/model.23/one2one_cv2.0/one2one_cv2.0.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv2.0/one2one_cv2.0.1/act/Sigmoid), PWN(/model.23/one2one_cv2.0/one2one_cv2.0.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv2.0/one2one_cv2.0.2/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.0/one2one_cv3.0.2/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.1/one2one_cv2.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.0/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv2.1/one2one_cv2.1.0/act/Sigmoid), PWN(/model.23/one2one_cv2.1/one2one_cv2.1.0/act/Mul))",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv2.1/one2one_cv2.1.0/act/Sigmoid), PWN(/model.23/one2one_cv2.1/one2one_cv2.1.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv2.1/one2one_cv2.1.1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.1/one2one_cv2.1.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv2.1/one2one_cv2.1.1/act/Sigmoid), PWN(/model.23/one2one_cv2.1/one2one_cv2.1.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv2.1/one2one_cv2.1.1/act/Sigmoid), PWN(/model.23/one2one_cv2.1/one2one_cv2.1.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv2.1/one2one_cv2.1.2/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.1/one2one_cv2.1.2/Conv",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.0/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/proj/conv/Conv \u002B /model.22/m.0/m.0.1/Add",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/ffn/ffn.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.22/m.0/m.0.1/ffn/ffn.0/act/Sigmoid), PWN(/model.22/m.0/m.0.1/ffn/ffn.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.22/m.0/m.0.1/ffn/ffn.0/act/Sigmoid), PWN(/model.22/m.0/m.0.1/ffn/ffn.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.22/m.0/m.0.1/ffn/ffn.1/conv/Conv \u002B /model.22/m.0/m.0.1/Add_1",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/ffn/ffn.1/conv/Conv \u002B /model.22/m.0/m.0.1/Add_1",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/Add_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.22/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.22/cv2/act/Sigmoid), PWN(/model.22/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.22/cv2/act/Sigmoid), PWN(/model.22/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.22/cv2/act/Sigmoid), PWN(/model.22/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.2/one2one_cv2.2.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.0/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.0/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv2.2/one2one_cv2.2.0/act/Sigmoid), PWN(/model.23/one2one_cv2.2/one2one_cv2.2.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.2/one2one_cv2.2.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv2.2/one2one_cv2.2.1/act/Sigmoid), PWN(/model.23/one2one_cv2.2/one2one_cv2.2.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.2/one2one_cv2.2.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.0/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 6 to {ForeignNode[jyppx/Cast_11...jyppx/Where_225]}",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_ConcSigmConcSlicSubSlicAddConcMulConcTranSlicMaxrReshSlic_myl309_0",
+              "type": "kgen",
+              "formats": "Float Float Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_Topk_myl309_1",
+              "type": "kgen",
+              "formats": "Float Int32",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_CastReshCastReplGathResh_myl309_2",
+              "type": "kgen",
+              "formats": "Float Int64",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_Topk_myl309_3",
+              "type": "kgen",
+              "formats": "Float Int32",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_CastReshCastDivFlooCastMulSubReshCastDivReshGathCastReplGathConc_myl309_4",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_SlicReshGtrSele_myl309_5",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_Topk_myl309_6",
+              "type": "kgen",
+              "formats": "Float Int32",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_Cast_myl309_7",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            },
+            {
+              "name": "__myl_CastConcReshGathCastConcReshSlicSubDivMulSlicReshMaxMinCastCastGathCastReshCastReplGathGtrEtc_myl309_8",
+              "type": "kgen",
+              "formats": "Int32 Int32 Float",
+              "reason": "Float32 tensor output; TF32 arithmetic is allowed and requires independent reference validation"
+            }
+          ],
+          "layerInfoSha256": "4947a90a5ef3bbdb43b8398da6744144bdb943d63fa7e8f7e75cbfa7e26d4b7a",
+          "accumulatorPrecisionExposed": false,
+          "otherOutputLayers": [
+            {
+              "name": "__mye2137_0_myl1_0",
+              "type": "shape_call",
+              "formats": ""
+            },
+            {
+              "name": "__myl_CastTranCast_myl1_1",
+              "type": "kgen",
+              "formats": "Int32"
+            }
+          ],
+          "tf32Allowed": true,
+          "nvidiaTf32Override": "0",
+          "tf32NamedTacticLayerCount": 0,
+          "tf32NamedTactics": [],
+          "tacticPrecisionDerivedFromNames": true,
+          "zeroNamedTf32TacticsProvesNoTf32Execution": false,
+          "runtimeAccuracyValidated": false
+        },
+        "runtimeDiagnostics": {
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "HasGlobalLogger": false
+        },
+        "selectedFp16Convolutions": [],
+        "runtimeAccuracyValidated": false
+      },
+      "cases": [
+        {
+          "fixture": "detect.00.min.json",
+          "shape": [
+            32,
+            32
+          ],
+          "passed": true,
+          "onnxRuntime": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "directPytorch": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "hostDevicePaddedExact": true,
+          "outputSha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+        },
+        {
+          "fixture": "detect.01.opt.json",
+          "shape": [
+            640,
+            640
+          ],
+          "passed": true,
+          "onnxRuntime": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 0.9999995958805356,
+              "maximumScoreError": 4.380941390991211E-06,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "directPytorch": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 0.9999982419100334,
+              "maximumScoreError": 1.5139579772949219E-05,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "hostDevicePaddedExact": true,
+          "outputSha256": "A13021A1C412F2E4531A48097164E486147AB3C67F6DC33A464B32BC3AFC6999"
+        },
+        {
+          "fixture": "detect.02.max.json",
+          "shape": [
+            2048,
+            2048
+          ],
+          "passed": true,
+          "onnxRuntime": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 0.9999990335171782,
+              "maximumScoreError": 2.980232238769531E-07,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "directPytorch": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 0.9999989500331264,
+              "maximumScoreError": 2.473592758178711E-06,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "hostDevicePaddedExact": true,
+          "outputSha256": "78C55EDE6BBBD729AAE45703A8BDF34094113C6FA3DF2B86D0F11E93FBDB1DAB"
+        },
+        {
+          "fixture": "detect.03.return-min.json",
+          "shape": [
+            32,
+            32
+          ],
+          "passed": true,
+          "onnxRuntime": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "directPytorch": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "hostDevicePaddedExact": true,
+          "outputSha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+        },
+        {
+          "fixture": "detect.04.zero.json",
+          "shape": [
+            640,
+            640
+          ],
+          "passed": true,
+          "onnxRuntime": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "directPytorch": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "hostDevicePaddedExact": true,
+          "outputSha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+        },
+        {
+          "fixture": "detect.10.landscape-non32.json",
+          "shape": [
+            35,
+            67
+          ],
+          "passed": true,
+          "onnxRuntime": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 0.9999998187375524,
+              "maximumScoreError": 4.738569259643555E-06,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "directPytorch": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 0.9999981873778236,
+              "maximumScoreError": 6.258487701416016E-06,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "hostDevicePaddedExact": true,
+          "outputSha256": "DC3806ABA24DC565D13E361A376CCC21351A6C4729719BB06077F102E0564D83"
+        },
+        {
+          "fixture": "detect.11.portrait-non32.json",
+          "shape": [
+            67,
+            35
+          ],
+          "passed": true,
+          "onnxRuntime": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 0.9999998855322755,
+              "maximumScoreError": 5.960464477539063E-08,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "directPytorch": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 0.9999989697905973,
+              "maximumScoreError": 1.1920928955078125E-07,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "hostDevicePaddedExact": true,
+          "outputSha256": "36F2CE89D7C647762E10E9C63F41516143A94C498355D71B35F286EAC011F38D"
+        },
+        {
+          "fixture": "detect.12.white-square-non32.json",
+          "shape": [
+            641,
+            641
+          ],
+          "passed": true,
+          "onnxRuntime": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "directPytorch": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "hostDevicePaddedExact": true,
+          "outputSha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+        },
+        {
+          "fixture": "detect.13.noise-non32.json",
+          "shape": [
+            257,
+            513
+          ],
+          "passed": true,
+          "onnxRuntime": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "directPytorch": {
+            "passed": true,
+            "metrics": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0,
+              "maximumKeypointConfidenceError": null,
+              "minimumMaskIoU": null
+            },
+            "failures": [],
+            "thresholds": "fixed-fp32-no-tf32"
+          },
+          "hostDevicePaddedExact": true,
+          "outputSha256": "4F53CDA18C2BAA0C0354BB5F9A3ECBE5ED12AB4D8E11BA873C2F11161202B945"
+        }
+      ]
+    }
+  ],
+  "thresholdsUnchanged": true,
+  "runtimeInfrastructureSucceeded": true,
+  "allFixedAccuracyThresholdsPassed": true,
+  "releaseGatesPromoted": false
+}

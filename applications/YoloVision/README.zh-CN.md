@@ -2,6 +2,26 @@
 
 [English](README.md) | 简体中文
 
+## YOLO26 合同 ONNX（4.0.1）
+
+`--yolo26` 进入可选 Tools 七任务路径，支持 detect、segment、semantic、depth、classify、pose、obb。提供可信、自包含、带合同的完整端到端 ONNX；图完成预处理、推理、筛选和原图空间映射，宿主只解码图像、提交和展示结果，不再次 NMS。
+
+```powershell
+dotnet run --project ./applications/YoloVision -- --yolo26 `
+  --onnx trusted.e2e.onnx --image source.jpg --cache engine-cache `
+  --output result.json --visualization result.svg
+```
+
+该命令的解码器输出 RGB UInt8 像素，ONNX 合同须为 RGB NHWC、Batch 1。已有解码数据可用 `--input-data pixels.rgb --width W --height H`；JPEG/PNG 压缩字节应通过 `--image` 解码。任务由嵌入合同确定。可选 `--fp16` 使用需要模型参考验收的显式混合精度；`--preflight` 只检查合同，不执行 Parser 或推理。当前导出固定的控制值不能通过宿主过滤改写。
+
+结果 JSON 标注 `pipeline=yolo26-contract-onnx`、`hostModelSemantics=false`、`additionalNms=false`；Dense map/mask 另存为含 dtype、大小和 SHA256 的二进制资产，SVG 展示 Tools 已返回的最终结果。日志中的 `SynchronousCompleted=True` 表示同步执行及读回完成。七任务的结果类型、坐标和单位见[通用 I/O 与七任务示例](../../docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md)。
+
+默认构建引用真实 Tools 源项目。独立候选包验证可设置 `-p:JYPPXYolo26ToolsPackageVersion=<精确版本>`，并通过 NuGet 配置提供本地源。核心包可独立消费，无需 Tools 或 YOLO 元数据。
+
+将恢复参数 `-p:JYPPXYolo26ToolsPackageVersion=4.0.1` 设置为正式 Tools 包版本，即可通过普通 NuGet 源消费；通用 Core 包仍可脱离 Tools 独立使用。候选 `.15` 已完成记录环境下的 Windows/Linux 七任务 FP32 与显式混合 FP16 矩阵；TF32 有独立精度失败。由于没有第二块物理 GPU，第二设备亲和性负向子项按用户指示豁免，并未执行。见[当前发布证据](../../docs/validation/v4.0.1/official-matrix-15/README.md)及[候选 `.15` 应用运行报告](../../docs/validation/v4.0.1/official-matrix-15/yolovision-seven-runtime.json)。
+
+以下原有命令使用日志明确标注的 `legacy-host-postprocess` 路径。
+
 `YoloVision` 是统一的 YOLO 系列视觉应用，通过 TensorRT 运行用户提供的 float ONNX，覆盖检测 `det`、分类 `cls`、实例分割 `seg`、旋转框 `obb`、关键点 `pose` 和语义分割 `sem`。程序包含图像预处理、多输入绑定、输出角色路由、任务后处理、结构化 JSON、独立参考比较和结果图绘制。
 
 该项目是 `IsPackable=false` 的应用程序，通过 NuGet 使用 4 系列 `JYPPX.TensorRT.CSharp.API` 与项目自有 `JYPPX.OpenCV.CSharp.API`，不发布 `JYPPX.TensorRT.CSharp.API.YoloVision` 示例包。

@@ -6,8 +6,10 @@ using System.Text.Json.Serialization;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Compares scalar outputs with explicit tolerance, NaN and infinity policies.</summary>
 public static class OnnxEngineReferenceValueComparer
 {
+    /// <summary>Compares one scalar using explicit finite-error, NaN and infinity rules.</summary>
     public static bool Matches(
         float actual,
         float expected,
@@ -50,8 +52,10 @@ public static class OnnxEngineReferenceValueComparer
     }
 }
 
+/// <summary>Checks runtime tensor metadata against a named reference tensor.</summary>
 public static class OnnxEngineReferenceTensorComparer
 {
+    /// <summary>Checks tensor name, shape and element count against reference metadata.</summary>
     public static bool MetadataMatches(
         string actualTensorName,
         IReadOnlyList<int> actualShape,
@@ -84,8 +88,10 @@ public static class OnnxEngineReferenceTensorComparer
     }
 }
 
+/// <summary>Contains a named reference tensor and its shape, values and source classification.</summary>
 public sealed class OnnxEngineReferenceTensorData
 {
+    /// <summary>Creates an immutable named reference tensor from its schema, shape, values and source classification.</summary>
     [JsonConstructor]
     public OnnxEngineReferenceTensorData(
         int schemaVersion,
@@ -101,22 +107,29 @@ public sealed class OnnxEngineReferenceTensorData
         SourceClassification = sourceClassification ?? string.Empty;
     }
 
+    /// <summary>Gets schema version.</summary>
     public int SchemaVersion { get; }
 
+    /// <summary>Gets the exact engine tensor name.</summary>
     public string TensorName { get; }
 
+    /// <summary>Gets tensor dimension extents in tensor order.</summary>
     public IReadOnlyList<int> Shape { get; }
 
+    /// <summary>Gets values.</summary>
     public IReadOnlyList<float> Values { get; }
 
+    /// <summary>Gets source classification.</summary>
     public string SourceClassification { get; }
 
     [JsonIgnore]
     internal string FileSha256 { get; set; } = string.Empty;
 }
 
+/// <summary>Identifies one runtime input, its shape, values and source provenance.</summary>
 public sealed class OnnxEngineRuntimeInputArtifact
 {
+    /// <summary>Creates onnx engine runtime input artifact from the supplied values.</summary>
     public OnnxEngineRuntimeInputArtifact(
         string tensorName,
         IReadOnlyList<int> shape,
@@ -155,20 +168,28 @@ public sealed class OnnxEngineRuntimeInputArtifact
         SourcePath = sourcePath ?? string.Empty;
     }
 
+    /// <summary>Gets the exact engine tensor name.</summary>
     public string TensorName { get; }
 
+    /// <summary>Gets tensor dimension extents in tensor order.</summary>
     public IReadOnlyList<int> Shape { get; }
 
+    /// <summary>Gets element count.</summary>
     public int ElementCount { get; }
 
+    /// <summary>Gets byte length.</summary>
     public long ByteLength { get; }
 
+    /// <summary>Gets preview.</summary>
     public IReadOnlyList<float> Preview { get; }
 
+    /// <summary>Gets sha256.</summary>
     public string Sha256 { get; }
 
+    /// <summary>Gets source classification.</summary>
     public string SourceClassification { get; }
 
+    /// <summary>Gets source path.</summary>
     public string SourcePath { get; }
 
     private static byte[] ToBytes(IReadOnlyList<float>? values)
@@ -185,8 +206,10 @@ public sealed class OnnxEngineRuntimeInputArtifact
     }
 }
 
+/// <summary>Records a tensor comparison, mismatch counts and maximum numeric errors.</summary>
 public sealed class OnnxEngineReferenceTensorComparisonArtifact
 {
+    /// <summary>Creates onnx engine reference tensor comparison artifact from the supplied values.</summary>
     public OnnxEngineReferenceTensorComparisonArtifact(
         string tensorName,
         string referencePath,
@@ -221,39 +244,56 @@ public sealed class OnnxEngineReferenceTensorComparisonArtifact
         Diagnostic = diagnostic ?? string.Empty;
     }
 
+    /// <summary>Gets the exact engine tensor name.</summary>
     public string TensorName { get; }
 
+    /// <summary>Gets reference path.</summary>
     public string ReferencePath { get; }
 
+    /// <summary>Gets reference sha256.</summary>
     public string ReferenceSha256 { get; }
 
+    /// <summary>Gets reference source classification.</summary>
     public string ReferenceSourceClassification { get; }
 
+    /// <summary>Gets actual shape.</summary>
     public IReadOnlyList<int> ActualShape { get; }
 
+    /// <summary>Gets reference shape.</summary>
     public IReadOnlyList<int> ReferenceShape { get; }
 
+    /// <summary>Gets actual element count.</summary>
     public int ActualElementCount { get; }
 
+    /// <summary>Gets reference element count.</summary>
     public int ReferenceElementCount { get; }
 
+    /// <summary>Gets compared element count.</summary>
     public int ComparedElementCount { get; }
 
+    /// <summary>Gets mismatch count.</summary>
     public int MismatchCount { get; }
 
+    /// <summary>Gets first mismatch index.</summary>
     public int FirstMismatchIndex { get; }
 
+    /// <summary>Gets maximum absolute error.</summary>
     public float MaximumAbsoluteError { get; }
 
+    /// <summary>Gets maximum relative error.</summary>
     public float MaximumRelativeError { get; }
 
+    /// <summary>Gets passed.</summary>
     public bool Passed { get; }
 
+    /// <summary>Gets diagnostic.</summary>
     public string Diagnostic { get; }
 }
 
+/// <summary>Aggregates per-tensor reference comparisons with their tolerance policies.</summary>
 public sealed class OnnxEngineReferenceValidationArtifact
 {
+    /// <summary>Creates onnx engine reference validation artifact from the supplied values.</summary>
     public OnnxEngineReferenceValidationArtifact(
         bool requested,
         bool completed,
@@ -276,6 +316,7 @@ public sealed class OnnxEngineReferenceValidationArtifact
         TensorComparisons = tensorComparisons?.ToArray() ?? Array.Empty<OnnxEngineReferenceTensorComparisonArtifact>();
     }
 
+    /// <summary>Gets a reference-validation record indicating validation was not requested.</summary>
     public static OnnxEngineReferenceValidationArtifact NotRequested { get; } = new OnnxEngineReferenceValidationArtifact(
         requested: false,
         completed: false,
@@ -287,21 +328,30 @@ public sealed class OnnxEngineReferenceValidationArtifact
         diagnostics: Array.Empty<string>(),
         tensorComparisons: Array.Empty<OnnxEngineReferenceTensorComparisonArtifact>());
 
+    /// <summary>Gets requested.</summary>
     public bool Requested { get; }
 
+    /// <summary>Gets completed.</summary>
     public bool Completed { get; }
 
+    /// <summary>Gets passed.</summary>
     public bool Passed { get; }
 
+    /// <summary>Gets the allowed absolute error for finite scalar comparisons.</summary>
     public float AbsoluteTolerance { get; }
 
+    /// <summary>Gets the allowed relative error for finite scalar comparisons.</summary>
     public float RelativeTolerance { get; }
 
+    /// <summary>Gets the explicit policy for comparing NaN values.</summary>
     public string NaNPolicy { get; }
 
+    /// <summary>Gets the explicit policy for comparing infinity values.</summary>
     public string InfinityPolicy { get; }
 
+    /// <summary>Gets diagnostics.</summary>
     public IReadOnlyList<string> Diagnostics { get; }
 
+    /// <summary>Gets tensor comparisons.</summary>
     public IReadOnlyList<OnnxEngineReferenceTensorComparisonArtifact> TensorComparisons { get; }
 }

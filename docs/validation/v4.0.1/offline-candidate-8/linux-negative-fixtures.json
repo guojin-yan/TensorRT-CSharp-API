@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "taskOwner": "02f9a59994774d2d840b266850c87472",
+  "originalBridgeSha256": "32d4f6390d41c3c10b250ccc03dd5360e9ac10e04010ee10d7e193ac054bd4b2",
+  "fixtures": [
+    "missing-bridge",
+    "abi-mismatch",
+    "missing-vendor"
+  ],
+  "copiedNegativeDeployments": true,
+  "isPackageReferenceConsumptionProof": false,
+  "plan": "Sealed containers mount only SDK, copied fixtures and evidence, with no vendor runtime mount",
+  "fixtureBridgeSha256": [
+    {
+      "path": "linux\\deployment-probe-fixtures\\abi-mismatch\\runtimes\\linux-x64\\native\\libjyppxtrtbridge.so",
+      "sha256": "243582a7fe9c305e39d011c6def3227ab56efc54729858afd543d4cb7a53beb6"
+    },
+    {
+      "path": "linux\\deployment-probe-fixtures\\missing-vendor\\runtimes\\linux-x64\\native\\libjyppxtrtbridge.so",
+      "sha256": "32d4f6390d41c3c10b250ccc03dd5360e9ac10e04010ee10d7e193ac054bd4b2"
+    }
+  ]
+}

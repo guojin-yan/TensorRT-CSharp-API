@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "status": "compiled-and-executed-passed",
+  "dll": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-segment-capacity-10\\inspector\\build\\bin\\CapacityInspector\\release\\CapacityInspector.dll",
+  "sha256": "a82b0787a3cf04264c5d27c55e4aab9cdf0d3288a45408865dc402c1a466bd8c",
+  "hostSourceSha256": "3dfc80993c04fe588416569461aad74ef2b9ea72aef13e147644879b8e1cd20e",
+  "productCandidate": "4.0.1-dev.20261209.10",
+  "sourceProjectHost": true,
+  "packageConsumptionClaimed": false,
+  "buildLastLines": [
+    "",
+    "已成功生成。",
+    "    0 个警告",
+    "    0 个错误",
+    "",
+    "已用时间 00:00:26.04"
+  ]
+}

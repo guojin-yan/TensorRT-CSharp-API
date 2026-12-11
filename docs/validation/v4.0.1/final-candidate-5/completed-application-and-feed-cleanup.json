@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:34:27.8908182+00:00",
+  "ownerVerified": true,
+  "reason": "All actual-package content checks, restores and YoloVision raw/image runtime validations completed",
+  "records": [
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\yolovision-consumer",
+      "removedFiles": 73,
+      "removedBytes": 66326819.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\feed",
+      "removedFiles": 5,
+      "removedBytes": 17265929.0,
+      "removed": true
+    }
+  ],
+  "packageHashesAndAcceptanceReportsPreserved": true,
+  "remainingCoreToolsRuntimeOutputsPreserved": true
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\package-budget-run",
+    "ownerVerified": true,
+    "links": 0,
+    "processes": 0,
+    "bytesReclaimed": 165878.0,
+    "removed": true
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\package-result-run",
+    "ownerVerified": true,
+    "links": 0,
+    "processes": 0,
+    "bytesReclaimed": 111643.0,
+    "removed": true
+  }
+]

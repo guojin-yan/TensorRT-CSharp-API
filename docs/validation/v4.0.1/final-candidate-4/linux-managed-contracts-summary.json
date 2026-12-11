@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T03:56:39.4895655+00:00",
+  "scope": "Linux source-assembly managed contracts: canonical JSON, ONNX/resource limits, cache mechanics, result validation, bounded histograms and typed/session validation",
+  "passed": 98,
+  "failed": 0,
+  "skipped": 0,
+  "trx": "candidate4-linux-managed-contracts.trx",
+  "trxSha256": "cde512e0455f1bcd739934b2971fe530977c14445f4abc312ec9848bd3533b3b",
+  "sourceSnapshotReport": "candidate-build.json",
+  "isPackageConsumerProof": false,
+  "gpuExecuted": false,
+  "releaseGatesPromoted": false
+}

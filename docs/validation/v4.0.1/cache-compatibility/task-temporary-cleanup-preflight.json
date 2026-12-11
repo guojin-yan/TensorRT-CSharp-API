@@ -1,0 +1,163 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T07:18:21.0220497+00:00",
+  "status": "verified-before-cleanup",
+  "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-20261209-6",
+  "owner": "TensorRtSharp401-cache-compatibility-20261209-6",
+  "rootCreatedForThisStage": true,
+  "fileCount": 8983,
+  "bytes": 2536781458,
+  "reparsePoints": 0,
+  "activeTaskValidationProcesses": 0,
+  "evidenceOutsideTemporaryRoot": true,
+  "productSourceAudit": "candidate-source-and-host-audit.json",
+  "protectedCopyCount": 6,
+  "allTaskOutputPathsOnDrive": "E:",
+  "otherDrivePackageFeed": "C:/Users/guoji/.nuget/packages was used only as an existing read source",
+  "children": [
+    {
+      "Name": "1mi3joza.ucx",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "bridge-assets",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "bwg552j4.jam",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "candidate",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "dotnet-home",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "e5vjcmrw.bx0",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "fexbki50.hg5",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "focused-tests",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "glqwcfzs.zsm",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "lqf0w4xm.2qy",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "m4qeovh4.bjc",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "managed",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "managed-package-tests",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "matrix-package",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "native",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "nuget-http",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "nuget-scratch",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "package-tests",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "packages",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "wc2cp2mo.mty",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "zz2ofkdp.roz",
+      "PSIsContainer": true
+    },
+    {
+      "Name": "core-package-content.log",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "core-package-dynamic.log",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "core-package-numeric.log",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "focused-package-tests.log",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "focused-tests.log",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "Microsoft.NET.Workload_30756_20261209_151234_224.log",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "Microsoft.NET.Workload_31752_20261209_151126_210.log",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "Microsoft.NET.Workload_38064_20261209_150404_114.log",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "Microsoft.NET.Workload_38064_20261209_150404_176.log",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "Microsoft.NET.Workload_39708_20261209_151115_415.log",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "native-build.log",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "native-configure.log",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "NuGet.Config",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "owner.txt",
+      "PSIsContainer": false
+    },
+    {
+      "Name": "package-runtime.log",
+      "PSIsContainer": false
+    }
+  ]
+}

@@ -1,0 +1,133 @@
+{
+  "files": 1215,
+  "bytes": 52695075.0,
+  "recordedAtUtc": "2026-12-10T01:10:06.6612882+00:00",
+  "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-result-failure-10",
+  "onlyTaskOwnedGeneratedData": true,
+  "links": [],
+  "ownerVerified": true,
+  "preserved": [
+    "source code",
+    "structured acceptance evidence",
+    "user originals",
+    "six user copy markdown files",
+    "pre-existing shared SDK/NuGet/Docker assets"
+  ],
+  "owner": "c55a8efaeaa54cc4ace990e1c473db08",
+  "remainingContents": [
+    {
+      "Name": "cuda-cache",
+      "Mode": "d----",
+      "Length": null
+    },
+    {
+      "Name": "dotnet-home",
+      "Mode": "d----",
+      "Length": null
+    },
+    {
+      "Name": "managed",
+      "Mode": "d----",
+      "Length": null
+    },
+    {
+      "Name": "nuget-scratch",
+      "Mode": "d----",
+      "Length": null
+    },
+    {
+      "Name": "runtime",
+      "Mode": "d----",
+      "Length": null
+    },
+    {
+      "Name": "source",
+      "Mode": "d----",
+      "Length": null
+    },
+    {
+      "Name": "temp",
+      "Mode": "d----",
+      "Length": null
+    },
+    {
+      "Name": "env.ps1",
+      "Mode": "-a---",
+      "Length": 1128
+    },
+    {
+      "Name": "executed-process-driver.py",
+      "Mode": "-a---",
+      "Length": 8743
+    },
+    {
+      "Name": "managed-build-corrected.log",
+      "Mode": "-a---",
+      "Length": 913
+    },
+    {
+      "Name": "managed-build-final.log",
+      "Mode": "-a---",
+      "Length": 913
+    },
+    {
+      "Name": "managed-build.log",
+      "Mode": "-a---",
+      "Length": 4393
+    },
+    {
+      "Name": "native-build.log",
+      "Mode": "-a---",
+      "Length": 123265
+    },
+    {
+      "Name": "native-configure.log",
+      "Mode": "-a---",
+      "Length": 1517
+    },
+    {
+      "Name": "native-exports.log",
+      "Mode": "-a---",
+      "Length": 195932
+    },
+    {
+      "Name": "NuGet.Config",
+      "Mode": "-a---",
+      "Length": 153
+    },
+    {
+      "Name": "owner.txt",
+      "Mode": "-a---",
+      "Length": 34
+    },
+    {
+      "Name": "process-driver-controls.log",
+      "Mode": "-a---",
+      "Length": 872
+    },
+    {
+      "Name": "process-repeat-bounded.log",
+      "Mode": "-a---",
+      "Length": 225
+    },
+    {
+      "Name": "process-repeat.log",
+      "Mode": "-a---",
+      "Length": 225
+    },
+    {
+      "Name": "warmup.log",
+      "Mode": "-a---",
+      "Length": 0
+    },
+    {
+      "Name": "worker00.log",
+      "Mode": "-a---",
+      "Length": 0
+    }
+  ],
+  "taskProcesses": [],
+  "absolutePathVerified": true,
+  "schemaVersion": 1,
+  "evidenceOutsideRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\result-failure-10"
+}

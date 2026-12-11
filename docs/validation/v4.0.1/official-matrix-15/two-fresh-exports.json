@@ -1,0 +1,296 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "recordedAtUtc": "2026-12-10T12:33:52.837303+00:00",
+  "scope": "First actual current official export plus second independent root/process export; exact bytes, contract, IO, operators and fresh CPU ORT opt outputs",
+  "exportsPerTask": 2,
+  "tasks": [
+    {
+      "task": "detect",
+      "status": "passed",
+      "firstOnnxSha256": "932694efd4c4450346e33e9a32405b6fe0b03db632ea5e8d7c3463493a326745",
+      "secondOnnxSha256": "932694efd4c4450346e33e9a32405b6fe0b03db632ea5e8d7c3463493a326745",
+      "byteIdentical": true,
+      "contractIoAndOperatorsEqual": true,
+      "cpuOptOutputs": [
+        {
+          "name": "num_detections",
+          "dtype": "int32",
+          "shape": [
+            1
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "boxes",
+          "dtype": "float32",
+          "shape": [
+            1,
+            100,
+            4
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "scores",
+          "dtype": "float32",
+          "shape": [
+            1,
+            100
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "class_ids",
+          "dtype": "int32",
+          "shape": [
+            1,
+            100
+          ],
+          "exactFrozenOrtOutputMatch": true
+        }
+      ]
+    },
+    {
+      "task": "segment",
+      "status": "passed",
+      "firstOnnxSha256": "4fb70d7132af5699846b842a04841669333b83c69626d6711dbb100e09bc6968",
+      "secondOnnxSha256": "4fb70d7132af5699846b842a04841669333b83c69626d6711dbb100e09bc6968",
+      "byteIdentical": true,
+      "contractIoAndOperatorsEqual": true,
+      "cpuOptOutputs": [
+        {
+          "name": "num_detections",
+          "dtype": "int32",
+          "shape": [
+            1
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "boxes",
+          "dtype": "float32",
+          "shape": [
+            1,
+            100,
+            4
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "scores",
+          "dtype": "float32",
+          "shape": [
+            1,
+            100
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "class_ids",
+          "dtype": "int32",
+          "shape": [
+            1,
+            100
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "masks",
+          "dtype": "uint8",
+          "shape": [
+            1,
+            100,
+            640,
+            640
+          ],
+          "exactFrozenOrtOutputMatch": true
+        }
+      ]
+    },
+    {
+      "task": "semantic",
+      "status": "passed",
+      "firstOnnxSha256": "edeaf686a9040be8bc9cb52ab45bda6020ae154c7e9c17fdad0a74a2f3464f04",
+      "secondOnnxSha256": "edeaf686a9040be8bc9cb52ab45bda6020ae154c7e9c17fdad0a74a2f3464f04",
+      "byteIdentical": true,
+      "contractIoAndOperatorsEqual": true,
+      "cpuOptOutputs": [
+        {
+          "name": "class_map",
+          "dtype": "int32",
+          "shape": [
+            1,
+            640,
+            640
+          ],
+          "exactFrozenOrtOutputMatch": true
+        }
+      ]
+    },
+    {
+      "task": "depth",
+      "status": "passed",
+      "firstOnnxSha256": "53b2088db152ffe78ef668ad03ff9b255a296c7d297f98f3bfee1ac0c7b4d01d",
+      "secondOnnxSha256": "53b2088db152ffe78ef668ad03ff9b255a296c7d297f98f3bfee1ac0c7b4d01d",
+      "byteIdentical": true,
+      "contractIoAndOperatorsEqual": true,
+      "cpuOptOutputs": [
+        {
+          "name": "depth_map",
+          "dtype": "float32",
+          "shape": [
+            1,
+            640,
+            640
+          ],
+          "exactFrozenOrtOutputMatch": true
+        }
+      ]
+    },
+    {
+      "task": "classify",
+      "status": "passed",
+      "firstOnnxSha256": "ef16bb67e8ab743a274a8d12dfb3b9d0a338bc428cb12ee5eb769a0ba35f483a",
+      "secondOnnxSha256": "ef16bb67e8ab743a274a8d12dfb3b9d0a338bc428cb12ee5eb769a0ba35f483a",
+      "byteIdentical": true,
+      "contractIoAndOperatorsEqual": true,
+      "cpuOptOutputs": [
+        {
+          "name": "topk_count",
+          "dtype": "int32",
+          "shape": [
+            1
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "class_ids",
+          "dtype": "int32",
+          "shape": [
+            1,
+            5
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "scores",
+          "dtype": "float32",
+          "shape": [
+            1,
+            5
+          ],
+          "exactFrozenOrtOutputMatch": true
+        }
+      ]
+    },
+    {
+      "task": "pose",
+      "status": "passed",
+      "firstOnnxSha256": "ff80a72de32d671ff0c83f8c3bcc6005ab6810c8330345a7b2f1e5f651c2569b",
+      "secondOnnxSha256": "ff80a72de32d671ff0c83f8c3bcc6005ab6810c8330345a7b2f1e5f651c2569b",
+      "byteIdentical": true,
+      "contractIoAndOperatorsEqual": true,
+      "cpuOptOutputs": [
+        {
+          "name": "num_detections",
+          "dtype": "int32",
+          "shape": [
+            1
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "boxes",
+          "dtype": "float32",
+          "shape": [
+            1,
+            100,
+            4
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "scores",
+          "dtype": "float32",
+          "shape": [
+            1,
+            100
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "class_ids",
+          "dtype": "int32",
+          "shape": [
+            1,
+            100
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "keypoints",
+          "dtype": "float32",
+          "shape": [
+            1,
+            100,
+            17,
+            3
+          ],
+          "exactFrozenOrtOutputMatch": true
+        }
+      ]
+    },
+    {
+      "task": "obb",
+      "status": "passed",
+      "firstOnnxSha256": "3fa523f6f5dcddf8b4a3dacb569c9b319980a147241cf9daee6451563baef367",
+      "secondOnnxSha256": "3fa523f6f5dcddf8b4a3dacb569c9b319980a147241cf9daee6451563baef367",
+      "byteIdentical": true,
+      "contractIoAndOperatorsEqual": true,
+      "cpuOptOutputs": [
+        {
+          "name": "num_detections",
+          "dtype": "int32",
+          "shape": [
+            1
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "obb_boxes",
+          "dtype": "float32",
+          "shape": [
+            1,
+            100,
+            5
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "scores",
+          "dtype": "float32",
+          "shape": [
+            1,
+            100
+          ],
+          "exactFrozenOrtOutputMatch": true
+        },
+        {
+          "name": "class_ids",
+          "dtype": "int32",
+          "shape": [
+            1,
+            100
+          ],
+          "exactFrozenOrtOutputMatch": true
+        }
+      ]
+    }
+  ],
+  "environmentSha256": "dbb1c62f04571aa885bf709c711e5fc518a6ecc3a9ed2a395c846f15cc3d0acf",
+  "referenceThresholdsChanged": false,
+  "releaseGatesPromoted": false,
+  "cleanupStatus": "Task-owned E-drive repeat inputs retained because host removal was blocked by policy"
+}

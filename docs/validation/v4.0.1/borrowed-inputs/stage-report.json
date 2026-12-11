@@ -1,0 +1,125 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-07T15:06:59.9048684+08:00",
+  "baseCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "status": "caller-device-input-and-stream-source-and-package-passed",
+  "candidateVersion": "4.0.1-dev.20261207.3",
+  "scope": "core-typed-device-inputs-caller-stream-affinity-and-completion-leases",
+  "targetedTests": {
+    "report": "borrowed-io.trx",
+    "skipped": 0,
+    "failed": 0,
+    "passed": 34
+  },
+  "generator": {
+    "apiRecords": 4054,
+    "manifests": 215,
+    "status": "passed",
+    "generatedSourceMatchesValidatedSnapshot": true
+  },
+  "managedFrameworks": [
+    "net46",
+    "net461",
+    "net462",
+    "net47",
+    "net471",
+    "net472",
+    "net48",
+    "net481",
+    "netcoreapp3.1",
+    "net5.0",
+    "net6.0",
+    "net7.0",
+    "net8.0",
+    "net9.0",
+    "net10.0"
+  ],
+  "compilerDocumentationWarnings": 0,
+  "bilingualFindings": 0,
+  "callerResourcesProtectedBySafeHandleLeases": true,
+  "allReleaseGatesRemainPending": true,
+  "fullOwnershipGatePassed": false,
+  "continuousGoalStatus": "active",
+  "next": [
+    "actual-vendor-async-reallocate-lifecycle",
+    "cuda-allocation-d2h-synchronization-fault-injection",
+    "multiple-gpu-negative-case",
+    "linux-runtime",
+    "seven-yolo26-e2e-exports"
+  ],
+  "sourceFiles": [
+    {
+      "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDynamicOutputSession.cs",
+      "sha256": "d408d84735551e11d94420dc73fbf9c2a4e7c397dc0373b835da5534114b39f7"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDeviceTensor.cs",
+      "sha256": "dd04a1aa5dafafeb5eb465be6621ceb284d6610250f15d2d02362672b4bc5b22"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtInferenceBindings.BorrowedInputs.cs",
+      "sha256": "109a790ca30bd2fbadf83096b4521ca32178b428f7317e3f1c01af6df263f31d"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDynamicOutputSessionOptions.cs",
+      "sha256": "16886357177c9a8d931f93c77304832904c60e7b63897f7e2d408c39bc999d73"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp/Internal/Interop/Callbacks/NativeBridgeApi.DynamicOutputReadback.cs",
+      "sha256": "cb189fc94461bb017a5d9c54adc3795dcd5e6786234aa0b4f77219964f136cb0"
+    },
+    {
+      "path": "native/src/cuda/driver.cpp",
+      "sha256": "3e102731ae3da6bed2daab564191c399b630f519a246d9b67ed93fc1b0add20f"
+    },
+    {
+      "path": "native/src/cuda/object.hpp",
+      "sha256": "64ac416681300ef590d086fc8d28b495387e9b08f6053c1a4750937fd5653b6a"
+    },
+    {
+      "path": "native/src/tensorrt/common/output_allocator_readback_methods.inc",
+      "sha256": "1de68572c36ad2e68cb8e967d4216044004037d32f2f37a8c8bf5c53c3dc51f4"
+    },
+    {
+      "path": "native/src/tensorrt/common/output_allocator_readback_api.inc",
+      "sha256": "504662f122e86c7dd0531bb73de06749c7c30f609678395ff57ec64a42172ed5"
+    },
+    {
+      "path": "native/include/jyppx/tensorrt/trt10.h",
+      "sha256": "34d0a1c1928d7975404b08b33964f4bfbe84ae03a922acf673cf1a1a1278af43"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-output-allocator-readback.manifest.json",
+      "sha256": "8ee9333a8f20a43490d759689583b942bd06bfd33966b3d0f75052a63ba80d29"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.BorrowedInputs.cs",
+      "sha256": "5159e7a684f8d071b2c00326962b7f672e18decb4d833e71c9fe4dd49faf88fd"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.Dynamic.cs",
+      "sha256": "29e14eacb3a89ff4edb674e47da184dc72217086de4c0cbcdbeeb5505ed379f5"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.Numeric.cs",
+      "sha256": "b923a1d6239c825d04c15a31a374699045ad97bd1a6e04dd2e377673a47d3314"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputSessionValidationTests.cs",
+      "sha256": "9b827e26ad283e78747f88bc249d73b0294737d8187781b5b79f142c3661c074"
+    }
+  ],
+  "cleanup": {
+    "status": "passed",
+    "verifiedAtUtc": "2026-12-07T07:07:35.0798885+00:00",
+    "temporaryRoot": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-borrow-20261207",
+    "temporaryRootRemoved": true,
+    "nativeManagedBuildsAndCachesRemoved": true,
+    "taskRawLogsRemoved": true,
+    "jsonAndTrxRetained": true,
+    "newGeneratedSourceDirectories": [],
+    "protectedCopyCount": 6,
+    "protectedCopyHashesUnchanged": true,
+    "userNuGetConfigurationChanged": false
+  }
+}

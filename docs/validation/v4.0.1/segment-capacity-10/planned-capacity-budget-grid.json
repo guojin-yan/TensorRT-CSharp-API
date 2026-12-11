@@ -1,0 +1,158 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T14:11:34.711045+00:00",
+  "scope": "Checked output-size arithmetic from the frozen final Segment contract; not allocation or GPU proof",
+  "requestedCapacityShapeGrid": [
+    {
+      "capacity": 50,
+      "sourceShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "finalMaskBytes": 51200,
+      "otherOutputBytes": 1204,
+      "totalFinalOutputBytes": 52404,
+      "defaultDeviceAndHostBudgetBytes": 536870912,
+      "withinDefaultBudget": true
+    },
+    {
+      "capacity": 50,
+      "sourceShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "finalMaskBytes": 20480000,
+      "otherOutputBytes": 1204,
+      "totalFinalOutputBytes": 20481204,
+      "defaultDeviceAndHostBudgetBytes": 536870912,
+      "withinDefaultBudget": true
+    },
+    {
+      "capacity": 50,
+      "sourceShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "finalMaskBytes": 209715200,
+      "otherOutputBytes": 1204,
+      "totalFinalOutputBytes": 209716404,
+      "defaultDeviceAndHostBudgetBytes": 536870912,
+      "withinDefaultBudget": true
+    },
+    {
+      "capacity": 100,
+      "sourceShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "finalMaskBytes": 102400,
+      "otherOutputBytes": 2404,
+      "totalFinalOutputBytes": 104804,
+      "defaultDeviceAndHostBudgetBytes": 536870912,
+      "withinDefaultBudget": true
+    },
+    {
+      "capacity": 100,
+      "sourceShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "finalMaskBytes": 40960000,
+      "otherOutputBytes": 2404,
+      "totalFinalOutputBytes": 40962404,
+      "defaultDeviceAndHostBudgetBytes": 536870912,
+      "withinDefaultBudget": true
+    },
+    {
+      "capacity": 100,
+      "sourceShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "finalMaskBytes": 419430400,
+      "otherOutputBytes": 2404,
+      "totalFinalOutputBytes": 419432804,
+      "defaultDeviceAndHostBudgetBytes": 536870912,
+      "withinDefaultBudget": true
+    },
+    {
+      "capacity": 300,
+      "sourceShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "finalMaskBytes": 307200,
+      "otherOutputBytes": 7204,
+      "totalFinalOutputBytes": 314404,
+      "defaultDeviceAndHostBudgetBytes": 536870912,
+      "withinDefaultBudget": true
+    },
+    {
+      "capacity": 300,
+      "sourceShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "finalMaskBytes": 122880000,
+      "otherOutputBytes": 7204,
+      "totalFinalOutputBytes": 122887204,
+      "defaultDeviceAndHostBudgetBytes": 536870912,
+      "withinDefaultBudget": true
+    },
+    {
+      "capacity": 300,
+      "sourceShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "finalMaskBytes": 1258291200,
+      "otherOutputBytes": 7204,
+      "totalFinalOutputBytes": 1258298404,
+      "defaultDeviceAndHostBudgetBytes": 536870912,
+      "withinDefaultBudget": false
+    }
+  ],
+  "requestedGridFullyAttempted": false,
+  "maximumOriginalProfileCapacity300Outcome": "Must be rejected by current default Inspector before parse/build/allocation; actual check pending",
+  "additionalCapacity300Profile": {
+    "min": [
+      1,
+      32,
+      32,
+      3
+    ],
+    "opt": [
+      1,
+      640,
+      640,
+      3
+    ],
+    "max": [
+      1,
+      1280,
+      1280,
+      3
+    ],
+    "reason": "Additional explicitly identified budget-fitting profile, not evidence that the original 2048 profile ran",
+    "maximumFinalOutputBytes": 491527204
+  },
+  "formalGatesPromoted": false
+}

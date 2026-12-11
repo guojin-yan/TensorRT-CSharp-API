@@ -1,0 +1,35 @@
+{
+  "recordedAtUtc": "2026-12-08T12:08:50.8490315+00:00",
+  "version": "4.0.1-dev.20261208.2",
+  "localOnly": true,
+  "sourceBuildValidation": "Core 15 TFM; Tools net8; package content passed",
+  "packages": [
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261208.2.nupkg",
+      "sha256": "9d8083466a961642b5b79a5ccf8bf4eaf5546055b2db9f523855f61fc5f7e535",
+      "sizeBytes": 15905431
+    },
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1-dev.20261208.2.nupkg",
+      "sha256": "2b3fc8b62cb20f764c8d0840a2e533f3b8955887d7949e0a59cd25be0722d739",
+      "sizeBytes": 558826
+    },
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1-dev.20261208.2.nupkg",
+      "sha256": "ebbdb90dfefc8bc1f0b50e6e3d682ee97148d1ab40ba39139f78df1ff7e5ee10",
+      "sizeBytes": 474161
+    },
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261208.2.nupkg",
+      "sha256": "466f38b0d6a7e3a71b303a1d6329cb24c0862acef1b4b65fc7d97275c559f696",
+      "sizeBytes": 257576
+    },
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261208.2.snupkg",
+      "sha256": "6fdcbe0112043dc2dedaa711a6118514825aa60c2338560f5eb2e3becfad1a84",
+      "sizeBytes": 55976
+    }
+  ],
+  "runtimeValidationPending": true,
+  "releaseGatesPromoted": false
+}

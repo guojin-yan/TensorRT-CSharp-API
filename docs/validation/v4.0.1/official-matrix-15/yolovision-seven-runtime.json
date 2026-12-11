@@ -1,0 +1,1768 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "startedAtUtc": "2026-12-10T12:36:56.492564+00:00",
+  "scope": "Current YoloVision application sources, five exact local PackageReferences, raw RGB and actual OpenCV PNG decode, fixed ORT/direct PT thresholds and SVG output",
+  "runs": [
+    {
+      "task": "detect",
+      "precision": "fp32",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "5f022cd7549b875b6fda61303acc15288b6066b2fe79c1021b49f09e1590072a",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 5.632638931274414e-06,
+          "minimumBoxIoU": 0.999999463558197,
+          "worstBox": {
+            "index": 4,
+            "actual": [
+              0.029882431030273438,
+              329.0848388671875,
+              56.745262145996094,
+              515.1697998046875
+            ],
+            "expected": [
+              0.029876708984375,
+              329.0848388671875,
+              56.74528503417969,
+              515.1697998046875
+            ]
+          },
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 1.3887882232666016e-05,
+          "minimumBoxIoU": 0.9999983310699463,
+          "worstBox": {
+            "index": 4,
+            "actual": [
+              0.029882431030273438,
+              329.0848388671875,
+              56.745262145996094,
+              515.1697998046875
+            ],
+            "expected": [
+              0.029870986938476562,
+              329.08477783203125,
+              56.74521255493164,
+              515.1698608398438
+            ]
+          },
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "46ca6b2e1b2bb5b01d12ad30b6af9c6b10441e26e1c1ce5f8ce62ab5ac05d437",
+      "svgSha256": "11b0df0a90f236b609b126cc295b05ab584cf4bb301b8c1ed789c91ca69976aa",
+      "logSha256": "67edd71a2e29bb729bd995e31c7b196651424353d1c1a9e8c44e322af0e29a74"
+    },
+    {
+      "task": "detect",
+      "precision": "fp32",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "5f022cd7549b875b6fda61303acc15288b6066b2fe79c1021b49f09e1590072a",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 5.632638931274414e-06,
+          "minimumBoxIoU": 0.999999463558197,
+          "worstBox": {
+            "index": 4,
+            "actual": [
+              0.029882431030273438,
+              329.0848388671875,
+              56.745262145996094,
+              515.1697998046875
+            ],
+            "expected": [
+              0.029876708984375,
+              329.0848388671875,
+              56.74528503417969,
+              515.1697998046875
+            ]
+          },
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 1.3887882232666016e-05,
+          "minimumBoxIoU": 0.9999983310699463,
+          "worstBox": {
+            "index": 4,
+            "actual": [
+              0.029882431030273438,
+              329.0848388671875,
+              56.745262145996094,
+              515.1697998046875
+            ],
+            "expected": [
+              0.029870986938476562,
+              329.08477783203125,
+              56.74521255493164,
+              515.1698608398438
+            ]
+          },
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "deb253cd208e82630299b73201724433b072978a48875013a2b0f7755d007b2b",
+      "svgSha256": "11b0df0a90f236b609b126cc295b05ab584cf4bb301b8c1ed789c91ca69976aa",
+      "logSha256": "9978ddfa5d5cbb7f85638b0d44eccbdf249f2ba2e2c55202abffad8055b23d9c"
+    },
+    {
+      "task": "segment",
+      "precision": "fp32",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "d4de97a1af392d9fdfdab3ab862bf0cb6038eb3c1a77a2cd75138cdfd9f4c0c1",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 2.384185791015625e-07,
+          "minimumBoxIoU": 0.9999991059303284,
+          "worstBox": {
+            "index": 1,
+            "actual": [
+              19.38519287109375,
+              135.1265106201172,
+              622.6535034179688,
+              433.1416015625
+            ],
+            "expected": [
+              19.385284423828125,
+              135.12652587890625,
+              622.653564453125,
+              433.1417236328125
+            ]
+          },
+          "paddingIsCanonical": true,
+          "minimumMaskIoU": 1.0,
+          "paddingMasksAreZero": true
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 2.980232238769531e-07,
+          "minimumBoxIoU": 0.999999463558197,
+          "worstBox": {
+            "index": 1,
+            "actual": [
+              19.38519287109375,
+              135.1265106201172,
+              622.6535034179688,
+              433.1416015625
+            ],
+            "expected": [
+              19.38519287109375,
+              135.1264190673828,
+              622.6534423828125,
+              433.1416015625
+            ]
+          },
+          "paddingIsCanonical": true,
+          "minimumMaskIoU": 1.0,
+          "paddingMasksAreZero": true
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "ff99588ade2b0992cbfc63067275d442a0057ea54679a3a44bba753ef9fce7f5",
+      "svgSha256": "3bd6bb5f1bbefaf1552453275b99f1ea928eb33d80dd9e531b110020eda5badc",
+      "logSha256": "84174718e081cab1e4248099a1259b017de6def621bf80dfab8dcd51fcaec73e"
+    },
+    {
+      "task": "segment",
+      "precision": "fp32",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "d4de97a1af392d9fdfdab3ab862bf0cb6038eb3c1a77a2cd75138cdfd9f4c0c1",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 2.384185791015625e-07,
+          "minimumBoxIoU": 0.9999991059303284,
+          "worstBox": {
+            "index": 1,
+            "actual": [
+              19.38519287109375,
+              135.1265106201172,
+              622.6535034179688,
+              433.1416015625
+            ],
+            "expected": [
+              19.385284423828125,
+              135.12652587890625,
+              622.653564453125,
+              433.1417236328125
+            ]
+          },
+          "paddingIsCanonical": true,
+          "minimumMaskIoU": 1.0,
+          "paddingMasksAreZero": true
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 2.980232238769531e-07,
+          "minimumBoxIoU": 0.999999463558197,
+          "worstBox": {
+            "index": 1,
+            "actual": [
+              19.38519287109375,
+              135.1265106201172,
+              622.6535034179688,
+              433.1416015625
+            ],
+            "expected": [
+              19.38519287109375,
+              135.1264190673828,
+              622.6534423828125,
+              433.1416015625
+            ]
+          },
+          "paddingIsCanonical": true,
+          "minimumMaskIoU": 1.0,
+          "paddingMasksAreZero": true
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "ae393ab9430666e43e8e006966083a019244ee853bc51f36547356f6da654633",
+      "svgSha256": "3bd6bb5f1bbefaf1552453275b99f1ea928eb33d80dd9e531b110020eda5badc",
+      "logSha256": "fefc83adaa253cd6930e26fa200c37bfb603c7be135473c10a62125f808dedbc"
+    },
+    {
+      "task": "semantic",
+      "precision": "fp32",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "b2f719805de2b8c4c5086152a8fa1945c3c9dfccc5cc32dd292926de3b9798b1",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 1.0
+            },
+            {
+              "classId": 1,
+              "iou": 1.0
+            },
+            {
+              "classId": 2,
+              "iou": 1.0
+            },
+            {
+              "classId": 5,
+              "iou": 1.0
+            },
+            {
+              "classId": 6,
+              "iou": 1.0
+            },
+            {
+              "classId": 7,
+              "iou": 1.0
+            },
+            {
+              "classId": 8,
+              "iou": 1.0
+            },
+            {
+              "classId": 11,
+              "iou": 1.0
+            },
+            {
+              "classId": 13,
+              "iou": 1.0
+            },
+            {
+              "classId": 15,
+              "iou": 1.0
+            },
+            {
+              "classId": 16,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 1.0
+            },
+            {
+              "classId": 1,
+              "iou": 1.0
+            },
+            {
+              "classId": 2,
+              "iou": 1.0
+            },
+            {
+              "classId": 5,
+              "iou": 1.0
+            },
+            {
+              "classId": 6,
+              "iou": 1.0
+            },
+            {
+              "classId": 7,
+              "iou": 1.0
+            },
+            {
+              "classId": 8,
+              "iou": 1.0
+            },
+            {
+              "classId": 11,
+              "iou": 1.0
+            },
+            {
+              "classId": 13,
+              "iou": 1.0
+            },
+            {
+              "classId": 15,
+              "iou": 1.0
+            },
+            {
+              "classId": 16,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "b58335e755cc7b5f04aef9ccc18839ad86be19bf540d99bfb7cddacc04b5ac1c",
+      "svgSha256": "a9758e492da6024bc1bf09900f98ba0d381762ef0cbe74df2ab35e388a5a7f10",
+      "logSha256": "6bd3b5f39735ae4453c1beac7da1c0a120ea836b8ea6c97a4f9dbcd61f08d688"
+    },
+    {
+      "task": "semantic",
+      "precision": "fp32",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "b2f719805de2b8c4c5086152a8fa1945c3c9dfccc5cc32dd292926de3b9798b1",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 1.0
+            },
+            {
+              "classId": 1,
+              "iou": 1.0
+            },
+            {
+              "classId": 2,
+              "iou": 1.0
+            },
+            {
+              "classId": 5,
+              "iou": 1.0
+            },
+            {
+              "classId": 6,
+              "iou": 1.0
+            },
+            {
+              "classId": 7,
+              "iou": 1.0
+            },
+            {
+              "classId": 8,
+              "iou": 1.0
+            },
+            {
+              "classId": 11,
+              "iou": 1.0
+            },
+            {
+              "classId": 13,
+              "iou": 1.0
+            },
+            {
+              "classId": 15,
+              "iou": 1.0
+            },
+            {
+              "classId": 16,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 1.0
+            },
+            {
+              "classId": 1,
+              "iou": 1.0
+            },
+            {
+              "classId": 2,
+              "iou": 1.0
+            },
+            {
+              "classId": 5,
+              "iou": 1.0
+            },
+            {
+              "classId": 6,
+              "iou": 1.0
+            },
+            {
+              "classId": 7,
+              "iou": 1.0
+            },
+            {
+              "classId": 8,
+              "iou": 1.0
+            },
+            {
+              "classId": 11,
+              "iou": 1.0
+            },
+            {
+              "classId": 13,
+              "iou": 1.0
+            },
+            {
+              "classId": 15,
+              "iou": 1.0
+            },
+            {
+              "classId": 16,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "fdd6a2bd4e24db2c75e4f76bf7e2ca2a18a73c705999fe11046523e9b219c0fe",
+      "svgSha256": "a9758e492da6024bc1bf09900f98ba0d381762ef0cbe74df2ab35e388a5a7f10",
+      "logSha256": "62319f00f22f9a75348dcb4b3da80846cebed387dd9b2c9843305743be8b5b0e"
+    },
+    {
+      "task": "depth",
+      "precision": "fp32",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "28e8d61f84534e9287c696f832738403c00214860165510405cb32e32c77d51a",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "maximumAbsoluteMeters": 8.20159912109375e-05,
+          "maximumRelativeError": 1.125963080994552e-05,
+          "meanAbsoluteMeters": 1.1882401622642647e-06,
+          "rmseMeters": 2.2154081307235174e-06,
+          "absRel": 1.690234938678259e-07,
+          "p99AbsoluteMeters": 7.62939453125e-06,
+          "p99RelativeError": 7.330229436774971e-07
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "maximumAbsoluteMeters": 3.337860107421875e-05,
+          "maximumRelativeError": 3.4486622553231427e-06,
+          "meanAbsoluteMeters": 3.0556623187294463e-06,
+          "rmseMeters": 4.519646154221846e-06,
+          "absRel": 5.288291617944196e-07,
+          "p99AbsoluteMeters": 1.621246337890625e-05,
+          "p99RelativeError": 1.7401771401637234e-06
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "d3ad91ff17f9f9b62a30ae2e6cc0859bb23a6bd818cffe02edff71936d3eba50",
+      "svgSha256": "66677ae14edfcd9b0b9621b3696a4eea7fa45b2e332df4ac9889f1b617eaba66",
+      "logSha256": "5a38b6484fc777ed5ab81c9fd04b9e7cdbc9dd71b6f45b4d3606eb8c88244952"
+    },
+    {
+      "task": "depth",
+      "precision": "fp32",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "28e8d61f84534e9287c696f832738403c00214860165510405cb32e32c77d51a",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "maximumAbsoluteMeters": 8.20159912109375e-05,
+          "maximumRelativeError": 1.125963080994552e-05,
+          "meanAbsoluteMeters": 1.1882401622642647e-06,
+          "rmseMeters": 2.2154081307235174e-06,
+          "absRel": 1.690234938678259e-07,
+          "p99AbsoluteMeters": 7.62939453125e-06,
+          "p99RelativeError": 7.330229436774971e-07
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "maximumAbsoluteMeters": 3.337860107421875e-05,
+          "maximumRelativeError": 3.4486622553231427e-06,
+          "meanAbsoluteMeters": 3.0556623187294463e-06,
+          "rmseMeters": 4.519646154221846e-06,
+          "absRel": 5.288291617944196e-07,
+          "p99AbsoluteMeters": 1.621246337890625e-05,
+          "p99RelativeError": 1.7401771401637234e-06
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "dfa2376dcade72ed6641f55d25351c7e62b986a1183108bf1b9cc4a921d7c587",
+      "svgSha256": "66677ae14edfcd9b0b9621b3696a4eea7fa45b2e332df4ac9889f1b617eaba66",
+      "logSha256": "f991280cb23847c205b1c102350ef55a1e68438beab8386ddcb9dae32c577f7b"
+    },
+    {
+      "task": "classify",
+      "precision": "fp32",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "d317c1eab4a0f89c655ddb90c8212d3aee38f3041c16ef4b0bee35e44453c77c",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 4.172325134277344e-07
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 5.066394805908203e-07
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "63b1288d0cdcc162a5c67dc84d6cfd494a2c5ccbdcbc4eebfe3e203d5a59618c",
+      "svgSha256": "e61c0a09c9ec4430f6ba513335a0cb7dabfbf128165ef94cdd52ee8fc854a27a",
+      "logSha256": "ae17eac7e3b07dc566f0607c2332e066915c25f0db16d51771f20c4392df6003"
+    },
+    {
+      "task": "classify",
+      "precision": "fp32",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "d317c1eab4a0f89c655ddb90c8212d3aee38f3041c16ef4b0bee35e44453c77c",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 4.172325134277344e-07
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 5.066394805908203e-07
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "43a1c7262b63c1fcec6e8750ced36ecbc5fc5b9385363a041d132c1d2b185d74",
+      "svgSha256": "e61c0a09c9ec4430f6ba513335a0cb7dabfbf128165ef94cdd52ee8fc854a27a",
+      "logSha256": "37bf84fb4e31fc1c6e59e1803c68bf7fa0740ef8f7968497d917e050acc84a53"
+    },
+    {
+      "task": "pose",
+      "precision": "fp32",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "502a400baa5efccee719956640850b6820e3f332c54f038c050cb76f50f761c1",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 2.384185791015625e-07,
+          "minimumBoxIoU": 0.9999997019767761,
+          "worstBox": {
+            "index": 2,
+            "actual": [
+              177.99136352539062,
+              238.2053985595703,
+              271.9035339355469,
+              511.3348388671875
+            ],
+            "expected": [
+              177.99136352539062,
+              238.2053985595703,
+              271.903564453125,
+              511.3348388671875
+            ]
+          },
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 6.823938019806519e-05,
+          "maximumKeypointConfidenceError": 1.3709068298339844e-06
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 1.1920928955078125e-07,
+          "minimumBoxIoU": 0.9999993443489075,
+          "worstBox": {
+            "index": 3,
+            "actual": [
+              0.0,
+              266.5532531738281,
+              59.90224075317383,
+              523.8734741210938
+            ],
+            "expected": [
+              0.0,
+              266.5531921386719,
+              59.902244567871094,
+              523.87353515625
+            ]
+          },
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 0.0001100326917367056,
+          "maximumKeypointConfidenceError": 4.0531158447265625e-06
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "6e3de38bc900b46ffa9dbc72031279868c3c938144068c5dc94033fce8fb764e",
+      "svgSha256": "8af2ac89c0aae7d0f7ea10d65ce1dbe5ed0727ea811c693092dbf1fe9bcc20f5",
+      "logSha256": "d65b12bda74ff7cb9949c59dd0fbdb0b35167955293106ed8559b0e7cd86644c"
+    },
+    {
+      "task": "pose",
+      "precision": "fp32",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "502a400baa5efccee719956640850b6820e3f332c54f038c050cb76f50f761c1",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 2.384185791015625e-07,
+          "minimumBoxIoU": 0.9999997019767761,
+          "worstBox": {
+            "index": 2,
+            "actual": [
+              177.99136352539062,
+              238.2053985595703,
+              271.9035339355469,
+              511.3348388671875
+            ],
+            "expected": [
+              177.99136352539062,
+              238.2053985595703,
+              271.903564453125,
+              511.3348388671875
+            ]
+          },
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 6.823938019806519e-05,
+          "maximumKeypointConfidenceError": 1.3709068298339844e-06
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 1.1920928955078125e-07,
+          "minimumBoxIoU": 0.9999993443489075,
+          "worstBox": {
+            "index": 3,
+            "actual": [
+              0.0,
+              266.5532531738281,
+              59.90224075317383,
+              523.8734741210938
+            ],
+            "expected": [
+              0.0,
+              266.5531921386719,
+              59.902244567871094,
+              523.87353515625
+            ]
+          },
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 0.0001100326917367056,
+          "maximumKeypointConfidenceError": 4.0531158447265625e-06
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "099f30dd20464c999f9940e6a342ff568f392faf9ba5c290930dc0d7fe07f0f9",
+      "svgSha256": "8af2ac89c0aae7d0f7ea10d65ce1dbe5ed0727ea811c693092dbf1fe9bcc20f5",
+      "logSha256": "9e3a231ef26fc6953c6170d8b3b5177e1681fcbd7e0139fb9ee976370f0296cf"
+    },
+    {
+      "task": "obb",
+      "precision": "fp32",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "79deb47d79b81d97daf424727fe225530b156bcdd050efe3ce6ef6a0fd699a38",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 1.4901161193847656e-06,
+          "minimumRotatedBoxIoU": 0.9999922411149238,
+          "maximumPeriodicAngleError": 4.172325134277344e-07,
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 1.6689300537109375e-06,
+          "minimumRotatedBoxIoU": 0.9999917529147949,
+          "maximumPeriodicAngleError": 3.5762786865234375e-07,
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "f5b8b1700588275da5ec91b4e76880fa6f8e985c414a448065c17572e0c8bd8e",
+      "svgSha256": "c4dd10558f128223da013af9b75195a264fecd6756281f4b3866ad9154d5e9df",
+      "logSha256": "8789c156c381650d04f3a7ff384b08b2f408385f24947aad0aa47af133cdb260"
+    },
+    {
+      "task": "obb",
+      "precision": "fp32",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "79deb47d79b81d97daf424727fe225530b156bcdd050efe3ce6ef6a0fd699a38",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 1.4901161193847656e-06,
+          "minimumRotatedBoxIoU": 0.9999922411149238,
+          "maximumPeriodicAngleError": 4.172325134277344e-07,
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 1.6689300537109375e-06,
+          "minimumRotatedBoxIoU": 0.9999917529147949,
+          "maximumPeriodicAngleError": 3.5762786865234375e-07,
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "bd12a798b60928f46e31556bcb4a672c48a3e61e418d891024da3f4915ab52e2",
+      "svgSha256": "c4dd10558f128223da013af9b75195a264fecd6756281f4b3866ad9154d5e9df",
+      "logSha256": "7143893837c1ac0a108002498bec1a2c31043693d53d1405eac51b088bb78511"
+    },
+    {
+      "task": "detect",
+      "precision": "fp16",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "c12b4c5f661009cfa8e36989059e247e3c729daaebaa6681a7ab1b34e4814e12",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0007909834384918213,
+          "minimumBoxIoU": 0.9998587369918823,
+          "worstBox": {
+            "index": 5,
+            "actual": [
+              0.0,
+              330.0013122558594,
+              57.84050369262695,
+              518.0852661132812
+            ],
+            "expected": [
+              0.0,
+              330.0098571777344,
+              57.84596252441406,
+              518.0855102539062
+            ]
+          },
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0007916688919067383,
+          "minimumBoxIoU": 0.9998598098754883,
+          "worstBox": {
+            "index": 5,
+            "actual": [
+              0.0,
+              330.0013122558594,
+              57.84050369262695,
+              518.0852661132812
+            ],
+            "expected": [
+              0.0,
+              330.0098571777344,
+              57.845909118652344,
+              518.0855102539062
+            ]
+          },
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "9ca808a23ca565f7228e0780117f958a97960c1fd8b7a3740e6f9e7c2a104bad",
+      "svgSha256": "72807172487641d2da82938e2d20a7054cd651441376e2f42522c79bbd7a176e",
+      "logSha256": "098dae07e4264fcaf80182f4a70598799ec2282cbccab8d063a1cce0f9051fc5"
+    },
+    {
+      "task": "detect",
+      "precision": "fp16",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "c12b4c5f661009cfa8e36989059e247e3c729daaebaa6681a7ab1b34e4814e12",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0007909834384918213,
+          "minimumBoxIoU": 0.9998587369918823,
+          "worstBox": {
+            "index": 5,
+            "actual": [
+              0.0,
+              330.0013122558594,
+              57.84050369262695,
+              518.0852661132812
+            ],
+            "expected": [
+              0.0,
+              330.0098571777344,
+              57.84596252441406,
+              518.0855102539062
+            ]
+          },
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0007916688919067383,
+          "minimumBoxIoU": 0.9998598098754883,
+          "worstBox": {
+            "index": 5,
+            "actual": [
+              0.0,
+              330.0013122558594,
+              57.84050369262695,
+              518.0852661132812
+            ],
+            "expected": [
+              0.0,
+              330.0098571777344,
+              57.845909118652344,
+              518.0855102539062
+            ]
+          },
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "05958b6c02de0feb0fd0edcc0f179c5f78c6a2d8d7a51e8e82e1270d0fc3e3ee",
+      "svgSha256": "72807172487641d2da82938e2d20a7054cd651441376e2f42522c79bbd7a176e",
+      "logSha256": "3f5bd256d68fd19db887488ad69bad50368229b84ad02ddb7959b97bfde96ec3"
+    },
+    {
+      "task": "segment",
+      "precision": "fp16",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "f5e01526b68dcf2ee510830d654afce7bae4e94bb107bcfd54443757986f5fff",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 1.6093254089355469e-06,
+          "minimumBoxIoU": 0.9999967217445374,
+          "worstBox": {
+            "index": 3,
+            "actual": [
+              528.6507568359375,
+              232.1564178466797,
+              640.0,
+              522.1835327148438
+            ],
+            "expected": [
+              528.6505737304688,
+              232.15676879882812,
+              640.0,
+              522.1836547851562
+            ]
+          },
+          "paddingIsCanonical": true,
+          "minimumMaskIoU": 1.0,
+          "paddingMasksAreZero": true
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 1.5497207641601562e-06,
+          "minimumBoxIoU": 0.9999966025352478,
+          "worstBox": {
+            "index": 3,
+            "actual": [
+              528.6507568359375,
+              232.1564178466797,
+              640.0,
+              522.1835327148438
+            ],
+            "expected": [
+              528.6505737304688,
+              232.15682983398438,
+              640.0,
+              522.1836547851562
+            ]
+          },
+          "paddingIsCanonical": true,
+          "minimumMaskIoU": 1.0,
+          "paddingMasksAreZero": true
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "180c2c7dbe99ae5017ea4039e5dee35012ee3f5d63adeb9d3388fecb7efe4760",
+      "svgSha256": "c6f68551d5f3427c1c7d5efdaac319672d311ec9aeba2bae7e872ea4c7c2e817",
+      "logSha256": "0dee0fd39981d47e1fa985b76a72a2be6c6599ab9b8f77dc60ef85afc0ce5b51"
+    },
+    {
+      "task": "segment",
+      "precision": "fp16",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "f5e01526b68dcf2ee510830d654afce7bae4e94bb107bcfd54443757986f5fff",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 1.6093254089355469e-06,
+          "minimumBoxIoU": 0.9999967217445374,
+          "worstBox": {
+            "index": 3,
+            "actual": [
+              528.6507568359375,
+              232.1564178466797,
+              640.0,
+              522.1835327148438
+            ],
+            "expected": [
+              528.6505737304688,
+              232.15676879882812,
+              640.0,
+              522.1836547851562
+            ]
+          },
+          "paddingIsCanonical": true,
+          "minimumMaskIoU": 1.0,
+          "paddingMasksAreZero": true
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 1.5497207641601562e-06,
+          "minimumBoxIoU": 0.9999966025352478,
+          "worstBox": {
+            "index": 3,
+            "actual": [
+              528.6507568359375,
+              232.1564178466797,
+              640.0,
+              522.1835327148438
+            ],
+            "expected": [
+              528.6505737304688,
+              232.15682983398438,
+              640.0,
+              522.1836547851562
+            ]
+          },
+          "paddingIsCanonical": true,
+          "minimumMaskIoU": 1.0,
+          "paddingMasksAreZero": true
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "439dc65180845c30c070d53e4caabd8a9e66fdd976c66ee754098aee2bce9901",
+      "svgSha256": "c6f68551d5f3427c1c7d5efdaac319672d311ec9aeba2bae7e872ea4c7c2e817",
+      "logSha256": "6df885c27e5ae0fe48bce209615f8c477d9ece477de54328e583e182666e58ff"
+    },
+    {
+      "task": "semantic",
+      "precision": "fp16",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "7bd183bacb5b6eb3208f235a23287a9f66c02695f65ee328c460490f8e69cd51",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 0.9995263671875,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 0.9994479689503767
+            },
+            {
+              "classId": 1,
+              "iou": 0.9889616463985033
+            },
+            {
+              "classId": 2,
+              "iou": 0.9999374476123754
+            },
+            {
+              "classId": 5,
+              "iou": 0.9981282171268133
+            },
+            {
+              "classId": 6,
+              "iou": 1.0
+            },
+            {
+              "classId": 7,
+              "iou": 0.9992432841468029
+            },
+            {
+              "classId": 8,
+              "iou": 0.9998350832829421
+            },
+            {
+              "classId": 11,
+              "iou": 0.9997822299651568
+            },
+            {
+              "classId": 13,
+              "iou": 0.989718482252142
+            },
+            {
+              "classId": 15,
+              "iou": 0.979381443298969
+            },
+            {
+              "classId": 16,
+              "iou": 0.9989118980097158
+            }
+          ],
+          "meanIoU": 0.9957588819130726
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 0.9995263671875,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 0.9994479689503767
+            },
+            {
+              "classId": 1,
+              "iou": 0.9889616463985033
+            },
+            {
+              "classId": 2,
+              "iou": 0.9999374476123754
+            },
+            {
+              "classId": 5,
+              "iou": 0.9981282171268133
+            },
+            {
+              "classId": 6,
+              "iou": 1.0
+            },
+            {
+              "classId": 7,
+              "iou": 0.9992432841468029
+            },
+            {
+              "classId": 8,
+              "iou": 0.9998350832829421
+            },
+            {
+              "classId": 11,
+              "iou": 0.9997822299651568
+            },
+            {
+              "classId": 13,
+              "iou": 0.989718482252142
+            },
+            {
+              "classId": 15,
+              "iou": 0.979381443298969
+            },
+            {
+              "classId": 16,
+              "iou": 0.9989118980097158
+            }
+          ],
+          "meanIoU": 0.9957588819130726
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "d4cf45e9a9f5e08bf2c0c7fd5806e3bdf3d0af24407df3342ada1876dad5ce0e",
+      "svgSha256": "5db8bf6227846e1c91969e487bc2ecbd55310401f8066fcab1c03a20f5acef98",
+      "logSha256": "a20f1b3c113cff3deebe4c713f2c07f227966da24e60e062174f61ff993aac80"
+    },
+    {
+      "task": "semantic",
+      "precision": "fp16",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "7bd183bacb5b6eb3208f235a23287a9f66c02695f65ee328c460490f8e69cd51",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 0.9995263671875,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 0.9994479689503767
+            },
+            {
+              "classId": 1,
+              "iou": 0.9889616463985033
+            },
+            {
+              "classId": 2,
+              "iou": 0.9999374476123754
+            },
+            {
+              "classId": 5,
+              "iou": 0.9981282171268133
+            },
+            {
+              "classId": 6,
+              "iou": 1.0
+            },
+            {
+              "classId": 7,
+              "iou": 0.9992432841468029
+            },
+            {
+              "classId": 8,
+              "iou": 0.9998350832829421
+            },
+            {
+              "classId": 11,
+              "iou": 0.9997822299651568
+            },
+            {
+              "classId": 13,
+              "iou": 0.989718482252142
+            },
+            {
+              "classId": 15,
+              "iou": 0.979381443298969
+            },
+            {
+              "classId": 16,
+              "iou": 0.9989118980097158
+            }
+          ],
+          "meanIoU": 0.9957588819130726
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 0.9995263671875,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 0.9994479689503767
+            },
+            {
+              "classId": 1,
+              "iou": 0.9889616463985033
+            },
+            {
+              "classId": 2,
+              "iou": 0.9999374476123754
+            },
+            {
+              "classId": 5,
+              "iou": 0.9981282171268133
+            },
+            {
+              "classId": 6,
+              "iou": 1.0
+            },
+            {
+              "classId": 7,
+              "iou": 0.9992432841468029
+            },
+            {
+              "classId": 8,
+              "iou": 0.9998350832829421
+            },
+            {
+              "classId": 11,
+              "iou": 0.9997822299651568
+            },
+            {
+              "classId": 13,
+              "iou": 0.989718482252142
+            },
+            {
+              "classId": 15,
+              "iou": 0.979381443298969
+            },
+            {
+              "classId": 16,
+              "iou": 0.9989118980097158
+            }
+          ],
+          "meanIoU": 0.9957588819130726
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "d2e795fcdd71244b4a4ab9931708ee5fc3593d96e78a57a07827625324f781d6",
+      "svgSha256": "5db8bf6227846e1c91969e487bc2ecbd55310401f8066fcab1c03a20f5acef98",
+      "logSha256": "ab516cb2d272e3fc330a9571b6808c1f9acc03b230fe1941a817081a15020fe9"
+    },
+    {
+      "task": "depth",
+      "precision": "fp16",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "ad31856d17c43ddb6c563373958158efd4ce7a53d75370e2f30184db3694ac1f",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "maximumAbsoluteMeters": 0.012934684753417969,
+          "maximumRelativeError": 0.0016656814841553569,
+          "meanAbsoluteMeters": 0.0008435667841695249,
+          "rmseMeters": 0.001656296313740313,
+          "absRel": 0.00013197207590565085,
+          "p99AbsoluteMeters": 0.007550239562988281,
+          "p99RelativeError": 0.0008533347281627357
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "maximumAbsoluteMeters": 0.012940406799316406,
+          "maximumRelativeError": 0.0016659341054037213,
+          "meanAbsoluteMeters": 0.0008431708556599915,
+          "rmseMeters": 0.0016557920025661588,
+          "absRel": 0.00013191098696552217,
+          "p99AbsoluteMeters": 0.0075473785400390625,
+          "p99RelativeError": 0.0008534902008250356
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "a14643ff45b29b1ecf47bc8dae0e1d96c8fc02627ae06f8bd94b7bb499d1b47d",
+      "svgSha256": "427c579cdbe5dc228764efae2a6a22bb3df309dc54cfb1ef648e430202eab1e4",
+      "logSha256": "d7129d854700b992df938c54ab3ef43dff1dbb1c33b534d3a91568ad80887e92"
+    },
+    {
+      "task": "depth",
+      "precision": "fp16",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "ad31856d17c43ddb6c563373958158efd4ce7a53d75370e2f30184db3694ac1f",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "maximumAbsoluteMeters": 0.012934684753417969,
+          "maximumRelativeError": 0.0016656814841553569,
+          "meanAbsoluteMeters": 0.0008435667841695249,
+          "rmseMeters": 0.001656296313740313,
+          "absRel": 0.00013197207590565085,
+          "p99AbsoluteMeters": 0.007550239562988281,
+          "p99RelativeError": 0.0008533347281627357
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "maximumAbsoluteMeters": 0.012940406799316406,
+          "maximumRelativeError": 0.0016659341054037213,
+          "meanAbsoluteMeters": 0.0008431708556599915,
+          "rmseMeters": 0.0016557920025661588,
+          "absRel": 0.00013191098696552217,
+          "p99AbsoluteMeters": 0.0075473785400390625,
+          "p99RelativeError": 0.0008534902008250356
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "f5e4728654de3291fad1d20b54be7dbc37099b914fb332ad5baff1a7a633fc8c",
+      "svgSha256": "427c579cdbe5dc228764efae2a6a22bb3df309dc54cfb1ef648e430202eab1e4",
+      "logSha256": "7ea515fedf43b4d62236db1b8445cd27b0e719c663e437e9131fd05d02985388"
+    },
+    {
+      "task": "classify",
+      "precision": "fp16",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "2925d5ace5ef6525b292b5bcb37094f6907e24c00ddff567adc9e8cbc96613ca",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0006094574928283691
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0006086826324462891
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "f142c8b54159ffbbf727017869e8a4fa1eaefac9af581a713164fbe7dbc973f0",
+      "svgSha256": "f67624fbb206a67e6367d2c93c2a19d9f2c149901fcc3d2d646bb9255860eb5a",
+      "logSha256": "25cd94b0392e19bd90afbf005868e9d6d5a9d17c21f9a383919c1542eb43656d"
+    },
+    {
+      "task": "classify",
+      "precision": "fp16",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "2925d5ace5ef6525b292b5bcb37094f6907e24c00ddff567adc9e8cbc96613ca",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0006094574928283691
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0006086826324462891
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "79af30cdc8d2caa0ab1f30ba34b019020a5508b15b1cd908a5f7dfc13539d587",
+      "svgSha256": "f67624fbb206a67e6367d2c93c2a19d9f2c149901fcc3d2d646bb9255860eb5a",
+      "logSha256": "9395a37419363cd381c90da7fb7197860807e3d9f8cb549f5772d43e2372b4e9"
+    },
+    {
+      "task": "pose",
+      "precision": "fp16",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "6ff089bb90d5dd4b86c04b26c6f60f382986af19b18853d3e1be5fb7d9cf21a5",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 6.198883056640625e-06,
+          "minimumBoxIoU": 0.9999969005584717,
+          "worstBox": {
+            "index": 0,
+            "actual": [
+              531.7972412109375,
+              230.80776977539062,
+              640.0,
+              522.7552490234375
+            ],
+            "expected": [
+              531.7973022460938,
+              230.80831909179688,
+              640.0,
+              522.7550659179688
+            ]
+          },
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 0.0002801141235977411,
+          "maximumKeypointConfidenceError": 8.046627044677734e-06
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 6.258487701416016e-06,
+          "minimumBoxIoU": 0.9999972581863403,
+          "worstBox": {
+            "index": 0,
+            "actual": [
+              531.7972412109375,
+              230.80776977539062,
+              640.0,
+              522.7552490234375
+            ],
+            "expected": [
+              531.7972412109375,
+              230.80838012695312,
+              640.0,
+              522.7550659179688
+            ]
+          },
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 0.00028790225042030215,
+          "maximumKeypointConfidenceError": 8.58306884765625e-06
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "fb0df33a7a67440ce2372e5d8dfefd330059a4896a91dacbf0d27badace8f923",
+      "svgSha256": "3387b0b6bd188cb4ed99374c48c89a897e12d9d7b5f3dfa83608cc09c5173f48",
+      "logSha256": "53930245cb8cda6f21362199eb8f5c7210291bde3f6a5d6bd8d983f63c2dadd7"
+    },
+    {
+      "task": "pose",
+      "precision": "fp16",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "6ff089bb90d5dd4b86c04b26c6f60f382986af19b18853d3e1be5fb7d9cf21a5",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 6.198883056640625e-06,
+          "minimumBoxIoU": 0.9999969005584717,
+          "worstBox": {
+            "index": 0,
+            "actual": [
+              531.7972412109375,
+              230.80776977539062,
+              640.0,
+              522.7552490234375
+            ],
+            "expected": [
+              531.7973022460938,
+              230.80831909179688,
+              640.0,
+              522.7550659179688
+            ]
+          },
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 0.0002801141235977411,
+          "maximumKeypointConfidenceError": 8.046627044677734e-06
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 6.258487701416016e-06,
+          "minimumBoxIoU": 0.9999972581863403,
+          "worstBox": {
+            "index": 0,
+            "actual": [
+              531.7972412109375,
+              230.80776977539062,
+              640.0,
+              522.7552490234375
+            ],
+            "expected": [
+              531.7972412109375,
+              230.80838012695312,
+              640.0,
+              522.7550659179688
+            ]
+          },
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 0.00028790225042030215,
+          "maximumKeypointConfidenceError": 8.58306884765625e-06
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "540368bddcecbd98e39a73a79e535187edbafeed7bc4ec6899bc29a3b9ae65ce",
+      "svgSha256": "3387b0b6bd188cb4ed99374c48c89a897e12d9d7b5f3dfa83608cc09c5173f48",
+      "logSha256": "6a4cfcfb02db28b25f79206775603a2ddac6d270f3ad6cbf122bf6657cddc668"
+    },
+    {
+      "task": "obb",
+      "precision": "fp16",
+      "inputMode": "raw",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "005c2a5ad49773367217c12bec14dd11a47934b6bcc6a7b2adaf1d797f65abd1",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 9.894371032714844e-06,
+          "minimumRotatedBoxIoU": 0.9992109832067197,
+          "maximumPeriodicAngleError": 6.973743438720703e-06,
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 9.47713851928711e-06,
+          "minimumRotatedBoxIoU": 0.9992109830337964,
+          "maximumPeriodicAngleError": 6.794929504394531e-06,
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "rawAndPngExact": false,
+      "resultJsonSha256": "d9facece5018fbe4533578a7db00141f9fbb4f3af489ae568f7d641a569668a5",
+      "svgSha256": "7563ed005ce8883e3c9c01c6a28207379f7b465545f903f4e8513b7a930bdf76",
+      "logSha256": "d0376b30790a453c6233bb19dee0f290f7a9e3ed0a0feb5029806470e5c2a612"
+    },
+    {
+      "task": "obb",
+      "precision": "fp16",
+      "inputMode": "png",
+      "passed": true,
+      "cacheHit": true,
+      "cacheKey": "005c2a5ad49773367217c12bec14dd11a47934b6bcc6a7b2adaf1d797f65abd1",
+      "onnxRuntime": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 9.894371032714844e-06,
+          "minimumRotatedBoxIoU": 0.9992109832067197,
+          "maximumPeriodicAngleError": 6.973743438720703e-06,
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "directPytorch": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 9.47713851928711e-06,
+          "minimumRotatedBoxIoU": 0.9992109830337964,
+          "maximumPeriodicAngleError": 6.794929504394531e-06,
+          "paddingIsCanonical": true
+        },
+        "passed": true
+      },
+      "rawAndPngExact": true,
+      "resultJsonSha256": "401d6bc51854bb2eafae67b2c9592f5238fdd7caff39af97f934d34b6d5f9693",
+      "svgSha256": "7563ed005ce8883e3c9c01c6a28207379f7b465545f903f4e8513b7a930bdf76",
+      "logSha256": "f0b9853ef4c937c6144b164582af0d275f3747fcbd2503d2c163de9ae14a430a"
+    }
+  ],
+  "formalGatesPromoted": false,
+  "finishedAtUtc": "2026-12-10T12:37:22.194766+00:00",
+  "actualGpuRuns": 28,
+  "pngDecodeRuns": 14,
+  "rawRgbRuns": 14,
+  "rawPngExactComparisons": 14,
+  "thresholdsUnchanged": true
+}

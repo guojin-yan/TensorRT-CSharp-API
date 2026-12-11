@@ -7,6 +7,7 @@ using JYPPX.TensorRtSharp.Shared.Interop;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Parses the supported trtexec-style arguments into typed options.</summary>
 public static partial class TrtexecLikeParser
 {
     private static string GetValue(string[] args, string name, string defaultValue)

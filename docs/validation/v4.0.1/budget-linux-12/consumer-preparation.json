@@ -1,0 +1,13 @@
+{
+  "version": "4.0.1-dev.20261210.12",
+  "runtimeValidated": false,
+  "nativeSha256": "1d9318db8d3d11b7e0142f5f250bef7e81ff9d5a802fd9f7b6ba3138251fe182",
+  "status": "prepared",
+  "vendorRuntimeBundled": false,
+  "packageSha256": "1c8b57962563872e31db76e5428d11856095a99c571c1cb700fc10721ba8f4cb",
+  "schemaVersion": 1,
+  "bridgePackageId": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt10.11.cuda12.9.cudnn9.22.Bridge",
+  "productSourcesReferenced": false,
+  "actualDistro": "Ubuntu22.04",
+  "privateDevelopmentPackage": true
+}

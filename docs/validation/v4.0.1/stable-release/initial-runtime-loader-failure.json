@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "status": "failed-without-explicit-installed-vendor-loader",
+  "scope": "Initial stable package launch before applying the recorded Windows vendor DLL-directory setup",
+  "error": "Unhandled exception. System.Runtime.InteropServices.SEHException (0x80004005): External component has thrown an exception.\r\n   at JYPPX.CudaSharp.Internal.Interop.NativeMethodsCuda.jyppx_cuda_pinned_memory_alloc(UIntPtr size, SafeCudaPinnedMemoryHandle& out_memory)\r\n   at JYPPX.CudaSharp.Internal.Interop.NativeCudaApi.AllocatePinnedMemory(Int32 sizeInBytes)\r\n   at JYPPX.CudaSharp.CudaPinnedMemory..ctor(Int32 sizeInBytes, CudaPinnedMemoryAllocationFlags flags)\r\n   at JYPPX.CudaSharp.CudaPinnedMemory..ctor(Int32 sizeInBytes)\r\n   at Program.CheckPinnedBoundaries() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\consumer-core\\Program.cs:line 114\r\n   at Program.Main(String[] args) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\consumer-core\\Program.cs:line 53\r\n",
+  "bareStartupQualified": false,
+  "productCodeChange": false
+}

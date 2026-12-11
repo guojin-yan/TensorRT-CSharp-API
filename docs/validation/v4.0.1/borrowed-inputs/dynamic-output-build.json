@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-07T07:02:50.9337382+00:00",
+  "status": "passed",
+  "nativeBridge": {
+    "sha256": "fa9a4fb313e5195cc8f3af7bffd6e3e3df58ea9965cc9589822d225ff423fb20",
+    "sizeBytes": 1187328
+  },
+  "nativeCompilerWarningCount": 38,
+  "runtimeStatus": "passed",
+  "packageConsumerStatus": "passed",
+  "fullOwnershipGatePassed": false,
+  "temporaryDirectoryRemoved": true
+}

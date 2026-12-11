@@ -1,0 +1,208 @@
+{
+  "schemaVersion": 1,
+  "status": "comparison-recorded",
+  "recordedAtUtc": "2026-12-09T05:21:44.9254544+00:00",
+  "records": [
+    {
+      "report": "docs/validation/v4.0.1/output-faults/stage-report.json",
+      "recordedVersion": "4.0.1-dev.20261207.4",
+      "reportSha256": "7d3763e5ed341c266be9e93bc82281b4a59884fd0bca73d20615d37570d6c601",
+      "unchangedFiles": 14,
+      "changedFiles": 1,
+      "files": [
+        {
+          "path": "CMakeLists.txt",
+          "recordedSha256": "d439b94662c70db08da6d90dcdc337c38b93843a7b842c62eae4106de090ebab",
+          "currentSha256": "d439b94662c70db08da6d90dcdc337c38b93843a7b842c62eae4106de090ebab",
+          "unchanged": true
+        },
+        {
+          "path": "native/src/tensorrt/common/output_allocator_callback_owner.inc",
+          "recordedSha256": "cd55a8719439efc8695f8c6ac3d3707ebfbc8df3a8a4f72702ae608c4d1309cc",
+          "currentSha256": "cd55a8719439efc8695f8c6ac3d3707ebfbc8df3a8a4f72702ae608c4d1309cc",
+          "unchanged": true
+        },
+        {
+          "path": "native/src/tensorrt/common/output_allocator_readback_methods.inc",
+          "recordedSha256": "6ed8665104646e99812e34b6bc58fc88cee2b62495bbe8734897eeda4c61c74b",
+          "currentSha256": "6ed8665104646e99812e34b6bc58fc88cee2b62495bbe8734897eeda4c61c74b",
+          "unchanged": true
+        },
+        {
+          "path": "native/src/tensorrt/common/output_allocator_readback_api.inc",
+          "recordedSha256": "f7b9fb6cb4f0bd9ab07b5ae370e346364261c17fcbea95f906399d3add346e6b",
+          "currentSha256": "f7b9fb6cb4f0bd9ab07b5ae370e346364261c17fcbea95f906399d3add346e6b",
+          "unchanged": true
+        },
+        {
+          "path": "native/include/jyppx/tensorrt/trt10.h",
+          "recordedSha256": "7bb337b79501f88ad079c3c5733a7a5635928ca5c7169a1f71367e872fbe9450",
+          "currentSha256": "31e7f26756f0c9ee7b9d6ff617959ae0687234c99821dceb20cbd2bfb50a189b",
+          "unchanged": false
+        },
+        {
+          "path": "native/manifests/tensorrt/v10/trt10-output-allocator-readback.manifest.json",
+          "recordedSha256": "f828d2e54cd92caa490828781e29073983fd38c595a8c745923e068c49f3d59b",
+          "currentSha256": "f828d2e54cd92caa490828781e29073983fd38c595a8c745923e068c49f3d59b",
+          "unchanged": true
+        },
+        {
+          "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDynamicOutputSession.cs",
+          "recordedSha256": "4880c5af8c0c933222be31a2a58c354b88a43f02ff268da1be812011f3197884",
+          "currentSha256": "4880c5af8c0c933222be31a2a58c354b88a43f02ff268da1be812011f3197884",
+          "unchanged": true
+        },
+        {
+          "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDynamicOutputCallbackCounts.cs",
+          "recordedSha256": "68f91bb455f842e2c40db629c4c4575d77dd26f155dfe4d13a713f17e22a217b",
+          "currentSha256": "68f91bb455f842e2c40db629c4c4575d77dd26f155dfe4d13a713f17e22a217b",
+          "unchanged": true
+        },
+        {
+          "path": "src/JYPPX.TensorRtSharp/Internal/Interop/Callbacks/NativeBridgeApi.DynamicOutputReadback.cs",
+          "recordedSha256": "c39ce530b3b5e06af264e488e4cd4a13f3ed78ece8ec436a0839371779ca776d",
+          "currentSha256": "c39ce530b3b5e06af264e488e4cd4a13f3ed78ece8ec436a0839371779ca776d",
+          "unchanged": true
+        },
+        {
+          "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputFaultInjectionRuntimeTests.cs",
+          "recordedSha256": "0c019eaeb1322503b29d6f456f33e8f7b74ae05ff427c46169a1edbcc8f38f66",
+          "currentSha256": "0c019eaeb1322503b29d6f456f33e8f7b74ae05ff427c46169a1edbcc8f38f66",
+          "unchanged": true
+        },
+        {
+          "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputNativeRuntimeTests.cs",
+          "recordedSha256": "dca0d1985eaee8e30036650ce1625121218cd9f0a3522f263619e8e8d38edfb0",
+          "currentSha256": "dca0d1985eaee8e30036650ce1625121218cd9f0a3522f263619e8e8d38edfb0",
+          "unchanged": true
+        },
+        {
+          "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputSessionValidationTests.cs",
+          "recordedSha256": "3a2ab23a4d24ee0c7dd87504ac11e441e077a9feded0f5bf91b3d9a7bd695c0c",
+          "currentSha256": "3a2ab23a4d24ee0c7dd87504ac11e441e077a9feded0f5bf91b3d9a7bd695c0c",
+          "unchanged": true
+        },
+        {
+          "path": "eng/Test-DynamicOutputFaults.ps1",
+          "recordedSha256": "9e0977807c1470076ca1efa107d7dc3cc166de4fb5f217e07c3f9b487e537ee5",
+          "currentSha256": "9e0977807c1470076ca1efa107d7dc3cc166de4fb5f217e07c3f9b487e537ee5",
+          "unchanged": true
+        },
+        {
+          "path": "eng/Test-DynamicOutputRuntime.ps1",
+          "recordedSha256": "55274cb75e55c6ccb9859d96e273783fabea7e0969eec5eecaa7513b6b4c57c8",
+          "currentSha256": "55274cb75e55c6ccb9859d96e273783fabea7e0969eec5eecaa7513b6b4c57c8",
+          "unchanged": true
+        },
+        {
+          "path": "smoke/TensorIoSmokeRunner/Program.Dynamic.cs",
+          "recordedSha256": "0d959a79a25baafcc12ef7daf4a4cc2ba3309948da4bd92ea96f8eaac10ed37a",
+          "currentSha256": "0d959a79a25baafcc12ef7daf4a4cc2ba3309948da4bd92ea96f8eaac10ed37a",
+          "unchanged": true
+        }
+      ],
+      "doesNotRelabelPriorExecutionAsCandidate5": true
+    },
+    {
+      "report": "docs/validation/v4.0.1/borrowed-inputs/stage-report.json",
+      "recordedVersion": "4.0.1-dev.20261207.3",
+      "reportSha256": "0cc6518b159ed60430cb541e6731bcbcac7f11e7f4512d2a714efa097db6e77f",
+      "unchangedFiles": 7,
+      "changedFiles": 8,
+      "files": [
+        {
+          "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDynamicOutputSession.cs",
+          "recordedSha256": "d408d84735551e11d94420dc73fbf9c2a4e7c397dc0373b835da5534114b39f7",
+          "currentSha256": "4880c5af8c0c933222be31a2a58c354b88a43f02ff268da1be812011f3197884",
+          "unchanged": false
+        },
+        {
+          "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDeviceTensor.cs",
+          "recordedSha256": "dd04a1aa5dafafeb5eb465be6621ceb284d6610250f15d2d02362672b4bc5b22",
+          "currentSha256": "dd04a1aa5dafafeb5eb465be6621ceb284d6610250f15d2d02362672b4bc5b22",
+          "unchanged": true
+        },
+        {
+          "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtInferenceBindings.BorrowedInputs.cs",
+          "recordedSha256": "109a790ca30bd2fbadf83096b4521ca32178b428f7317e3f1c01af6df263f31d",
+          "currentSha256": "109a790ca30bd2fbadf83096b4521ca32178b428f7317e3f1c01af6df263f31d",
+          "unchanged": true
+        },
+        {
+          "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDynamicOutputSessionOptions.cs",
+          "recordedSha256": "16886357177c9a8d931f93c77304832904c60e7b63897f7e2d408c39bc999d73",
+          "currentSha256": "16886357177c9a8d931f93c77304832904c60e7b63897f7e2d408c39bc999d73",
+          "unchanged": true
+        },
+        {
+          "path": "src/JYPPX.TensorRtSharp/Internal/Interop/Callbacks/NativeBridgeApi.DynamicOutputReadback.cs",
+          "recordedSha256": "cb189fc94461bb017a5d9c54adc3795dcd5e6786234aa0b4f77219964f136cb0",
+          "currentSha256": "c39ce530b3b5e06af264e488e4cd4a13f3ed78ece8ec436a0839371779ca776d",
+          "unchanged": false
+        },
+        {
+          "path": "native/src/cuda/driver.cpp",
+          "recordedSha256": "3e102731ae3da6bed2daab564191c399b630f519a246d9b67ed93fc1b0add20f",
+          "currentSha256": "3e102731ae3da6bed2daab564191c399b630f519a246d9b67ed93fc1b0add20f",
+          "unchanged": true
+        },
+        {
+          "path": "native/src/cuda/object.hpp",
+          "recordedSha256": "64ac416681300ef590d086fc8d28b495387e9b08f6053c1a4750937fd5653b6a",
+          "currentSha256": "64ac416681300ef590d086fc8d28b495387e9b08f6053c1a4750937fd5653b6a",
+          "unchanged": true
+        },
+        {
+          "path": "native/src/tensorrt/common/output_allocator_readback_methods.inc",
+          "recordedSha256": "1de68572c36ad2e68cb8e967d4216044004037d32f2f37a8c8bf5c53c3dc51f4",
+          "currentSha256": "6ed8665104646e99812e34b6bc58fc88cee2b62495bbe8734897eeda4c61c74b",
+          "unchanged": false
+        },
+        {
+          "path": "native/src/tensorrt/common/output_allocator_readback_api.inc",
+          "recordedSha256": "504662f122e86c7dd0531bb73de06749c7c30f609678395ff57ec64a42172ed5",
+          "currentSha256": "f7b9fb6cb4f0bd9ab07b5ae370e346364261c17fcbea95f906399d3add346e6b",
+          "unchanged": false
+        },
+        {
+          "path": "native/include/jyppx/tensorrt/trt10.h",
+          "recordedSha256": "34d0a1c1928d7975404b08b33964f4bfbe84ae03a922acf673cf1a1a1278af43",
+          "currentSha256": "31e7f26756f0c9ee7b9d6ff617959ae0687234c99821dceb20cbd2bfb50a189b",
+          "unchanged": false
+        },
+        {
+          "path": "native/manifests/tensorrt/v10/trt10-output-allocator-readback.manifest.json",
+          "recordedSha256": "8ee9333a8f20a43490d759689583b942bd06bfd33966b3d0f75052a63ba80d29",
+          "currentSha256": "f828d2e54cd92caa490828781e29073983fd38c595a8c745923e068c49f3d59b",
+          "unchanged": false
+        },
+        {
+          "path": "smoke/TensorIoSmokeRunner/Program.BorrowedInputs.cs",
+          "recordedSha256": "5159e7a684f8d071b2c00326962b7f672e18decb4d833e71c9fe4dd49faf88fd",
+          "currentSha256": "5159e7a684f8d071b2c00326962b7f672e18decb4d833e71c9fe4dd49faf88fd",
+          "unchanged": true
+        },
+        {
+          "path": "smoke/TensorIoSmokeRunner/Program.Dynamic.cs",
+          "recordedSha256": "29e14eacb3a89ff4edb674e47da184dc72217086de4c0cbcdbeeb5505ed379f5",
+          "currentSha256": "0d959a79a25baafcc12ef7daf4a4cc2ba3309948da4bd92ea96f8eaac10ed37a",
+          "unchanged": false
+        },
+        {
+          "path": "smoke/TensorIoSmokeRunner/Program.Numeric.cs",
+          "recordedSha256": "b923a1d6239c825d04c15a31a374699045ad97bd1a6e04dd2e377673a47d3314",
+          "currentSha256": "b923a1d6239c825d04c15a31a374699045ad97bd1a6e04dd2e377673a47d3314",
+          "unchanged": true
+        },
+        {
+          "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputSessionValidationTests.cs",
+          "recordedSha256": "9b827e26ad283e78747f88bc249d73b0294737d8187781b5b79f142c3661c074",
+          "currentSha256": "3a2ab23a4d24ee0c7dd87504ac11e441e077a9feded0f5bf91b3d9a7bd695c0c",
+          "unchanged": false
+        }
+      ],
+      "doesNotRelabelPriorExecutionAsCandidate5": true
+    }
+  ],
+  "releaseGatesPromoted": false
+}

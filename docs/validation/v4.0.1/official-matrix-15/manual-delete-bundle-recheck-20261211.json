@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T03:30:08.2331417Z",
+  "status": "verified-pre-release-scope-awaiting-user-manual-cleanup",
+  "candidate": "4.0.1-dev.20261210.15",
+  "verification": {
+    "readinessVerifier": {
+      "status": "passed-with-recorded-user-waiver",
+      "version": "4.0.1-dev.20261210.15",
+      "sourceCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+      "preReleaseGates": 22,
+      "passedPreReleaseGates": 21,
+      "waivedPreReleaseGates": 1,
+      "verifiedEvidenceReferences": 361,
+      "authorizesPublication": false
+    },
+    "productFilesVerified": 942,
+    "nativeBuildInputFilesVerified": 425,
+    "protectedUserCopiesVerified": 6,
+    "historicalEvidenceFilesVerified": 1237,
+    "productAndNativeHashesMatchFrozenCandidate": true,
+    "sourceGeneratedBinObjDirectories": 0,
+    "gitDiffCheckPassed": true,
+    "runtimeTestsRepeated": false,
+    "newBuildArtifactsCreated": false
+  },
+  "preservation": {
+    "protectedUserCopies": [
+      {
+        "path": "docs/articles/zh-cn/02-samples/smp-004-onnx-build-and-run - 副本.md",
+        "sha256": "39eb1417296e10d1a365d446f64657fb0eef486648e394fc8620ec2f49371915"
+      },
+      {
+        "path": "docs/articles/zh-cn/02-samples/smp-005-refitted-plan - 副本.md",
+        "sha256": "c124c4dbdd66c62695ed896a229e1cb5d65e055a7f48b55a9e02ac97f9d0ce5d"
+      },
+      {
+        "path": "docs/articles/zh-cn/02-samples/smp-006-cuda-runtime-compilation - 副本.md",
+        "sha256": "e4a12a0992370570db00b558dd65a2bde837a0c51db6c98cc695f25d6a0cf877"
+      },
+      {
+        "path": "docs/articles/zh-cn/02-samples/smp-007-cuda-multistream - 副本.md",
+        "sha256": "5e3ed9f93fea3e241eb1c7b364e635efc197983c7ce1e315538a240785899fa3"
+      },
+      {
+        "path": "docs/articles/zh-cn/02-samples/smp-008-callback-lifecycle - 副本.md",
+        "sha256": "927cd3f776ccba00d2840d245da43ec16e537b22fd5aa9effc85f597659ab4ac"
+      },
+      {
+        "path": "docs/articles/zh-cn/02-samples/smp-009-resnet18-classification - 副本.md",
+        "sha256": "4ac7484bcbb5e0bce9eeac25a16c81c1b8cb3c1287569e149e8c6f08ae17da68"
+      }
+    ],
+    "acceptanceEvidenceOutsideBundle": true,
+    "userOriginalFilesPreserved": true
+  },
+  "manualCleanup": {
+    "deleteDirectory": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15",
+    "owner": "48f40ef27f8c48e1be021ade71c59f6b",
+    "remainingSubdirectory": "v401-controls-linux-15",
+    "regularFiles": 64429,
+    "directories": 11501,
+    "temporaryLogicalBytes": 13263126473,
+    "linkEntriesNotFollowed": 150,
+    "toolsTemporarySubdirectoryAbsent": true,
+    "originalTwoTemporaryPathsAbsent": true,
+    "singleBundleIsOnlyEntryInTaskTemporaryParent": true,
+    "userWillDelete": true,
+    "deletedByAssistantThisTurn": false,
+    "noCrossDriveFilesCreated": true,
+    "physicalSpaceReclaimedNotInferred": true
+  },
+  "recordedQualifications": [
+    "Second physical GPU affinity subcase waived by the user; not executed or passed.",
+    "Additional manual asset-license review waived by the user; not performed.",
+    "Optional TF32-enabled mode retains fixed-threshold accuracy failures and is not qualified.",
+    "Linux runtime scope is actual Ubuntu 22.04.5 WSL GPU; Windows used explicitly configured installed-vendor DLL directories."
+  ],
+  "remainingWork": [
+    "User manual removal of the verified E-drive temporary bundle, then an absence check.",
+    "Tag, formal publication and two post-publish gates remain outside the current authorization."
+  ],
+  "formalPublicationPerformed": false
+}

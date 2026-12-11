@@ -1,0 +1,112 @@
+{
+  "logs": [
+    {
+      "name": "native-configure.log",
+      "sha256": "63ce4646790a049ffc6f2f103bcdd3b6580d4549acb425b6a835f51facfb3e41",
+      "bytes": 1443,
+      "lastLines": [
+        "-- CUDAToolkit_VERSION=12.9.79",
+        "-- Configuring done (19.6s)",
+        "-- Generating done (0.9s)",
+        "-- Build files have been written to: /work/native"
+      ]
+    },
+    {
+      "name": "native-production-build.log",
+      "sha256": "8977faa6761bab34346543b4602ca0ad8aa8adc5e70000198ae8828d2abeea88",
+      "bytes": 268120,
+      "lastLines": [
+        " 1515 | bool trt10_vendor_available()",
+        "      |      ^~~~~~~~~~~~~~~~~~~~~~",
+        "[100%] Linking CXX shared library bin/Release/libjyppxtrtbridge.so",
+        "[100%] Built target jyppxtrtbridge"
+      ]
+    },
+    {
+      "name": "native-hooks-build.log",
+      "sha256": "8977faa6761bab34346543b4602ca0ad8aa8adc5e70000198ae8828d2abeea88",
+      "bytes": 268120,
+      "lastLines": [
+        " 1515 | bool trt10_vendor_available()",
+        "      |      ^~~~~~~~~~~~~~~~~~~~~~",
+        "[100%] Linking CXX shared library bin/Release/libjyppxtrtbridge.so",
+        "[100%] Built target jyppxtrtbridge"
+      ]
+    },
+    {
+      "name": "quality-restore.log",
+      "sha256": "6415d9370e0078209fe92651faf457ba76ce95c41f6476574daa41aa9cca84f1",
+      "bytes": 109,
+      "lastLines": [
+        "  Determining projects to restore...",
+        "  Restored /work/focused-quality/Focused.Quality.csproj (in 52.19 sec)."
+      ]
+    },
+    {
+      "name": "quality-build.log",
+      "sha256": "18576a4a173022b8a6969c10c001fbd45608d5211000132cf371e133c3428c4e",
+      "bytes": 169,
+      "lastLines": [
+        "    0 Warning(s)",
+        "    0 Error(s)",
+        "",
+        "Time Elapsed 00:00:13.97"
+      ]
+    },
+    {
+      "name": "focused-quality-test.log",
+      "sha256": "9295b33d573ddc430534b873b06599a614d3ebae8de7ffe91df27da7ddcc7283",
+      "bytes": 629,
+      "lastLines": [
+        "Results File: /evidence/focused-quality.trx",
+        "",
+        "Passed!  - Failed:     0, Passed:   130, Skipped:     0, Total:   130, Duration: 32 s - JYPPX.ProjectQuality.Tests.dll (net8.0)",
+        "VSTEST_ARTIFACTS_DIRECTORY environment variable was not found, falling back to a user-private temporary directory. This is most likely caused by an outdated Microsoft.NET.Test.Sdk package reference in the test project."
+      ]
+    },
+    {
+      "name": "restore-core.log",
+      "sha256": "f47acb405b4865d7d8e1608d5ea7572eb02572cf166549079bbf0b4395431db6",
+      "bytes": 768,
+      "lastLines": [
+        "Use 'dotnet --help' to see available commands or visit: https://aka.ms/dotnet-cli",
+        "--------------------------------------------------------------------------------------",
+        "  Determining projects to restore...",
+        "  Restored /work/consumer-core/Yolo26.LinuxPackageConsumer.csproj (in 7.9 sec)."
+      ]
+    },
+    {
+      "name": "build-core.log",
+      "sha256": "e472ac1540a41e7d8763974c2bbcc076086e3ed32ae77cceca3b33706b2d22a0",
+      "bytes": 180,
+      "lastLines": [
+        "    0 Warning(s)",
+        "    0 Error(s)",
+        "",
+        "Time Elapsed 00:00:11.88"
+      ]
+    },
+    {
+      "name": "restore-tools.log",
+      "sha256": "6c43b3849184c830e39506b768423e4497ad7be9998de90e3749a722f9a1300d",
+      "bytes": 119,
+      "lastLines": [
+        "  Determining projects to restore...",
+        "  Restored /work/consumer-tools/Yolo26.LinuxPackageConsumer.csproj (in 7.66 sec)."
+      ]
+    },
+    {
+      "name": "build-tools.log",
+      "sha256": "5e31acb8277e57f168a539cc69e77826d58b10887c633fd2baa40533c0f6ffba",
+      "bytes": 181,
+      "lastLines": [
+        "    0 Warning(s)",
+        "    0 Error(s)",
+        "",
+        "Time Elapsed 00:00:11.00"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "status": "passed"
+}

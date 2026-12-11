@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "status": "blocked-by-test-environment",
+  "containerExitCode": 127,
+  "failure": "The mounted Linux SDK host executable had been removed by temporary-file maintenance; no diagnostic probe executed",
+  "recoveryReport": "linux-sdk-retention-recovery.json",
+  "notProductFailure": true
+}

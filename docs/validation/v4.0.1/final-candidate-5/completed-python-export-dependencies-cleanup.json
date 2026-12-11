@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T05:45:00.6820033+00:00",
+  "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\venv\\Lib\\site-packages",
+  "ownerVerified": true,
+  "removedFiles": 29253,
+  "removedBytes": 1843964943.0,
+  "removed": true,
+  "reason": "All Python model export/reference work completed; ongoing C# GPU comparisons use frozen raw references and report capture only uses Python standard library",
+  "retainedInterpreterStdlibCheck": "passed",
+  "nvidiaRuntimeDirectoriesUnchanged": true,
+  "noNewTemporaryLocationsCreated": true
+}

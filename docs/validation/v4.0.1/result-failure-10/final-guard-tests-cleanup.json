@@ -1,0 +1,13 @@
+{
+  "testExitCode": 0,
+  "tests": 6,
+  "absolutePathAndOwnerVerified": true,
+  "links": 0,
+  "allNewArtifactsOnE": true,
+  "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-result-guards-10",
+  "status": "passed",
+  "owner": "7c1c255231f047b388be910bc0f7666a",
+  "schemaVersion": 1,
+  "removed": true,
+  "testProcessExitedBeforeCleanup": true
+}

@@ -1,0 +1,907 @@
+{
+  "task": "classify",
+  "status": "ort-reference-passed",
+  "modelSha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+  "opset": 20,
+  "upstreamAutomaticOpset": 22,
+  "opsetSelectionReason": "TorchScript supported-symbolic ceiling 20",
+  "onnxSha256": "2856526c0cfd97094caf2f1fdf75a42324fea20ae03739a0d7bafc7458ac917c",
+  "sizeBytes": 11288829,
+  "contractSha256": "087f49b533caddb892763c0f3447cb21659963c6ec517bb8f4241ab9063daaac",
+  "graphSignatureSha256": "8ca770c3eb514f45d6a399643e5441429b4e4199cdf19316525684cd753c3019",
+  "operators": [
+    "ai.onnx::Abs",
+    "ai.onnx::Add",
+    "ai.onnx::Cast",
+    "ai.onnx::Concat",
+    "ai.onnx::Constant",
+    "ai.onnx::Conv",
+    "ai.onnx::Div",
+    "ai.onnx::Flatten",
+    "ai.onnx::Floor",
+    "ai.onnx::Gather",
+    "ai.onnx::Gemm",
+    "ai.onnx::GlobalAveragePool",
+    "ai.onnx::Identity",
+    "ai.onnx::MatMul",
+    "ai.onnx::Max",
+    "ai.onnx::Mul",
+    "ai.onnx::Range",
+    "ai.onnx::ReduceMin",
+    "ai.onnx::ReduceSum",
+    "ai.onnx::Reshape",
+    "ai.onnx::Round",
+    "ai.onnx::Shape",
+    "ai.onnx::Sigmoid",
+    "ai.onnx::Slice",
+    "ai.onnx::Softmax",
+    "ai.onnx::Split",
+    "ai.onnx::Sub",
+    "ai.onnx::TopK",
+    "ai.onnx::Transpose",
+    "ai.onnx::Unsqueeze"
+  ],
+  "nodeCount": 303,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "topk_count",
+      "dtype": "INT32",
+      "shape": [
+        1
+      ],
+      "maximumElements": 1,
+      "maximumBytes": 4
+    },
+    {
+      "name": "class_ids",
+      "dtype": "INT32",
+      "shape": [
+        1,
+        5
+      ],
+      "maximumElements": 5,
+      "maximumBytes": 20
+    },
+    {
+      "name": "scores",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        5
+      ],
+      "maximumElements": 5,
+      "maximumBytes": 20
+    }
+  ],
+  "onnxChecker": "passed",
+  "references": [
+    {
+      "image": {
+        "source": "bus.jpg",
+        "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+        "decodedRgbSha256": "8739ae2c34b8713bcc185201414014011b601159d5ec717275e4a2625f9fbded",
+        "shape": [
+          1080,
+          810,
+          3
+        ]
+      },
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0004373788833618164
+        },
+        "passed": true
+      }
+    },
+    {
+      "image": {
+        "source": "zidane.jpg",
+        "sourceFileSha256": "16d73869e3267a7d4ed00de8e860833bd1657c1b252e94c0c348277adc7b6edb",
+        "decodedRgbSha256": "cbaa029b5b230a25a9367a7c162116b40b507110fd70603760342741fe08a87c",
+        "shape": [
+          359,
+          641,
+          3
+        ]
+      },
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 5.125999450683594e-06
+        },
+        "passed": true
+      }
+    }
+  ],
+  "tensorrt": {
+    "version": "10.11.0.33",
+    "status": "passed",
+    "parser": "passed",
+    "parserErrors": [],
+    "precision": "fp32",
+    "tf32": "disabled",
+    "build": "passed",
+    "reload": "passed",
+    "cases": [
+      {
+        "case": "classify.0",
+        "inputShape": [
+          1,
+          1080,
+          810,
+          3
+        ],
+        "onnxRuntimeFp32": {
+          "shapesAndDtypesMatch": true,
+          "allFinite": true,
+          "metrics": {
+            "countMatches": true,
+            "classIdsAndOrderMatch": true,
+            "maxScoreAbsoluteError": 0.0004699528217315674
+          },
+          "passed": true
+        }
+      },
+      {
+        "case": "classify.1",
+        "inputShape": [
+          1,
+          359,
+          641,
+          3
+        ],
+        "onnxRuntimeFp32": {
+          "shapesAndDtypesMatch": true,
+          "allFinite": true,
+          "metrics": {
+            "countMatches": true,
+            "classIdsAndOrderMatch": true,
+            "maxScoreAbsoluteError": 0.0005965232849121094
+          },
+          "passed": true
+        }
+      }
+    ],
+    "engineSha256": "84f40eedf3e30dd2e3dfdf72337aaf93549f34d454edaa29d2e974e4112ad8ff",
+    "engineBytes": 14386684,
+    "engineIo": [
+      {
+        "name": "images",
+        "dtype": "DataType.UINT8",
+        "shape": [
+          1,
+          -1,
+          -1,
+          3
+        ]
+      },
+      {
+        "name": "topk_count",
+        "dtype": "DataType.INT32",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "name": "class_ids",
+        "dtype": "DataType.INT32",
+        "shape": [
+          1,
+          5
+        ]
+      },
+      {
+        "name": "scores",
+        "dtype": "DataType.FLOAT",
+        "shape": [
+          1,
+          5
+        ]
+      }
+    ],
+    "layerInfoSha256": "f4f5172e2a29ffdba2a8493a73209b84f3a2ba10985021c658bd913a706173f0",
+    "layerCount": 157
+  },
+  "operatorConclusion": "standard-op-runtime-reference-failed",
+  "tensorrtFp16": {
+    "version": "10.11.0.33",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "status": "reference-failed",
+    "parser": "passed",
+    "parserErrors": [],
+    "precision": "fp16",
+    "tf32": "disabled",
+    "build": "passed",
+    "reload": "passed",
+    "cases": [
+      {
+        "case": "classify.0",
+        "inputShape": [
+          1,
+          1080,
+          810,
+          3
+        ],
+        "onnxRuntimeComparison": {
+          "shapesAndDtypesMatch": true,
+          "allFinite": true,
+          "metrics": {
+            "countMatches": true,
+            "classIdsAndOrderMatch": false,
+            "maxScoreAbsoluteError": 0.29348939657211304
+          },
+          "passed": false
+        }
+      },
+      {
+        "case": "classify.1",
+        "inputShape": [
+          1,
+          359,
+          641,
+          3
+        ],
+        "onnxRuntimeComparison": {
+          "shapesAndDtypesMatch": true,
+          "allFinite": true,
+          "metrics": {
+            "countMatches": true,
+            "classIdsAndOrderMatch": false,
+            "maxScoreAbsoluteError": 0.3641067445278168
+          },
+          "passed": false
+        }
+      }
+    ],
+    "runnerSourceSha256": "1f71ec0c2111d07a6ea5f42ecbaafe6e626bcd8e8e311f35f428d8e0ac4893ba",
+    "nativeDiagnostics": [],
+    "explicitFp16BackboneConvolutions": [
+      "/model.0/conv/Conv"
+    ],
+    "lastFp16ModelStage": 0,
+    "networkPrecisionPolicy": "strongly-typed-fp32-with-explicit-backbone-convolution-half-casts-v1",
+    "contractFp32PrecisionConstraints": [],
+    "engineSha256": "4873fc144176106fe38a74704aec2cea9af1f76647574f5981fd834bfb5748cc",
+    "engineBytes": 17118308,
+    "engineIo": [
+      {
+        "name": "images",
+        "dtype": "DataType.UINT8",
+        "shape": [
+          1,
+          -1,
+          -1,
+          3
+        ]
+      },
+      {
+        "name": "topk_count",
+        "dtype": "DataType.INT32",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "name": "class_ids",
+        "dtype": "DataType.INT32",
+        "shape": [
+          1,
+          5
+        ]
+      },
+      {
+        "name": "scores",
+        "dtype": "DataType.FLOAT",
+        "shape": [
+          1,
+          5
+        ]
+      }
+    ],
+    "layerInfoSha256": "e0b6e42a5c781e78d39e28c91d237f01b46d8db104d3a6f0a24c59e389e680e1",
+    "layerCount": 111,
+    "actualLayerPrecision": {
+      "fp16OutputLayers": 3,
+      "fp32OutputLayers": 94,
+      "fp16ComputeOutputLayers": 2,
+      "fp16ComputeLayers": [
+        {
+          "name": "__myl_CastCastMulAddAddDivCastDivCast_myl1_20",
+          "type": "kgen",
+          "format": "Half"
+        },
+        {
+          "name": "/model.0/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Half"
+        }
+      ],
+      "integerOrOtherLayers": 14,
+      "fp32Layers": [
+        {
+          "name": "__myl_CastTran_myl1_1",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_CastCastDivMulMulRounTranDivFlooMulSub_myl1_4",
+          "type": "kgen",
+          "format": "Float Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_IotaCastMulAddMulReshAddMulAddMulReshSubAbsSubMaxSumCastCastDivMulMulRounDivFlooMulSub_myl1_5",
+          "type": "kgen",
+          "format": "Float Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "jyppx/MatMul_114_U113_myl1_7",
+          "type": "gemm",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "jyppx/MatMul_116_U139_myl1_10",
+          "type": "gemm",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_CastMulCastAddAddDivCast_myl1_13",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "jyppx/MatMul_135_U147_myl1_15",
+          "type": "gemm",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "jyppx/MatMul_133_U149_myl1_17",
+          "type": "gemm",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_Cast_myl4_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveMulTanhMulAddMul_myl5_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.1/conv/Conv + PWN(PWN(/model.1/act/Sigmoid), PWN(/model.1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.1/conv/Conv + PWN(PWN(/model.1/act/Sigmoid), PWN(/model.1/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/cv1/conv/Conv + PWN(PWN(/model.2/cv1/act/Sigmoid), PWN(/model.2/cv1/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to /model.2/cv1/conv/Conv + PWN(PWN(/model.2/cv1/act/Sigmoid), PWN(/model.2/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/Slice_1",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.0/cv1/conv/Conv + PWN(PWN(/model.2/m.0/cv1/act/Sigmoid), PWN(/model.2/m.0/cv1/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.0/cv2/conv/Conv + PWN(PWN(PWN(/model.2/m.0/cv2/act/Sigmoid), PWN(/model.2/m.0/cv2/act/Mul)), PWN(/model.2/m.0/Add))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/Slice_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/Slice_1_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.0/Add_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/cv2/conv/Conv + PWN(PWN(/model.2/cv2/act/Sigmoid), PWN(/model.2/cv2/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.3/conv/Conv + PWN(PWN(/model.3/act/Sigmoid), PWN(/model.3/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/cv1/conv/Conv + PWN(PWN(/model.4/cv1/act/Sigmoid), PWN(/model.4/cv1/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.0/cv1/conv/Conv + PWN(PWN(/model.4/m.0/cv1/act/Sigmoid), PWN(/model.4/m.0/cv1/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveMulTanhMulAddMulAdd_myl21_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/Slice_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/Slice_1_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/cv2/conv/Conv + PWN(PWN(/model.4/cv2/act/Sigmoid), PWN(/model.4/cv2/act/Mul))",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.5/conv/Conv + PWN(PWN(/model.5/act/Sigmoid), PWN(/model.5/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/cv1/conv/Conv + PWN(PWN(/model.6/cv1/act/Sigmoid), PWN(/model.6/cv1/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.0/cv1/conv/Conv || /model.6/m.0/cv2/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to /model.6/m.0/cv1/conv/Conv || /model.6/m.0/cv2/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveMulTanhMulAddMul_myl29_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.6/m.0/cv1/act/Sigmoid), PWN(/model.6/m.0/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.0/m/m.0/cv1/conv/Conv + PWN(PWN(/model.6/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.6/m.0/m/m.0/cv1/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.0/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveMulTanhMulAddMulAdd_myl33_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.0/m/m.1/cv1/conv/Conv + PWN(PWN(/model.6/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.6/m.0/m/m.1/cv1/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.0/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.6/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.1/cv2/act/Mul)), PWN(/model.6/m.0/m/m.1/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.6/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.1/cv2/act/Mul)), PWN(/model.6/m.0/m/m.1/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveMulTanhMulAddMulAdd_myl38_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveMulTanhMulAddMul_myl39_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.6/m.0/cv3/conv/Conv + PWN(PWN(/model.6/m.0/cv3/act/Sigmoid), PWN(/model.6/m.0/cv3/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.0/cv3/conv/Conv + PWN(PWN(/model.6/m.0/cv3/act/Sigmoid), PWN(/model.6/m.0/cv3/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/Slice_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/Slice_1_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/cv2/conv/Conv + PWN(PWN(/model.6/cv2/act/Sigmoid), PWN(/model.6/cv2/act/Mul))",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.7/conv/Conv + PWN(PWN(/model.7/act/Sigmoid), PWN(/model.7/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/cv1/conv/Conv + PWN(PWN(/model.8/cv1/act/Sigmoid), PWN(/model.8/cv1/act/Mul))",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.0/cv1/conv/Conv || /model.8/m.0/cv2/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to /model.8/m.0/cv1/conv/Conv || /model.8/m.0/cv2/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveMulTanhMulAddMul_myl49_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.8/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.0/m/m.0/cv1/conv/Conv + PWN(PWN(/model.8/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.0/cv1/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.0/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveMulTanhMulAddMulAdd_myl53_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.0/m/m.1/cv1/conv/Conv + PWN(PWN(/model.8/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv1/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.0/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.8/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv2/act/Mul)), PWN(/model.8/m.0/m/m.1/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.8/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv2/act/Mul)), PWN(/model.8/m.0/m/m.1/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveMulTanhMulAddMulAdd_myl58_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveMulTanhMulAddMul_myl59_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.0/cv3/conv/Conv + PWN(PWN(/model.8/m.0/cv3/act/Sigmoid), PWN(/model.8/m.0/cv3/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.0/cv3/conv/Conv + PWN(PWN(/model.8/m.0/cv3/act/Sigmoid), PWN(/model.8/m.0/cv3/act/Mul))",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/Slice_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/Slice_1_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/cv2/conv/Conv + PWN(PWN(/model.8/cv2/act/Sigmoid), PWN(/model.8/cv2/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/cv1/conv/Conv + PWN(PWN(/model.9/cv1/act/Sigmoid), PWN(/model.9/cv1/act/Mul))",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/Split_367",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m/m.0/attn/qkv/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m/m.0/attn/Reshape",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m/m.0/attn/Split_373",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m/m.0/attn/Reshape_2",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m/m.0/attn/pe/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveSlicSlicTran_myl72_0",
+          "type": "kgen",
+          "format": "Float Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model_9/m/m_0/attn/MatMul_myl72_1",
+          "type": "gemm",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MaxrSubExpSum_myl72_2",
+          "type": "kgen",
+          "format": "Float Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_DivMulTran_myl72_3",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model_9/m/m_0/attn/MatMul_1_myl72_4",
+          "type": "gemm",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_Add_myl72_5",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m/m.0/attn/proj/conv/Conv + /model.9/m/m.0/Add",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m/m.0/ffn/ffn.0/conv/Conv + PWN(PWN(/model.9/m/m.0/ffn/ffn.0/act/Sigmoid), PWN(/model.9/m/m.0/ffn/ffn.0/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m/m.0/ffn/ffn.1/conv/Conv + /model.9/m/m.0/Add_1",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/Split_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m/m.0/Add_1_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/cv2/conv/Conv + PWN(PWN(/model.9/cv2/act/Sigmoid), PWN(/model.9/cv2/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/conv/conv/Conv + PWN(PWN(/model.10/conv/act/Sigmoid), PWN(/model.10/conv/act/Mul))",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/pool/GlobalAveragePool",
+          "type": "CaskPooling",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model_10/linear/Gemm_myl81_0",
+          "type": "gemm",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MaxrSubExpSum_myl81_1",
+          "type": "kgen",
+          "format": "Float Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_DivMulTopk_myl81_2",
+          "type": "kgen",
+          "format": "Float Int32",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_Cast_myl81_4",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        }
+      ]
+    }
+  }
+}

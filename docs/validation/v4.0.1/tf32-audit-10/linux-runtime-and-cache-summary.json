@@ -1,0 +1,171 @@
+{
+  "schemaVersion": 1,
+  "candidate": "4.0.1-dev.20261209.10",
+  "status": "passed-recorded-fp32-mixed-fp16-and-cache-scopes",
+  "recordedAtUtc": "2026-12-09T12:56:04.489394+00:00",
+  "pipelineExitCode": 0,
+  "pipelineScriptSha256": "541248aa714a34ea2b384c63006d8d1e74565b884b54e5ff230011782148ec78",
+  "actualOsRelease": "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"\nNAME=\"Ubuntu\"\nVERSION_ID=\"22.04\"\nVERSION=\"22.04.5 LTS (Jammy Jellyfish)\"\nVERSION_CODENAME=jammy\nID=ubuntu\nID_LIKE=debian\nHOME_URL=\"https://www.ubuntu.com/\"\nSUPPORT_URL=\"https://help.ubuntu.com/\"\nBUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"\nPRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"\nUBUNTU_CODENAME=jammy\n",
+  "actualNetworkInterfaces": [
+    "lo"
+  ],
+  "coreNamedAddSubShapes": [
+    1,
+    2,
+    8,
+    1
+  ],
+  "coreAllElementsExact": true,
+  "pinnedArrayTemporaryAllocationBytes": 0,
+  "fullInferenceManagedAllocationClaimedZero": false,
+  "staticPackageTestsPassed": 81,
+  "netSdk1188WarningLines": 65,
+  "nativeCompilerWarningLines": 375,
+  "fp32SevenTasks63Cases": "passed",
+  "mixedFp16SevenTasks63Cases": "passed",
+  "tf32SevenTasks63Cases": "failed-accuracy",
+  "independentFp32Hit": "passed",
+  "corruptReadOnlyRejectedUnchanged": true,
+  "fingerprintReadOnlyRejectedUnchanged": true,
+  "corruptReadWriteRebuiltAndValidated": true,
+  "retiredDirectories": 0,
+  "originalEngineBeforeIntentionalTruncation": {
+    "sha256": "d403a69c304a728eff11ef9ce3bcea13492f7627271a3739aa8a974b3e6c20c6",
+    "bytes": 18937172,
+    "truncatedToBytes": 128
+  },
+  "override": {
+    "schemaVersion": 1,
+    "status": "passed",
+    "defaultTf32Key": "81dd0d7951176794ed74ceb798f688b19ebbfe3f6067b4d12eb43731d7efce08",
+    "override0Key": "3c39ac94ab1e1ebc980954cbab105870a90c144c779923e06720b60ccd9cf620",
+    "override0FirstProcessHit": false,
+    "override0SecondProcessHit": true,
+    "normalTf32NamedTactics": 79,
+    "override0NamedTactics": 0,
+    "override0ReferenceStatus": "passed",
+    "timingPolicyMismatchRejected": true,
+    "defaultFp32StillHits": true,
+    "precisionPolicy": {
+      "nvidiaTf32Override": "0",
+      "schemaVersion": 1,
+      "tf32Allowed": true
+    },
+    "scope": "Fresh-process engine/timing compatibility and override0 observations; not TF32-enabled accuracy qualification",
+    "firstProcessReport": "linux-override0-first.json",
+    "secondProcessReport": "linux-override0-second.json",
+    "releaseGatesPromoted": false
+  },
+  "negativeDependencyFaults": [
+    {
+      "case": "missing-bridge",
+      "status": "passed",
+      "code": "NativeBridgeUnavailable",
+      "stage": "BridgeLoad",
+      "report": "linux-diagnostic-missing-bridge.json",
+      "sha256": "c10c244bd06029476f1448fb40e8c362d8d40ea1d5120ec38c40f47d2b3625cc",
+      "copiedNegativeDeployment": true,
+      "isPackageConsumptionProof": false
+    },
+    {
+      "case": "abi-mismatch",
+      "status": "passed",
+      "code": "BridgeAbiMismatch",
+      "stage": "BridgeAbiCompatibility",
+      "report": "linux-diagnostic-abi-mismatch.json",
+      "sha256": "b20de2b3224c365fa736e5b7fc8df043e50d658c23370317d095d49aa3c19890",
+      "copiedNegativeDeployment": true,
+      "isPackageConsumptionProof": false
+    },
+    {
+      "case": "missing-vendor",
+      "status": "passed",
+      "code": "VendorRuntimeUnavailable",
+      "stage": "BridgeLoad",
+      "report": "linux-diagnostic-missing-vendor.json",
+      "sha256": "ce8821366e918bcde4a3350affe307f5291711cfbafaf69ce4facb7577cc3170",
+      "copiedNegativeDeployment": true,
+      "isPackageConsumptionProof": false
+    }
+  ],
+  "evidence": [
+    {
+      "path": "linux-gpu-container-attestation.json",
+      "sha256": "a6dc4c9ac50429f986d799cb7f7c57b116f232493458d27b42e00c0ad2c23df7"
+    },
+    {
+      "path": "linux-fingerprint-container-attestation.json",
+      "sha256": "7ab8d8b9eaa440a63f56a3a5f6de606e4f02a63d40dc03c369dff5941d522685"
+    },
+    {
+      "path": "linux-consumer-preparation.json",
+      "sha256": "5c31df78914d4c414d41d1b62ce1f7e3e6a619a3bce419bfdef3d34a9500cd16"
+    },
+    {
+      "path": "package-provenance-audit.json",
+      "sha256": "ca790cecc7df1fed1a96ac7770ba814dd575f653f011ca1bde08a0377899141b"
+    },
+    {
+      "path": "reference-provenance-audit.json",
+      "sha256": "9c60f8f931ecb9b464af50c998611b79c300fdf6cb3a74ed7485d47ad3ec4fb1"
+    },
+    {
+      "path": "linux-core-numeric.json",
+      "sha256": "ae2bb91da8ac2cd32e7edc129ba12194bd673468cc238d1bbd6ef1e82cadf0a5"
+    },
+    {
+      "path": "linux-core-diagnostic-probe.json",
+      "sha256": "65f574828b320dd00423cd6b8906bac89453771226cec7d6352d95869ba542c2"
+    },
+    {
+      "path": "linux-package-static.trx",
+      "sha256": "c84e15ee286b76fa8b98bc9ff8459c52f40c0fd436acbbadf52e42656ba4ec44"
+    },
+    {
+      "path": "linux-fp32-seven.json",
+      "sha256": "c8f6e41c7ced297ea45cc3f9f5de37904d578c33f23275ead1ed22d363177402"
+    },
+    {
+      "path": "linux-tf32-seven.json",
+      "sha256": "6ac148517bd2a63a4bc00842ccd980b3b7edff7fa01e9836bc4da6db5997c961"
+    },
+    {
+      "path": "linux-fp16-seven.json",
+      "sha256": "8cf9e6e08ead2dbfbf44ef5816dbee1e5050ca44592feb0d8dbab61d709ced2f"
+    },
+    {
+      "path": "linux-nvidia-override-timing-rejection.json",
+      "sha256": "be67013a9d841c7577fcdc17043591a68528ac46413003a089f307484d76a095"
+    },
+    {
+      "path": "linux-override0-first.json",
+      "sha256": "c96448b43ec97bc47c828bb54f8637798ba1fb30aec6f7409bdb69ed58bd9bbb"
+    },
+    {
+      "path": "linux-override0-second.json",
+      "sha256": "211ed02275032809c5b0eabc64f66f1ae51f971a8788491aae52ef6b7660c267"
+    },
+    {
+      "path": "linux-detect-independent-fp32-hit.json",
+      "sha256": "70aa52b1a2b54145ae9211e72bbd2441172e50982712197ddbe176f0d5127288"
+    },
+    {
+      "path": "linux-detect-fp32-corrupt-readonly.json",
+      "sha256": "05bf89b199e129e893c68ffb78ef4fe198db9a2e88d2677ebba5d5d6480e0585"
+    },
+    {
+      "path": "linux-detect-fp32-repair.json",
+      "sha256": "4e7d36790497c53b94bc329c38acecdea85c28500dfc9bf25926a15af030de9c"
+    },
+    {
+      "path": "linux-detect-fp32-fingerprint-readonly.json",
+      "sha256": "df5b7c23446f462e1f0e354c4ec9b2adb434661a3f354bb0e57f97ada3f1efc5"
+    },
+    {
+      "path": "linux-negative-diagnostics-summary.json",
+      "sha256": "9cc26dc7805c7315f2232fcab8bac888368ca401f4910d0e903f1122c2fc38b8"
+    }
+  ],
+  "bareMetalOrUbuntu24QualificationClaimed": false,
+  "formalGatesPromoted": false
+}

@@ -1,0 +1,9 @@
+{
+  "observedTests": 0,
+  "status": "rejected-zero-tests",
+  "noPassingTestClaimed": true,
+  "trxSha256": "14b589d6222885575efb1f78036667c8547356d9440305dc3ef627aca40a8e0e",
+  "cause": "Test adapter did not copy into isolated output; use the same installed package adapter explicitly",
+  "exitCodeWasInsufficient": true,
+  "schemaVersion": 1
+}

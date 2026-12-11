@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "version": "4.0.1-dev.20261209.5",
+  "recordedAtUtc": "2026-12-09T05:23:42.2610939+00:00",
+  "containerId": "c1d09c005c1b044ae4bf5b9cac538d1756d3acef48c4cc0eb782f565605f2824",
+  "network": "none",
+  "vendorRuntimeMounted": false,
+  "gpuMounted": false,
+  "checks": [
+    {
+      "mode": "missing-bridge",
+      "status": "passed",
+      "diagnosticCode": "NativeBridgeUnavailable",
+      "reportSha256": "5b1cd2c8ed6f1072828822fea60201a7d8466e144c2d957d4299991343eec66b"
+    },
+    {
+      "mode": "abi-mismatch",
+      "status": "passed",
+      "diagnosticCode": "BridgeAbiMismatch",
+      "reportSha256": "688edda13520328e0cf3f14253541099da38f3b06c7bfb63916f8303dec9dd62"
+    },
+    {
+      "mode": "missing-vendor",
+      "status": "passed",
+      "diagnosticCode": "VendorRuntimeUnavailable",
+      "reportSha256": "6784f4d3e2760ab88983db2adafb5405acb6662c802241408b7215b286539df2"
+    }
+  ],
+  "isCopiedDeploymentFaultProof": true,
+  "isPackageReferenceRuntimeProof": false,
+  "temporaryContainerRemoved": true,
+  "userUbuntuImagePreserved": true,
+  "fixtureCleanup": {
+    "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\linux\\deployment-probe-fixtures",
+    "ownerVerified": true,
+    "removedFiles": 26,
+    "removedBytes": 13680590.0,
+    "removed": true
+  },
+  "releaseGatesPromoted": false
+}

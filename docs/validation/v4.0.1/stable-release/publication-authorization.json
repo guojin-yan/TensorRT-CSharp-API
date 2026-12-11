@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "decisionDate": "2026-12-11",
+  "userInstruction": "那接下来可以发布了，",
+  "source": "Direct human user message in this chat",
+  "scope": "4.0.1 release: commit and push source, create stable Tag, publish matching project-owned NuGet packages and Release; execute post-publication validation",
+  "publicationAuthorized": true,
+  "licenseReviewPerformed": false,
+  "secondPhysicalGpuTestPerformed": false,
+  "priorUserWaiversPreserved": true
+}

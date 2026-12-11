@@ -1,0 +1,77 @@
+{
+  "schemaVersion": 1,
+  "pipeline": "yolo26-contract-onnx",
+  "hostModelSemantics": false,
+  "additionalNms": false,
+  "task": "detect",
+  "Width": 640,
+  "Height": 640,
+  "elapsedMilliseconds": 38.7948,
+  "CacheKey": "5f022cd7549b875b6fda61303acc15288b6066b2fe79c1021b49f09e1590072a",
+  "CacheHit": false,
+  "contractSha256": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4",
+  "result": {
+    "detections": [
+      {
+        "Box": {
+          "X1": 2.0498047,
+          "Y1": 135.613,
+          "X2": 636.3679,
+          "Y2": 440.3835
+        },
+        "Score": 0.92353797,
+        "ClassId": 5
+      },
+      {
+        "Box": {
+          "X1": 38.99482,
+          "Y1": 235.27742,
+          "X2": 187.88144,
+          "Y2": 536.1441
+        },
+        "Score": 0.921862,
+        "ClassId": 0
+      },
+      {
+        "Box": {
+          "X1": 529.17377,
+          "Y1": 232.88562,
+          "X2": 639.8428,
+          "Y2": 521.4402
+        },
+        "Score": 0.9086715,
+        "ClassId": 0
+      },
+      {
+        "Box": {
+          "X1": 176.54367,
+          "Y1": 238.26407,
+          "X2": 272.74304,
+          "Y2": 510.71924
+        },
+        "Score": 0.89663666,
+        "ClassId": 0
+      },
+      {
+        "Box": {
+          "X1": 0.029880524,
+          "Y1": 329.08484,
+          "X2": 56.745274,
+          "Y2": 515.1698
+        },
+        "Score": 0.45862454,
+        "ClassId": 0
+      },
+      {
+        "Box": {
+          "X1": 0,
+          "Y1": 330.00986,
+          "X2": 57.84595,
+          "Y2": 518.0855
+        },
+        "Score": 0.4479753,
+        "ClassId": 0
+      }
+    ]
+  }
+}

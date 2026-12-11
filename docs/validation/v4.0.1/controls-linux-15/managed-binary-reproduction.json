@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T10:27:43.842299+00:00",
+  "status": "passed",
+  "checks": [
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.Shared.dll",
+      "expectedSha256": "6617e7a7ac40a940d9194ac9b408ceb189ff59c7ba70f7c2f9caa53e3505c1bc",
+      "actualSha256": "6617e7a7ac40a940d9194ac9b408ceb189ff59c7ba70f7c2f9caa53e3505c1bc",
+      "matches": true
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.CudaSharp.dll",
+      "expectedSha256": "7c9022f14b680d1c8af3cf9171531867f75881837e502f33f821abce399e2179",
+      "actualSha256": "7c9022f14b680d1c8af3cf9171531867f75881837e502f33f821abce399e2179",
+      "matches": true
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.TensorRtSharp.dll",
+      "expectedSha256": "dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a",
+      "actualSha256": "dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a",
+      "matches": true
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.TensorRtSharp.Tools.dll",
+      "expectedSha256": "bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551",
+      "actualSha256": "bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551",
+      "matches": true
+    }
+  ],
+  "scope": "The four net8.0 managed assemblies consumed on Linux; archive ZIP timestamps may differ."
+}

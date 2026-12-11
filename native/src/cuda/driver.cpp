@@ -140,6 +140,9 @@ using CuDevicePrimaryCtxRetain = CUresult (JYPPX_DRIVER_API_CALL *)(CUcontext*, 
 using CuDevicePrimaryCtxRelease = CUresult (JYPPX_DRIVER_API_CALL *)(CUdevice);
 using CuCtxPushCurrent = CUresult (JYPPX_DRIVER_API_CALL *)(CUcontext);
 using CuCtxPopCurrent = CUresult (JYPPX_DRIVER_API_CALL *)(CUcontext*);
+using CuCtxGetCurrent = CUresult (JYPPX_DRIVER_API_CALL *)(CUcontext*);
+using CuStreamGetCtx = CUresult (JYPPX_DRIVER_API_CALL *)(CUstream, CUcontext*);
+using CuPointerGetAttribute = CUresult (JYPPX_DRIVER_API_CALL *)(void*, CUpointer_attribute, CUdeviceptr);
 using CuModuleLoadDataEx = CUresult (JYPPX_DRIVER_API_CALL *)(CUmodule*, const void*, unsigned int, CUjit_option*, void**);
 using CuModuleUnload = CUresult (JYPPX_DRIVER_API_CALL *)(CUmodule);
 using CuModuleGetFunction = CUresult (JYPPX_DRIVER_API_CALL *)(CUfunction*, CUmodule, const char*);
@@ -165,6 +168,9 @@ struct DriverApi final
     CuDevicePrimaryCtxRelease primary_ctx_release{};
     CuCtxPushCurrent ctx_push_current{};
     CuCtxPopCurrent ctx_pop_current{};
+    CuCtxGetCurrent ctx_get_current{};
+    CuStreamGetCtx stream_get_ctx{};
+    CuPointerGetAttribute pointer_get_attribute{};
     CuModuleLoadDataEx module_load_data_ex{};
     CuModuleUnload module_unload{};
     CuModuleGetFunction module_get_function{};
@@ -225,6 +231,9 @@ struct DriverApi final
             primary_ctx_release = resolve<CuDevicePrimaryCtxRelease>(candidate_library, "cuDevicePrimaryCtxRelease_v2");
             ctx_push_current = resolve<CuCtxPushCurrent>(candidate_library, "cuCtxPushCurrent_v2");
             ctx_pop_current = resolve<CuCtxPopCurrent>(candidate_library, "cuCtxPopCurrent_v2");
+            ctx_get_current = resolve<CuCtxGetCurrent>(candidate_library, "cuCtxGetCurrent");
+            stream_get_ctx = resolve<CuStreamGetCtx>(candidate_library, "cuStreamGetCtx");
+            pointer_get_attribute = resolve<CuPointerGetAttribute>(candidate_library, "cuPointerGetAttribute");
             module_load_data_ex = resolve<CuModuleLoadDataEx>(candidate_library, "cuModuleLoadDataEx");
             module_unload = resolve<CuModuleUnload>(candidate_library, "cuModuleUnload");
             module_get_function = resolve<CuModuleGetFunction>(candidate_library, "cuModuleGetFunction");
@@ -255,6 +264,7 @@ struct DriverApi final
 #else
             dlclose(candidate_library);
 #endif
+
         }
 
         dependency_diagnostic = "CUDA Driver API library nvcuda.dll/libcuda.so.1 was not found or did not expose the required module, launch, context, and event symbols.";
@@ -1024,3 +1034,96 @@ JYPPX_StatusCode jyppx_cuda_driver_module_destroy_safe(JYPPX_CudaDriverModule*)
 }
 
 #endif
+
+namespace jyppx::cuda
+{
+JYPPX_StatusCode get_current_driver_context(void** context)
+{
+    return run_driver_noexcept("cuCtxGetCurrent", [&]() -> JYPPX_StatusCode {
+        if (context == nullptr) return JYPPX_STATUS_INVALID_ARGUMENT;
+        *context = nullptr;
+#if JYPPX_HAS_CUDA_TOOLKIT
+        auto& api = driver_api();
+        if (!api.IsAvailable() || api.ctx_get_current == nullptr) return driver_dependency_missing(api, "cuCtxGetCurrent");
+        CUcontext current = nullptr;
+        const auto status = map_driver_status(api, api.ctx_get_current(&current), "cuCtxGetCurrent");
+        *context = current;
+        return status;
+#else
+        return report_cuda_dependency_missing("CUDA context affinity");
+#endif
+    });
+}
+
+JYPPX_StatusCode push_driver_context(void* context)
+{
+    return run_driver_noexcept("cuCtxPushCurrent", [&]() -> JYPPX_StatusCode {
+#if JYPPX_HAS_CUDA_TOOLKIT
+        auto& api = driver_api();
+        if (!api.IsAvailable()) return driver_dependency_missing(api, "cuCtxPushCurrent");
+        return map_driver_status(api, api.ctx_push_current(reinterpret_cast<CUcontext>(context)), "cuCtxPushCurrent");
+#else
+        (void)context;
+        return report_cuda_dependency_missing("CUDA context affinity");
+#endif
+    });
+}
+
+JYPPX_StatusCode pop_driver_context()
+{
+    return run_driver_noexcept("cuCtxPopCurrent", [&]() -> JYPPX_StatusCode {
+#if JYPPX_HAS_CUDA_TOOLKIT
+        auto& api = driver_api();
+        if (!api.IsAvailable()) return driver_dependency_missing(api, "cuCtxPopCurrent");
+        CUcontext popped = nullptr;
+        return map_driver_status(api, api.ctx_pop_current(&popped), "cuCtxPopCurrent");
+#else
+        return report_cuda_dependency_missing("CUDA context affinity");
+#endif
+    });
+}
+
+JYPPX_StatusCode get_driver_stream_context(void* stream, void** context)
+{
+    return run_driver_noexcept("cuStreamGetCtx", [&]() -> JYPPX_StatusCode {
+        if (stream == nullptr || context == nullptr) return JYPPX_STATUS_INVALID_ARGUMENT;
+        *context = nullptr;
+#if JYPPX_HAS_CUDA_TOOLKIT
+        auto& api = driver_api();
+        if (!api.IsAvailable() || api.stream_get_ctx == nullptr) return driver_dependency_missing(api, "cuStreamGetCtx");
+        CUcontext current = nullptr;
+        auto status = map_driver_status(api, api.stream_get_ctx(reinterpret_cast<CUstream>(stream), &current), "cuStreamGetCtx");
+        *context = current;
+        return status;
+#else
+        return report_cuda_dependency_missing("CUDA stream context affinity");
+#endif
+    });
+}
+
+JYPPX_StatusCode get_driver_memory_context(const void* pointer, void** context, int32_t* device)
+{
+    return run_driver_noexcept("cuPointerGetAttribute", [&]() -> JYPPX_StatusCode {
+        if (pointer == nullptr || context == nullptr || device == nullptr) return JYPPX_STATUS_INVALID_ARGUMENT;
+        *context = nullptr;
+        *device = -1;
+#if JYPPX_HAS_CUDA_TOOLKIT
+        auto& api = driver_api();
+        if (!api.IsAvailable() || api.pointer_get_attribute == nullptr) return driver_dependency_missing(api, "cuPointerGetAttribute");
+        auto address = static_cast<CUdeviceptr>(reinterpret_cast<uintptr_t>(pointer));
+        CUcontext allocation_context = nullptr;
+        auto status = map_driver_status(api, api.pointer_get_attribute(&allocation_context, CU_POINTER_ATTRIBUTE_CONTEXT, address), "cuPointerGetAttribute(context)");
+        if (status != JYPPX_STATUS_OK) return status;
+        unsigned int memory_type = 0;
+        status = map_driver_status(api, api.pointer_get_attribute(&memory_type, CU_POINTER_ATTRIBUTE_MEMORY_TYPE, address), "cuPointerGetAttribute(type)");
+        if (status != JYPPX_STATUS_OK) return status;
+        if (memory_type != CU_MEMORYTYPE_DEVICE) return JYPPX_STATUS_INVALID_ARGUMENT;
+        status = map_driver_status(api, api.pointer_get_attribute(device, CU_POINTER_ATTRIBUTE_DEVICE_ORDINAL, address), "cuPointerGetAttribute(device)");
+        *context = allocation_context;
+        return status;
+#else
+        return report_cuda_dependency_missing("CUDA memory context affinity");
+#endif
+    });
+}
+}

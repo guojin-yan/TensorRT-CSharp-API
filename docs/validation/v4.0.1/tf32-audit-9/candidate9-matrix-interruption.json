@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T11:19:24.7776076+00:00",
+  "reason": "Confirmed BFloat16 output misclassified as FP32 by candidate9 precision report; retain complete FP32/TF32 matrices and validate fixed diagnostics in a fresh candidate",
+  "completedReports": [
+    "windows-fp32-seven.json",
+    "windows-tf32-seven.json"
+  ],
+  "interruptedMode": "fp16",
+  "ownedProcess": {
+    "ProcessId": 37908,
+    "ParentProcessId": 38828,
+    "CreationDate": "2026-12-09T19:18:06.562308+08:00",
+    "CommandLine": "\"C:\\Program Files\\dotnet\\dotnet.exe\" E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate\\consumer-tools\\bin\\Release\\net8.0\\V401.PackageConsumer.dll --precision-observations E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\onnx E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\windows-cache E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\profile\\cases.raw E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\tf32-audit-9\\windows-fp16-seven.json fp16"
+  },
+  "interruptedReportCannotProveFullMatrix": true,
+  "newCandidate": "4.0.1-dev.20261209.10",
+  "releaseGatesPromoted": false
+}

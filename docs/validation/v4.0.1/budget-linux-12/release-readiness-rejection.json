@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T06:21:44.0024193+00:00",
+  "candidate": "4.0.1-dev.20261210.12",
+  "status": "passed-expected-rejection",
+  "releaseReadiness": "rejected",
+  "observedError": "Required gate is pending, failed or lacks evidence: GATE-UPSTREAM-PIN",
+  "gatesPromoted": false,
+  "authorizesPublication": false,
+  "purpose": "Pending gates cannot be treated as release-ready after the current Linux diagnostics supplement."
+}

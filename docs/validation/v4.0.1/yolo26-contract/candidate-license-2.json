@@ -1,0 +1,34 @@
+{
+  "policyId": "declared-license-required-before-publication",
+  "policyPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\pack\\publication-license-policy.json",
+  "ownerDecisionState": "approved",
+  "selectedPackageLicenseType": "expression",
+  "selectedPackageLicenseValue": "Apache-2.0",
+  "selectedSourceArchiveLicenseFileName": "LICENSE",
+  "staticOnly": false,
+  "inspectedArtifactCount": 2,
+  "inspectedArtifacts": [
+    {
+      "artifactType": "nupkg",
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-feed-2\\JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261208.2.nupkg",
+      "packageId": "JYPPX.TensorRT.CSharp.API",
+      "packageVersion": "4.0.1-dev.20261208.2",
+      "licenseType": "expression",
+      "licenseValue": "Apache-2.0",
+      "licenseEntry": ""
+    },
+    {
+      "artifactType": "nupkg",
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-feed-2\\JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261208.2.nupkg",
+      "packageId": "JYPPX.TensorRT.CSharp.API.Tools",
+      "packageVersion": "4.0.1-dev.20261208.2",
+      "licenseType": "expression",
+      "licenseValue": "Apache-2.0",
+      "licenseEntry": ""
+    }
+  ],
+  "failureCount": 0,
+  "failures": [],
+  "passed": true,
+  "performsPublish": false
+}

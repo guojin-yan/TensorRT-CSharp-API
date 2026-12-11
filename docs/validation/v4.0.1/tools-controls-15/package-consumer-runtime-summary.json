@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T09:57:20.578271+00:00",
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "platform": "Windows x64",
+  "scope": "Actual independent Core/Tools/Windows Bridge PackageReference consumers, empty caches and local feed only",
+  "controls": {
+    "syntheticTaskLayouts": 7,
+    "graphControlKinds": 5,
+    "gpuRuns": 81,
+    "preflightRejections": 128,
+    "graphResultViolationsAndRecovery": [
+      "score-threshold",
+      "requested-max-detections",
+      "top-k"
+    ],
+    "combinedInputExactBytes": 788,
+    "smallerInputBudgetRejectedBytes": 787,
+    "targetProfileCacheIdentityAndReloadVerified": true,
+    "hostAndBorrowedDeviceImages": true
+  },
+  "core": {
+    "hostShapeCases": 16,
+    "legacyAndV2ValueProfiles": true,
+    "namedAddSubMixedBothDirections": true,
+    "dynamicSteadyIterations": 1000,
+    "actualAllocatorCallbackCounts": {
+      "Synchronous": 0,
+      "Asynchronous": 1005,
+      "NondefaultAsyncStreams": 1005
+    },
+    "pinnedFloat32TemporaryAllocationRegression": "passed"
+  },
+  "strictBudgetCases": 12,
+  "resultValidationFailures": 128,
+  "resultRecoveries": 128,
+  "blockedGpuConcurrentDisposePassed": true,
+  "focusedQualityPassed": 186,
+  "matchingPackageBinaryChecks": 13,
+  "loaderDirectorySetupExplicit": true,
+  "bareLoaderStartupQualified": false,
+  "linuxCurrentCandidateRun": false,
+  "officialSevenTaskAccuracyRerun": false,
+  "secondPhysicalDevice": "waived-by-explicit-user-instruction-not-executed",
+  "formalGatesPromoted": false
+}

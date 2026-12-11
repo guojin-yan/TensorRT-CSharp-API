@@ -1,0 +1,33 @@
+{
+  "recordedAtUtc": "2026-12-08T12:05:30.9431138+00:00",
+  "staticTestsPassed": 61,
+  "removed": [
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\managed-contract-final",
+      "bytes": 255608646.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\managed-precision",
+      "bytes": 32089048.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\managed-yolo-precision",
+      "bytes": 41775851.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-documentation",
+      "bytes": 33069449.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-pack",
+      "bytes": 7978.0,
+      "removed": true
+    }
+  ],
+  "activePackageAndLinuxValidationPreserved": true,
+  "releaseGatesPromoted": false
+}

@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "candidateVersion": "4.0.1-dev.20261209.9",
+  "status": "superseded-by-10-after-reproduced-report-type-defect",
+  "completedWindowsMatrices": [
+    {
+      "precision": "fp32",
+      "status": "passed",
+      "tasks": 7,
+      "cases": 63.0,
+      "infrastructureSucceeded": true,
+      "allAccuracyThresholdsPassed": true,
+      "sha256": "bc3df5e4ddfed3087bbcf251a09176c759871a29a1936e1c59cde6b7436c4e43"
+    },
+    {
+      "precision": "tf32",
+      "status": "failed-accuracy",
+      "tasks": 7,
+      "cases": 63.0,
+      "infrastructureSucceeded": true,
+      "allAccuracyThresholdsPassed": false,
+      "sha256": "146537f001913b149d94026777be766ebedbae48576dbe606218bc704599f137"
+    }
+  ],
+  "initialStaticTests": "84 passed",
+  "finalHarnessChecks": "15 passed",
+  "newBfloatRegression": "1 expected failure against package9, proving the report type bug",
+  "fp16Matrix": "intentionally interrupted; incomplete",
+  "linuxGpuRun": false,
+  "reusedReferenceAssets": "Seven pinned ONNX files and 63 ORT/direct PT fixtures retained in the owned task root for candidate10",
+  "formalGateStates": "all pending",
+  "canCreateReleaseTag": false
+}

@@ -1,0 +1,25 @@
+{
+  "allNewBuildOutputsUnderEDriveTaskRoot": true,
+  "recordedAtUtc": "2026-12-10T11:02:06.1043343+00:00",
+  "scope": "Current source TensorRtExec build and console --help only; historical YOLOv8n runtime not rerun",
+  "schemaVersion": 1,
+  "helpLineCount": 42,
+  "gpuRuntimeScenarioRerun": false,
+  "helpLogSha256": "70ede5dacdd4cb1bb18e7c25793eb4b3e372fd343f8a81036924a8c94a11b9d6",
+  "buildArguments": [
+    "build",
+    "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\applications\\TensorRtExec\\TensorRtExec.csproj",
+    "-c",
+    "Release",
+    "-p:RestoreConfigFile=E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\full-quality\\NuGet.Config",
+    "-p:ArtifactsPath=E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\maintenance-help\\artifacts",
+    "-p:UseArtifactsOutput=true",
+    "-p:JYPPXManagedTargetFrameworks=net8.0",
+    "-p:JYPPXPackageVersion=4.0.1-dev.20261210.15",
+    "-p:UseSharedCompilation=false",
+    "-m:2"
+  ],
+  "buildLogSha256": "7d15fe7151491125c7f0dced2477556c0a0c73e3cec0a297ca9ef1fddba41b6d",
+  "applicationSha256": "fcb70f5f52333b39d805194f6133fc2d52658026a5cc7b0dda1f8e7945ce3794",
+  "status": "passed"
+}

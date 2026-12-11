@@ -2,6 +2,7 @@
 param(
   [string]$Configuration = "Debug",
   [string]$TestProject = "",
+  [string]$TestAssemblyPath = "",
   [string]$OutputDirectory = ""
 )
 
@@ -26,21 +27,30 @@ elseif (-not [IO.Path]::IsPathRooted($OutputDirectory)) {
 New-Item -ItemType Directory -Force -Path $OutputDirectory | Out-Null
 
 $logPath = Join-Path $OutputDirectory "project-quality-list-tests.log"
-$arguments = @(
-  "test",
-  $TestProject,
-  "-c",
-  $Configuration,
-  "--no-build",
-  "--list-tests"
-)
+$discoveryMode = "project-no-build"
+$assemblySha256 = $null
+if ([string]::IsNullOrWhiteSpace($TestAssemblyPath)) {
+  $arguments = @("test", $TestProject, "-c", $Configuration, "--no-build", "--list-tests")
+}
+else {
+  if (-not [IO.Path]::IsPathRooted($TestAssemblyPath)) {
+    $TestAssemblyPath = Join-Path $repositoryRoot $TestAssemblyPath
+  }
+  $TestAssemblyPath = [IO.Path]::GetFullPath($TestAssemblyPath)
+  if (-not (Test-Path -LiteralPath $TestAssemblyPath -PathType Leaf)) {
+    throw "Test assembly does not exist: '$TestAssemblyPath'."
+  }
+  $discoveryMode = "explicit-built-assembly"
+  $assemblySha256 = (Get-FileHash -LiteralPath $TestAssemblyPath -Algorithm SHA256).Hash.ToLowerInvariant()
+  $arguments = @("vstest", $TestAssemblyPath, "--ListTests")
+}
 
 $lines = & dotnet @arguments 2>&1
 $exitCode = $LASTEXITCODE
 $lines | Set-Content -LiteralPath $logPath -Encoding utf8
 if ($exitCode -ne 0) {
   $lines | ForEach-Object { Write-Host $_ }
-  throw "dotnet test --list-tests failed with exit code $exitCode."
+  throw "Test discovery ($discoveryMode) failed with exit code $exitCode."
 }
 
 $tests = @(
@@ -60,7 +70,7 @@ $classes = @(
 )
 
 if ($tests.Count -eq 0 -or $classes.Count -eq 0) {
-  throw "No ProjectQuality tests were discovered from '$TestProject'."
+  throw "No ProjectQuality tests were discovered ($discoveryMode)."
 }
 
 $definitions = @(
@@ -100,6 +110,9 @@ $record = [pscustomobject][ordered]@{
   generatedAtUtc = [DateTime]::UtcNow.ToString("O")
   configuration = $Configuration
   testProject = [IO.Path]::GetRelativePath($repositoryRoot, $TestProject).Replace("\", "/")
+  discoveryMode = $discoveryMode
+  testAssemblyPath = $TestAssemblyPath
+  testAssemblySha256 = $assemblySha256
   testCount = $tests.Count
   classCount = $classes.Count
   listTestsLogPath = [IO.Path]::GetRelativePath($repositoryRoot, $logPath).Replace("\", "/")

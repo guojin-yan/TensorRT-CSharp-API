@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "records": [
+    {
+      "kind": "production",
+      "sha256": "804a4f54783d1b6dd311a428079fb258b94e66b2a2c0842e58162d35dbf31203",
+      "faultHookPresent": false
+    },
+    {
+      "kind": "test",
+      "sha256": "38175d67c0afae600a69764351cfef6195a997d86844a713cb5cd0a8c35dc602",
+      "faultHookPresent": true
+    }
+  ],
+  "nativeLabelArgumentCorrection": "Quoted 12.9 after PowerShell split unquoted argument; fixed explicit CUDA root stayed 12.9 and rebuild bytes are identical",
+  "productionPackagedBytesUnchanged": true,
+  "nativeSourceUnchangedSinceCandidate12": true
+}

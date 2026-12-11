@@ -1,0 +1,101 @@
+{
+  "toolsSuccessfulRecoveries": 128,
+  "formalGatesPromoted": false,
+  "sharedBudgetCases": [
+    {
+      "name": "tools-constructor-reservation",
+      "exceptionType": "System.ArgumentOutOfRangeException",
+      "code": null,
+      "bothByteDiagnosticsComplete": true
+    },
+    {
+      "name": "tools-input-host",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "bothByteDiagnosticsComplete": true
+    },
+    {
+      "name": "tools-input-device",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "bothByteDiagnosticsComplete": true
+    },
+    {
+      "name": "tools-host-output-host",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "bothByteDiagnosticsComplete": true
+    },
+    {
+      "name": "tools-host-output-device",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "bothByteDiagnosticsComplete": true
+    },
+    {
+      "name": "tools-device-output-host",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "bothByteDiagnosticsComplete": true
+    },
+    {
+      "name": "tools-device-output-device",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "bothByteDiagnosticsComplete": true
+    },
+    {
+      "name": "core-host-input",
+      "exceptionType": "System.ArgumentOutOfRangeException",
+      "code": null,
+      "bothByteDiagnosticsComplete": true
+    },
+    {
+      "name": "core-device-input",
+      "exceptionType": "System.ArgumentOutOfRangeException",
+      "code": null,
+      "bothByteDiagnosticsComplete": true
+    },
+    {
+      "name": "core-host-output",
+      "exceptionType": "System.InvalidOperationException",
+      "code": null,
+      "bothByteDiagnosticsComplete": true
+    },
+    {
+      "name": "core-native-alignment",
+      "exceptionType": "System.InvalidOperationException",
+      "code": null,
+      "bothByteDiagnosticsComplete": true
+    },
+    {
+      "name": "tools-native-growth",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "bothByteDiagnosticsComplete": true
+    }
+  ],
+  "pinnedTransferAllocationBytes": 0,
+  "sourceProductUnchangedDuringLinuxValidation": true,
+  "blockedGpuConcurrentDisposePassed": true,
+  "qualityFailed": 0,
+  "toolsExpectedResultValidationFailures": 128,
+  "qualityPassed": 130,
+  "qualitySkipped": 0,
+  "ownedOutputLiveCountAndBytesAfterDispose": 0,
+  "coreDynamicSteadyRuns": 1000,
+  "numericOutputsExact": true,
+  "nativeObservedMessages": [
+    {
+      "Name": "core-native-alignment",
+      "Message": "Synchronous dynamic inference failed; session is faulted. IExecutionContext::enqueueV3 returned false. Native output allocator CUDA allocation failed: Dynamic output device budget exceeded, including alignment and growth peak: requestedBytes=65536, alignmentBytes=512, allocationBytes=66047, liveBytes=0, peakBytes=66047, limitBytes=65536. "
+    },
+    {
+      "Name": "tools-native-growth",
+      "Message": "Synchronous dynamic inference failed; session is faulted. IExecutionContext::enqueueV3 returned false. Native output allocator CUDA allocation failed: Dynamic output device budget exceeded, including alignment and growth peak: requestedBytes=65536, alignmentBytes=512, allocationBytes=66047, liveBytes=4607, peakBytes=70654, limitBytes=66560. "
+    }
+  ],
+  "status": "passed",
+  "schemaVersion": 1,
+  "candidate": "4.0.1-dev.20261210.12"
+}

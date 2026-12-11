@@ -10,5 +10,12 @@
     <GenerateDocumentationFile>true</GenerateDocumentationFile>
     <NoWarn>$(NoWarn);1591</NoWarn>
     <IsPackable>false</IsPackable>
+    <DefineConstants>$(DefineConstants);JYPPX_YOLO26_TOOLS</DefineConstants>
   </PropertyGroup>
+  <ItemGroup Condition="'$(JYPPXYolo26ToolsPackageVersion)' == ''">
+    <ProjectReference Include="../../src/JYPPX.TensorRtSharp.Tools/JYPPX.TensorRtSharp.Tools.csproj" />
+  </ItemGroup>
+  <ItemGroup Condition="'$(JYPPXYolo26ToolsPackageVersion)' != ''">
+    <PackageReference Include="JYPPX.TensorRT.CSharp.API.Tools" Version="[$(JYPPXYolo26ToolsPackageVersion)]" />
+  </ItemGroup>
 </Project>

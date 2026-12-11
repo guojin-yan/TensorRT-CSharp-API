@@ -1,0 +1,265 @@
+{
+  "task": "segment",
+  "status": "ort-reference-passed",
+  "modelSha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+  "opset": 20,
+  "upstreamAutomaticOpset": 22,
+  "opsetSelectionReason": "TorchScript supported-symbolic ceiling 20",
+  "onnxSha256": "0ab88ec43c823e482410b76596bc5de3e0bf933dd2fdef273bf7eb3b331d9067",
+  "sizeBytes": 11197969,
+  "contractSha256": "e612482086ab270e1d55bf24566ee7f60e5d63a3e0228b4a2982b83da50388a1",
+  "graphSignatureSha256": "cd7de5c7db7fd4e86933a0dfbbb54cfe3691f3ab65c2e8d23a33134fdaa366fe",
+  "operators": [
+    "ai.onnx::Add",
+    "ai.onnx::And",
+    "ai.onnx::Cast",
+    "ai.onnx::Concat",
+    "ai.onnx::Constant",
+    "ai.onnx::ConstantOfShape",
+    "ai.onnx::Conv",
+    "ai.onnx::ConvTranspose",
+    "ai.onnx::Div",
+    "ai.onnx::Equal",
+    "ai.onnx::Expand",
+    "ai.onnx::Flatten",
+    "ai.onnx::Floor",
+    "ai.onnx::Gather",
+    "ai.onnx::GatherElements",
+    "ai.onnx::Greater",
+    "ai.onnx::GreaterOrEqual",
+    "ai.onnx::Identity",
+    "ai.onnx::Less",
+    "ai.onnx::MatMul",
+    "ai.onnx::Max",
+    "ai.onnx::MaxPool",
+    "ai.onnx::Min",
+    "ai.onnx::Mod",
+    "ai.onnx::Mul",
+    "ai.onnx::Or",
+    "ai.onnx::Pad",
+    "ai.onnx::Range",
+    "ai.onnx::ReduceMax",
+    "ai.onnx::ReduceMin",
+    "ai.onnx::ReduceSum",
+    "ai.onnx::Reshape",
+    "ai.onnx::Resize",
+    "ai.onnx::Round",
+    "ai.onnx::Shape",
+    "ai.onnx::Sigmoid",
+    "ai.onnx::Slice",
+    "ai.onnx::Softmax",
+    "ai.onnx::Split",
+    "ai.onnx::Sub",
+    "ai.onnx::TopK",
+    "ai.onnx::Transpose",
+    "ai.onnx::Unsqueeze",
+    "ai.onnx::Where"
+  ],
+  "nodeCount": 824,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "num_detections",
+      "dtype": "INT32",
+      "shape": [
+        1
+      ],
+      "maximumElements": 1,
+      "maximumBytes": 4
+    },
+    {
+      "name": "boxes",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        100,
+        4
+      ],
+      "maximumElements": 400,
+      "maximumBytes": 1600
+    },
+    {
+      "name": "scores",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        100
+      ],
+      "maximumElements": 100,
+      "maximumBytes": 400
+    },
+    {
+      "name": "class_ids",
+      "dtype": "INT32",
+      "shape": [
+        1,
+        100
+      ],
+      "maximumElements": 100,
+      "maximumBytes": 400
+    },
+    {
+      "name": "masks",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        100,
+        "source_height",
+        "source_width"
+      ],
+      "maximumElements": 419430400,
+      "maximumBytes": 419430400
+    }
+  ],
+  "onnxChecker": "passed",
+  "references": [
+    {
+      "case": "segment.10.landscape-non32",
+      "inputShape": [
+        1,
+        35,
+        67,
+        3
+      ],
+      "decodedRgbSha256": "bcfef150bcbce824480eaaa0b60b6673627c8bdd92ade6a1a13002137bb40b06",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 7.748603820800781e-07,
+          "minimumBoxIoU": 0.9999988675117493,
+          "worstBox": {
+            "index": 0,
+            "actual": [
+              58.31920623779297,
+              8.868734359741211,
+              66.99559020996094,
+              27.987958908081055
+            ],
+            "expected": [
+              58.3192024230957,
+              8.868729591369629,
+              66.99559020996094,
+              27.987953186035156
+            ]
+          },
+          "paddingIsCanonical": true,
+          "minimumMaskIoU": 1.0,
+          "paddingMasksAreZero": true
+        },
+        "passed": true
+      },
+      "actualDetectionCount": 3,
+      "zeroImage": false,
+      "kind": "landscape-non32",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "segment.11.portrait-non32",
+      "inputShape": [
+        1,
+        67,
+        35,
+        3
+      ],
+      "decodedRgbSha256": "f1c2d699b0bf766158e32272a9309bda5bc3729f63fc72029968434ba12503d4",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0,
+          "minimumBoxIoU": 1.0,
+          "paddingIsCanonical": true,
+          "minimumMaskIoU": 1.0,
+          "paddingMasksAreZero": true
+        },
+        "passed": true
+      },
+      "actualDetectionCount": 0,
+      "zeroImage": false,
+      "kind": "portrait-non32",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "segment.12.white-square-non32",
+      "inputShape": [
+        1,
+        641,
+        641,
+        3
+      ],
+      "decodedRgbSha256": "792c8ccfb16f63a3b6f5d6aecad728bc6a0c1fbbe78ff56824f2836f71bb4215",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0,
+          "minimumBoxIoU": 1.0,
+          "paddingIsCanonical": true,
+          "minimumMaskIoU": 1.0,
+          "paddingMasksAreZero": true
+        },
+        "passed": true
+      },
+      "actualDetectionCount": 0,
+      "zeroImage": false,
+      "kind": "white-square-non32",
+      "randomSeed": null,
+      "sourceFileSha256": null
+    },
+    {
+      "case": "segment.13.noise-non32",
+      "inputShape": [
+        1,
+        257,
+        513,
+        3
+      ],
+      "decodedRgbSha256": "0935a86f57e63277efb9812b3af92acc4d04843debd576fc65a3a97126b76e3e",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0,
+          "minimumBoxIoU": 1.0,
+          "paddingIsCanonical": true,
+          "minimumMaskIoU": 1.0,
+          "paddingMasksAreZero": true
+        },
+        "passed": true
+      },
+      "actualDetectionCount": 0,
+      "zeroImage": false,
+      "kind": "noise-non32",
+      "randomSeed": 20261209,
+      "sourceFileSha256": null
+    }
+  ],
+  "tensorrt": {
+    "status": "pending"
+  },
+  "operatorConclusion": "profile-reference-pending",
+  "inputMatrix": "portrait-landscape-white-noise",
+  "baselineReportSha256": "9014be17e1c35791817dd7100ef16433abba7add369d9523d77343fa73a38753"
+}

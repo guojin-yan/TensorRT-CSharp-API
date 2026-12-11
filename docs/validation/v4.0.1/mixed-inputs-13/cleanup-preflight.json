@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T07:39:29.6340105+00:00",
+  "resolvedAbsolute": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-mixed-inputs-13",
+  "expectedParent": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp",
+  "owner": "ea2571747926436ab0c08dd18e5b0222",
+  "ownershipMatched": true,
+  "links": 0,
+  "activeTaskProcesses": 0,
+  "files": 9291,
+  "logicalBytes": 2564687415.0,
+  "deletionScope": "Only completed task root on E",
+  "retainedEvidenceOutsideRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\mixed-inputs-13",
+  "initialCombinedCleanupCommand": "Automatic review rejected with blocked by policy; split into separate read-only preflight and literal target cleanup"
+}

@@ -9,8 +9,10 @@ using JYPPX.TensorRtSharp;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Contains independent engine reload, capability and binding diagnostics.</summary>
 public sealed class OnnxLoadedEngineDiagnostics
 {
+    /// <summary>Creates onnx loaded engine diagnostics from the supplied values.</summary>
     public OnnxLoadedEngineDiagnostics(
         bool attempted,
         bool succeeded,
@@ -53,6 +55,7 @@ public sealed class OnnxLoadedEngineDiagnostics
         LayerInfoArtifact = layerInfoArtifact ?? OnnxEngineLayerInfoArtifact.Empty;
     }
 
+    /// <summary>Gets an empty record with no observed execution evidence.</summary>
     public static OnnxLoadedEngineDiagnostics Empty { get; } = new OnnxLoadedEngineDiagnostics(
         attempted: false,
         succeeded: false,
@@ -72,41 +75,60 @@ public sealed class OnnxLoadedEngineDiagnostics
         readbackSha256: string.Empty,
         evidenceBoundary: string.Empty);
 
+    /// <summary>Gets attempted.</summary>
     public bool Attempted { get; }
 
+    /// <summary>Gets succeeded.</summary>
     public bool Succeeded { get; }
 
+    /// <summary>Gets diagnostics state.</summary>
     public string DiagnosticsState { get; }
 
+    /// <summary>Gets failure reason.</summary>
     public string FailureReason { get; }
 
+    /// <summary>Gets engine name.</summary>
     public string EngineName { get; }
 
+    /// <summary>Gets io tensor count.</summary>
     public int IOTensorCount { get; }
 
+    /// <summary>Gets layer count.</summary>
     public int LayerCount { get; }
 
+    /// <summary>Gets optimization profile count.</summary>
     public int OptimizationProfileCount { get; }
 
+    /// <summary>Gets device memory size in bytes.</summary>
     public ulong DeviceMemorySizeInBytes { get; }
 
+    /// <summary>Gets auxiliary stream count.</summary>
     public int AuxiliaryStreamCount { get; }
 
+    /// <summary>Gets capability.</summary>
     public string Capability { get; }
 
+    /// <summary>Gets profiling verbosity.</summary>
     public string ProfilingVerbosity { get; }
 
+    /// <summary>Gets inspector information length.</summary>
     public int InspectorInformationLength { get; }
 
+    /// <summary>Gets io tensor summaries.</summary>
     public IReadOnlyList<string> IOTensorSummaries { get; }
 
+    /// <summary>Gets the fingerprint calculated from actual readback data.</summary>
     public string ReadbackFingerprint { get; }
 
+    /// <summary>Gets the SHA256 calculated from actual readback data.</summary>
     public string ReadbackSha256 { get; }
 
+    /// <summary>Gets the limits on claims supported by these observations.</summary>
     public string EvidenceBoundary { get; }
 
+    /// <summary>Gets binding metadata.</summary>
     public OnnxEngineBindingMetadata BindingMetadata { get; }
 
+    /// <summary>Gets layer info artifact.</summary>
     public OnnxEngineLayerInfoArtifact LayerInfoArtifact { get; }
 }

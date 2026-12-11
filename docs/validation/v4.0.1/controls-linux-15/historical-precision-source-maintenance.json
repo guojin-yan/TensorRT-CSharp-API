@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T11:02:55.725623+00:00",
+  "status": "passed-current-source-maintenance-only",
+  "originalRecordPath": "samples/assets/tensorrtexec-yolov8n-cls-precision-policy-runtime-evidence.json",
+  "originalRecordBeforeSha256": "d3b07be0a2445541be26e403336aae8359e888caa0f2cfca96bf176b866eeaee",
+  "originalRecordAfterSha256": "078d3da52e5417d2008a614141219b481d28f299ea230be6fcf9f9ea33ba532d",
+  "originalExactBytesPreserved": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/historical-precision-record-before-maintenance.json",
+    "sha256": "d3b07be0a2445541be26e403336aae8359e888caa0f2cfca96bf176b866eeaee"
+  },
+  "historicalRuntimeAndAllOtherTopLevelFieldsUnchanged": true,
+  "currentBuilderConfigurationSha256": "d80a8b76960d899aa20a46b84a3576113de3ed2c6105f9c6e17fd15e90972006",
+  "currentDiagnosticsSha256": "e28cb8a0b85063e7a68b15f08502b3581a97d373683c173b41572018275247a5",
+  "actualCurrentBuildAndHelpEvidence": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/historical-precision-source-maintenance-build-help.json",
+    "sha256": "2befd2323291b875ffb11ebf97dcf0fb0fe3a53cd444a9b3e1ed0c36571c9066"
+  },
+  "historicalGpuScenarioRerun": false
+}

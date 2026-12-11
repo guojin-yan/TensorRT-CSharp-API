@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-api-baseline-10",
+  "owner": "5f1b81cf1606437da7a4a69449699e4c",
+  "files": 22,
+  "logicalBytes": 357362.0,
+  "recordedAtUtc": "2026-12-09T14:00:35.4358920+00:00",
+  "removed": true,
+  "retainedEvidence": "API comparison, negative control, documentation compilation, DocFX, source and cleanup JSON",
+  "originalBaselineAndSharedArchivesUntouched": true
+}

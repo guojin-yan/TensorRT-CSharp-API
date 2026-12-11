@@ -1,0 +1,2363 @@
+{
+  "task": "semantic",
+  "status": "onnx-checked-reference-not-requested",
+  "modelSha256": "eae8ff0d95bf96863c59c40bade61037870c7a39f2c53a8c49fd1b5022ed331d",
+  "opset": 20,
+  "upstreamAutomaticOpset": 22,
+  "opsetSelectionReason": "TorchScript supported-symbolic ceiling 20",
+  "onnxSha256": "8dc8e6d38047491fe01eedc3516fec5aeb2a8ea2e35ada84f30a0078aaa577fe",
+  "sizeBytes": 149968471,
+  "contractSha256": "04627b7a9c0ef7f3d8a57e3e19547b2357b88c991ae0f929c0646cee37484a80",
+  "graphSignatureSha256": "b0b3e9ecaa82513002215ba1f408a876d8ea39a3c861d6b4f801884fe9ffdef4",
+  "operators": [
+    "ai.onnx::Add",
+    "ai.onnx::ArgMax",
+    "ai.onnx::Cast",
+    "ai.onnx::Concat",
+    "ai.onnx::Constant",
+    "ai.onnx::Conv",
+    "ai.onnx::Div",
+    "ai.onnx::Floor",
+    "ai.onnx::Gather",
+    "ai.onnx::GreaterOrEqual",
+    "ai.onnx::Identity",
+    "ai.onnx::Less",
+    "ai.onnx::MatMul",
+    "ai.onnx::Max",
+    "ai.onnx::MaxPool",
+    "ai.onnx::Min",
+    "ai.onnx::Mul",
+    "ai.onnx::Or",
+    "ai.onnx::Pad",
+    "ai.onnx::Range",
+    "ai.onnx::ReduceMin",
+    "ai.onnx::Reshape",
+    "ai.onnx::Resize",
+    "ai.onnx::Round",
+    "ai.onnx::Shape",
+    "ai.onnx::Sigmoid",
+    "ai.onnx::Slice",
+    "ai.onnx::Softmax",
+    "ai.onnx::Split",
+    "ai.onnx::Sub",
+    "ai.onnx::Transpose",
+    "ai.onnx::Where"
+  ],
+  "nodeCount": 652,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "class_map",
+      "dtype": "INT32",
+      "shape": [
+        1,
+        "source_height",
+        "source_width"
+      ],
+      "maximumElements": 4194304,
+      "maximumBytes": 16777216
+    }
+  ],
+  "onnxChecker": "passed",
+  "references": [],
+  "tensorrt": {
+    "version": "10.11.0.33",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "status": "build-reload-passed-reference-not-requested",
+    "parser": "passed",
+    "parserErrors": [],
+    "precision": "fp32",
+    "tf32": "disabled",
+    "build": "passed",
+    "reload": "passed",
+    "cases": [],
+    "runnerSourceSha256": "0835b3cf960ab4fdb4a8480008884bf26f7597dd883cc7493726b33f52da4efa",
+    "nativeDiagnostics": [],
+    "networkPrecisionPolicy": "strongly-typed-original-onnx-types",
+    "contractFp32PrecisionConstraints": [],
+    "engineSha256": "8f875b1ef8a93a265761319d4db0acf3928d93f596c794aca32be00196ceab0e",
+    "engineBytes": 191981212,
+    "engineIo": [
+      {
+        "name": "images",
+        "dtype": "DataType.UINT8",
+        "shape": [
+          1,
+          -1,
+          -1,
+          3
+        ]
+      },
+      {
+        "name": "class_map",
+        "dtype": "DataType.INT32",
+        "shape": [
+          1,
+          -1,
+          -1
+        ]
+      }
+    ],
+    "layerInfoSha256": "a9c78d4d01c9fd8cef996664de67d22ccab2d06e1b0680dea64ed257f7f80dd4",
+    "layerCount": 376,
+    "actualLayerPrecision": {
+      "fp16OutputLayers": 0,
+      "fp32OutputLayers": 372,
+      "fp16ComputeOutputLayers": 0,
+      "fp16ComputeLayers": [],
+      "integerOrOtherLayers": 4,
+      "fp32Layers": [
+        {
+          "name": "__myl_CastTran_myl1_1",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveMoveMoveMoveCastIotaCastIotaCastMulAddMulAddMulSubCastMulSubCastMulDivCastMulSubCastEtc_myl1_2",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.0/conv/Conv",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.0/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.0/act/Sigmoid), PWN(/model.0/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl5_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl7_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.2/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl10_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.0/cv2/conv/Conv || /model.2/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl12_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.2/m.0/cv1/act/Sigmoid), PWN(/model.2/m.0/cv1/act/Mul))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.0/m/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl15_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.0/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.2/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.2/m.0/m/m.0/cv2/act/Mul)), PWN(/model.2/m.0/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.2/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.2/m.0/m/m.0/cv2/act/Mul)), PWN(/model.2/m.0/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl19_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.2/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.2/m.0/m/m.0/cv2/act/Mul)), PWN(/model.2/m.0/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.0/m/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl22_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.0/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl24_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl25_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.0/m/m.1/Add_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.0/cv3/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.2/m.0/cv3/act/Sigmoid), PWN(/model.2/m.0/cv3/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl29_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.1/cv2/conv/Conv || /model.2/m.1/cv1/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to /model.2/m.1/cv2/conv/Conv || /model.2/m.1/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl32_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.2/m.1/cv1/act/Sigmoid), PWN(/model.2/m.1/cv1/act/Mul))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.1/m/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl35_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.1/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.2/m.1/m/m.0/cv2/act/Sigmoid), PWN(/model.2/m.1/m/m.0/cv2/act/Mul)), PWN(/model.2/m.1/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.2/m.1/m/m.0/cv2/act/Sigmoid), PWN(/model.2/m.1/m/m.0/cv2/act/Mul)), PWN(/model.2/m.1/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl39_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.2/m.1/m/m.0/cv2/act/Sigmoid), PWN(/model.2/m.1/m/m.0/cv2/act/Mul)), PWN(/model.2/m.1/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.1/m/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl42_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.1/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl44_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl45_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.1/m/m.1/Add_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/m.1/cv3/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.2/m.1/cv3/act/Sigmoid), PWN(/model.2/m.1/cv3/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl49_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/Slice_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/Slice_1_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.2/cv2/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl53_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.3/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl55_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/cv1/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl57_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.4/cv1/act/Sigmoid), PWN(/model.4/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.0/cv2/conv/Conv || /model.4/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to /model.4/m.0/cv2/conv/Conv || /model.4/m.0/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl61_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.4/m.0/cv1/act/Sigmoid), PWN(/model.4/m.0/cv1/act/Mul))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.0/m/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl64_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.0/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.4/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.4/m.0/m/m.0/cv2/act/Mul)), PWN(/model.4/m.0/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.4/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.4/m.0/m/m.0/cv2/act/Mul)), PWN(/model.4/m.0/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl68_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.4/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.4/m.0/m/m.0/cv2/act/Mul)), PWN(/model.4/m.0/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.0/m/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl71_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.0/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl73_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl74_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.4/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.4/m.0/m/m.1/cv2/act/Mul)), PWN(/model.4/m.0/m/m.1/Add))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.0/cv3/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl77_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.1/cv2/conv/Conv || /model.4/m.1/cv1/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl79_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.4/m.1/cv1/act/Sigmoid), PWN(/model.4/m.1/cv1/act/Mul))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.1/m/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl82_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.1/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.4/m.1/m/m.0/cv2/act/Sigmoid), PWN(/model.4/m.1/m/m.0/cv2/act/Mul)), PWN(/model.4/m.1/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.4/m.1/m/m.0/cv2/act/Sigmoid), PWN(/model.4/m.1/m/m.0/cv2/act/Mul)), PWN(/model.4/m.1/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl86_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.4/m.1/m/m.0/cv2/act/Sigmoid), PWN(/model.4/m.1/m/m.0/cv2/act/Mul)), PWN(/model.4/m.1/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.1/m/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl89_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.1/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl91_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl92_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.4/m.1/m/m.1/cv2/act/Sigmoid), PWN(/model.4/m.1/m/m.1/cv2/act/Mul)), PWN(/model.4/m.1/m/m.1/Add))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/m.1/cv3/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl95_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/Slice_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/Slice_1_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.4/cv2/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl99_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.5/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.5/act/Sigmoid), PWN(/model.5/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl102_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.6/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/cv1/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.6/cv1/act/Sigmoid), PWN(/model.6/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl106_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.6/cv1/act/Sigmoid), PWN(/model.6/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.0/cv2/conv/Conv || /model.6/m.0/cv1/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.6/m.0/cv1/act/Sigmoid), PWN(/model.6/m.0/cv1/act/Mul))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl110_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.0/m/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl112_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.0/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.6/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.0/cv2/act/Mul)), PWN(/model.6/m.0/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.6/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.0/cv2/act/Mul)), PWN(/model.6/m.0/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl116_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.6/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.0/cv2/act/Mul)), PWN(/model.6/m.0/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.0/m/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl119_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.0/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl121_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl122_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.6/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.1/cv2/act/Mul)), PWN(/model.6/m.0/m/m.1/Add))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.0/cv3/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl125_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.1/cv2/conv/Conv || /model.6/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.6/m.1/cv1/act/Sigmoid), PWN(/model.6/m.1/cv1/act/Mul))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl128_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.1/m/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl130_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.1/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.6/m.1/m/m.0/cv2/act/Sigmoid), PWN(/model.6/m.1/m/m.0/cv2/act/Mul)), PWN(/model.6/m.1/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.6/m.1/m/m.0/cv2/act/Sigmoid), PWN(/model.6/m.1/m/m.0/cv2/act/Mul)), PWN(/model.6/m.1/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl134_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.6/m.1/m/m.0/cv2/act/Sigmoid), PWN(/model.6/m.1/m/m.0/cv2/act/Mul)), PWN(/model.6/m.1/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.1/m/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl137_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.1/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl139_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl140_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.6/m.1/m/m.1/cv2/act/Sigmoid), PWN(/model.6/m.1/m/m.1/cv2/act/Mul)), PWN(/model.6/m.1/m/m.1/Add))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/m.1/cv3/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl143_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/Slice_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/Slice_1_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.6/cv2/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl147_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.7/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.7/act/Sigmoid), PWN(/model.7/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl150_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/cv1/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.8/cv1/act/Sigmoid), PWN(/model.8/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl154_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.8/cv1/act/Sigmoid), PWN(/model.8/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.0/cv2/conv/Conv || /model.8/m.0/cv1/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to /model.8/m.0/cv2/conv/Conv || /model.8/m.0/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl158_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.8/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/cv1/act/Mul))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.0/m/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.8/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.0/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl162_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.0/m/m.0/cv2/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.0/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl165_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.0/m/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.8/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl168_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.0/m/m.1/cv2/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.0/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl171_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl172_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.8/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv2/act/Mul)), PWN(/model.8/m.0/m/m.1/Add))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.0/cv3/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.0/cv3/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl176_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.1/cv2/conv/Conv || /model.8/m.1/cv1/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to /model.8/m.1/cv2/conv/Conv || /model.8/m.1/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl179_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.8/m.1/cv1/act/Sigmoid), PWN(/model.8/m.1/cv1/act/Mul))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.1/m/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.8/m.1/m/m.0/cv1/act/Sigmoid), PWN(/model.8/m.1/m/m.0/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl183_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.1/m/m.0/cv2/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.1/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl186_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.1/m/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.8/m.1/m/m.1/cv1/act/Sigmoid), PWN(/model.8/m.1/m/m.1/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl189_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.1/m/m.1/cv2/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.1/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl192_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl193_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.8/m.1/m/m.1/cv2/act/Sigmoid), PWN(/model.8/m.1/m/m.1/cv2/act/Mul)), PWN(/model.8/m.1/m/m.1/Add))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.1/cv3/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/m.1/cv3/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl197_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/Slice_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/Slice_1_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.8/cv2/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.8/cv2/act/Sigmoid), PWN(/model.8/cv2/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl202_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.9/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/cv1/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.9/m/MaxPool",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m/MaxPool",
+          "type": "CaskPooling",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m_1/MaxPool",
+          "type": "CaskPooling",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m_2/MaxPool",
+          "type": "CaskPooling",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/cv1/conv/Conv_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m/MaxPool_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/m_1/MaxPool_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.9/cv2/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.9/cv2/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.9/cv2/act/Sigmoid), PWN(/model.9/cv2/act/Mul)), PWN(/model.9/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl215_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.10/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/cv1/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.10/cv1/act/Sigmoid), PWN(/model.10/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl219_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/Split_375",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.0/attn/qkv/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.0/attn/Reshape",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.0/attn/Split_381",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.0/attn/Reshape_2",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.0/attn/pe/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveSlicSlic_myl226_0",
+          "type": "kgen",
+          "format": "Float Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_Tran_myl226_1",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model_10/m/m_0/attn/MatMul_myl226_2",
+          "type": "gemm",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MaxrSubExpSum_myl226_3",
+          "type": "kgen",
+          "format": "Float Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_DivMulTran_myl226_4",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model_10/m/m_0/attn/MatMul_1_myl226_5",
+          "type": "gemm",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_Add_myl226_6",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.0/attn/proj/conv/Conv + /model.10/m/m.0/Add",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to /model.10/m/m.0/attn/proj/conv/Conv + /model.10/m/m.0/Add",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.10/m/m.0/ffn/ffn.0/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.0/ffn/ffn.0/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.10/m/m.0/ffn/ffn.0/act/Sigmoid), PWN(/model.10/m/m.0/ffn/ffn.0/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl232_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.0/ffn/ffn.1/conv/Conv + /model.10/m/m.0/Add_1",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to /model.10/m/m.0/ffn/ffn.1/conv/Conv + /model.10/m/m.0/Add_1",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.1/attn/qkv/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.1/attn/Reshape",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.1/attn/Split_392",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.1/attn/Reshape_2",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.1/attn/pe/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveSlicSlic_myl240_0",
+          "type": "kgen",
+          "format": "Float Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_Tran_myl240_1",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model_10/m/m_1/attn/MatMul_myl240_2",
+          "type": "gemm",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MaxrSubExpSum_myl240_3",
+          "type": "kgen",
+          "format": "Float Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_DivMulTran_myl240_4",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model_10/m/m_1/attn/MatMul_1_myl240_5",
+          "type": "gemm",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_Add_myl240_6",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.1/attn/proj/conv/Conv + /model.10/m/m.1/Add",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to /model.10/m/m.1/attn/proj/conv/Conv + /model.10/m/m.1/Add",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.10/m/m.1/ffn/ffn.0/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.1/ffn/ffn.0/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.10/m/m.1/ffn/ffn.0/act/Sigmoid), PWN(/model.10/m/m.1/ffn/ffn.0/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl246_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.1/ffn/ffn.1/conv/Conv + /model.10/m/m.1/Add_1",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/Split_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/m/m.1/Add_1_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.10/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.10/cv2/act/Sigmoid), PWN(/model.10/cv2/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl252_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.11/Resize",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.11/Resize",
+          "type": "Resize",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.11/Resize_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/cv1/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.13/cv1/act/Sigmoid), PWN(/model.13/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl258_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.13/cv1/act/Sigmoid), PWN(/model.13/cv1/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/m.0/cv2/conv/Conv || /model.13/m.0/cv1/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.13/m.0/cv1/act/Sigmoid), PWN(/model.13/m.0/cv1/act/Mul))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl262_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/m.0/m/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl264_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/m.0/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.13/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.0/cv2/act/Mul)), PWN(/model.13/m.0/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.13/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.0/cv2/act/Mul)), PWN(/model.13/m.0/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl268_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.13/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.0/cv2/act/Mul)), PWN(/model.13/m.0/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/m.0/m/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl271_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/m.0/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl273_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl274_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.13/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.1/cv2/act/Mul)), PWN(/model.13/m.0/m/m.1/Add))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/m.0/cv3/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl277_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/m.1/cv2/conv/Conv || /model.13/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.13/m.1/cv1/act/Sigmoid), PWN(/model.13/m.1/cv1/act/Mul))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl280_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/m.1/m/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl282_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/m.1/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.13/m.1/m/m.0/cv2/act/Sigmoid), PWN(/model.13/m.1/m/m.0/cv2/act/Mul)), PWN(/model.13/m.1/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.13/m.1/m/m.0/cv2/act/Sigmoid), PWN(/model.13/m.1/m/m.0/cv2/act/Mul)), PWN(/model.13/m.1/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl286_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.13/m.1/m/m.0/cv2/act/Sigmoid), PWN(/model.13/m.1/m/m.0/cv2/act/Mul)), PWN(/model.13/m.1/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/m.1/m/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl289_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/m.1/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl291_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl292_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.13/m.1/m/m.1/cv2/act/Sigmoid), PWN(/model.13/m.1/m/m.1/cv2/act/Mul)), PWN(/model.13/m.1/m/m.1/Add))",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/m.1/cv3/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl295_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/Slice_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/Slice_1_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.13/cv2/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.13/cv2/act/Sigmoid), PWN(/model.13/cv2/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl300_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.14/Resize",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.14/Resize",
+          "type": "Resize",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.14/Resize_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/cv1/conv/Conv",
+          "type": "CaskGemmConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl305_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.16/m.0/cv2/conv/Conv || /model.16/m.0/cv1/conv/Conv",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/m.0/cv2/conv/Conv || /model.16/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to /model.16/m.0/cv2/conv/Conv || /model.16/m.0/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl309_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.16/m.0/m/m.0/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/m.0/m/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl312_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/m.0/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.16/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv2/act/Mul)), PWN(/model.16/m.0/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl315_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.16/m.0/m/m.1/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/m.0/m/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl318_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/m.0/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl320_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.16/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv2/act/Mul)), PWN(/model.16/m.0/m/m.1/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl322_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.16/m.0/cv3/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/m.0/cv3/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl325_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/m.1/cv2/conv/Conv || /model.16/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 0 to /model.16/m.1/cv2/conv/Conv || /model.16/m.1/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl328_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.16/m.1/m/m.0/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/m.1/m/m.0/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl331_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/m.1/m/m.0/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.16/m.1/m/m.0/cv2/act/Sigmoid), PWN(/model.16/m.1/m/m.0/cv2/act/Mul)), PWN(/model.16/m.1/m/m.0/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl334_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.16/m.1/m/m.1/cv1/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/m.1/m/m.1/cv1/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl337_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/m.1/m/m.1/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl339_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.16/m.1/m/m.1/cv2/act/Sigmoid), PWN(/model.16/m.1/m/m.1/cv2/act/Mul)), PWN(/model.16/m.1/m/m.1/Add))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMulAdd_myl341_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.16/m.1/cv3/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/m.1/cv3/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl344_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/Slice_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/Slice_1_output_0 copy",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.16/cv2/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.16/cv2/act/Sigmoid), PWN(/model.16/cv2/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl349_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.17/classifier/classifier.0/conv/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.17/classifier/classifier.0/conv/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.17/classifier/classifier.0/act/Sigmoid), PWN(/model.17/classifier/classifier.0/act/Mul))",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_MoveNegExpAddDivMul_myl353_0",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.17/classifier/classifier.1/Conv",
+          "type": "NoOp",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.17/classifier/classifier.1/Conv",
+          "type": "CaskConvolution",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.17/Resize",
+          "type": "Resize",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "jyppx/Slice_201",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "jyppx/Resize_206",
+          "type": "Resize",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_Topk_myl359_1",
+          "type": "kgen",
+          "format": "Float Int32",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        }
+      ]
+    }
+  },
+  "operatorConclusion": "standard-op-build-serialize-reload-verified-runtime-not-requested",
+  "referenceNotRequiredForScalePreflight": true,
+  "evidenceCorrection": {
+    "recordedAtUtc": "2026-12-09T02:28:00.6538652+00:00",
+    "reason": "Build-only performed no runtime/reference case; correct the conclusion wording without changing native outcomes or the original runner SHA256.",
+    "originalOperatorConclusion": "standard-op-build-reload-gpu-verified"
+  }
+}

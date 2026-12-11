@@ -1,0 +1,17 @@
+{
+  "recordedAtUtc": "2026-12-10T11:47:55.8346762+00:00",
+  "requirementsLockSha256": "ff46f28f51a7563951f146f15e360e4e1ba35a2a76830d16d9d16ee6950d115d",
+  "officialGpuRunExecuted": false,
+  "packageInstallRequiredHashes": true,
+  "status": "prepared-not-runtime-qualified",
+  "tensorRtWheelSha256": "c87bf1a43b31c3cf6e1a41237c8e345e7e77c0decfc8617805ba9e1672179fe9",
+  "retainedForNextStage": true,
+  "formalGatesPromoted": false,
+  "tensorRtWheel": "D:\\Program Files\\TensorRT-10.11.0.33-cu12\\python\\tensorrt-10.11.0.33-cp312-none-win_amd64.whl",
+  "owner": "48f40ef27f8c48e1be021ade71c59f6b",
+  "temporaryRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official",
+  "candidate": "4.0.1-dev.20261210.15",
+  "newDataDrive": "E",
+  "python": "C:\\Users\\guoji\\AppData\\Roaming\\uv\\python\\cpython-3.12-windows-x86_64-none\\python.exe",
+  "schemaVersion": 1
+}

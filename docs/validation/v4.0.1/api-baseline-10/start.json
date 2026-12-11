@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T13:30:50.3132662+00:00",
+  "owner": "5f1b81cf1606437da7a4a69449699e4c",
+  "temporaryRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-api-baseline-10",
+  "scope": "Core public API compatibility against actual cached 4.0.0 package; no GPU or package publication",
+  "baseline": "C:\\Users\\guoji\\.nuget\\packages\\jyppx.tensorrt.csharp.api\\4.0.0\\jyppx.tensorrt.csharp.api.4.0.0.nupkg",
+  "baselineSha256": "92bc106465dd87651118adbdaa8dbcb921cd117d685005ae1ae13f09cb80e038",
+  "newArtifactsOnlyOnE": true,
+  "releaseGatesPromoted": false
+}

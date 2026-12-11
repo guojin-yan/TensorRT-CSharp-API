@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T07:40:12.8793948+00:00",
+  "status": "passed",
+  "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-mixed-inputs-13",
+  "owner": "ea2571747926436ab0c08dd18e5b0222",
+  "removed": true,
+  "removedFiles": 9291,
+  "removedLogicalBytes": 2564687415.0,
+  "remainingTemporaryEntries": [],
+  "noTaskInputsOrPackagesRetained": true,
+  "taskConfiguredBuildCacheAndLogPathsOnE": true,
+  "originalFilesAndSixCopiesHashChecked": true,
+  "sharedCachesAndSdkNotDeleted": true,
+  "noTaskDockerContainersCreated": true,
+  "initialCleanupReviewResolved": "Separate read-only preflight and exact literal Remove-Item succeeded"
+}

@@ -10,8 +10,10 @@ using System.Text.Json.Serialization;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Contains copied runtime inputs, outputs, timing samples and reference comparisons.</summary>
 public sealed class OnnxEngineRuntimeArtifactData
 {
+    /// <summary>Creates onnx engine runtime artifact data from the supplied values.</summary>
     public OnnxEngineRuntimeArtifactData(
         string tensorName,
         IReadOnlyList<int> shape,
@@ -63,6 +65,7 @@ public sealed class OnnxEngineRuntimeArtifactData
         RawOutputBytes = CombineRawOutputs(OutputTensors);
     }
 
+    /// <summary>Gets an empty record with no observed execution evidence.</summary>
     public static OnnxEngineRuntimeArtifactData Empty { get; } = new OnnxEngineRuntimeArtifactData(
         string.Empty,
         Array.Empty<int>(),
@@ -74,6 +77,7 @@ public sealed class OnnxEngineRuntimeArtifactData
         Array.Empty<byte>(),
         Array.Empty<float>());
 
+    /// <summary>Captures identity-model inputs, outputs and timing samples.</summary>
     public static OnnxEngineRuntimeArtifactData CreateIdentityOutput(
         string tensorName,
         IReadOnlyList<int> shape,
@@ -94,6 +98,7 @@ public sealed class OnnxEngineRuntimeArtifactData
             timingSamplesMilliseconds ?? Array.Empty<float>());
     }
 
+    /// <summary>Summarizes one captured runtime output tensor.</summary>
     public static OnnxEngineRuntimeArtifactData CreateOutputSummary(
         string tensorName,
         IReadOnlyList<int> shape,
@@ -114,6 +119,7 @@ public sealed class OnnxEngineRuntimeArtifactData
             timingSamplesMilliseconds ?? Array.Empty<float>());
     }
 
+    /// <summary>Summarizes captured runtime output tensors.</summary>
     public static OnnxEngineRuntimeArtifactData CreateOutputSummaries(
         int inputElementCount,
         IReadOnlyList<float> inputValues,
@@ -141,6 +147,7 @@ public sealed class OnnxEngineRuntimeArtifactData
             timingSamplesMilliseconds);
     }
 
+    /// <summary>Combines captured runtime tensors and their reference-validation results.</summary>
     public static OnnxEngineRuntimeArtifactData CreateRuntimeEvidence(
         IReadOnlyList<OnnxEngineRuntimeInputArtifact> inputTensors,
         IReadOnlyList<OnnxEngineRuntimeOutputArtifact> outputTensors,
@@ -186,34 +193,49 @@ public sealed class OnnxEngineRuntimeArtifactData
             timingSamplesMilliseconds);
     }
 
+    /// <summary>Gets the exact engine tensor name.</summary>
     public string TensorName { get; }
 
+    /// <summary>Gets tensor dimension extents in tensor order.</summary>
     public IReadOnlyList<int> Shape { get; }
 
+    /// <summary>Gets input element count.</summary>
     public int InputElementCount { get; }
 
+    /// <summary>Gets output element count.</summary>
     public int OutputElementCount { get; }
 
+    /// <summary>Gets input preview.</summary>
     public IReadOnlyList<float> InputPreview { get; }
 
+    /// <summary>Gets output preview.</summary>
     public IReadOnlyList<float> OutputPreview { get; }
 
+    /// <summary>Gets execution summary.</summary>
     public string ExecutionSummary { get; }
 
+    /// <summary>Gets the captured output byte payload, when requested.</summary>
     public byte[] RawOutputBytes { get; }
 
+    /// <summary>Gets raw benchmark timing samples in milliseconds.</summary>
     public IReadOnlyList<float> TimingSamplesMilliseconds { get; }
 
+    /// <summary>Gets input tensors.</summary>
     public IReadOnlyList<OnnxEngineRuntimeInputArtifact> InputTensors { get; } = Array.Empty<OnnxEngineRuntimeInputArtifact>();
 
+    /// <summary>Gets output tensors.</summary>
     public IReadOnlyList<OnnxEngineRuntimeOutputArtifact> OutputTensors { get; }
 
+    /// <summary>Gets reference validation.</summary>
     public OnnxEngineReferenceValidationArtifact ReferenceValidation { get; } = OnnxEngineReferenceValidationArtifact.NotRequested;
 
+    /// <summary>Gets whether captured runtime output passed the performed validation.</summary>
     public bool OutputValidated => ReferenceValidation.Requested && ReferenceValidation.Completed && ReferenceValidation.Passed;
 
+    /// <summary>Gets whether runtime output data is available.</summary>
     public bool HasOutput => OutputTensors.Any(static output => output.ElementCount > 0 && output.Preview.Count > 0);
 
+    /// <summary>Gets whether raw output bytes were captured.</summary>
     public bool HasRawOutput => RawOutputBytes.Length > 0;
 
     private static IReadOnlyList<float> Preview(IReadOnlyList<float>? values)

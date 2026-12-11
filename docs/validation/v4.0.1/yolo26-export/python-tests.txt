@@ -1,0 +1,10 @@
+test_equivalent_numbers_and_order (test_contract.CanonicalizationTests.test_equivalent_numbers_and_order) ... ok
+test_ordinal_utf16_order (test_contract.CanonicalizationTests.test_ordinal_utf16_order) ... ok
+test_reject_duplicates_nonfinite_limits_and_surrogates (test_contract.CanonicalizationTests.test_reject_duplicates_nonfinite_limits_and_surrogates) ... ok
+test_opencv_integer_path_and_border_rows (test_preprocess.PreprocessTests.test_opencv_integer_path_and_border_rows) ... ok
+test_pillow_antialias_and_center_crop (test_preprocess.PreprocessTests.test_pillow_antialias_and_center_crop) ... ok
+
+----------------------------------------------------------------------
+Ran 5 tests in 4.988s
+
+OK

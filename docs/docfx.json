@@ -41,6 +41,20 @@
       "properties": {
         "TargetFramework": "net8.0"
       }
+    },
+    {
+      "src": [
+        {
+          "files": [
+            "src/JYPPX.TensorRtSharp.Tools/**/*.csproj"
+          ],
+          "src": ".."
+        }
+      ],
+      "dest": "api",
+      "properties": {
+        "TargetFramework": "net8.0"
+      }
     }
   ],
   "build": {
@@ -49,8 +63,13 @@
         "files": [
           "index.md",
           "toc.yml",
+          "nuget-trusted-publishing.md",
           "releases/**/*.md",
-          "articles/**/*.md"
+          "articles/**/*.md",
+          "validation/**/*.md"
+        ],
+        "exclude": [
+          "**/*副本.md"
         ]
       },
       {
@@ -63,6 +82,9 @@
         {
           "files": [
             "images/**",
+            "validation/**/*.json",
+            "validation/**/*.trx",
+            "validation/**/*.txt",
             "articles/zh-cn/article-index.json",
             "articles/zh-cn/04-api/api-runtime-evidence-20260813.json",
             "articles/zh-cn/03-applications/onnxtoengine/onnxtoengine-runtime-evidence-20260813.json",
@@ -70,6 +92,13 @@
             "articles/zh-cn/06-source-build/source-build-evidence-20260813.json",
             "articles/zh-cn/05-installation/installation-runtime-evidence-20260814.json"
           ]
+        },
+        {
+          "files": [
+            "Test-V401PublicApiCompatibility.ps1"
+          ],
+          "src": "../eng",
+          "dest": "eng"
         }
     ],
     "output": "_site",

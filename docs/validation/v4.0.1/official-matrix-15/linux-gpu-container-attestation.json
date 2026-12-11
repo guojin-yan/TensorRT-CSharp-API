@@ -1,0 +1,74 @@
+{
+  "recordedAtUtc": "2026-12-10T12:12:31.7065128+00:00",
+  "logDriver": "none",
+  "deviceRequests": [
+    {
+      "Driver": "",
+      "Count": -1,
+      "DeviceIDs": null,
+      "Capabilities": [
+        [
+          "gpu"
+        ]
+      ],
+      "Options": {}
+    }
+  ],
+  "otherTaskContainersUntouched": true,
+  "initialEmptyCacheIsolationEvidence": "docs/validation/v4.0.1/controls-linux-15/consumer-and-fixture-inputs.json",
+  "owner": "48f40ef27f8c48e1be021ade71c59f6b",
+  "currentRestoreAttempted": false,
+  "actualDistro": [
+    "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"",
+    "NAME=\"Ubuntu\"",
+    "VERSION_ID=\"22.04\"",
+    "VERSION=\"22.04.5 LTS (Jammy Jellyfish)\"",
+    "VERSION_CODENAME=jammy",
+    "ID=ubuntu",
+    "ID_LIKE=debian",
+    "HOME_URL=\"https://www.ubuntu.com/\"",
+    "SUPPORT_URL=\"https://help.ubuntu.com/\"",
+    "BUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"",
+    "PRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"",
+    "UBUNTU_CODENAME=jammy"
+  ],
+  "bindMounts": [
+    {
+      "Type": "bind",
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0",
+      "Destination": "/repo",
+      "Mode": "",
+      "RW": false,
+      "Propagation": "rprivate"
+    },
+    {
+      "Type": "bind",
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15",
+      "Destination": "/work",
+      "Mode": "",
+      "RW": true,
+      "Propagation": "rprivate"
+    },
+    {
+      "Type": "bind",
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\official-matrix-15",
+      "Destination": "/evidence",
+      "Mode": "",
+      "RW": true,
+      "Propagation": "rprivate"
+    }
+  ],
+  "largeDataLocation": "E-drive /work bind",
+  "imageId": "sha256:0e0a0fc6d18feda9db1590da249ac93e8d5abfea8f4c3c0c849ce512b5ef8982",
+  "previousIndependentConsumerReused": true,
+  "containerId": "5a8a4c5db49bb0a25763b91ae0c86587527c57591c9f51d1e8887c49adece110",
+  "name": "jyppx-v40115-official",
+  "readOnlyRoot": true,
+  "schemaVersion": 1,
+  "network": "none",
+  "gpu": [
+    "NVIDIA GeForce RTX 3060 Laptop GPU, 576.02, 6144 MiB"
+  ],
+  "productNativeOverride": false,
+  "metadataWritableLayerBytes": 94208
+}

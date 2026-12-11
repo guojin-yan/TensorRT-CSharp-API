@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T06:17:50.4821885+00:00",
+  "status": "passed",
+  "task": "depth",
+  "iterations": 1000,
+  "completed": 1000,
+  "warmup": 32,
+  "shapeSequence": [
+    {
+      "fixture": "depth.00.min.json",
+      "shape": [
+        32,
+        32
+      ]
+    },
+    {
+      "fixture": "depth.01.opt.json",
+      "shape": [
+        640,
+        640
+      ]
+    },
+    {
+      "fixture": "depth.02.max.json",
+      "shape": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "fixture": "depth.03.return-min.json",
+      "shape": [
+        32,
+        32
+      ]
+    },
+    {
+      "fixture": "depth.04.zero.json",
+      "shape": [
+        640,
+        640
+      ]
+    }
+  ],
+  "publicSynchronousRun": true,
+  "referenceChecks": [
+    {
+      "fixture": "depth.00.min.json",
+      "validation": {
+        "onnxRuntime": {
+          "validPixels": 1024,
+          "maximumAbsoluteMeters": 2.384185791015625E-07,
+          "maximumRelativeError": 6.540538914244378E-07,
+          "meanAbsoluteMeters": 5.5675627663731575E-08,
+          "rmseMeters": 7.070081821327933E-08,
+          "absRel": 1.4532454695077318E-07,
+          "p99AbsoluteMeters": 1.7881393432617188E-07,
+          "p99RelativeError": 4.933902563154158E-07
+        },
+        "pytorch": {
+          "validPixels": 1024,
+          "maximumAbsoluteMeters": 7.152557373046875E-07,
+          "maximumRelativeError": 1.8668453859982862E-06,
+          "meanAbsoluteMeters": 1.686566974967718E-07,
+          "rmseMeters": 2.1350862011510572E-07,
+          "absRel": 4.4041807901520915E-07,
+          "p99AbsoluteMeters": 5.364418029785156E-07,
+          "p99RelativeError": 1.3985501075640426E-06
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "depth.01.opt.json",
+      "validation": {
+        "onnxRuntime": {
+          "validPixels": 409600,
+          "maximumAbsoluteMeters": 8.344650268554688E-05,
+          "maximumRelativeError": 1.145601949015869E-05,
+          "meanAbsoluteMeters": 1.0004756040871144E-06,
+          "rmseMeters": 1.8058831846402558E-06,
+          "absRel": 1.5798075776246087E-07,
+          "p99AbsoluteMeters": 6.67572021484375E-06,
+          "p99RelativeError": 6.629267952841075E-07
+        },
+        "pytorch": {
+          "validPixels": 409600,
+          "maximumAbsoluteMeters": 3.528594970703125E-05,
+          "maximumRelativeError": 3.2420512842228287E-06,
+          "meanAbsoluteMeters": 3.001962904818356E-06,
+          "rmseMeters": 4.436203621192464E-06,
+          "absRel": 5.202828291123633E-07,
+          "p99AbsoluteMeters": 1.621246337890625E-05,
+          "p99RelativeError": 1.7103273652093379E-06
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "depth.02.max.json",
+      "validation": {
+        "onnxRuntime": {
+          "validPixels": 4194304,
+          "maximumAbsoluteMeters": 1.621246337890625E-05,
+          "maximumRelativeError": 1.1540834459356712E-06,
+          "meanAbsoluteMeters": 8.864006417752535E-07,
+          "rmseMeters": 1.3905767310000003E-06,
+          "absRel": 1.4528128601929413E-07,
+          "p99AbsoluteMeters": 4.76837158203125E-06,
+          "p99RelativeError": 4.7548149931203773E-07
+        },
+        "pytorch": {
+          "validPixels": 4194304,
+          "maximumAbsoluteMeters": 4.100799560546875E-05,
+          "maximumRelativeError": 3.2334298460818106E-06,
+          "meanAbsoluteMeters": 3.0475871994894987E-06,
+          "rmseMeters": 4.643226182257421E-06,
+          "absRel": 5.215535746766107E-07,
+          "p99AbsoluteMeters": 1.71661376953125E-05,
+          "p99RelativeError": 1.7534867160460832E-06
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "depth.03.return-min.json",
+      "validation": {
+        "onnxRuntime": {
+          "validPixels": 1024,
+          "maximumAbsoluteMeters": 2.384185791015625E-07,
+          "maximumRelativeError": 6.540538914244378E-07,
+          "meanAbsoluteMeters": 5.5675627663731575E-08,
+          "rmseMeters": 7.070081821327933E-08,
+          "absRel": 1.4532454695077318E-07,
+          "p99AbsoluteMeters": 1.7881393432617188E-07,
+          "p99RelativeError": 4.933902563154158E-07
+        },
+        "pytorch": {
+          "validPixels": 1024,
+          "maximumAbsoluteMeters": 7.152557373046875E-07,
+          "maximumRelativeError": 1.8668453859982862E-06,
+          "meanAbsoluteMeters": 1.686566974967718E-07,
+          "rmseMeters": 2.1350862011510572E-07,
+          "absRel": 4.4041807901520915E-07,
+          "p99AbsoluteMeters": 5.364418029785156E-07,
+          "p99RelativeError": 1.3985501075640426E-06
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "depth.04.zero.json",
+      "validation": {
+        "onnxRuntime": {
+          "validPixels": 409600,
+          "maximumAbsoluteMeters": 1.0728836059570312E-06,
+          "maximumRelativeError": 9.263233300706167E-07,
+          "meanAbsoluteMeters": 1.5193669241853059E-07,
+          "rmseMeters": 1.9516670636218997E-07,
+          "absRel": 1.461166079686157E-07,
+          "p99AbsoluteMeters": 4.76837158203125E-07,
+          "p99RelativeError": 4.7223600561063596E-07
+        },
+        "pytorch": {
+          "validPixels": 409600,
+          "maximumAbsoluteMeters": 3.2186508178710938E-06,
+          "maximumRelativeError": 2.687033451377035E-06,
+          "meanAbsoluteMeters": 4.586852446664125E-07,
+          "rmseMeters": 5.847347704042755E-07,
+          "absRel": 4.3760927064352376E-07,
+          "p99AbsoluteMeters": 1.5497207641601562E-06,
+          "p99RelativeError": 1.4238237222700838E-06
+        },
+        "directPytorchComparison": true
+      }
+    }
+  ],
+  "CacheKey": "d3d90ca76189a81aefc6e0e49431f4d945bc0ac23fdfcb844b8ad58ff0052b61",
+  "EngineSha256": "4966820a5d44f72913575a31842834f17d60084a7be8632e604f3bc1ac27df02",
+  "canonicalIdentity": "{\u0022contractSha256\u0022:\u0022dbedb09bdf9de989694d1d3fea6ac9b5c2dc4cee14890bbe0a7d8e1771ec8835\u0022,\u0022environment\u0022:{\u0022architecture\u0022:\u0022X64\u0022,\u0022bridgeAbiVersion\u0022:1,\u0022builderOptimizationLevel\u0022:3,\u0022coreAssemblySha256\u0022:\u0022762d523459b7c1080d5fbf43a067e04b99dfd58d887f241cd0c0a9050e166ca1\u0022,\u0022coreVersion\u0022:\u00224.0.1-dev.20261209.5\u0022,\u0022cudaDriver\u0022:12090,\u0022cudaRuntime\u0022:12090,\u0022cudaVersion\u0022:\u00224.0.1-dev.20261209.5\u0022,\u0022fp16ConvolutionLayers\u0022:[],\u0022fp16LayerSelection\u0022:\u0022none\u0022,\u0022gpu\u0022:{\u0022Major\u0022:8,\u0022Minor\u0022:6,\u0022Name\u0022:\u0022NVIDIA GeForce RTX 3060 Laptop GPU\u0022,\u0022TotalGlobalMemory\u0022:6441926656},\u0022nativeBridgeSha256\u0022:\u00222fb56511a193c9dfb9f167b9882ad67cdfe3a47ce3bea05c19372229fb24aea1\u0022,\u0022os\u0022:\u0022Ubuntu 24.04.5 LTS\u0022,\u0022plugins\u0022:[],\u0022precision\u0022:\u0022fp32\u0022,\u0022tacticSources\u0022:\u0022TensorRT-default\u0022,\u0022tensorRt\u0022:\u0022TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False\u0022,\u0022tf32\u0022:false,\u0022toolsAssemblySha256\u0022:\u002248d5915e0d6db4dd5024ff5045a5933d73b27d09a24a4f6ea2b587ab2a7d08e7\u0022,\u0022toolsVersion\u0022:\u00224.0.1-dev.20261209.5\u0022,\u0022workspaceBytes\u0022:536870912},\u0022onnxSha256\u0022:\u002205fecb7f32caa97d387fef71d6b5326f7a32d82bc5d8d8882fb98fdb4d087ab1\u0022,\u0022profile\u0022:{\u0022max\u0022:[1,2048,2048,3],\u0022min\u0022:[1,32,32,3],\u0022opt\u0022:[1,640,640,3]},\u0022schemaVersion\u0022:1,\u0022timingCacheInputSha256\u0022:\u0022\u0022}",
+  "hostRunMeanMilliseconds": 20.728705300000023,
+  "hostRunMaximumMilliseconds": 111.8735,
+  "quantiles": [
+    {
+      "probability": 0.5,
+      "exactMilliseconds": 14.586,
+      "interval": {
+        "LowerMilliseconds": 14.326324662732006,
+        "UpperMilliseconds": 14.899377649241288,
+        "Rank": 500
+      }
+    },
+    {
+      "probability": 0.95,
+      "exactMilliseconds": 49.0548,
+      "interval": {
+        "LowerMilliseconds": 48.32460436850919,
+        "UpperMilliseconds": 50.25758854324956,
+        "Rank": 950
+      }
+    },
+    {
+      "probability": 0.99,
+      "exactMilliseconds": 64.4283,
+      "interval": {
+        "LowerMilliseconds": 63.59188260752036,
+        "UpperMilliseconds": 66.13555791182118,
+        "Rank": 990
+      }
+    }
+  ],
+  "histogramBuckets": 512,
+  "managedBytesInRun": 7044668992,
+  "peakLiveOutputBytes": 16777727,
+  "nativeOutputAllocationEvents": 3,
+  "loadedModelFileRemovedBeforeSession": true,
+  "repeatedSummaryExports": 10,
+  "releasedOutputSnapshots": {
+    "depth_map": {
+      "Line": 10,
+      "OwnerId": 1,
+      "InvocationCount": 2074,
+      "NotifyShapeCount": 1037,
+      "ReallocateOutputCount": 1037,
+      "FailureCount": 0,
+      "InFlightCallbackCount": 0,
+      "MaxInFlightCallbackCount": 1,
+      "AttachCount": 1,
+      "DetachCount": 1,
+      "AllocationCount": 3,
+      "ReuseCount": 1034,
+      "ReleaseCount": 3,
+      "LiveAllocationCount": 0,
+      "LiveAllocationBytes": 0,
+      "PeakLiveAllocationBytes": 18416638,
+      "LastRequestedSize": 0,
+      "LastAlignment": 0,
+      "LastStatus": 0,
+      "IsAttached": false,
+      "LastCallbackSucceeded": true,
+      "LastAllocationSucceeded": true,
+      "LastHadCurrentMemory": false,
+      "LastHadStream": false,
+      "LastCallbackKind": 1,
+      "TensorName": "depth_map",
+      "ShapeDimensions": [
+        1,
+        640,
+        640
+      ],
+      "Diagnostic": "Native output allocator detached after CUDA work completed and released all owned allocations.",
+      "NativePointerExposed": false,
+      "RealCallbackRuntime": true,
+      "RuntimeEvidenceKind": "local-tensorrt-output-allocator-runtime"
+    }
+  },
+  "allocatorCallbacks": {
+    "depth_map": {
+      "Synchronous": 0,
+      "Asynchronous": 1037,
+      "NondefaultAsyncStreams": 1037
+    }
+  },
+  "retainedResultsIndependent": true,
+  "initialWorkingSetBytes": 558510080,
+  "finalWorkingSetBytes": 969932800,
+  "counterScope": "Native output allocators only; vendor Context/Engine allocations are not included. Host timing covers public Run including readback/materialization; per-stage CUDA events are in the separate explicit-buffer soak.",
+  "failure": null,
+  "releaseGatesPromoted": false
+}

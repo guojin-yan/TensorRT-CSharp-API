@@ -1,0 +1,600 @@
+{
+  "schemaVersion": 1,
+  "status": "failed",
+  "recordedAtUtc": "2026-12-09T06:36:38.0995261+00:00",
+  "warmup": 32,
+  "iterations": 256,
+  "scope": "Seven tasks, FP32 and explicit mixed FP16, fixed opt image, reusable explicit buffers and CUDA Events",
+  "environment": {
+    "os": "Microsoft Windows 10.0.26300",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cudaRuntime": 12090,
+    "cudaDriver": 12090
+  },
+  "records": [
+    {
+      "task": "detect",
+      "precision": "fp32-no-tf32",
+      "CacheKey": "9c00dd1731af32d4b113eab150f6a1d17ff27d91873e081b1afc0e582ccdaf02",
+      "EngineSha256": "e730d22ad7da5ad79df69c1888e8edbee062d4ae2ebb31978300389687aa8353",
+      "identity": {
+        "contractSha256": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "762d523459b7c1080d5fbf43a067e04b99dfd58d887f241cd0c0a9050e166ca1",
+          "coreVersion": "4.0.1-dev.20261209.5",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.5",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "53238f50ae5f0da338ea5a6bb0c8400edc06618d3eb8dc94570d89411243b661",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+          "tf32": false,
+          "toolsAssemblySha256": "48d5915e0d6db4dd5024ff5045a5933d73b27d09a24a4f6ea2b587ab2a7d08e7",
+          "toolsVersion": "4.0.1-dev.20261209.5",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "12a91291ee9136a32fbb38f409ef16e93f704a8b595c914e258ccfa79e4fdc52",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 1,
+        "timingCacheInputSha256": ""
+      },
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "reference": {
+        "onnxRuntime": {
+          "minimumBoxIoU": 0.999999722406719,
+          "maximumScoreError": 3.814697265625E-06,
+          "taskError": 0
+        },
+        "pytorch": {
+          "minimumBoxIoU": 0.9999980568481114,
+          "maximumScoreError": 1.570582389831543E-05,
+          "taskError": 0
+        },
+        "directPytorchComparison": true
+      },
+      "materialization": {
+        "name": "resultMaterializationHostMilliseconds",
+        "status": "passed",
+        "warmup": 32,
+        "iterations": 256,
+        "meanMilliseconds": 0.03875234375000001,
+        "maximumMilliseconds": 0.064,
+        "quantiles": [
+          {
+            "probability": 0.5,
+            "exactMilliseconds": 0.0387,
+            "bucket": {
+              "LowerMilliseconds": 0.03837960978007366,
+              "UpperMilliseconds": 0.03991479417127661,
+              "Rank": 128
+            }
+          },
+          {
+            "probability": 0.9,
+            "exactMilliseconds": 0.0397,
+            "bucket": {
+              "LowerMilliseconds": 0.03837960978007366,
+              "UpperMilliseconds": 0.03991479417127661,
+              "Rank": 231
+            }
+          },
+          {
+            "probability": 0.95,
+            "exactMilliseconds": 0.0401,
+            "bucket": {
+              "LowerMilliseconds": 0.03991479417127661,
+              "UpperMilliseconds": 0.04151138593812767,
+              "Rank": 244
+            }
+          },
+          {
+            "probability": 0.99,
+            "exactMilliseconds": 0.0559,
+            "bucket": {
+              "LowerMilliseconds": 0.054626151956105984,
+              "UpperMilliseconds": 0.05681119803435023,
+              "Rank": 254
+            }
+          }
+        ],
+        "managedAllocatedBytes": 280576,
+        "reference": {
+          "onnxRuntime": {
+            "minimumBoxIoU": 0.999999722406719,
+            "maximumScoreError": 3.814697265625E-06,
+            "taskError": 0
+          },
+          "pytorch": {
+            "minimumBoxIoU": 0.9999980568481114,
+            "maximumScoreError": 1.570582389831543E-05,
+            "taskError": 0
+          },
+          "directPytorchComparison": true
+        },
+        "source": "test-only delegate to internal Yolo26Session.Materialize",
+        "realGpuOutputsCapturedBeforeMeasurement": true,
+        "coreSessionDisposedBeforeCpuMeasurement": true,
+        "publicApiAddedForBenchmark": false,
+        "retainedResultIndependent": true
+      },
+      "timing": {
+        "workload": "yolo26-detect",
+        "status": "passed",
+        "engineSha256": "e730d22ad7da5ad79df69c1888e8edbee062d4ae2ebb31978300389687aa8353",
+        "shapeSequence": "fixed raw-reference image",
+        "warmup": 32,
+        "iterations": 256,
+        "timing": [
+          {
+            "name": "h2dGpuMilliseconds",
+            "count": 256,
+            "meanMilliseconds": 0.2162959995912388,
+            "maximumMilliseconds": 0.32156801223754883,
+            "quantiles": [
+              {
+                "probability": 0.5,
+                "exactMilliseconds": 0.22022399306297302,
+                "bucket": {
+                  "LowerMilliseconds": 0.215559657030139,
+                  "UpperMilliseconds": 0.22418204331134456,
+                  "Rank": 128
+                }
+              },
+              {
+                "probability": 0.9,
+                "exactMilliseconds": 0.24025599658489227,
+                "bucket": {
+                  "LowerMilliseconds": 0.23314932504379834,
+                  "UpperMilliseconds": 0.2424752980455503,
+                  "Rank": 231
+                }
+              },
+              {
+                "probability": 0.95,
+                "exactMilliseconds": 0.24288000166416168,
+                "bucket": {
+                  "LowerMilliseconds": 0.2424752980455503,
+                  "UpperMilliseconds": 0.2521743099673723,
+                  "Rank": 244
+                }
+              },
+              {
+                "probability": 0.99,
+                "exactMilliseconds": 0.2553919851779938,
+                "bucket": {
+                  "LowerMilliseconds": 0.2521743099673723,
+                  "UpperMilliseconds": 0.26226128236606716,
+                  "Rank": 254
+                }
+              }
+            ]
+          },
+          {
+            "name": "executionGpuMilliseconds",
+            "count": 256,
+            "meanMilliseconds": 4.3599364925175905,
+            "maximumMilliseconds": 6.576159954071045,
+            "quantiles": [
+              {
+                "probability": 0.5,
+                "exactMilliseconds": 4.303296089172363,
+                "bucket": {
+                  "LowerMilliseconds": 4.2471859009310515,
+                  "UpperMilliseconds": 4.417073336968294,
+                  "Rank": 128
+                }
+              },
+              {
+                "probability": 0.9,
+                "exactMilliseconds": 4.999135971069336,
+                "bucket": {
+                  "LowerMilliseconds": 4.968606782115503,
+                  "UpperMilliseconds": 5.1673510534001235,
+                  "Rank": 231
+                }
+              },
+              {
+                "probability": 0.95,
+                "exactMilliseconds": 5.195871829986572,
+                "bucket": {
+                  "LowerMilliseconds": 5.1673510534001235,
+                  "UpperMilliseconds": 5.374045095536129,
+                  "Rank": 244
+                }
+              },
+              {
+                "probability": 0.99,
+                "exactMilliseconds": 5.5971198081970215,
+                "bucket": {
+                  "LowerMilliseconds": 5.5890068993575746,
+                  "UpperMilliseconds": 5.812567175331877,
+                  "Rank": 254
+                }
+              }
+            ]
+          },
+          {
+            "name": "d2hGpuMilliseconds",
+            "count": 256,
+            "meanMilliseconds": 0.06979187521210406,
+            "maximumMilliseconds": 0.1449279934167862,
+            "quantiles": [
+              {
+                "probability": 0.5,
+                "exactMilliseconds": 0.06515199691057205,
+                "bucket": {
+                  "LowerMilliseconds": 0.06390487146571135,
+                  "UpperMilliseconds": 0.0664610663243398,
+                  "Rank": 128
+                }
+              },
+              {
+                "probability": 0.9,
+                "exactMilliseconds": 0.08790399879217148,
+                "bucket": {
+                  "LowerMilliseconds": 0.08745822925809967,
+                  "UpperMilliseconds": 0.09095655842842365,
+                  "Rank": 231
+                }
+              },
+              {
+                "probability": 0.95,
+                "exactMilliseconds": 0.1085439994931221,
+                "bucket": {
+                  "LowerMilliseconds": 0.10640630846563157,
+                  "UpperMilliseconds": 0.11066256080425685,
+                  "Rank": 244
+                }
+              },
+              {
+                "probability": 0.99,
+                "exactMilliseconds": 0.14022399485111237,
+                "bucket": {
+                  "LowerMilliseconds": 0.14002344282109622,
+                  "UpperMilliseconds": 0.14562438053394008,
+                  "Rank": 254
+                }
+              }
+            ]
+          },
+          {
+            "name": "endToEndHostMilliseconds",
+            "count": 256,
+            "meanMilliseconds": 4.672070312500003,
+            "maximumMilliseconds": 6.9156,
+            "quantiles": [
+              {
+                "probability": 0.5,
+                "exactMilliseconds": 4.6109,
+                "bucket": {
+                  "LowerMilliseconds": 4.593756270447026,
+                  "UpperMilliseconds": 4.7775065212649075,
+                  "Rank": 128
+                }
+              },
+              {
+                "probability": 0.9,
+                "exactMilliseconds": 5.3151,
+                "bucket": {
+                  "LowerMilliseconds": 5.1673510534001235,
+                  "UpperMilliseconds": 5.374045095536129,
+                  "Rank": 231
+                }
+              },
+              {
+                "probability": 0.95,
+                "exactMilliseconds": 5.5177,
+                "bucket": {
+                  "LowerMilliseconds": 5.374045095536129,
+                  "UpperMilliseconds": 5.5890068993575746,
+                  "Rank": 244
+                }
+              },
+              {
+                "probability": 0.99,
+                "exactMilliseconds": 5.963,
+                "bucket": {
+                  "LowerMilliseconds": 5.812567175331877,
+                  "UpperMilliseconds": 6.045069862345152,
+                  "Rank": 254
+                }
+              }
+            ]
+          },
+          {
+            "name": "submissionHostMilliseconds",
+            "count": 256,
+            "meanMilliseconds": 4.416172656250002,
+            "maximumMilliseconds": 5.896,
+            "quantiles": [
+              {
+                "probability": 0.5,
+                "exactMilliseconds": 4.3661,
+                "bucket": {
+                  "LowerMilliseconds": 4.2471859009310515,
+                  "UpperMilliseconds": 4.417073336968294,
+                  "Rank": 128
+                }
+              },
+              {
+                "probability": 0.9,
+                "exactMilliseconds": 5.0855,
+                "bucket": {
+                  "LowerMilliseconds": 4.968606782115503,
+                  "UpperMilliseconds": 5.1673510534001235,
+                  "Rank": 231
+                }
+              },
+              {
+                "probability": 0.95,
+                "exactMilliseconds": 5.304,
+                "bucket": {
+                  "LowerMilliseconds": 5.1673510534001235,
+                  "UpperMilliseconds": 5.374045095536129,
+                  "Rank": 244
+                }
+              },
+              {
+                "probability": 0.99,
+                "exactMilliseconds": 5.5995,
+                "bucket": {
+                  "LowerMilliseconds": 5.5890068993575746,
+                  "UpperMilliseconds": 5.812567175331877,
+                  "Rank": 254
+                }
+              }
+            ]
+          },
+          {
+            "name": "hostReadbackAndValidationMilliseconds",
+            "count": 256,
+            "meanMilliseconds": 0.005789843750000005,
+            "maximumMilliseconds": 0.0175,
+            "quantiles": [
+              {
+                "probability": 0.5,
+                "exactMilliseconds": 0.0046,
+                "bucket": {
+                  "LowerMilliseconds": 0.004438813450385222,
+                  "UpperMilliseconds": 0.004616365988400632,
+                  "Rank": 128
+                }
+              },
+              {
+                "probability": 0.9,
+                "exactMilliseconds": 0.0107,
+                "bucket": {
+                  "LowerMilliseconds": 0.010519627408052856,
+                  "UpperMilliseconds": 0.01094041250437497,
+                  "Rank": 231
+                }
+              },
+              {
+                "probability": 0.95,
+                "exactMilliseconds": 0.0123,
+                "bucket": {
+                  "LowerMilliseconds": 0.011833150164731968,
+                  "UpperMilliseconds": 0.012306476171321247,
+                  "Rank": 244
+                }
+              },
+              {
+                "probability": 0.99,
+                "exactMilliseconds": 0.0162,
+                "bucket": {
+                  "LowerMilliseconds": 0.01619448308425024,
+                  "UpperMilliseconds": 0.01684226240762025,
+                  "Rank": 254
+                }
+              }
+            ]
+          }
+        ],
+        "totalWallSeconds": 1.2507998,
+        "throughputPerSecond": 204.66904455852966,
+        "managedAllocatedBytes": 113216,
+        "failures": 0,
+        "histogramBuckets": 512,
+        "perCallSamplesRetainedByCollector": false,
+        "offlineAuditSamplesPreallocated": true,
+        "transferBudgetBytes": 134217728,
+        "ownedTransferBytes": 2462408,
+        "resources": [
+          {
+            "iteration": 0,
+            "transferAllocationCount": 10,
+            "ownedTransferBytes": 2462408,
+            "sample": {
+              "processWorkingSetBytes": 463609856,
+              "processPrivateBytes": 843665408,
+              "deviceFreeBytes": 5253365760,
+              "deviceTotalBytes": 6441926656,
+              "managedBytes": 39253480
+            }
+          },
+          {
+            "iteration": 25,
+            "transferAllocationCount": 10,
+            "ownedTransferBytes": 2462408,
+            "sample": {
+              "processWorkingSetBytes": 463622144,
+              "processPrivateBytes": 843665408,
+              "deviceFreeBytes": 5253365760,
+              "deviceTotalBytes": 6441926656,
+              "managedBytes": 39268496
+            }
+          },
+          {
+            "iteration": 50,
+            "transferAllocationCount": 10,
+            "ownedTransferBytes": 2462408,
+            "sample": {
+              "processWorkingSetBytes": 463937536,
+              "processPrivateBytes": 844369920,
+              "deviceFreeBytes": 5253365760,
+              "deviceTotalBytes": 6441926656,
+              "managedBytes": 39276152
+            }
+          },
+          {
+            "iteration": 75,
+            "transferAllocationCount": 10,
+            "ownedTransferBytes": 2462408,
+            "sample": {
+              "processWorkingSetBytes": 464130048,
+              "processPrivateBytes": 844378112,
+              "deviceFreeBytes": 5253365760,
+              "deviceTotalBytes": 6441926656,
+              "managedBytes": 39286000
+            }
+          },
+          {
+            "iteration": 100,
+            "transferAllocationCount": 10,
+            "ownedTransferBytes": 2462408,
+            "sample": {
+              "processWorkingSetBytes": 464134144,
+              "processPrivateBytes": 844378112,
+              "deviceFreeBytes": 5253365760,
+              "deviceTotalBytes": 6441926656,
+              "managedBytes": 39296808
+            }
+          },
+          {
+            "iteration": 125,
+            "transferAllocationCount": 10,
+            "ownedTransferBytes": 2462408,
+            "sample": {
+              "processWorkingSetBytes": 464138240,
+              "processPrivateBytes": 844378112,
+              "deviceFreeBytes": 5253365760,
+              "deviceTotalBytes": 6441926656,
+              "managedBytes": 39309336
+            }
+          },
+          {
+            "iteration": 150,
+            "transferAllocationCount": 10,
+            "ownedTransferBytes": 2462408,
+            "sample": {
+              "processWorkingSetBytes": 464138240,
+              "processPrivateBytes": 844378112,
+              "deviceFreeBytes": 5253365760,
+              "deviceTotalBytes": 6441926656,
+              "managedBytes": 39322680
+            }
+          },
+          {
+            "iteration": 175,
+            "transferAllocationCount": 10,
+            "ownedTransferBytes": 2462408,
+            "sample": {
+              "processWorkingSetBytes": 464138240,
+              "processPrivateBytes": 844378112,
+              "deviceFreeBytes": 5253365760,
+              "deviceTotalBytes": 6441926656,
+              "managedBytes": 39330904
+            }
+          },
+          {
+            "iteration": 200,
+            "transferAllocationCount": 10,
+            "ownedTransferBytes": 2462408,
+            "sample": {
+              "processWorkingSetBytes": 464138240,
+              "processPrivateBytes": 844378112,
+              "deviceFreeBytes": 5253365760,
+              "deviceTotalBytes": 6441926656,
+              "managedBytes": 39339128
+            }
+          },
+          {
+            "iteration": 225,
+            "transferAllocationCount": 10,
+            "ownedTransferBytes": 2462408,
+            "sample": {
+              "processWorkingSetBytes": 464138240,
+              "processPrivateBytes": 844378112,
+              "deviceFreeBytes": 5253365760,
+              "deviceTotalBytes": 6441926656,
+              "managedBytes": 39353128
+            }
+          },
+          {
+            "iteration": 250,
+            "transferAllocationCount": 10,
+            "ownedTransferBytes": 2462408,
+            "sample": {
+              "processWorkingSetBytes": 464171008,
+              "processPrivateBytes": 844378112,
+              "deviceFreeBytes": 5253365760,
+              "deviceTotalBytes": 6441926656,
+              "managedBytes": 39361352
+            }
+          }
+        ],
+        "before": {
+          "processWorkingSetBytes": 457551872,
+          "processPrivateBytes": 775016448,
+          "deviceFreeBytes": 5320474624,
+          "deviceTotalBytes": 6441926656,
+          "managedBytes": 38545720
+        },
+        "after": {
+          "processWorkingSetBytes": 462835712,
+          "processPrivateBytes": 843620352,
+          "deviceFreeBytes": 5320474624,
+          "deviceTotalBytes": 6441926656,
+          "managedBytes": 37938424
+        },
+        "trackedTransferAllocationsAfterDispose": 0,
+        "trackedTransferBytesAfterDispose": 0,
+        "engineContextVendorInternalAllocationsSeparatelyUnobservable": true,
+        "modelDigestReusedWithoutPerCallReads": true,
+        "API": "explicit bindings with reusable pinned/device buffers and CUDA Events; full Yolo26Session contract checked before soak"
+      }
+    }
+  ],
+  "failure": "JYPPX.TensorRtSharp.Tools.EngineArtifactCacheException: Read-only key lock is missing.\r\n ---\u003E System.IO.FileNotFoundException: Could not find file \u0027C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\engines-fp32\\classify\\.locks\\a86e98293a28ab2c88086f7d8c53ff3b4efca94bc50ab461394131e7583f9b3d.lock\u0027.\r\nFile name: \u0027C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\engines-fp32\\classify\\.locks\\a86e98293a28ab2c88086f7d8c53ff3b4efca94bc50ab461394131e7583f9b3d.lock\u0027\r\n   at Microsoft.Win32.SafeHandles.SafeFileHandle.CreateFile(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options)\r\n   at Microsoft.Win32.SafeHandles.SafeFileHandle.Open(String fullPath, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable\u00601 unixCreateMode)\r\n   at System.IO.Strategies.OSFileStreamStrategy..ctor(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable\u00601 unixCreateMode)\r\n   at System.IO.Strategies.FileStreamHelpers.ChooseStrategyCore(String path, FileMode mode, FileAccess access, FileShare share, FileOptions options, Int64 preallocationSize, Nullable\u00601 unixCreateMode)\r\n   at System.IO.FileStream..ctor(String path, FileMode mode, FileAccess access, FileShare share)\r\n   at JYPPX.TensorRtSharp.Tools.EngineArtifactCache.Lock(String path, CancellationToken cancellation)\r\n   --- End of inner exception stack trace ---\r\n   at JYPPX.TensorRtSharp.Tools.EngineArtifactCache.Lock(String path, CancellationToken cancellation)\r\n   at JYPPX.TensorRtSharp.Tools.EngineArtifactCache.GetOrBuild(String key, Action\u00601 build, CancellationToken cancellationToken)\r\n   at JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26EngineBuilder.Build(String onnxPath, Yolo26EngineBuildOptions options)\r\n   at PerformanceMatrix.Run(String[] args) in C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\consumer-tools\\PerformanceMatrix.cs:line 29",
+  "resultPackagingTimingBoundary": "A test-only delegate measures the actual internal Materialize method on independently owned typed outputs from a completed GPU run; explicit-buffer host timing includes pinned readback/byte validation, and public Run timing is separately recorded.",
+  "performanceComparisonClaim": "Measurements only; no cross-configuration speedup or real-time guarantee.",
+  "releaseGatesPromoted": false
+}

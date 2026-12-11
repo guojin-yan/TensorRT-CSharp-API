@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "startedAtUtc": "2026-12-10T06:31:39.9137589+00:00",
+  "owner": "ea2571747926436ab0c08dd18e5b0222",
+  "temporaryRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-mixed-inputs-13",
+  "candidateBefore": "4.0.1-dev.20261210.12",
+  "sourceCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "previousTurnClassification": "progress: completed Linux current candidate evidence/hash/link/readiness/cleanup checks",
+  "scope": "Add generic mixed named Host and caller Device inputs as prerequisite for declared optional Tools controls. Fixed-control official models unchanged.",
+  "identifiedLocalGap": [
+    "Builder explicitly rejects all optional-control contracts",
+    "Session rejects all nonempty run controls",
+    "Core dynamic Session cannot combine Host control tensors with caller Device pixels"
+  ],
+  "secondDevice": "pending-user-confirmed-no-environment",
+  "formalGatesPromoted": false,
+  "beforeFiles": [
+    {
+      "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDynamicOutputSession.cs",
+      "sha256": "3c8b595950566c966bd6234fae85d23b13e6abf4bb554b7816cea190ba646140"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Build/Yolo26EngineBuilder.cs",
+      "sha256": "8a5792bce8f8056d668c1bb4417834842d4bb3230bbae400afc4a20b851b9f73"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Session/Yolo26Session.cs",
+      "sha256": "b4a514d4331eea82aa33c4af775cb920e7504e8c1e2624781e971641071fac16"
+    }
+  ],
+  "gpu": [
+    "NVIDIA GeForce RTX 3060 Laptop GPU, GPU-34943fb3-11cd-dd8c-7dec-248781e47353, 576.02, 6144 MiB"
+  ],
+  "newArtifactsOnEDriveOnly": true,
+  "publicationAuthorized": false
+}

@@ -1,0 +1,20 @@
+[
+  {
+    "platform": "windows",
+    "projectSha256": "dce8993f82b64ebe11e80b973271e87092a8aebdbbcb2b3439234d2045d9b8d7",
+    "entrySourceSha256": "9f87f32015a13d5c21a285f6641134c48fde68279388a0885f3205fe9f22625f",
+    "linkedCheckSource": "smoke/Yolo26BuildSmokeRunner/TimingEnvironmentChecks.cs",
+    "linkedCheckSourceSha256": "b70e1a7fc4a2f5d78e631416f8ac9a769b1e7729a62f42f027026ae531ffe3b1",
+    "workerAssemblySha256": "500e906ef34e3d63e5e2b31a015a2179608bcabe77bc0ade2ec7c257e1e26b0c",
+    "toolsAssemblySha256": "1d98601b3f9b2ebde05e2ed0493b1ffa6b63be03dc6fd0e87617d8befd59c703"
+  },
+  {
+    "platform": "linux",
+    "projectSha256": "decf206721b62e4d055a225faf159bbc259e67aa84c7b68990bc2e3cc93d8f81",
+    "entrySourceSha256": "9f87f32015a13d5c21a285f6641134c48fde68279388a0885f3205fe9f22625f",
+    "linkedCheckSource": "smoke/Yolo26BuildSmokeRunner/TimingEnvironmentChecks.cs",
+    "linkedCheckSourceSha256": "b70e1a7fc4a2f5d78e631416f8ac9a769b1e7729a62f42f027026ae531ffe3b1",
+    "workerAssemblySha256": "baa38e18e4eb708d93d7faa02c99dbaf523e82e309a50d7692ebef18e2c3531b",
+    "toolsAssemblySha256": "1d98601b3f9b2ebde05e2ed0493b1ffa6b63be03dc6fd0e87617d8befd59c703"
+  }
+]

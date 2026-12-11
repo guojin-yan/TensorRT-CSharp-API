@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T07:56:30.8712753+00:00",
+  "status": "passed-with-host-environment-corrections",
+  "scope": "Full source ProjectQuality, product source matches candidate .6; same compiled test assembly for full and focused corrections",
+  "testAssemblySha256": "a4cc14651f10db9514b8f182c445794eaad9b70dda7e3fc364c149aaa1a5138f",
+  "total": 2368,
+  "passedAfterCorrections": 2366,
+  "failedAfterCorrections": 0,
+  "skipped": 2,
+  "singleFullRunAllPassed": false,
+  "fullRun": {
+    "report": "project-quality-cache-fix.trx",
+    "passed": 2362,
+    "failed": 4,
+    "skipped": 2
+  },
+  "corrections": {
+    "report": "project-quality-host-corrections.trx",
+    "passed": 4,
+    "sourceTestsModified": false,
+    "testAssemblyRecompiled": false,
+    "affectedTests": [
+      "JYPPX.ProjectQuality.Tests.ProjectQualityShardRunnerTests.MissingOnlyPreviewUsesExactClassesAndFailsClosedOnStaleInventory",
+      "JYPPX.ProjectQuality.Tests.ProjectQualityShardRunnerTests.InventoryExporterAndShardPreviewRemainBoundedAndNonPublishing",
+      "JYPPX.ProjectQuality.Tests.ReleaseCandidateReadinessTests.PostPublishCleanConsumerScanClassifiesProjectBoundaries",
+      "JYPPX.ProjectQuality.Tests.ReleaseCandidateReadinessTests.PostPublishVerificationInputDraftComputesLogHashesButStaysNonProof"
+    ],
+    "changes": [
+      "Legacy test repository discovery requires an AppContext path under the repository; used a task-owned same-drive junction",
+      "Nested inventory exporter requires existing Debug bin and imported obj props; both task-owned junctions target the same freshly built assembly/assets",
+      "Removed the task-owned restore-only NuGet.Config from the test fixture ancestor once restore was complete; kept config text separately as evidence"
+    ]
+  },
+  "skippedTests": [
+    "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.ReadbackRejectsOldGenerationsShortDestinationsAndReadsAfterDetach",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.AllocationD2HCompletionAndDetachFailuresPreserveOwnershipUntilRetry"
+  ],
+  "skippedCountSource": "Individual TRX outcomes; VSTest counter notExecuted does not include xUnit skips",
+  "firstInvalidExternalHostAttempt": {
+    "report": "project-quality-first-host-attempt.trx",
+    "aborted": true,
+    "passed": 1099,
+    "failed": 8,
+    "skipped": 2,
+    "countAsFullSuite": false,
+    "reason": "AppContext repository lookup and absent historical Debug outputs; invalid environment terminated and retained"
+  },
+  "evidence": [
+    {
+      "path": "project-quality-cache-fix.trx",
+      "sha256": "477225511da0d46f74216178e94fe06ccd6cdc4c3c465713caf348c809748754"
+    },
+    {
+      "path": "project-quality-host-corrections.trx",
+      "sha256": "b6cbd58d924b32603ec15811c1d1463302a2c794c28cfbb0a03571914297b7bc"
+    },
+    {
+      "path": "project-quality-host-entry-check.trx",
+      "sha256": "a4b7307691f58ae62cefbce9bbd15980d8bced34d3f11a29a62150eb5e022b69"
+    },
+    {
+      "path": "project-quality-first-host-attempt.trx",
+      "sha256": "85532f46a743d2ff20ff7a0cdf27c73b73dc5acfc6fa3d158ee47c821f2eea5a"
+    }
+  ],
+  "releaseGatesPromoted": false
+}

@@ -1,0 +1,23 @@
+[
+  {
+    "case": "missing-bridge",
+    "originalBridgeSha256": "2fb56511a193c9dfb9f167b9882ad67cdfe3a47ce3bea05c19372229fb24aea1",
+    "fixtureBridgeSha256": null,
+    "isCopiedNegativeDeployment": true,
+    "isPackageConsumerProof": false
+  },
+  {
+    "case": "abi-mismatch",
+    "originalBridgeSha256": "2fb56511a193c9dfb9f167b9882ad67cdfe3a47ce3bea05c19372229fb24aea1",
+    "fixtureBridgeSha256": "31d48d8f130aa3dc00da34f51c1dd722c2feafa88c81aed36857094820ebf4bf",
+    "isCopiedNegativeDeployment": true,
+    "isPackageConsumerProof": false
+  },
+  {
+    "case": "missing-vendor",
+    "originalBridgeSha256": "2fb56511a193c9dfb9f167b9882ad67cdfe3a47ce3bea05c19372229fb24aea1",
+    "fixtureBridgeSha256": "2fb56511a193c9dfb9f167b9882ad67cdfe3a47ce3bea05c19372229fb24aea1",
+    "isCopiedNegativeDeployment": true,
+    "isPackageConsumerProof": false
+  }
+]

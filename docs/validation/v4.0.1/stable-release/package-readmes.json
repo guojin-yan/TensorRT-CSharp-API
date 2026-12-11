@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "version": "4.0.1",
+  "status": "passed",
+  "packages": [
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1.nupkg",
+      "source": "README.md",
+      "sha256": "7fce427272ddc8accbc4df9b0383146b57ce8048f0ea5415ac52fb922b84f064",
+      "exactReadme": true
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1.nupkg",
+      "source": "pack/JYPPX.TensorRT.CSharp.API.Tools/README.md",
+      "sha256": "263554fee6adc499c8401e805523cacadf75d336c1deda36e380eb8d3c331ec8",
+      "exactReadme": true
+    }
+  ]
+}

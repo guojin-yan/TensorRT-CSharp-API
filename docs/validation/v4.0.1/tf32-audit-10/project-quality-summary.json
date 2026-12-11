@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "candidate": "4.0.1-dev.20261209.10",
+  "startedAtUtc": "2026-12-09T12:49:18.1632998+00:00",
+  "finishedAtUtc": "2026-12-09T13:02:04.7271458+00:00",
+  "status": "passed-with-explicit-native-opt-in-skips",
+  "exitCode": 0,
+  "testAssemblySha256": "f167ae97e82e80226bfa5e24e23f5430611f8590935e4961380caf82e3ff9b83",
+  "total": 2390,
+  "passed": 2388,
+  "failed": 0,
+  "skipped": 2,
+  "singleFullRun": true,
+  "failedTests": [],
+  "skippedTests": [
+    "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.ReadbackRejectsOldGenerationsShortDestinationsAndReadsAfterDetach",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.AllocationD2HCompletionAndDetachFailuresPreserveOwnershipUntilRetry"
+  ],
+  "report": "project-quality-final.trx",
+  "trxSha256": "717d312949d811f7ee9d781a90dae9756e6670b6a8bc1106e8a78098cad91dc2",
+  "fullManagedSuiteIsNotNativeFaultProof": true,
+  "releaseGatesPromoted": false
+}

@@ -1,0 +1,27 @@
+{
+  "scope": "Final validation sources. GPU assembly built after last C# change; subsequent Python qualification and parent-cleanup guards were verified by independent retained-sample checks and six negative controls.",
+  "files": [
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/Program.cs",
+      "sha256": "4522e7107e23145a3aa1e8e21caba44e524ae89add6704f643c7a170bb7ea661"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/ResultValidationRecoveryChecks.cs",
+      "sha256": "42edf202ad5096295c59fd0b2269aefb1ddca051c3e50e291c80a0049368ea9f"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/CacheInitializationFixture.cs",
+      "sha256": "4a48b3c1d5831bc067209718fab9a1acf085ee447795d0bf70fee970187099aa"
+    },
+    {
+      "path": "eng/yolo26/result_failure_processes.py",
+      "sha256": "6f7f76600108b7fa550c2f56d6fa3e3a6c585a3afa9f35f2db7447f9f51097a7"
+    },
+    {
+      "path": "eng/yolo26/test_result_failure_processes.py",
+      "sha256": "b2526ecf0bfbbaa4fed085d4355ebb995471104f071f4ccffe5e6a418a0134ae"
+    }
+  ],
+  "status": "passed",
+  "schemaVersion": 1
+}

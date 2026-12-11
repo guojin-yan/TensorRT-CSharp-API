@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:30:44.4722439+00:00",
+  "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\yolovision-results",
+  "ownerVerified": true,
+  "removedFiles": 50,
+  "removedBytes": 42325407.0,
+  "removed": true,
+  "rawAndImageAcceptanceHashesPreserved": true,
+  "cleanupImmediatelyAfterFinalImageUse": true
+}

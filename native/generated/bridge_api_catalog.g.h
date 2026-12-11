@@ -947,6 +947,7 @@
 #define JYPPX_API_TRT10_CONSTANT_LAYER_GET_DIMENSIONS "jyppx_trt10_constant_layer_get_dimensions" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_CONSTANT_LAYER_GET_WEIGHTS_INFO "jyppx_trt10_constant_layer_get_weights_info" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_CONSTANT_LAYER_SET_DIMENSIONS "jyppx_trt10_constant_layer_set_dimensions" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
+#define JYPPX_API_TRT10_CONVOLUTION_LAYER_COPY_WEIGHTS "jyppx_trt10_convolution_layer_copy_weights" // module=tensorrt; line=10; ownership=caller-owned-copied-snapshot; manualOverride=false
 #define JYPPX_API_TRT10_CONVOLUTION_LAYER_GET_BIAS_WEIGHTS_INFO "jyppx_trt10_convolution_layer_get_bias_weights_info" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_CONVOLUTION_LAYER_GET_DILATION_ND "jyppx_trt10_convolution_layer_get_dilation_nd" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_CONVOLUTION_LAYER_GET_KERNEL_WEIGHTS_INFO "jyppx_trt10_convolution_layer_get_kernel_weights_info" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
@@ -965,6 +966,7 @@
 #define JYPPX_API_TRT10_CONVOLUTION_LAYER_SET_POST_PADDING "jyppx_trt10_convolution_layer_set_post_padding" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_CONVOLUTION_LAYER_SET_PRE_PADDING "jyppx_trt10_convolution_layer_set_pre_padding" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_CONVOLUTION_LAYER_SET_STRIDE_ND "jyppx_trt10_convolution_layer_set_stride_nd" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
+#define JYPPX_API_TRT10_CONVOLUTION_LAYER_SET_WEIGHTS "jyppx_trt10_convolution_layer_set_weights" // module=tensorrt; line=10; ownership=layer-wrapper-owned-copy-until-dispose; manualOverride=false
 #define JYPPX_API_TRT10_CUDA_ENGINE_GET_ERROR_RECORDER_DEFERRED "jyppx_trt10_cuda_engine_get_error_recorder_deferred" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_CUDA_ENGINE_GET_MINIMUM_WEIGHT_STREAMING_BUDGET_DEFERRED "jyppx_trt10_cuda_engine_get_minimum_weight_streaming_budget_deferred" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_CUDA_ENGINE_GET_PROFILE_TENSOR_VALUES_DEFERRED "jyppx_trt10_cuda_engine_get_profile_tensor_values_deferred" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
@@ -1131,6 +1133,7 @@
 #define JYPPX_API_TRT10_EXECUTION_CONTEXT_SET_DEVICE_MEMORY_V2_DEFERRED "jyppx_trt10_execution_context_set_device_memory_v2_deferred" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_EXECUTION_CONTEXT_SET_ENQUEUE_EMITS_PROFILE "jyppx_trt10_execution_context_set_enqueue_emits_profile" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_EXECUTION_CONTEXT_SET_ERROR_RECORDER_DEFERRED "jyppx_trt10_execution_context_set_error_recorder_deferred" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
+#define JYPPX_API_TRT10_EXECUTION_CONTEXT_SET_HOST_SHAPE_INPUT "jyppx_trt10_execution_context_set_host_shape_input" // module=tensorrt; line=10; ownership=caller-retains-pinned-allocation-through-completion; manualOverride=false
 #define JYPPX_API_TRT10_EXECUTION_CONTEXT_SET_INPUT_CONSUMED_EVENT "jyppx_trt10_execution_context_set_input_consumed_event" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_EXECUTION_CONTEXT_SET_INPUT_SHAPE "jyppx_trt10_execution_context_set_input_shape" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_EXECUTION_CONTEXT_SET_INPUT_TENSOR_ADDRESS "jyppx_trt10_execution_context_set_input_tensor_address" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
@@ -1256,10 +1259,12 @@
 #define JYPPX_API_TRT10_LAYER_GET_OUTPUT_TYPE "jyppx_trt10_layer_get_output_type" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_LAYER_GET_PRECISION "jyppx_trt10_layer_get_precision" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_LAYER_GET_TYPE "jyppx_trt10_layer_get_type" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
+#define JYPPX_API_TRT10_LAYER_INPUT_HAS_TENSOR "jyppx_trt10_layer_input_has_tensor" // module=tensorrt; line=10; ownership=caller-owned-copied-snapshot; manualOverride=false
 #define JYPPX_API_TRT10_LAYER_OUTPUT_TYPE_IS_SET "jyppx_trt10_layer_output_type_is_set" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_LAYER_PRECISION_IS_SET "jyppx_trt10_layer_precision_is_set" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_LAYER_RESET_OUTPUT_TYPE "jyppx_trt10_layer_reset_output_type" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_LAYER_RESET_PRECISION "jyppx_trt10_layer_reset_precision" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
+#define JYPPX_API_TRT10_LAYER_SET_INPUT "jyppx_trt10_layer_set_input" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_LAYER_SET_METADATA "jyppx_trt10_layer_set_metadata" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=true
 #define JYPPX_API_TRT10_LAYER_SET_NAME "jyppx_trt10_layer_set_name" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_LAYER_SET_OUTPUT_TYPE "jyppx_trt10_layer_set_output_type" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
@@ -1447,9 +1452,19 @@
 #define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_GET_INTERFACE_INFO_DEFERRED "jyppx_trt10_output_allocator_get_interface_info_deferred" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_NOTIFY_SHAPE_DEFERRED "jyppx_trt10_output_allocator_notify_shape_deferred" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_ATTACH "jyppx_trt10_output_allocator_owner_attach" // module=tensorrt; line=10; ownership=borrowed-by-context-until-detach; manualOverride=false
+#define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_BEGIN_READBACK_RUN "jyppx_trt10_output_allocator_owner_begin_readback_run" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
+#define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_COMPLETE_READBACK_RUN "jyppx_trt10_output_allocator_owner_complete_readback_run" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
+#define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_CONFIGURE_READBACK "jyppx_trt10_output_allocator_owner_configure_readback" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
+#define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_COPY_READBACK "jyppx_trt10_output_allocator_owner_copy_readback" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_CREATE "jyppx_trt10_output_allocator_owner_create" // module=tensorrt; line=10; ownership=caller-destroys; manualOverride=false
 #define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_DETACH "jyppx_trt10_output_allocator_owner_detach" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_GET_INFO "jyppx_trt10_output_allocator_owner_get_info" // module=tensorrt; line=10; ownership=caller-owned-copied-snapshot; manualOverride=false
+#define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_GET_READBACK_CALLBACK_COUNTS "jyppx_trt10_output_allocator_owner_get_readback_callback_counts" // module=tensorrt; line=10; ownership=caller-owned-copied-snapshot; manualOverride=false
+#define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_GET_READBACK_SHAPE "jyppx_trt10_output_allocator_owner_get_readback_shape" // module=tensorrt; line=10; ownership=caller-owned-copied-snapshot; manualOverride=false
+#define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_POP_READBACK_CONTEXT "jyppx_trt10_output_allocator_owner_pop_readback_context" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
+#define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_PUSH_READBACK_CONTEXT "jyppx_trt10_output_allocator_owner_push_readback_context" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
+#define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_VALIDATE_READBACK_INPUT "jyppx_trt10_output_allocator_owner_validate_readback_input" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
+#define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_OWNER_VALIDATE_READBACK_STREAM "jyppx_trt10_output_allocator_owner_validate_readback_stream" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_OUTPUT_ALLOCATOR_REALLOCATE_OUTPUT_DEFERRED "jyppx_trt10_output_allocator_reallocate_output_deferred" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_PADDING_LAYER_GET_POST_PADDING_ND "jyppx_trt10_padding_layer_get_post_padding_nd" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false
 #define JYPPX_API_TRT10_PADDING_LAYER_GET_PRE_PADDING_ND "jyppx_trt10_padding_layer_get_pre_padding_nd" // module=tensorrt; line=10; ownership=caller-owned; manualOverride=false

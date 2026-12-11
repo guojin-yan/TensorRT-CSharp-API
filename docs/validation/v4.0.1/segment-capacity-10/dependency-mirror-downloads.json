@@ -1,0 +1,35 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "records": [
+    {
+      "filename": "torch-2.8.0-cp312-cp312-win_amd64.whl",
+      "source": "https://pypi.tuna.tsinghua.edu.cn/packages/af/8a/5c87f08e3abd825c7dfecef5a0f1d9aa5df5dd0e3fd1fa2f490a8e512402/torch-2.8.0-cp312-cp312-win_amd64.whl",
+      "sha256": "2f4ac52f0130275d7517b03a33d2493bab3693c83dcfadf4f81688ea82147d2e",
+      "bytes": 241326087,
+      "originalPartialBytesReused": 240123904,
+      "matchedOriginalLock": true,
+      "retries": [],
+      "elapsedSeconds": 2.625
+    },
+    {
+      "filename": "opencv_python-4.12.0.88-cp37-abi3-win_amd64.whl",
+      "source": "https://pypi.tuna.tsinghua.edu.cn/packages/fa/80/eb88edc2e2b11cd2dd2e56f1c80b5784d11d6e6b7f04a1145df64df40065/opencv_python-4.12.0.88-cp37-abi3-win_amd64.whl",
+      "sha256": "d98edb20aa932fd8ebd276a72627dad9dc097695b3d435a4257557bbb49a79d2",
+      "bytes": 39000307,
+      "originalPartialBytesReused": 0,
+      "matchedOriginalLock": true,
+      "retries": [],
+      "elapsedSeconds": 11.14100000000326
+    },
+    {
+      "filename": "polars_runtime_32-2.2.0-cp311-abi3-win_amd64.whl",
+      "source": "https://pypi.tuna.tsinghua.edu.cn/packages/98/b0/46ba9b0a91334c88d4e5d5108daccaeda1e77726ca11f31357191d7aae69/polars_runtime_32-2.2.0-cp311-abi3-win_amd64.whl",
+      "sha256": "3f2d5e0a7d9e03aef11d382b36dc94246ab481b183ec3607a5d92c587f58dacf",
+      "bytes": 51306423,
+      "matchedOriginalLock": true
+    }
+  ],
+  "versionsOrLockHashesChanged": false,
+  "recordedAtUtc": "2026-12-09T14:50:53.325661+00:00"
+}

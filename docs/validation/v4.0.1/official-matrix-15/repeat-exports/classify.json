@@ -1,0 +1,95 @@
+{
+  "task": "classify",
+  "status": "onnx-checked-reference-not-requested",
+  "modelSha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+  "opset": 20,
+  "upstreamAutomaticOpset": 22,
+  "opsetSelectionReason": "TorchScript supported-symbolic ceiling 20",
+  "onnxSha256": "ef16bb67e8ab743a274a8d12dfb3b9d0a338bc428cb12ee5eb769a0ba35f483a",
+  "sizeBytes": 11288829,
+  "contractSha256": "087f49b533caddb892763c0f3447cb21659963c6ec517bb8f4241ab9063daaac",
+  "graphSignatureSha256": "8ca770c3eb514f45d6a399643e5441429b4e4199cdf19316525684cd753c3019",
+  "operators": [
+    "ai.onnx::Abs",
+    "ai.onnx::Add",
+    "ai.onnx::Cast",
+    "ai.onnx::Concat",
+    "ai.onnx::Constant",
+    "ai.onnx::Conv",
+    "ai.onnx::Div",
+    "ai.onnx::Flatten",
+    "ai.onnx::Floor",
+    "ai.onnx::Gather",
+    "ai.onnx::Gemm",
+    "ai.onnx::GlobalAveragePool",
+    "ai.onnx::Identity",
+    "ai.onnx::MatMul",
+    "ai.onnx::Max",
+    "ai.onnx::Mul",
+    "ai.onnx::Range",
+    "ai.onnx::ReduceMin",
+    "ai.onnx::ReduceSum",
+    "ai.onnx::Reshape",
+    "ai.onnx::Round",
+    "ai.onnx::Shape",
+    "ai.onnx::Sigmoid",
+    "ai.onnx::Slice",
+    "ai.onnx::Softmax",
+    "ai.onnx::Split",
+    "ai.onnx::Sub",
+    "ai.onnx::TopK",
+    "ai.onnx::Transpose",
+    "ai.onnx::Unsqueeze"
+  ],
+  "nodeCount": 303,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "topk_count",
+      "dtype": "INT32",
+      "shape": [
+        1
+      ],
+      "maximumElements": 1,
+      "maximumBytes": 4
+    },
+    {
+      "name": "class_ids",
+      "dtype": "INT32",
+      "shape": [
+        1,
+        5
+      ],
+      "maximumElements": 5,
+      "maximumBytes": 20
+    },
+    {
+      "name": "scores",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        5
+      ],
+      "maximumElements": 5,
+      "maximumBytes": 20
+    }
+  ],
+  "onnxChecker": "passed",
+  "references": [],
+  "tensorrt": {
+    "status": "pending"
+  },
+  "operatorConclusion": "pending-parser-preflight",
+  "referenceNotRequiredForScalePreflight": true
+}

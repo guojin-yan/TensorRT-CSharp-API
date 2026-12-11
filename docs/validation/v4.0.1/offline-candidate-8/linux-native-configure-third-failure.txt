@@ -1,0 +1,41 @@
+-- The C compiler identification is GNU 11.4.0
+-- The CXX compiler identification is GNU 11.4.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - failed
+-- Check for working C compiler: /work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcc-11
+-- Check for working C compiler: /work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcc-11 - broken
+CMake Error at /work/linux/cmake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:67 (message):
+  The C compiler
+
+    "/work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcc-11"
+
+  is not able to compile a simple test program.
+
+  It fails with the following output:
+
+    Change Dir: '/work/linux/native/CMakeFiles/CMakeScratch/TryCompile-9o8KNt'
+    
+    Run Build Command(s): /work/linux/cmake/bin/cmake -E env VERBOSE=1 /work/linux/toolchain/usr/bin/make -f Makefile cmTC_5dd45/fast
+    /work/linux/toolchain/usr/bin/make  -f CMakeFiles/cmTC_5dd45.dir/build.make CMakeFiles/cmTC_5dd45.dir/build
+    make[1]: Entering directory '/work/linux/native/CMakeFiles/CMakeScratch/TryCompile-9o8KNt'
+    Building C object CMakeFiles/cmTC_5dd45.dir/testCCompiler.c.o
+    /work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcc-11   --sysroot=/work/linux/toolchain -B/work/linux/toolchain/usr/bin/ -B/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/  -o CMakeFiles/cmTC_5dd45.dir/testCCompiler.c.o -c /work/linux/native/CMakeFiles/CMakeScratch/TryCompile-9o8KNt/testCCompiler.c
+    Linking C executable cmTC_5dd45
+    /work/linux/cmake/bin/cmake -E cmake_link_script CMakeFiles/cmTC_5dd45.dir/link.txt --verbose=1
+    /work/linux/toolchain/usr/bin/ld: cannot find libgcc_s.so.1: No such file or directory
+    collect2: error: ld returned 1 exit status
+    /work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcc-11 --sysroot=/work/linux/toolchain -B/work/linux/toolchain/usr/bin/ -B/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/  CMakeFiles/cmTC_5dd45.dir/testCCompiler.c.o -o cmTC_5dd45
+    make[1]: *** [CMakeFiles/cmTC_5dd45.dir/build.make:102: cmTC_5dd45] Error 1
+    make[1]: Leaving directory '/work/linux/native/CMakeFiles/CMakeScratch/TryCompile-9o8KNt'
+    make: *** [Makefile:134: cmTC_5dd45/fast] Error 2
+    
+    
+
+  
+
+  CMake will not be able to correctly generate this project.
+Call Stack (most recent call first):
+  CMakeLists.txt:3 (project)
+
+
+-- Configuring incomplete, errors occurred!

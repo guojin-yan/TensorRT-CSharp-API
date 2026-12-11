@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "status": "failed-before-inference",
+  "exitCode": -532462766,
+  "operation": "TensorRT runtime creation before mixed-input execution",
+  "structuredException": 3228369022,
+  "logSha256": "8532b34c4cf2af0acb0efcac09b74d76c43bd6534030293ccf0ed94452c7079b",
+  "tail": [
+    "Unhandled exception. JYPPX.TensorRtSharp.BridgeProbeException: TensorRT 10.x runtime creation raised a structured exception with code 3228369022.",
+    "   at JYPPX.TensorRtSharp.Internal.Interop.NativeStatus.ThrowIfFailed(BridgeStatusCode statusCode) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp\\Internal\\Interop\\NativeStatus.cs:line 16",
+    "   at JYPPX.TensorRtSharp.Internal.Interop.NativeBridgeApi.CreateRuntime(TensorRtApiLine line, SafeTensorRtObjectHandle logger) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp\\Internal\\Interop\\Runtime\\NativeBridgeApi.RuntimeCreation.cs:line 12",
+    "   at JYPPX.TensorRtSharp.TensorRtRuntime..ctor(TensorRtLogger logger) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp\\Runtime\\TensorRtRuntime.cs:line 40",
+    "   at Program.CheckDynamicNamedNumeric() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\TensorIoSmokeRunner\\Program.Dynamic.cs:line 137",
+    "   at Program.Main(String[] args) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\TensorIoSmokeRunner\\Program.cs:line 29"
+  ],
+  "mixedInputCorrectnessClaimed": false
+}

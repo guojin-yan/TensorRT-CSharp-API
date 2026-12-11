@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T05:46:17.9955528+00:00",
+  "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4",
+  "ownerVerified": true,
+  "removedFiles": 50,
+  "removedBytes": 58032.0,
+  "removed": true,
+  "allSessionsWritingThisRootCompleted": true,
+  "candidate5AndEvidencePreserved": true
+}

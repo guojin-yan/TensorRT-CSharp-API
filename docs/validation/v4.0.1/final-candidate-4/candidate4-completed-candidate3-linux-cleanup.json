@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T03:54:09.233812+00:00",
+  "ownershipScope": "Task-only container label verified by caller, work-root GUID verified here",
+  "records": [
+    {
+      "absolutePath": "/opt/jyppx-linux-tools-consumer-3",
+      "removedFiles": 41,
+      "removedBytes": 6902867,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-linux-core-consumer-3",
+      "removedFiles": 41,
+      "removedBytes": 6286212,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-offline-tools-packages-3",
+      "removedFiles": 109,
+      "removedBytes": 115212612,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-offline-core-packages-3",
+      "removedFiles": 101,
+      "removedBytes": 114058097,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-candidate-feed-3",
+      "removedFiles": 3,
+      "removedBytes": 16735457,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-candidate3-fp32-engines",
+      "removedFiles": 70,
+      "removedBytes": 156652634,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-candidate3-fp16-engines",
+      "removedFiles": 90,
+      "removedBytes": 205957675,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-candidate3-cache-matrix",
+      "removedFiles": 48,
+      "removedBytes": 88562475,
+      "removed": true
+    }
+  ],
+  "candidate4AndVendorRuntimePreserved": true
+}

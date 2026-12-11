@@ -1,0 +1,13 @@
+{
+  "warnings": 0,
+  "correction": "Use existing Yolo26Result.Width and Height",
+  "cause": "Smoke runner referred to SourceWidth/SourceHeight; public result properties are Width/Height",
+  "productSourceChanged": false,
+  "errorCodes": [
+    "CS1061"
+  ],
+  "errors": 2,
+  "status": "failed-and-corrected-before-runtime",
+  "buildLogSha256": "aaf098c8f090d9a7a6d5e8556e03b7902ac432c3907918b6a50f4a83a9cd0658",
+  "schemaVersion": 1
+}

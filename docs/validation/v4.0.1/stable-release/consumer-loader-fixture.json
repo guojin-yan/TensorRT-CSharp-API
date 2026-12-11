@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "scope": "Task-owned consumer module initializer for the previously qualified explicit Windows vendor DLL directories",
+  "productNativeOverride": false,
+  "startupHooks": false,
+  "source": "using System.Runtime.InteropServices;\ninternal static class InstalledVendorDllDirectories\n{\n    [DllImport(\"kernel32.dll\", SetLastError=true)] private static extern bool SetDefaultDllDirectories(uint flags);\n    [DllImport(\"kernel32.dll\", CharSet=CharSet.Unicode, SetLastError=true)] private static extern IntPtr AddDllDirectory(string path);\n    [System.Runtime.CompilerServices.ModuleInitializer] public static void Initialize()\n    {\n        if (!OperatingSystem.IsWindows()) return;\n        if (!SetDefaultDllDirectories(0x1000)) throw new InvalidOperationException(\"Fixture loader configuration failed.\");\n        foreach(string name in new[]{\"JYPPX_TENSORRT_ROOT\",\"JYPPX_CUDA_ROOT\",\"JYPPX_CUDNN_ROOT\"})\n        {\n            string? root=Environment.GetEnvironmentVariable(name);\n            if(string.IsNullOrWhiteSpace(root))continue;\n            foreach(string leaf in new[]{\"bin\",\"lib\"})\n            {\n                string directory=Path.Combine(root,leaf);\n                if(Directory.Exists(directory)&&AddDllDirectory(directory)==IntPtr.Zero)throw new InvalidOperationException(\"Fixture dependency directory failed: \"+directory);\n            }\n        }\n    }\n}",
+  "sourceSha256": "ac71571ab2f7a495e2ed1c52c4e357524efb450e516ea2fbbb7613c45cba0671",
+  "bareStartupQualified": false
+}

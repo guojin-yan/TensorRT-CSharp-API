@@ -1,0 +1,1712 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T08:55:41.9185014+00:00",
+  "status": "passed",
+  "scope": "real TensorRT Parser/Builder/Serialize/Reload using a small synthetic cache fixture; not official YOLO correctness or accuracy",
+  "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+  "onnxBytes": 4182,
+  "platform": "Microsoft Windows 10.0.26300",
+  "checks": [
+    {
+      "name": "cold-initial-build",
+      "passed": true
+    },
+    {
+      "name": "cold-build-cold-readonly-hit-without-write",
+      "passed": true
+    },
+    {
+      "name": "cold-build-warm-readonly-hit-without-write",
+      "passed": true
+    },
+    {
+      "name": "cold-timing-import-with-existing-runtime",
+      "passed": true
+    },
+    {
+      "name": "warm-timing-build-cold-readonly-hit",
+      "passed": true
+    },
+    {
+      "name": "cold-workspace-change-rejected-without-write",
+      "passed": true
+    },
+    {
+      "name": "warm-workspace-change-rejected-without-write",
+      "passed": true
+    },
+    {
+      "name": "cold-corruption-rejected-without-write",
+      "passed": true
+    },
+    {
+      "name": "warm-corruption-rejected-without-write",
+      "passed": true
+    },
+    {
+      "name": "warm-state-corruption-rebuild-cold-state-hit",
+      "passed": true
+    },
+    {
+      "name": "repeated-real-rebuild-releases-owned-retired-assets",
+      "passed": true
+    },
+    {
+      "name": "reconstructed-retirement-state-readonly-preserved",
+      "passed": true
+    },
+    {
+      "name": "reconstructed-retirement-state-collected-before-verified-hit",
+      "passed": true
+    },
+    {
+      "name": "warm-initial-build",
+      "passed": true
+    },
+    {
+      "name": "warm-build-cold-readonly-hit-without-write",
+      "passed": true
+    },
+    {
+      "name": "warm-build-warm-readonly-hit-without-write",
+      "passed": true
+    }
+  ],
+  "runs": [
+    {
+      "status": "passed",
+      "loggerInitialized": false,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+      "CacheHit": false,
+      "Reason": "miss",
+      "CacheKey": "1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+        "HasGlobalLogger": false
+      },
+      "timingArtifact": {
+        "InputRequested": false,
+        "InputApplied": true,
+        "InputPath": "",
+        "InputLengthBytes": 0,
+        "InputSha256": "",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660.build-3dc65d4248214d8286d1b6e98c8dbcef\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": false,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+      "CacheHit": true,
+      "Reason": "verified-hit",
+      "CacheKey": "1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+        "HasGlobalLogger": false
+      },
+      "timingArtifact": {
+        "InputRequested": false,
+        "InputApplied": true,
+        "InputPath": "",
+        "InputLengthBytes": 0,
+        "InputSha256": "",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660.build-3dc65d4248214d8286d1b6e98c8dbcef\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": true,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+      "CacheHit": true,
+      "Reason": "verified-hit",
+      "CacheKey": "1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+        "HasGlobalLogger": false
+      },
+      "timingArtifact": {
+        "InputRequested": false,
+        "InputApplied": true,
+        "InputPath": "",
+        "InputLengthBytes": 0,
+        "InputSha256": "",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660.build-3dc65d4248214d8286d1b6e98c8dbcef\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": true,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+      "CacheHit": false,
+      "Reason": "miss",
+      "CacheKey": "dda780d4217b5a75bfd84a826db82696756d63d8bf39eb1880efeeb1efd01637",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\dda780d4217b5a75bfd84a826db82696756d63d8bf39eb1880efeeb1efd01637\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098"
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+        "HasGlobalLogger": true
+      },
+      "timingArtifact": {
+        "InputRequested": true,
+        "InputApplied": true,
+        "InputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.dda780d4217b5a75bfd84a826db82696756d63d8bf39eb1880efeeb1efd01637.build-23ab033481c042c3801324c8ad319acb\\timing.input",
+        "InputLengthBytes": 33329,
+        "InputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.dda780d4217b5a75bfd84a826db82696756d63d8bf39eb1880efeeb1efd01637.build-23ab033481c042c3801324c8ad319acb\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": false,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+      "CacheHit": true,
+      "Reason": "verified-hit",
+      "CacheKey": "dda780d4217b5a75bfd84a826db82696756d63d8bf39eb1880efeeb1efd01637",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\dda780d4217b5a75bfd84a826db82696756d63d8bf39eb1880efeeb1efd01637\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098"
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+        "HasGlobalLogger": true
+      },
+      "timingArtifact": {
+        "InputRequested": true,
+        "InputApplied": true,
+        "InputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.dda780d4217b5a75bfd84a826db82696756d63d8bf39eb1880efeeb1efd01637.build-23ab033481c042c3801324c8ad319acb\\timing.input",
+        "InputLengthBytes": 33329,
+        "InputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.dda780d4217b5a75bfd84a826db82696756d63d8bf39eb1880efeeb1efd01637.build-23ab033481c042c3801324c8ad319acb\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "rejected",
+      "Code": "EngineCacheIncompatible",
+      "Message": "Read-only key lock is missing.",
+      "loggerInitialized": false,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False"
+    },
+    {
+      "status": "rejected",
+      "Code": "EngineCacheIncompatible",
+      "Message": "Read-only key lock is missing.",
+      "loggerInitialized": true,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True"
+    },
+    {
+      "status": "rejected",
+      "Code": "EngineCacheCorrupted",
+      "Message": "Read-only cache entry failed integrity checks: E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "loggerInitialized": false,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False"
+    },
+    {
+      "status": "rejected",
+      "Code": "EngineCacheCorrupted",
+      "Message": "Read-only cache entry failed integrity checks: E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "loggerInitialized": true,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True"
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": true,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+      "CacheHit": false,
+      "Reason": "corrupt-entry-rebuilt",
+      "CacheKey": "1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+        "HasGlobalLogger": true
+      },
+      "timingArtifact": {
+        "InputRequested": false,
+        "InputApplied": true,
+        "InputPath": "",
+        "InputLengthBytes": 0,
+        "InputSha256": "",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660.build-0cc96f57b5674930991f7a5d1b7725ee\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": false,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+      "CacheHit": true,
+      "Reason": "verified-hit",
+      "CacheKey": "1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+        "HasGlobalLogger": true
+      },
+      "timingArtifact": {
+        "InputRequested": false,
+        "InputApplied": true,
+        "InputPath": "",
+        "InputLengthBytes": 0,
+        "InputSha256": "",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660.build-0cc96f57b5674930991f7a5d1b7725ee\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": false,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+      "CacheHit": false,
+      "Reason": "explicit-rebuild",
+      "CacheKey": "1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+        "HasGlobalLogger": false
+      },
+      "timingArtifact": {
+        "InputRequested": false,
+        "InputApplied": true,
+        "InputPath": "",
+        "InputLengthBytes": 0,
+        "InputSha256": "",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660.build-42effd522411401d9bf7b72a851c16dc\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": true,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+      "CacheHit": false,
+      "Reason": "explicit-rebuild",
+      "CacheKey": "1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+        "HasGlobalLogger": true
+      },
+      "timingArtifact": {
+        "InputRequested": false,
+        "InputApplied": true,
+        "InputPath": "",
+        "InputLengthBytes": 0,
+        "InputSha256": "",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660.build-48acc3c958974f0083f26bbeae9bfc23\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": false,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+      "CacheHit": false,
+      "Reason": "explicit-rebuild",
+      "CacheKey": "1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+        "HasGlobalLogger": false
+      },
+      "timingArtifact": {
+        "InputRequested": false,
+        "InputApplied": true,
+        "InputPath": "",
+        "InputLengthBytes": 0,
+        "InputSha256": "",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660.build-a2933783374747fc821edbaaf3deed5d\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": true,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+      "CacheHit": true,
+      "Reason": "verified-hit",
+      "CacheKey": "1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+        "HasGlobalLogger": false
+      },
+      "timingArtifact": {
+        "InputRequested": false,
+        "InputApplied": true,
+        "InputPath": "",
+        "InputLengthBytes": 0,
+        "InputSha256": "",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660.build-a2933783374747fc821edbaaf3deed5d\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": false,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+      "CacheHit": true,
+      "Reason": "verified-hit",
+      "CacheKey": "1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+        "HasGlobalLogger": false
+      },
+      "timingArtifact": {
+        "InputRequested": false,
+        "InputApplied": true,
+        "InputPath": "",
+        "InputLengthBytes": 0,
+        "InputSha256": "",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\cold-cache\\.1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660.build-a2933783374747fc821edbaaf3deed5d\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": true,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+      "CacheHit": false,
+      "Reason": "miss",
+      "CacheKey": "1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\warm-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+        "HasGlobalLogger": true
+      },
+      "timingArtifact": {
+        "InputRequested": false,
+        "InputApplied": true,
+        "InputPath": "",
+        "InputLengthBytes": 0,
+        "InputSha256": "",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\warm-cache\\.1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660.build-0b9764fefbd64b24aa022329824e88c1\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": false,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+      "CacheHit": true,
+      "Reason": "verified-hit",
+      "CacheKey": "1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\warm-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+        "HasGlobalLogger": true
+      },
+      "timingArtifact": {
+        "InputRequested": false,
+        "InputApplied": true,
+        "InputPath": "",
+        "InputLengthBytes": 0,
+        "InputSha256": "",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\warm-cache\\.1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660.build-0b9764fefbd64b24aa022329824e88c1\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    },
+    {
+      "status": "passed",
+      "loggerInitialized": true,
+      "runtimeDiagnostic": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+      "CacheHit": true,
+      "Reason": "verified-hit",
+      "CacheKey": "1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660",
+      "EnginePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\warm-cache\\1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660\\model.engine",
+      "EngineSha256": "a37457fab625bdad3421bb9a541090e1ec803cc8718625a845fdaff550eeb84c",
+      "identity": {
+        "contractSha256": "855b32040ef9a895dd715bb81903d5c7c09633d2d80e2637e2bf23720480e81b",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555",
+          "coreVersion": "4.0.1-dev.20261209.7",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.7",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+          "toolsVersion": "4.0.1-dev.20261209.7",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "30966cd11a42c7bfb77f8c272a6594ba7af818ab7699e894ca18d99a08ae7851",
+        "profile": {
+          "max": [
+            1,
+            128,
+            128,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            64,
+            64,
+            3
+          ]
+        },
+        "schemaVersion": 2,
+        "timingCacheInputSha256": ""
+      },
+      "buildDiagnostics": {
+        "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+        "HasGlobalLogger": true
+      },
+      "timingArtifact": {
+        "InputRequested": false,
+        "InputApplied": true,
+        "InputPath": "",
+        "InputLengthBytes": 0,
+        "InputSha256": "",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\real-package-cache-matrix\\warm-cache\\.1cb2dcd8ea5580a3a88762452e6232483e701ccfff9a7c8d9017c80dd47c7660.build-0b9764fefbd64b24aa022329824e88c1\\timing.cache",
+        "OutputLengthBytes": 33329,
+        "OutputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "timingManifest": {
+        "environmentFingerprint": "26a01a2fd0e623a53b866ee540981e7f213d9c344a29366f79a4224dbf14c15b",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "f12974956dbb4c641973aa28f431b75c90d2ea8334eda17b995502b75bda2098",
+        "schemaVersion": 2
+      },
+      "syntheticGpuInference": {
+        "passed": true,
+        "shape": [
+          1,
+          64,
+          64,
+          3
+        ],
+        "detections": 0
+      }
+    }
+  ],
+  "failure": null,
+  "canPromoteReleaseGate": false
+}

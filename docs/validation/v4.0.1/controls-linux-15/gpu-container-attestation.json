@@ -1,0 +1,63 @@
+{
+  "recordedAtUtc": "2026-12-10T10:33:35.3645552+00:00",
+  "metadataWritableLayerBytes": 98304,
+  "network": "none",
+  "readOnlyRoot": true,
+  "largeDataLocation": "E-drive /work bind",
+  "schemaVersion": 1,
+  "bindMounts": [
+    {
+      "Type": "bind",
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15",
+      "Destination": "/work",
+      "Mode": "",
+      "RW": true,
+      "Propagation": "rprivate"
+    },
+    {
+      "Type": "bind",
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\controls-linux-15",
+      "Destination": "/evidence",
+      "Mode": "",
+      "RW": true,
+      "Propagation": "rprivate"
+    },
+    {
+      "Type": "bind",
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0",
+      "Destination": "/repo",
+      "Mode": "",
+      "RW": false,
+      "Propagation": "rprivate"
+    },
+    {
+      "Type": "bind",
+      "Source": "C:\\Users\\guoji\\.nuget\\packages",
+      "Destination": "/existing-packages",
+      "Mode": "",
+      "RW": false,
+      "Propagation": "rprivate"
+    }
+  ],
+  "containerId": "a2dff440e9e95d18480f90f49737fcb45f4241de5111df62e2ece251c97a5422",
+  "otherTaskContainersUntouched": true,
+  "tmpfs": {
+    "/root": "rw,size=32m,mode=700",
+    "/tmp": "rw,size=128m,mode=1777"
+  },
+  "owner": "48f40ef27f8c48e1be021ade71c59f6b",
+  "logDriver": "none",
+  "deviceRequests": [
+    {
+      "Driver": "",
+      "Count": -1,
+      "DeviceIDs": null,
+      "Capabilities": [
+        [
+          "gpu"
+        ]
+      ],
+      "Options": {}
+    }
+  ]
+}

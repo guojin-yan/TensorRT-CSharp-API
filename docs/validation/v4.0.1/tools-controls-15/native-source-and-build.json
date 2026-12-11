@@ -1,0 +1,1751 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-10T09:57:20.578271+00:00",
+  "productionTestSeparatelyCompiled": true,
+  "sourceFiles": [
+    {
+      "path": "CMakeLists.txt",
+      "sha256": "d439b94662c70db08da6d90dcdc337c38b93843a7b842c62eae4106de090ebab"
+    },
+    {
+      "path": "native/generated/bridge_api_catalog.g.h",
+      "sha256": "4f82e5f605d5d2f1893558cb2a674a1d648011373d6ef7b3deb862f4d1b072e2"
+    },
+    {
+      "path": "native/generated/bridge_entrypoints.g.h",
+      "sha256": "254fa65949c176c8194a6923de3218f310f71e44c83ff8764831b650c6dd6d53"
+    },
+    {
+      "path": "native/include/jyppx/common/bridge_exports.h",
+      "sha256": "6ddabdbb55e26c957c2e209ec6352742b03fbff7d298fe45c94474914ffcc441"
+    },
+    {
+      "path": "native/include/jyppx/common/hello.h",
+      "sha256": "e9b7ff6818e1d55338e9f5d41428bf5e61ad553ae578574ec38d616ef22a567e"
+    },
+    {
+      "path": "native/include/jyppx/common/runtime_info.h",
+      "sha256": "5757c27a6dfc3794e6ecb7c99be714f43b69f28af71ba9208f086eb17a878f66"
+    },
+    {
+      "path": "native/include/jyppx/common/status.h",
+      "sha256": "13d9ede1647207770b1480aa9cf6126dd5a0b2f682b11ba4ffca0df83ae6b8d1"
+    },
+    {
+      "path": "native/include/jyppx/cuda/README.md",
+      "sha256": "bfc7cbe7316d92bcd90c2ae2f67048f2bdc75ae6f72727030f688757d90b0d92"
+    },
+    {
+      "path": "native/include/jyppx/cuda/runtime.h",
+      "sha256": "d31f24d105d8d9b21323e7ea262e69e1ef5939f788b502964d9fd926a45d9cd6"
+    },
+    {
+      "path": "native/include/jyppx/cuda/types.h",
+      "sha256": "148214426efb6f9dfa706aab3bfaf8cad2868f9388368c5b2e1c1ed7aed69daa"
+    },
+    {
+      "path": "native/include/jyppx/tensorrt/README.md",
+      "sha256": "cf59fb576bd5697204d09b5ceee3c91f2ac2173829e8aca349249a8ab5378bb9"
+    },
+    {
+      "path": "native/include/jyppx/tensorrt/trt10.h",
+      "sha256": "86a73e7961dc29787d826abab2b665710b26d6963cbfd8b0449d465b35233c1f"
+    },
+    {
+      "path": "native/include/jyppx/tensorrt/trt11.h",
+      "sha256": "f1e773afe7e4b2595aa0c8279fe86e30b0a3a81c5191983ccb0c720649958b7a"
+    },
+    {
+      "path": "native/include/jyppx/tensorrt/trt8.h",
+      "sha256": "f51fdb9851d052cfbee7678d3752e728f9408285c0f9a48be9df2acf589ca925"
+    },
+    {
+      "path": "native/include/jyppx/tensorrt/types.h",
+      "sha256": "3e8985856b895d0b410a5f97e442d1443404f67a0f31c3efd5a29ea6cd6b474c"
+    },
+    {
+      "path": "native/manifests/bridge-api.schema.json",
+      "sha256": "284a0740d9b1063419172813eaca15df631bf44b4609280c9a61ada434bf97d3"
+    },
+    {
+      "path": "native/manifests/common/common-minimal.manifest.json",
+      "sha256": "ea845e738ac2a064a1b9be48de2a1064e0c4b0b9d63e565d23179e2760a7cb25"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-deployment-gap-closure.manifest.json",
+      "sha256": "6b8d0a76039b2d0d6dc56966267bf1a819cdd555f413d23508123ee6164889e4"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-fiftieth-batch-texture-surface-array-owners.manifest.json",
+      "sha256": "632874b369f196dfdac9f0800f08df4223572fb33eea46145c1d9ac4017489a9"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-fifty-eighth-batch-conditional-graph-owner-safe.manifest.json",
+      "sha256": "87c5e0c6b7351707e541d42c190fbaad0e285423a7174cc578b3584940513a53"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-fifty-fifth-batch-managed-memory-location-v2.manifest.json",
+      "sha256": "18a34ba459bf747e6e0457568917837fd84033dbe6b63ff476b294aa12afabe5"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-fifty-first-batch-kernel-library-metadata.manifest.json",
+      "sha256": "a97c0e0b75bb080291d28b67b900c180ffc8d7c09cbcbf4e07b6d37eab10d217"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-fifty-fourth-batch-kernel-library-symbols.manifest.json",
+      "sha256": "f233f6c1a9ea3f71e0a09338ca62892c9f1e97cc53fd378421aa5981faa6bea9"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-fifty-ninth-batch-device-resource-snapshots.manifest.json",
+      "sha256": "316a9e40aa0d29f93e8fcf584919d3dc87acb28312d3db151973d302025d69be"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-fifty-second-batch-primary-execution-context.manifest.json",
+      "sha256": "74123d8efcad6b2bc2f315513bb98f6d70bbd9d73998046f61cda1701acd6c51"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-fifty-seventh-batch-stream-capture-to-graph.manifest.json",
+      "sha256": "3a5c98609fc81ab8f945f4b9c0c5d3bf2ebceacbdd725ae28a8509c22b65820a"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-fifty-sixth-batch-stream-capture-variants.manifest.json",
+      "sha256": "60c905678f8ce14d0ae1b68d204795f7b8a94cdd894e995928737baf707c98ae"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-fifty-third-batch-managed-memory-batch.manifest.json",
+      "sha256": "33f33bde033711583355a32eb585b58450cd9fe80b7df3fb78133dff6df79d22"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-fortieth-batch-graph-edge-list-edge-data.manifest.json",
+      "sha256": "020ec4f8c524788c9970b08fc5153a20ae6232425723dff59868b4c39a5dc58f"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-forty-eighth-batch-child-graph-update-logs.manifest.json",
+      "sha256": "dae94b3dc5bdc959ae3f999f157859b56be05c0e30072400da70e545719b00d5"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-forty-eighth-batch-graph-kernel-node-attributes.manifest.json",
+      "sha256": "ce1366408a3f736de752c05a4cd8b4af459087ac4f10643ffdc5416a720e8a7e"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-forty-fifth-batch-memory-range-advice-prefetch.manifest.json",
+      "sha256": "91224347d35329983322720a1c52dc1e13e31efcf9f1bb70fa8ede645a6a6f10"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-forty-first-batch-graph-debug-dot.manifest.json",
+      "sha256": "b7cc56942b33cf6f543ceca3a83abc416c13c2230242e10e6fd4e5c4585889c8"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-forty-fourth-batch-graph-node-params.manifest.json",
+      "sha256": "47f02d5431bc3fec677792742ed53b41eba5f254c9ff19f840a76867c2bd6da1"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-forty-ninth-batch-owner-scoped-graph-diagnostics.manifest.json",
+      "sha256": "a6a58504c75cfd9c44954f66f908a711bf4182335179c6ad304f4c7dae362303"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-forty-second-batch-memory-range-attributes.manifest.json",
+      "sha256": "5fa03dc190acc99b92e02d83df1e9a538e431a448b5f01fff38be451e1dac83a"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-forty-seventh-batch-graph-memcpy-1d-nodes.manifest.json",
+      "sha256": "f03c57c4e1e7980c62c43636bbf8fdce9bbcb80db8c4a3b3c65ae9b31808e6f3"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-forty-sixth-batch-graph-event-nodes.manifest.json",
+      "sha256": "dd12a8f0ba9318e0d344723e44e21f4c5b95daf3dcf8dd358a465a965caf90dd"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-forty-third-batch-memory-range-accessed-by.manifest.json",
+      "sha256": "453829b6c3b0ad84d1e8a4c12eb77317c70c6ad26bbe63de378695567ba7accc"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-minimal.manifest.json",
+      "sha256": "eae95ef17d9f8ba2a5fb28b1fc2379fbb13d92718a1bda9de88bd2fb5d706fc9"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-sixtieth-batch-ipc-export-tokens.manifest.json",
+      "sha256": "c9b13960706d43eb73d14e7cbb280a626d5e96d0493e0269da7e0c94f606a685"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-sixty-fifth-batch-driver-module-owner.manifest.json",
+      "sha256": "d0dc465121f43717a7cae90172e9e833d69ec9519f2001d9853b7ae431a71e78"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-sixty-first-batch-graph-memory-allocation-owner-safe.manifest.json",
+      "sha256": "22c64b106e7dfe63d9f7f172d4dde6831c3474f4180943387f337cc8fc6dabfd"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-sixty-fourth-batch-owner-bound-kernel-launch.manifest.json",
+      "sha256": "a8c7616e9222686c80f91a16f505e1ce609fc3c1aaff6e14c6c27757616d647b"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-sixty-second-batch-ipc-import-owner-safe.manifest.json",
+      "sha256": "0ebb56e0a813f72fd9891bca771d3d6f20e77d6d4a443f68ba1aec4f7915a522"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-sixty-sixth-batch-stream-delay-owner-safe.manifest.json",
+      "sha256": "d3c2f87182feeded20c63253dad454a5aedd8868236b992b741d6a90fdfeb7ea"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-sixty-third-batch-runtime-compilation-owner.manifest.json",
+      "sha256": "e8421088db663a152ee8413ce1a10e728c069162951ee109461ac210a5cb91dc"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-thirty-eighth-batch-other-boundaries.manifest.json",
+      "sha256": "90a646c243a0a3accaa18234f7e9e7e77291454a69172919b54e73604cc09a17"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-thirty-fifth-batch-stream-device-boundaries.manifest.json",
+      "sha256": "a883fc680e20b57ff68302ecf3dfde24028479296c9f0f8b99eee2a536ad5e17"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-thirty-fourth-batch-memory-advanced.manifest.json",
+      "sha256": "78c54dd5808a2e867f91f8763b802052158038bcb1cc27d24ad9969ada843de8"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-thirty-ninth-batch-graph-edge-data.manifest.json",
+      "sha256": "872bad3e87fa74b7d9f620a65b5e16442079eb1f8d89335e6985e707e5f9dce7"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-thirty-second-batch-array-memory.manifest.json",
+      "sha256": "f92ab20f3cfcc45613f408a8b20e1e81d1cf3e8e7a0cca849ef2fae7abbb277a"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-thirty-seventh-batch-graph-boundaries.manifest.json",
+      "sha256": "e4531bc3d81d999d7a6144d7127356542cccf310a5046189854f27f7270cee63"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-thirty-sixth-batch-kernel-launch.manifest.json",
+      "sha256": "99d63ea6d00ea7339fdc43da9bb4e8e056a9cdd6068e0017132e224ac2c073f5"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-thirty-third-batch-memory-core.manifest.json",
+      "sha256": "9a4ff51b2dfc4e7dc0a3cc00cb025ecdeee01979c56a2d671c1ebe99093d66a3"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-twenty-fifth-batch-graph-topology.manifest.json",
+      "sha256": "fa1b7998d68646d86ee14d56f98f3c6a2631530ef412bf5a6d7ff231edc553f3"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-twenty-fourth-batch-runtime-token-aliases.manifest.json",
+      "sha256": "7e747d08a34c87b8fac8c34fb4bab7d1ca29d0822f53580127a058f523d49448"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-twenty-ninth-batch-graph-memory-node-identity.manifest.json",
+      "sha256": "74a6159f36e3ff136661d44a99db2dd09f78a13488a84e5152e25d8495cc8a47"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-twenty-third-batch-deferred-coverage.manifest.json",
+      "sha256": "396391647a5051f128b1b343aeb394b0236e6d69b2445bd312c44ec3df96b3f2"
+    },
+    {
+      "path": "native/manifests/cuda/cuda-twenty-third-batch-official-token-aliases.manifest.json",
+      "sha256": "f52b53c08dbb494a23072ef113c96196b87bce1c0e4beec103e85a8428c66361"
+    },
+    {
+      "path": "native/manifests/cuda/README.md",
+      "sha256": "b7e4fde2df08ab41749a32ff32b0f2ab74d713fbfe27d8c57d6af2559feea4e6"
+    },
+    {
+      "path": "native/manifests/README.md",
+      "sha256": "00bc9f6d320f579bcf8df72bd717d70cf6b8c77940f355506236cac6c43dd682"
+    },
+    {
+      "path": "native/manifests/tensorrt/common/trt-common.manifest.json",
+      "sha256": "5fe0ee9664736fa14235f6545edb2e8bdafc76857dd972d6a48b4dd4f8cdbce3"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/README.md",
+      "sha256": "0830b948206ac388462859661468654e827286f4e60ea77fb16c8a8d996086de"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-allocator-owner-native-dry-run.manifest.json",
+      "sha256": "d020bcd173dea459c06925a47b7056db765b9b60a950671563b2f3f22cd35dbd"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-build-layer-editing.manifest.json",
+      "sha256": "c068da297c9ad2735837ded3fd054815b245c8ba3ef336ec6a97e74d4b81e6ba"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-builder-and-debug-listener-safe-controls.manifest.json",
+      "sha256": "20803238c7b6f1b11e24ba809b46275bac9df83d492f0258676c20be2c802a06"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-builder-config-scalar-controls.manifest.json",
+      "sha256": "3436ab0cd587f57430a763457b80a5644e19592fbdad8f9c4ed43c26ba794399"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-callback-interface-info.manifest.json",
+      "sha256": "1ef51ee203ab580ae2cedec931889382ec70ce20fcdb167521b2486739122b6d"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-cross-version-fifth-batch-runtime-serialization-deferred.manifest.json",
+      "sha256": "47f5a494db18b3db2863ebaa4bdf94b35d9cdb443b38165853c2a2578261ca5f"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-cross-version-first-batch-network-compat.manifest.json",
+      "sha256": "8b068374860fca648c56a309d5c4d82f935a64aa3eb9dc29f216035f58dd4683"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-cross-version-fourth-batch-onnx-parser-global-deferred.manifest.json",
+      "sha256": "4c9dcbbf70938a8f2c70da1489eb497991c666dff9d674121419ce9212d729d0"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-cross-version-second-batch-plugin-deferred.manifest.json",
+      "sha256": "f1f27ac4ceba25e66d53e8d89dd4518dae5476bf90d6b2f65f772fdfeac14f55"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-cross-version-sixth-batch-diagnostics-refitter-deferred.manifest.json",
+      "sha256": "8dbe7bb7932c68da221054662c2d7132a224941bd6373494c495e0205b0e87af"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-cross-version-sixth-batch-optimization-profile-v2.manifest.json",
+      "sha256": "11e769f88fafdaf951d6bb49459f18d30e874ef44accdc2480dc0842a45458a0"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-cross-version-third-batch-other-deferred.manifest.json",
+      "sha256": "5b449157898765382ecf32ea3b9936272e52d3d3dd191b0a4ae29751060910f4"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-cross-version-third-batch-timing-cache-host-memory.manifest.json",
+      "sha256": "00b155c26b47ecdf62436b4d9210bd166421a085071b7dbcb3fe1951bd51c7fe"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-debug-listener-callback-owner.manifest.json",
+      "sha256": "e77e01c33f8797668c9bc97674bcbf31f2d147d2553588c9876cf3b9a8711916"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-deployment-layers.manifest.json",
+      "sha256": "30daaac1115c50e7538f36803be837bb6a160047475b237a028ca531dd894787"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-device-memory-v2-owner-safe.manifest.json",
+      "sha256": "271e6b7824c0be54b11df8038ac5c5dd25b87f2e43ad68d8457db33083ba477c"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-engine-network-context-error-recorder-controls.manifest.json",
+      "sha256": "cf53bf2aace432c7cd7646a872f07edcbca4e1502019c4908a55e87feece2797"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-engine-profile-tensor-values-readonly.manifest.json",
+      "sha256": "3cb75091d61333e7ec7c22b03674a58ef9fad0ac9b07ea2049ad513d94b0f5d3"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-execution-context-allocator-safe-controls.manifest.json",
+      "sha256": "52b2ca9b131afd4bc8bd9c413e79aea12031947252875d1482d9832acde854c4"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-execution-context-auxiliary-streams.manifest.json",
+      "sha256": "8b2bba11a55f2531f048edde9c9cf6f74ce994dd4522aaa1a429a16c14d1b680"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-execution-context-readonly-controls.manifest.json",
+      "sha256": "ceac562e0101226aadaa48a761848929561347a2bc4ce3e1d0be584358b251dc"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-gpu-allocator-callback-owner.manifest.json",
+      "sha256": "c5a5ec2f36898fda9879b6d8c1d17357000658eb05dc53dc7a23ec6c0ed8df25"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-host-shape-input.manifest.json",
+      "sha256": "b843c4a56a26c32dca306c8defefdecff6eaf13c059493b27b02dbd1cb37cba1"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-minimal.manifest.json",
+      "sha256": "b356d57b99e3bf0110b1c0be2c687d1e961afbae9fc51283701498c4540d19c2"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-onnx-config-safe-scalar-controls.manifest.json",
+      "sha256": "333d5306d83b8f7f4eb71e40e62ddf27ccd5f54e04aa035c2da3c537dbc4cc05"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-onnx-parser-layer-output-metadata.manifest.json",
+      "sha256": "007448006e3b6a02173d168aee71792b83a9829e720a566c42cb8ad8c4278117"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-output-allocator-callback-owner.manifest.json",
+      "sha256": "bf66a630c804806fd78e2e1592e16542565ac1ee179b5953c55bf051702ea284"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-output-allocator-readback.manifest.json",
+      "sha256": "f828d2e54cd92caa490828781e29073983fd38c595a8c745923e068c49f3d59b"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-owner-error-recorder-snapshot.manifest.json",
+      "sha256": "519022ce90d937f8ebe71f8d4620dec4042a1762b0d574023a99db3101838853"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-owner-scoped-versioned-interface-metadata.manifest.json",
+      "sha256": "6cb8d06c464938d18bc00ef2954b5dd63b2af65fb13a473a3a609ca99fa49308"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-parser-refitter-diagnostics.manifest.json",
+      "sha256": "e9a0915a58c5b11a25c7f0f1b770822c72100db170850d94a8a98a6c6c23afc1"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-parser-refitter-model-buffer.manifest.json",
+      "sha256": "be772a0f92b06a1305e6fe8728e2381e47d1f9b7e9f365a26b166450449ec370"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-plugin-layer-owner-scoped-format-serialization-queries.manifest.json",
+      "sha256": "0bed7b5e57b1c187b1f59c803f0a83a1159c086a3aaa6b9a6125f6391d75a96f"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-plugin-v2-layer-capability-queries.manifest.json",
+      "sha256": "75a14d6564ca01cf28f75dd9e8cf64050439dc4c8225774324db39ba0a1927f5"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-plugin-v2-layer-metadata-snapshot.manifest.json",
+      "sha256": "21a466bc3f99436d66fadfb2aca63bebfb6df25bde27f5ced1824bea5aa9d9ed"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-plugin-v3-layer-metadata-snapshot.manifest.json",
+      "sha256": "e1e299d649e482115dafe32196558fb8537aa75ca8dd210a200670b70ed6ff59"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-quantization.manifest.json",
+      "sha256": "6a12be0edc6044a57703ee7ecf9b2321ea727992072c2c3d0ba5614f3c1d0dd6"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-refitter-error-recorder-snapshot.manifest.json",
+      "sha256": "325960b9e40e461b141f6e55070ccd5f04a54f689cf515a153052c76723631aa"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-runtime-error-recorder-snapshot.manifest.json",
+      "sha256": "c758587587c88e0f8dfdece6fdc99e6832a8aaa739803b2bd7d5064b37d5a178"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-runtime-local-plugin-registry-inventory.manifest.json",
+      "sha256": "26d6cb2dc3ebfac53046f2caf709731604e2944e73ff5b3f8448e075f9b511b8"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-runtime-serialization-controls.manifest.json",
+      "sha256": "5a40dacf24c71640405fcf67dbb5a80aa1ee9f62dbec4bdb3ac16feb54be7031"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-runtime-serialization-plugin-paths.manifest.json",
+      "sha256": "1a9c24c68ce54c08df3005d61c6b2a3c3c3e1769ab2036cc5ba04cb4c1d634bf"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-safe-deferred-uplift.manifest.json",
+      "sha256": "c4f1ff1958a9ae8bc68f5c65f373ecaef4b30814ea2118957572c3ee80904cb7"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-safe-lifecycle-error-code-metadata.manifest.json",
+      "sha256": "51800b67af35f545511c5f523aab8b702337ca0030ae8a51815cba43e9c02530"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-stream-reader-v2-callback-owner.manifest.json",
+      "sha256": "4f33c934d3d3cd306d1d8305566b366db66395078b108863e93be47660e0e64e"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-synchronous-inference-and-global-registry-control.manifest.json",
+      "sha256": "1f256877aeb6cc2abbd726b2d7e52dd670ebe3c04bfd57dcc4d60e0dc2855fd3"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-thirtieth-batch-runtime-controls.manifest.json",
+      "sha256": "454d7f116fff753a714a2f9940252c7468fb146833667bee983424c7e092194d"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-thirty-first-batch-refitter-controls.manifest.json",
+      "sha256": "92126690368f28d2aaf15356ca8a571f018965bd9e8209a99f764d9fc6d49eec"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-thirty-fourth-batch-network-shuffle-reverse.manifest.json",
+      "sha256": "1c15835a04f2494b7588c5f82a7af1063909409b6cda53b1218d079394f89102"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-thirty-third-batch-layer-attributes.manifest.json",
+      "sha256": "f5c200a24cb2587eb25c84cfe2005f96ef52d076b4ef6dbd0295c8368f5e297a"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-twentieth-batch-deployment-metadata.manifest.json",
+      "sha256": "a7f5b4fe01bc3f855809074732970028e36038bbf8791281a60f0ba665f97c6f"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-twenty-eighth-batch-builder-capability-plugin-registry.manifest.json",
+      "sha256": "f18232500a4e94892b45e498e5af6d8c851f17e61ba352ca1b6c789cde2d27f7"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-twenty-first-batch-network-layer-compat.manifest.json",
+      "sha256": "b56cc8435b121e42f65fa9d057c3bad2081b3de0df6a35c0f074d2298cde864f"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-twenty-ninth-batch-onnx-parser-support.manifest.json",
+      "sha256": "0cd76d761663d08460fd7b113591b448a71d8c5145fff0b5460bd83e79c01eda"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-twenty-second-batch-advanced-layers.manifest.json",
+      "sha256": "32d55f020afb5ab3c3f2833b98c2e74ca270c05300dc303bf90c2f9d34f0d415"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-twenty-second-batch-control-flow.manifest.json",
+      "sha256": "3e45f2c073fbd9e79df28691854fee991517eee7853e4dded4348e842d00c651"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-twenty-second-batch-weight-info.manifest.json",
+      "sha256": "acbffbc526327aba18503f479982c266c32d120b2c237c4c0b134cdf2fda876c"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-twenty-seventh-batch-global-runtime-plugin-probe.manifest.json",
+      "sha256": "f5fdc8d1c914247ac99c848fd4f2ede07d18dd23c3f17c6d3dc0b1523d3e808d"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-twenty-sixth-batch-plugin-registry-inventory.manifest.json",
+      "sha256": "0cd040229827c49d7a002c9e12db0d95862651a422fef1b5bb8d3ade1390caab"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-twenty-third-batch-deferred-coverage.manifest.json",
+      "sha256": "6f3064a8ff5457a933006aa5e8724807500d0acb66e082dd60b7b59b7de23423"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/README.md",
+      "sha256": "424ecc871dc447dcd3a456eab5e92a689e5b305d08f05d5f4e0c27b3acec70be"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-allocator-owner-native-dry-run.manifest.json",
+      "sha256": "8afb2b812e89c0fe1c92807bd998e32adad94acf077196c0c7434292146b87a8"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-callback-interface-info.manifest.json",
+      "sha256": "95db2707a467fd47fb6a357630edc4ad05a23f35fbd8c960c0574aa8e1a8d4fe"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-debug-listener-callback-owner.manifest.json",
+      "sha256": "5f865e86e9602851008ef7732320c2aadff958a3d0215df4c8fe2959c9a445f8"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-deployment.manifest.json",
+      "sha256": "8d6effaf15a3806595e7ca3192a4fd87a8ed2d762c3f0778d0272a16f6333fda"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-device-memory-v2-owner-safe.manifest.json",
+      "sha256": "6868e548ffd6dfb0cd4a596f91106175c1d870e0e488ed7fc8cf0c91b2907c98"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-eighth-batch.manifest.json",
+      "sha256": "19c5fdc73265db49dd46aebce0e464895ec99dac9181d70d20fa61c084671351"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-eleventh-batch.manifest.json",
+      "sha256": "bdfbedee9aaf8895aca539e0901c2d07ec87e2c88d7091805cc438c918222424"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-execution-context-callback-state-snapshot.manifest.json",
+      "sha256": "c9d44c511566517f80620d02089e76c84c9fa839e59f8a4189c526dfe5856b18"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-fifteenth-batch.manifest.json",
+      "sha256": "3d8af40bcec2eac70ba94b9ddea963066eade147fee547962721266f83258687"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-fifth-batch.manifest.json",
+      "sha256": "e7dc443cc16b11d3cdfcc309c464c45e892f6388b561c9ee1c61f447451cb6f1"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-forty-fifth-batch-callback-deferred.manifest.json",
+      "sha256": "c731b6089dc6effad02244be80288ef5db8aab85770ba38363eba9ce73427cd9"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-forty-fourth-batch-global-deferred.manifest.json",
+      "sha256": "ac800002578b5c1187666ed0a9a4063b4ae4e1e2fe8eade8da33ce1e7e740009"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-forty-second-batch-builder-safe-plugin-registry.manifest.json",
+      "sha256": "5576c7fea93bc0be0555bcd4ce8f49cc999645737858bf4565f9fb597348e91c"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-forty-sixth-batch-plugin-deferred.manifest.json",
+      "sha256": "af59c0ad646a1b61aa42ad7bcc149eeec0f1622ae666f1402b6bd1a4911fa1c4"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-forty-third-batch-network-weights-name.manifest.json",
+      "sha256": "50463f67b5b23888f8d4145f745aa7edd07edbe6b97da1871933c4a1e27f9b4f"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-fourteenth-batch.manifest.json",
+      "sha256": "6de5cd6c09827e1c2a3a910b3afbd51092c1a2cb48783c144c2bd5712650a375"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-fourth-batch.manifest.json",
+      "sha256": "65331d0313f18860424d92dfa41814d3f15b01c43e94aff830f2c54e25148e96"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-gpu-allocator-callback-owner.manifest.json",
+      "sha256": "b38e13e3268ca59754b84d481f6bf257d966ad39d6b7e7ea2a6d26f23cfc6221"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-minimal.manifest.json",
+      "sha256": "e6ff20ea6fcd90f1bde11e232fa3991285a93eb46f76ef21040f86d7ee918537"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-ninth-batch.manifest.json",
+      "sha256": "42f2b7572012b03f1d74310f5c848053dfd6c7f2601e63db23d17cd30601c347"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-onnx-config-safe-scalar-controls.manifest.json",
+      "sha256": "69f42ce6f2daf0995dbf48a7dd4ab6619b2b1e3a750b922917eb4c595cf2e3c4"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-onnx-model-buffer-lifecycle.manifest.json",
+      "sha256": "7d4427ef2e32f403118bcb11955482fd3ca20191448e4be7b8f915ff3bb7b374"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-onnx-parser-builder-config-attachment.manifest.json",
+      "sha256": "61a5104132dca68ba7129b9d0d1a31ea67d77c9c3e134f524a81dc048397da2f"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-onnx-parser-layer-output-metadata.manifest.json",
+      "sha256": "c46b5a08bbdbfa9c34aa2ec64846e47164db297c5acf2a220b9c1d4f988eb9ff"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-output-allocator-callback-owner.manifest.json",
+      "sha256": "6c92030a27d850de2207cfbc1169ac15d4b2b44a4742fddba46f81226e0ec36b"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-owner-error-recorder-snapshot.manifest.json",
+      "sha256": "662535291fa024ecad0a0dd71f3d353ad59817cc3c1f4d6bcc5093088849adb0"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-owner-scoped-versioned-interface-metadata.manifest.json",
+      "sha256": "a26a6df42cb0a58c692c07f817fcde9da9c43bbb7d80c5d67641ae81d54c7e3d"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-parser-refitter-diagnostics.manifest.json",
+      "sha256": "f3716a68b7dee2471a3ac24cafa41f0e1f1c10c8dc859ee7cfd3a7c27a107255"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-plugin-layer-owner-scoped-format-serialization-queries.manifest.json",
+      "sha256": "a0742afac1098cfc1ae3abd5ca3284ce7290986cb0138abf0c0fa9cb1e3e4bda"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-plugin-v2-layer-capability-queries.manifest.json",
+      "sha256": "574f14aafa5f965bbaf76a523aacdc4a22471031309a8e87bab6f9ee4cae093a"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-plugin-v2-layer-metadata-snapshot.manifest.json",
+      "sha256": "2e104f213dcb886735d41f46d9c054099bc493d93dcd1cdcc3a63dd846a157b9"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-plugin-v3-layer-metadata-snapshot.manifest.json",
+      "sha256": "262e51b04ba2456b1a614479d11c0e92eaf6fd18a993acd16428cd8809f46636"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-refitter-error-recorder-snapshot.manifest.json",
+      "sha256": "0da44ee841ae4145a76b07d2c16d1af0c40ea1f2bd4a66b8466a118f74ac0c4a"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-refitter-logger-error-code-metadata.manifest.json",
+      "sha256": "454aa4a2469c91eb5758ad32e1109d0c12626acc376066e90031635100f5b5d0"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-runtime-error-recorder-snapshot.manifest.json",
+      "sha256": "a62a03d564247a19a5209a605051d9f84c01911699f9a4f7bf30881b40e84e74"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-runtime-local-plugin-registry-inventory.manifest.json",
+      "sha256": "b64575fc72de4802a36d9a6454f08f62fa1c52cfb78e051c53a47c37108e99bb"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-safe-deferred-uplift.manifest.json",
+      "sha256": "0f6615790967ccc40bc80b5f397feef3cf9c04024428b01e4d4696af95186c58"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-seventeenth-batch-dims64.manifest.json",
+      "sha256": "4678f5e69cef703e47688bb0b0cdc95081341d523c50458fbdd9a0fda76f9fda"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-seventh-batch.manifest.json",
+      "sha256": "438d29e0dc7424d493f03859335405d026aee3c4d408294f62e9f088c3c2467e"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-sixteenth-batch.manifest.json",
+      "sha256": "1b6840434e4e04d7e6e749e39a85ffa2665c48aff9e3db78af8bcfdc1931b391"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-sixth-batch.manifest.json",
+      "sha256": "03cf8a33d2ea9621359a1f8613b9d0393b89628643678643e9c02b7bd5ae8ea9"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-stream-reader-v2-callback-owner.manifest.json",
+      "sha256": "b66e5e16d99290b366ba773830c95c5d1348fda83ac36321bc1622c9f0c4b640"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-synchronous-inference-and-global-registry-control.manifest.json",
+      "sha256": "89b67a0074213ee882a2727572e4f752680dd7219a0190eac763975fa460d86e"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-tenth-batch.manifest.json",
+      "sha256": "a554fc7273d711d8f7d0aa9d85d09078cf086123f9084fe20387b54adea2ea2c"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-thirteenth-batch.manifest.json",
+      "sha256": "df7c65d2db90a2185ddd063b1bae2f43130d368cc93f1f0afdf35af3532aef91"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-thirty-eighth-batch-moe-setters.manifest.json",
+      "sha256": "a4c7aa2a035a03238113787ca89ac77a605f715207415c4713820b41df59df95"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-thirty-fifth-batch-transformer-metadata.manifest.json",
+      "sha256": "fa8a61df68e93ec17d48385cf02b5b4624cbc488842d191a4b70c2c805dd2314"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-thirty-fourth-batch-network-shuffle-reverse.manifest.json",
+      "sha256": "4d7445de933fc28abd6e6d4191df9d1a9a4c12eebe49a0a0b7e339ecf075e655"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-thirty-ninth-batch-timing-cache-controls.manifest.json",
+      "sha256": "a6af3e252063f06a79aa669bade1cc91229ad54bf97953262274b5583d60afd2"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-thirty-seventh-batch-safe-network-v2.manifest.json",
+      "sha256": "84e387d3c98b087584c1d87ef3e13d35accdb1489d9f511ddc679f6f2e971a46"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-thirty-sixth-batch-attention.manifest.json",
+      "sha256": "1385c69a1b3d187225b1146a8c6f2cb739f70890784dcc748b9ff6ded83cd071"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-thirty-third-batch-layer-attributes.manifest.json",
+      "sha256": "a9420bfb20e11f2cc3c8507b97a5be8ca5bf22c19bf07bddc232549d35cd5b60"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-twelfth-batch.manifest.json",
+      "sha256": "9d118848413dd03b46faf3d73bcb0400637315dc7d55a63911ba5d3b7dd3f053"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-twentieth-batch-legacy-tensor.manifest.json",
+      "sha256": "4cf00936cbc4271db999c47ae946e1dd9ef140464112cc1d55bd5aceed351584"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-twenty-eighth-batch-builder-capability-plugin-registry.manifest.json",
+      "sha256": "a1306815aaf71d006681b19e5136df21fb21b36313f3d1f2faa96a2123c9f1ad"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-twenty-first-batch-network-layer-compat.manifest.json",
+      "sha256": "697be61d27499d4280ad0c4afde0a07d466e565476f6f6ede0dfb4d2bdf09f72"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-twenty-fourth-batch-official-token-aliases.manifest.json",
+      "sha256": "8a60ad346b14e896be7364a86d2ba6498a16ea5942d8475d34ebc3f61b81e020"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-twenty-ninth-batch-onnx-parser-support.manifest.json",
+      "sha256": "13c39bee86b74514cd74056924da63fe223cfc876dc7e946847cbb9a629443bc"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-twenty-second-batch-weight-info.manifest.json",
+      "sha256": "117710924c9f057480baf892cae1fffcf9810192f52ccee4d04ae2e6a46fd4d3"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-twenty-seventh-batch-global-runtime-plugin-probe.manifest.json",
+      "sha256": "3799dfc2d2481181b8d1a55f406dc287d7713e62f1cd787f2ba891567df8b410"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-twenty-sixth-batch-plugin-registry-inventory.manifest.json",
+      "sha256": "daba023e7393bb637503bf64fe2aca392c5ba8815756422189f0b5facdef7ca2"
+    },
+    {
+      "path": "native/manifests/tensorrt/v11/trt11-twenty-third-batch-deferred-coverage.manifest.json",
+      "sha256": "2aa28df4403c08a575aa6d905e26c792a1985f9da9de16e2555ba91476d25520"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/README.md",
+      "sha256": "d3fa45b4ba4535c130c06f7c6332402aac8cfc2f33fa451153ed1e8465c0a973"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-allocator-owner-native-dry-run.manifest.json",
+      "sha256": "66c0341d6cd5bf7a087d82e4b5f21cb87235709d7c898ea41933ff2a72a0fa17"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-builder-callback-boundary-controls.manifest.json",
+      "sha256": "a0c4f87a8f964b3554268f8f9efe7df099791c4bdc0f6c74eeae0418d66cfc41"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-builder-capability-plugin-registry.manifest.json",
+      "sha256": "61acfd638f7398d5009442760cb823205a606014a3b2ca8ce725d7ed24fe90e7"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-builder-config-plugin-serialization-readonly.manifest.json",
+      "sha256": "04720ef46ace35db95138ff3912fc98f995d64f8dd806874f188e46f09610fb1"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-builder-config-scalar-controls.manifest.json",
+      "sha256": "fcb32a3b8686c8e7aee4420a104c3c2f559a7d1db2f5b74a2e23b061cc847004"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-cross-version-eighth-batch-onnx-config-parser-deferred.manifest.json",
+      "sha256": "b481bba200a07e045347b337f995e9f3e58a14e30c8aad8ba4144ed18a536ffb"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-cross-version-eighth-batch-onnx-parser-support.manifest.json",
+      "sha256": "98aacffed26f1a9bfca88d1d1d6190f83303cb0f7af2d28f00ff33e50db56646"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-cross-version-eleventh-batch-plugin-deferred.manifest.json",
+      "sha256": "03770b1fad6ff8598a2fccd09c3170a9f0e875c01f9c4c0ba7c1c54e90f077c5"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-cross-version-ninth-batch-network-layer-deferred.manifest.json",
+      "sha256": "eac41b4a180ea2c3d74d2f34a108ae0c40d3e25f21602e0bd206556de965fe5d"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-cross-version-ninth-batch-network-layer-safe.manifest.json",
+      "sha256": "73200fb3f91501783d551e3e7218cc7779198a194de6010fc2451f33db045daf"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-cross-version-seventh-batch-deferred-boundaries.manifest.json",
+      "sha256": "10177617626fe29cc11779e21292c68850504f093c17020f2c40052c856fc2b5"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-cross-version-seventh-batch-global-runtime-probe.manifest.json",
+      "sha256": "a2497efc2b37c67d194fdc3c15c5ac08906dce12d24d45246cbbaf345e7bde4a"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-cross-version-tenth-batch-other-deferred.manifest.json",
+      "sha256": "b81c09c874e9f4ce15b547b89adb951301c695e23b8b0b4552c45fbb233facd8"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-cross-version-tenth-batch-other-safe.manifest.json",
+      "sha256": "b474583ca99f67535a9703692bed7c3e000eb0e54df4764028858d3237620054"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-deployment-layers.manifest.json",
+      "sha256": "f0a8f6c5c28bf2f0dd16cfdd033011070bc16e94f0676cf7ddb9af48e0d583a6"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-engine-network-context-error-recorder-controls.manifest.json",
+      "sha256": "013be98a709f03dadbb53a900f1b405f572cde6d4533f6a1a1ede928a448e4b3"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-execution-context-allocator-safe-controls.manifest.json",
+      "sha256": "cab448fa7f6147948657456354da1c3a486836b8c50e2f0e560c79e95d9f5eb0"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-execution-context-auxiliary-streams.manifest.json",
+      "sha256": "30cd537e6b469088307270dbb85e59c6e3ed8ef2379ec00e43237eb83b1143e0"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-execution-context-error-buffer-copy.manifest.json",
+      "sha256": "66879d09f12f5879ff1748347ffb260b9c240c2d086f9bc4f23ce2cd4fbd303b"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-execution-context-readonly-controls.manifest.json",
+      "sha256": "7c2a2ab2681cc81e77c2776a988cedd36839e6da8365433c010fbf9c0779f673"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-global-plugin-registry-copied-inventory.manifest.json",
+      "sha256": "8b99ee9a458c3df9156706969049fb8b093451f02621d7e5d23d38f5f1752644"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-gpu-allocator-callback-owner.manifest.json",
+      "sha256": "5b9a872eeddb37142b434a087ad9022534bbd0d945530f476b8f3d8dbb394d53"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-legacy-parser-readonly-diagnostics.manifest.json",
+      "sha256": "ba7b58135f1f8e0501474b3ca386e6d587c6607843c282ea4986f3054fd5cd96"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-legacy-scalar-and-rnnv2-setters.manifest.json",
+      "sha256": "121932aaa267340c364fc6b7e7f18687955505a2f0f7a803775f7a6509a08ef3"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-minimal.manifest.json",
+      "sha256": "a4d6d3c82c8fc76d963e632b1d122b771a127e1846fa63ea58020fbc8894b23f"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-onnx-config-safe-scalar-controls.manifest.json",
+      "sha256": "8dd9f69f467b116ad64f0b1796732e011aae90c414f770d21824166232af5f39"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-output-allocator-callback-owner.manifest.json",
+      "sha256": "2d086b05194a47fada94f2c4e5d0af11905b228ec02b7f60bf6aa853b925ab5b"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-owner-error-recorder-snapshot.manifest.json",
+      "sha256": "13ff0642f7c291af753255aab65b9baa941c8b027269d7d6d9e8f888ff7d84bb"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-plugin-layer-owner-scoped-format-serialization-queries.manifest.json",
+      "sha256": "0f8f7c7dc953d1b713c2481a1a6af7a59010dcd450ad2d5ee93e1744b7f9e4c5"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-plugin-registry-inventory.manifest.json",
+      "sha256": "1a044b7199a45c14a627388875c0171c7bcb95e75c5f4f8e66aea2cd981b6e30"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-plugin-v2-layer-capability-queries.manifest.json",
+      "sha256": "f1591be591cf5d398938fd6c856ecc626857a193c2ca0959485e5ee6303b9ecf"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-plugin-v2-layer-metadata-snapshot.manifest.json",
+      "sha256": "273c4a7d0a7206c8d9e8cbdcd4cfab982487c0a05fb2bab6f7b319d37b41a792"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-quantization.manifest.json",
+      "sha256": "a16a21a49f54c95e533d299af1341bb7324a010ee872fd2815210f265bb234a1"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-refitter-error-recorder-snapshot.manifest.json",
+      "sha256": "a7ff7d661da03af8093a1c247839aea7ca21addad577854c7786c9fcafe39c2f"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-rnnv2-layer-readonly-diagnostics.manifest.json",
+      "sha256": "46745fd1b166ab62c571f3d67e8133b21e8b30b43ec7aa4b7611df34451bf855"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-runtime-error-recorder-snapshot.manifest.json",
+      "sha256": "042850de5a0b7073cd555348ee3298fcda45b7de8ebc77156e7ef3c9db3782a1"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-safe-deferred-uplift.manifest.json",
+      "sha256": "6d79506d8ee25aedcd44ad78ef1786d294593b7ca6d6fbb49cf9bc02605d4bf9"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-safe-lifecycle-shape-serialization-metadata.manifest.json",
+      "sha256": "67c80fa337b2a64829714695daac718d1bc21c5515f08dfc43afcd4a303ef8f5"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-synchronous-inference.manifest.json",
+      "sha256": "4175583104089431cc74d1357f1117bbbcba2f958dbda5240e32767f315a14cb"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-thirtieth-batch-runtime-controls.manifest.json",
+      "sha256": "82cb264bde42d2b79b6b0749a87c6626d169db79c3a6ae2a08e07b99b494c62d"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-thirty-first-batch-refitter-controls.manifest.json",
+      "sha256": "d5f081385cbd7dfcb59d1bb2780e9bfea96b83a45c33e516e0b03334f5a391e8"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-thirty-fourth-batch-network-shuffle-reverse.manifest.json",
+      "sha256": "fecf61b4caf5869071d81faace47140684e3aa758fe994b5ccb8fa0fd2ea758e"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-thirty-third-batch-layer-attributes.manifest.json",
+      "sha256": "87e4c00fe5d476fda4000120b251124383cdd001084cba742648cc0fe9332639"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-twentieth-batch-deployment-metadata.manifest.json",
+      "sha256": "dd808fd54853df855951e2fa8bfdd844fefce0a98bd970f2e808d365b7e66cba"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-twenty-first-batch-network-layer-compat.manifest.json",
+      "sha256": "9f1b77ce522f292d15c140948ef3abe521179422c488ec2abfa524d4ee5199ee"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-twenty-second-batch-control-flow.manifest.json",
+      "sha256": "cc2903dd0f5aba2e3e649eaaf5e8f3d24335a7439d216e1e60e1294305f19c55"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-twenty-second-batch-scatter.manifest.json",
+      "sha256": "6aca96c5599519e7b9744c33fef87e4c146d571df558f451f515c6fba6d6e0c4"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-twenty-second-batch-weight-info.manifest.json",
+      "sha256": "3354828b8ae2354ddcc1ed71274b6f47666ea5c314a15d97a06bb8bb42b5fc62"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-twenty-third-batch-deferred-coverage.manifest.json",
+      "sha256": "85924bde16a8d2ecffc79069677696303b0e6297d77914800365ea387ba56d74"
+    },
+    {
+      "path": "native/manifests/tensorrt/v8/trt8-twenty-third-batch-legacy-binding-aliases.manifest.json",
+      "sha256": "21373eefddb66adf7d516f857934a36fe0120b1ab2760c96deffbfcac439dcc7"
+    },
+    {
+      "path": "native/src/common/common_api.cpp",
+      "sha256": "d87393e34f144a8ec60f0b32a6ee600f0734d502ec0319dac40fc213f5bdc800"
+    },
+    {
+      "path": "native/src/common/error_state.cpp",
+      "sha256": "df5d590defeb94a8001a84bccfeee8f7d5b2a60166bb8912f34e3dcf0b6841e2"
+    },
+    {
+      "path": "native/src/common/error_state.hpp",
+      "sha256": "e0328949619620138f4e469b037ec6cb48a9b48ab37dec0dc5c604561c7dde36"
+    },
+    {
+      "path": "native/src/common/hello.cpp",
+      "sha256": "dac5056dae74ab55414f83d8dcfe9a87d8f04b9a9947d204452e31a9b0432e13"
+    },
+    {
+      "path": "native/src/common/runtime_info.cpp",
+      "sha256": "38dcf6e135dbe66ecc52228ffa1dfe7b8af3f89a949ebd09a2c9bd81d14600bf"
+    },
+    {
+      "path": "native/src/cuda/api.cpp",
+      "sha256": "6f082ab0767668325967f64c2ada61f8082a1d2921de0cf52bdf8c4bd12bb963"
+    },
+    {
+      "path": "native/src/cuda/driver.cpp",
+      "sha256": "3e102731ae3da6bed2daab564191c399b630f519a246d9b67ed93fc1b0add20f"
+    },
+    {
+      "path": "native/src/cuda/modules/cuda_logs.inc",
+      "sha256": "9d31e4a40c1a32f51b4d27f502b53a22bee68eb05fea6b72c416644f58c8e523"
+    },
+    {
+      "path": "native/src/cuda/modules/deferred/thirty_eighth_batch_other_deferred.inc",
+      "sha256": "ff9f90804ec217d155171c87ae7990fd44a1e8a23050b6abd256e14546d117d3"
+    },
+    {
+      "path": "native/src/cuda/modules/deferred/thirty_fifth_batch_stream_device_deferred.inc",
+      "sha256": "d4d9aa902ff018400d7a81aaab4cfb322d702bbc47e648ee5ef0c192e465907b"
+    },
+    {
+      "path": "native/src/cuda/modules/deferred/thirty_seventh_batch_graph_deferred.inc",
+      "sha256": "a3006ad1aeb8d4d681f152c7118fd08343e17200372d593992f8823588770443"
+    },
+    {
+      "path": "native/src/cuda/modules/deferred/twenty_third_batch_deferred.inc",
+      "sha256": "fc98715bb7e21c859d86fb1ee9bfc04a82bfa9c967b4af77002a1ba1f22cdd6f"
+    },
+    {
+      "path": "native/src/cuda/modules/deployment/dev_resource_snapshots.inc",
+      "sha256": "e6a20d4ab87a1dcaf83fc0459ced462fa56ba0a99c9adbddaa23c568554929dd"
+    },
+    {
+      "path": "native/src/cuda/modules/deployment/ipc_export_tokens.inc",
+      "sha256": "4be6ba993edc3dc7b539cb864d89b8f70686556f2dc8b1d0c3b912e7e665056d"
+    },
+    {
+      "path": "native/src/cuda/modules/deployment/ipc_import_owner.inc",
+      "sha256": "4c43aa8f0371fcf2e0a7a001aab24ab80960d87fa3a5325a9ed2344b82aa5c86"
+    },
+    {
+      "path": "native/src/cuda/modules/deployment/kernel_library_launch.inc",
+      "sha256": "bf9be448d351a8650569dd931489d5c6d03f0d029de562aa8042880efee8f9c5"
+    },
+    {
+      "path": "native/src/cuda/modules/deployment/kernel_library_metadata.inc",
+      "sha256": "aa4ac96e3708584fbfc6a3aecc111884a0ed81485c912659b0aa12c2d3edd8a3"
+    },
+    {
+      "path": "native/src/cuda/modules/deployment/official_token_aliases.inc",
+      "sha256": "92fe3869b133d1bb498edecad5a63a0d3b538f6946ec7921c1efa8728fa37497"
+    },
+    {
+      "path": "native/src/cuda/modules/deployment/primary_execution_context.inc",
+      "sha256": "72b3cc8fc64dea282e8ce1cc574f9505a5f969117a1bf2f46e33274bd5b2edae"
+    },
+    {
+      "path": "native/src/cuda/modules/deployment/runtime_token_aliases.inc",
+      "sha256": "de5e63bb257f06155f16314e79723df51314c8875781ceaf2a1af5abd959377b"
+    },
+    {
+      "path": "native/src/cuda/modules/device_atomic_capabilities.inc",
+      "sha256": "113e41c4af1c7eb72a4456718f09282bff2891925f847c4968021d4e68d5360c"
+    },
+    {
+      "path": "native/src/cuda/modules/graph/child_graph_update.inc",
+      "sha256": "99587d7178423485a80be59c991d9dee4c8bb4289ff9e524b8376765148b2d9b"
+    },
+    {
+      "path": "native/src/cuda/modules/graph/conditional_graph.inc",
+      "sha256": "1e3a36cad46f5e86d043a0863decbf1e11497d7948401493e4ed9efdad6f717b"
+    },
+    {
+      "path": "native/src/cuda/modules/graph/device_graph_memory.inc",
+      "sha256": "d6ffc7046bbdff9b5235ad794a364c0463c2670d4d001acb1d2d3412dc6e51df"
+    },
+    {
+      "path": "native/src/cuda/modules/graph/memory_allocation_owner.inc",
+      "sha256": "8c07fd65c5690f0ca78b7758d18cf79fe59953c22e7f02210b1f0a7305801425"
+    },
+    {
+      "path": "native/src/cuda/modules/graph/node_topology.inc",
+      "sha256": "03b925ba59421ebc2cb0673b6309fb23165180637ed4696d366fe2c9c72dbef1"
+    },
+    {
+      "path": "native/src/cuda/modules/graph/owner_scoped_diagnostics.inc",
+      "sha256": "d979a79cbe01e8b12212fefcda6a0f128a3f59103eaf77a034d5564f8b51048c"
+    },
+    {
+      "path": "native/src/cuda/modules/graph/stream_capture_graph.inc",
+      "sha256": "b86bd464e9a7858ff18da19d1ccb6e15626bceeb2298a63ad6d147141f89eec5"
+    },
+    {
+      "path": "native/src/cuda/modules/graph/stream_capture_variants.inc",
+      "sha256": "3246cb834faf8e71d2172484b19dc6fa6082bc7dcc6f07214deac0d148b938f4"
+    },
+    {
+      "path": "native/src/cuda/modules/kernel_launch.inc",
+      "sha256": "b8fb8d1ecea340a249aa84eaa6e4384541e96739e00418d7ce473787dac050ea"
+    },
+    {
+      "path": "native/src/cuda/modules/memory/array_memory.inc",
+      "sha256": "1287237dc3cfa8b886768ede91c541b8f632e6b85a4d4cd7689d235f6e3f21a9"
+    },
+    {
+      "path": "native/src/cuda/modules/memory/async_memory_pool.inc",
+      "sha256": "af7088108f2a30c9b54465bff87cdbe08d9ccc540374cd13dc8945cc4502df11"
+    },
+    {
+      "path": "native/src/cuda/modules/memory/managed_memory_batch.inc",
+      "sha256": "d4d236dd3f4650cdc7563178aa84726e80af82fbcd323ba166dc5ae00b76d3e4"
+    },
+    {
+      "path": "native/src/cuda/modules/memory/managed_memory_location_v2.inc",
+      "sha256": "1024502464e88803ff68d2903e32b1bddbfbddcf7f1ebca88987cc4105ff3d12"
+    },
+    {
+      "path": "native/src/cuda/modules/memory/pitched_memory.inc",
+      "sha256": "3f362f7012c2e70ce0120bab0551cc690f1248f7b7fa3aa29a7bce2e34ea3f07"
+    },
+    {
+      "path": "native/src/cuda/modules/memory/raw_memory_operations.inc",
+      "sha256": "2ffc9bc01559fec1913844ba5a16a51b5c84886c97b0ef3d943b2175f4a0a7fb"
+    },
+    {
+      "path": "native/src/cuda/modules/memory/texture_surface_objects.inc",
+      "sha256": "c6f0955a9aacef99008b48a3e7724a7ccf57dc319a654a45b18ab9cfe08dc1ca"
+    },
+    {
+      "path": "native/src/cuda/modules/README.md",
+      "sha256": "0c4e121423f14735c2b1d460cbd58473bf7b9bc05fc4455e9683c4fc0cd6aeae"
+    },
+    {
+      "path": "native/src/cuda/modules/stream_advanced.inc",
+      "sha256": "004867a8ecee327028ca9f29a46c1ece4d498ff246c2d80411b291f4b909f35f"
+    },
+    {
+      "path": "native/src/cuda/object.cpp",
+      "sha256": "00a897a65462d3e61810482d2db4f2dfe3531829b1fbc9ca1d25ae614ebce3a0"
+    },
+    {
+      "path": "native/src/cuda/object.hpp",
+      "sha256": "64ac416681300ef590d086fc8d28b495387e9b08f6053c1a4750937fd5653b6a"
+    },
+    {
+      "path": "native/src/cuda/README.md",
+      "sha256": "1c3e76dcaacdb4e661f214b16c65958e1ef5f45524c63d92fc44cd00b2ef2135"
+    },
+    {
+      "path": "native/src/cuda/rtc.cpp",
+      "sha256": "5034bbabd454db38ef901b875b425952e4ea3a1eefbd05115ca417f2cc1176d4"
+    },
+    {
+      "path": "native/src/generated/README.md",
+      "sha256": "d51f61c968fcf3fe6fa65b4c6c6b65940def9594718d34d92295d947cbb5cc96"
+    },
+    {
+      "path": "native/src/kernels/README.md",
+      "sha256": "cb42b7b848fb18cd39ee703c968f7efdfef22586d745c095d8b90a58b2f01663"
+    },
+    {
+      "path": "native/src/tensorrt/common/allocator_owner_dry_run.inc",
+      "sha256": "3bd5844a8a1fc6d8d4a7196e80b032983143f8272b8ca61a4b7e22f32fe975b6"
+    },
+    {
+      "path": "native/src/tensorrt/common/builder_callback_boundary_controls.inc",
+      "sha256": "3033db780a2b68a4c0b3fd5b80ad2c4dd2c6ebe1a3e2b5c371d886b531c94160"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_borrowed_debug_tensor_metadata_runtime_gate.inc",
+      "sha256": "f6a67cc10d079b2b6517235706fc22f07acf508b32be6d3a99ccea16440d3ca5"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_callback_owner.inc",
+      "sha256": "9882fd053a80e458285d69ac7d42adb802b0f26f6b8a0e45024891b53f552d5f"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_exception_status_mapping_gate.inc",
+      "sha256": "583c4d332c6d8ce132d57d610939565b73ae5613fa595dd38adc20ecd87cdf62"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_inflight_accounting_gate.inc",
+      "sha256": "3156ded8e0ea9c8fbab9f7438ae13388cbd012d81891f58dfeb0182f85bf3564"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_native_attach_bridge_shape_gate.inc",
+      "sha256": "1d016b9e79d6846f941f269d6ed70ee18f1c69252700c1f010d6a7dd5c905bfd"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_native_attach_entry_minimal_safety.inc",
+      "sha256": "343f4ebc5b58fdab6c04a5fd9eb96ff72fd5997f8f805c234b9f603f849c6394"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_native_nothrow_destructor.inc",
+      "sha256": "dda555a02c3b763bed4e5a9acef0667d90add2a28adcb952832f273871458a12"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_native_nothrow_vtable_scaffold_gate.inc",
+      "sha256": "3de1e85cfb73e8cf7dbcb29d3f3244b4becbe74c6ea8b272f8f5a546c17a6b94"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_native_owner_lifecycle_gate.inc",
+      "sha256": "9a803fc0e25d108960a5227e81f3755dd5a7c65a72af1f32eea11a28d68ea845"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_native_owner_noncopyable_storage.inc",
+      "sha256": "204b90a7f3d76f2d6a418409b3f0156915732384f8bccc6618a489a93ba35d89"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_native_owner_vtable_install_experiment.inc",
+      "sha256": "1088b6f2211c2423dc410a25440320195d84c9dcb1295ba261fec00812ea6f0f"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_native_vtable_install_preflight.inc",
+      "sha256": "47b284636ca81e591bd7eb46d770f5c4637f6447c6db3603c351684abe2f428c"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_nothrow_vtable_callback_stub.inc",
+      "sha256": "1452dbc424eedfc75fa20a68486b95244ac29160c46d25cc896365f2df7557a9"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_process_debug_tensor_callback_trampoline.inc",
+      "sha256": "a9cb44ed60b62e1506492ece7ee3f2b318b78ff21df9b6f44a812de0178d3998"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_real_callback_runtime_proof.inc",
+      "sha256": "3c0779f6ff4c200ed735fccf1d9100c03c43437954b2cc1b4650ba4adc4cc69d"
+    },
+    {
+      "path": "native/src/tensorrt/common/debug_listener_real_non_null_attach_runtime_smoke.inc",
+      "sha256": "ec4af4eac8e16989beb4b5ed0f0cdc74dd16e56aaf70d88b7eae8bbb6d20e2ba"
+    },
+    {
+      "path": "native/src/tensorrt/common/direct_engine_build.inc",
+      "sha256": "e07d369b15ba1be08c38dd0bd9dd31d9f5d8becea8ecce2e7d1db2b94552385d"
+    },
+    {
+      "path": "native/src/tensorrt/common/error_code_metadata.inc",
+      "sha256": "e378d83f8f733e41248139f25cf2468b2f3afdacf60f1d0d7884c2506ad7feb3"
+    },
+    {
+      "path": "native/src/tensorrt/common/error_recorder_boundary_controls.inc",
+      "sha256": "be8779f12e5a3468b339b15ec27a3cf4a692f711da95c293d6fd3fc96f6241e2"
+    },
+    {
+      "path": "native/src/tensorrt/common/execution_context_allocator_controls.inc",
+      "sha256": "704e35c7dfbc4f38ebcd865c701203d895ac2596026a8f937d71440fd6e2d158"
+    },
+    {
+      "path": "native/src/tensorrt/common/execution_context_auxiliary_streams.inc",
+      "sha256": "6e6648e5d8fb6d615d9e4a13784c920c1a01157ff92fdfe7930cf2a747e17880"
+    },
+    {
+      "path": "native/src/tensorrt/common/execution_context_callback_interface_info.inc",
+      "sha256": "8ad0829ee057580b7d08752ee633f353db37be37753241de8ad11b0216ede260"
+    },
+    {
+      "path": "native/src/tensorrt/common/execution_context_callback_state_snapshot.inc",
+      "sha256": "e01655ed3e3a3d9effcc5a860f0ac525427168a4b32c0984820407ece64e94a3"
+    },
+    {
+      "path": "native/src/tensorrt/common/execution_context_debug_listener_controls.inc",
+      "sha256": "97a56e3f08b2dc87c60ee8444291145e6183a481cb6b3486ff8e123cff8cac19"
+    },
+    {
+      "path": "native/src/tensorrt/common/execution_context_synchronous_inference.inc",
+      "sha256": "93e8616011bdb96ecd1bd0339bcfb03d92f64d5904b6eff2721378b777b36b8d"
+    },
+    {
+      "path": "native/src/tensorrt/common/global_runtime_plugin_probe.inc",
+      "sha256": "b322a6712c67b3554d66c4ba40040468f5f0f7d44a3db332e33ca14894f24231"
+    },
+    {
+      "path": "native/src/tensorrt/common/gpu_allocator_callback_owner.inc",
+      "sha256": "9fab2fb3bf54ab2efd08008f13356c7fa6194883f3b307318a4f635714197c42"
+    },
+    {
+      "path": "native/src/tensorrt/common/object.cpp",
+      "sha256": "6a1d5d67b99af3c511006641806743a46fcf316d4b8ad4022bfc7feca0c8be98"
+    },
+    {
+      "path": "native/src/tensorrt/common/object.hpp",
+      "sha256": "d5ddc13d908f10216fbc384383e733dad353d27ae6641b43d66e15257c48471a"
+    },
+    {
+      "path": "native/src/tensorrt/common/onnx_config_controls.inc",
+      "sha256": "2e7156b9b6113be875143cf37f10432984c41274035fd6b638c1a938313dd76b"
+    },
+    {
+      "path": "native/src/tensorrt/common/onnx_parser_support.inc",
+      "sha256": "a3fb350f48b5f9d1876354784f9d213991c8157f257dc61d7fbdc3e56b40821a"
+    },
+    {
+      "path": "native/src/tensorrt/common/output_allocator_callback_owner.inc",
+      "sha256": "e63833dd52d4520d63ad11d28a9af1bcf12f2640d6f98f284888f4e315af2252"
+    },
+    {
+      "path": "native/src/tensorrt/common/output_allocator_readback_api.inc",
+      "sha256": "f7b9fb6cb4f0bd9ab07b5ae370e346364261c17fcbea95f906399d3add346e6b"
+    },
+    {
+      "path": "native/src/tensorrt/common/output_allocator_readback_methods.inc",
+      "sha256": "6ed8665104646e99812e34b6bc58fc88cee2b62495bbe8734897eeda4c61c74b"
+    },
+    {
+      "path": "native/src/tensorrt/common/owner_scoped_versioned_interface_metadata.inc",
+      "sha256": "c44a7ab411d9a3fd5d49788222b5d278fbfca7e3784c49da9dfc19f37cf0f14a"
+    },
+    {
+      "path": "native/src/tensorrt/common/parser_refitter_diagnostics.inc",
+      "sha256": "d14fd1e5ac5f9368d3b6d6b1659a5d84a9fe5fce4306810e38dead2ee803aea0"
+    },
+    {
+      "path": "native/src/tensorrt/common/plugin_layer_owner_scoped_query_snapshots.inc",
+      "sha256": "d52f8aedaee819df55f3cca3dc05cb356fd90a4b4e1fba22d5c7a84d947ff6cc"
+    },
+    {
+      "path": "native/src/tensorrt/common/plugin_registry_inventory.inc",
+      "sha256": "516047b7265a11f7cfd016766a1ade0886daf5c87762c024449781788fcf6e45"
+    },
+    {
+      "path": "native/src/tensorrt/common/plugin_v2_layer_metadata_snapshot.inc",
+      "sha256": "4bd052d72867c0cb0f06b493b8c8b44ae26593f7f93f2154815012dc5edff59a"
+    },
+    {
+      "path": "native/src/tensorrt/common/plugin_v3_layer_metadata_snapshot.inc",
+      "sha256": "8ac5d9ac5f990e2e6b38467ed7df99f397baef189c6003b9bf1241a5ac7f1a42"
+    },
+    {
+      "path": "native/src/tensorrt/common/README.md",
+      "sha256": "5d7f0419b68927f4880e47a754332e43085ef19f4193bbba62c8972751d218b6"
+    },
+    {
+      "path": "native/src/tensorrt/common/refitter_controls.inc",
+      "sha256": "ed41295fd1e229013911c1f566eaebd4911cb9d99cfd5d6653de02bea406395c"
+    },
+    {
+      "path": "native/src/tensorrt/common/refitter_trt10_extended.inc",
+      "sha256": "73310081aaca20e6ef003ffae99dcb9d9d77c82d1e8918e26360e68d99432acd"
+    },
+    {
+      "path": "native/src/tensorrt/common/runtime_controls.inc",
+      "sha256": "1a815455299c57b593f20af476a840ef574542ce28da902aea144bf1c9632083"
+    },
+    {
+      "path": "native/src/tensorrt/common/safe_deferred_onnx_parse.inc",
+      "sha256": "c6b1814f9ec74e257a1ed74963ffbfe4ab47d34a4b37d85a527ae31354bff675"
+    },
+    {
+      "path": "native/src/tensorrt/common/safe_deferred_plugin_initialization.inc",
+      "sha256": "df0b901f48cca7e33bb86f73db0dd4259147a70dc9c4f1b7533f25b673c43462"
+    },
+    {
+      "path": "native/src/tensorrt/common/stream_reader_callback_owner.inc",
+      "sha256": "71ae642983ec4744288ce0b744f25941c2120bcc983778c03f5e687375456cff"
+    },
+    {
+      "path": "native/src/tensorrt/v10/api.cpp",
+      "sha256": "e6b16d6445d807048f671fe2b5a00ec48ed4127d4b1403f0ae31293e44f427fa"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/builder/builder_config.inc",
+      "sha256": "9164ae78ce6adf1311ad664039fc7ae389cb99e4ae3e39f428c24cfb97031fc8"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/builder/optimization_profile.inc",
+      "sha256": "2309c3fe2202a2682d1f225dd1d18e9154ac2e9cce8cb46e2ad5e2e5f582d9e0"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/builder/timing_cache_controls.inc",
+      "sha256": "1d6a42a1d8c14101bb04a44a576a6c7bd99913267062971dbe970d482ebf0edd"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/context/deployment_context.inc",
+      "sha256": "0689861669d66fed10c6ee2993ead84e32bfa55290cad79f66c528efa443a1b5"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/deferred/cross_version_diagnostics_refitter_deferred.inc",
+      "sha256": "a18f5553cde9c226751e71a317b12ca4f8f4d9b98b1e1b91f2dd4d4371bcacde"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/deferred/cross_version_onnx_parser_global_deferred.inc",
+      "sha256": "8ff662304399d4f63f5eb158dd6dd54ab0b480bb1afc58573dddb3542ee503e7"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/deferred/cross_version_other_deferred.inc",
+      "sha256": "c1b3c55c10645077d029c5e8c99b0850739c128130a2216367f90fd89fbd2a07"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/deferred/cross_version_plugin_deferred.inc",
+      "sha256": "3e851ffda002b853f8349453802e2f02eed67e3ce325c7892ee0639ba05305da"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/deferred/cross_version_runtime_serialization_deferred.inc",
+      "sha256": "59079e9e47ec3f0a6fa85f919444d1db6de9c718bb8e203a369c8dd7e1752e89"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/deferred/twenty_third_batch_deferred.inc",
+      "sha256": "ed5d31bcb198b752eadf72151e52162fd81295a85986cbd057530ca68051234b"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/deployment/engine_profile_tensor_values.inc",
+      "sha256": "2a85cf268e8d7d842aec2993b8eae8532357d6c4ab2fb274fc7e2dd42a3f40b5"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/deployment/host_memory_metadata.inc",
+      "sha256": "72fcdf5ae5768e9008c056fbc854adfd894cfefd29ceb43498b12788ab83e4a5"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/layers/advanced_layer_compat.inc",
+      "sha256": "a44beae0881d054657d13dcdc5c32a6c2de9e83b75710cf4b9e535476b36ab23"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/layers/build_layer_editing.inc",
+      "sha256": "5358c91db964fcfb5569b287b477d0e66348eda95b5db8ab857b917a09e23ed2"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/layers/control_flow_compat.inc",
+      "sha256": "2a5c8a2d30efa53f0ef9bf4da8b0eead052f4e27b75d0b5714b43445569fc3e1"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/layers/convolution_scale_padding.inc",
+      "sha256": "e3dd9076af0f750b1cd073c4085622dfbd496db071eec33b09560631e9c221da"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/layers/cross_version_network_compat.inc",
+      "sha256": "0c645abfd35965c8716b3c9ebf86b8880b2991bcb6adca10eaad49902e7719c3"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/layers/deconvolution.inc",
+      "sha256": "6a303aadea8139f5d7031f4d7642f642d581f7ec6ad543a27b282ebe76a4398d"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/layers/deployment_metadata_compat.inc",
+      "sha256": "68818f0d4f9ed8024d294c8f8a4ffacf292798c67fa588e5c75c6c571b77d945"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/layers/lrn.inc",
+      "sha256": "120a2ff61d4ed9febcd24d3c7540fe4102966bad30da841f56515a080eef61d7"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/layers/quantization.inc",
+      "sha256": "9633fa54b5be684752137c039d6087be8082e44c27df07450c3c2e4ebaa26091"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/layers/weight_info_metadata.inc",
+      "sha256": "7677ed5da6bae472b775329fa03503c7446cdbe6b2269ce24838f343572372df"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/network/network_tensor.inc",
+      "sha256": "e1371b9606471b4db5c86e060f7f9b98e59f15487c51c8c44478276739b6c184"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/parser/host_shape_inputs.inc",
+      "sha256": "e4e8225b07bcfa226eaf85ab907c0220ffc399ab6c42e446d17062dc87105505"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/parser/parser_inspector.inc",
+      "sha256": "0fbf207ae68053205d1333c1e95c216a534bc941f66b1c8601426205cb77fb64"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/README.md",
+      "sha256": "3ee5d0fed8466a1770eb764ec8786cebda0d9fa2280c2e98343ef5d4e4fe324b"
+    },
+    {
+      "path": "native/src/tensorrt/v10/README.md",
+      "sha256": "e769d0ecc3918e046c7da7b701788736401473845e75b820eed11284a0f47dd8"
+    },
+    {
+      "path": "native/src/tensorrt/v11/api.cpp",
+      "sha256": "94307a0c94bae9b68294bbc7843584dce0d687f51e32fbc974f0cf0dbe767f9c"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/deferred/twenty_third_batch_deferred.inc",
+      "sha256": "9f6bd07c4ad177deef6df9b4031f40f619b4bfd554724a2396687b334f9ffe50"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/deployment/boundary_controls.inc",
+      "sha256": "870ea80d0efb7be8b7f8da6dba32564343036e89fd33993fba8f29528bbc2f85"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/deployment/diagnostics.inc",
+      "sha256": "b977f6f0e8e959d8dbe2e7ede080b74deb2d7fb8bd4d68c0b5f86bdc8e67d4fc"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/deployment/dims64_metadata.inc",
+      "sha256": "2572e9d4b4665246c8c99b833a4ed494123035b55262ccb831828cbe7a8505a3"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/deployment/fifteenth_batch_controls.inc",
+      "sha256": "e31adb79880b9fc08e76c6912b3e527a7e23eeda5471c560c6345c75d7b2ca97"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/deployment/fourteenth_batch_controls.inc",
+      "sha256": "37fee3d75210e8e80eb4bc5980cd7b6465136b484e804fbe07d193e24c990317"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/deployment/onnx_parser_builder_config_attachment.inc",
+      "sha256": "c2af3f4ff774cc1659f9d2c71b9fec426b72ea0a72c665678469b1ad8e433b43"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/deployment/refitter_logger_presence.inc",
+      "sha256": "3ba4f8a31ac6dbbd2f06df59b59406e34559bcd9d84ca1cc5373ad9712327596"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/deployment/runtime_controls.inc",
+      "sha256": "7c9fdffa75605dd72cc95fba5f60c47a0abbf19fb6858c68c13a5695ca5f9507"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/deployment/runtime_serialization_refit.inc",
+      "sha256": "af245fdffe87eb609d5d994df1e828f8523399f0556b5625b4657f0229672b67"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/deployment/twenty_fourth_batch_aliases.inc",
+      "sha256": "913f7818394aca29957ff3b7a37498b342f3d060288a1e4956425638152fb590"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/layers/advanced_layers.inc",
+      "sha256": "08e7d0866cf31a595367bddea0fd3847a5d88e28ee18e5060ac611c3f13c6808"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/layers/control_flow.inc",
+      "sha256": "d76e070f5501378a43a8d373ccd1d729975b73277cbbf545d17c0a951523cf1c"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/layers/deployment_metadata.inc",
+      "sha256": "9dfc7adb60db88251b8d0cb706453ab6afa3b7a15e0cf8ead52ce980e005b68a"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/layers/layer_tensor_metadata.inc",
+      "sha256": "97b8aedd7dba37c7c77d97738060544aab2b7ecf01c9c7b5a386e061946a9d62"
+    },
+    {
+      "path": "native/src/tensorrt/v11/modules/layers/weight_info_metadata.inc",
+      "sha256": "994b6ca61ee6af1ff4f19fa9776d1748eeec436d2de14ba2b54a734bfccf1004"
+    },
+    {
+      "path": "native/src/tensorrt/v8/api.cpp",
+      "sha256": "29b826fd30b2753ba28f257fd3d2fcef0b035ee06d05e04543ea97ba3e50cea7"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/builder/builder_config.inc",
+      "sha256": "5112036e3a01406f7998163849eba0e4b0d4311acfb0540cb1d58d228cea59e6"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/builder/legacy_scalar_setters.inc",
+      "sha256": "d978596d168f003fa30b6e683d28a0b0870208c26ed9bf41a089b2387df85be6"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/builder/optimization_profile.inc",
+      "sha256": "a5e01471c001d9999f573b4c424aedf79d06d7625c42f335a56da6cbe1cf08ba"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/builder/safe_plugin_serialization_paths.inc",
+      "sha256": "11c5a1dc2ab9442952bcc421501edab5c60cba5fab0697f84477195f98b4f835"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/context/deployment_context.inc",
+      "sha256": "47096157bc62d5d547169c8e59d3fc2dce86b0f21f582394380b5739e7ffafb6"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/context/legacy_shape_binding_setter.inc",
+      "sha256": "8d5f7d48b03f31a1a775b3c2fe2053bd7132c28f1376c83c22fd55fc10566da5"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/deferred/cross_version_eighth_batch_deferred.inc",
+      "sha256": "e3406451cbb088c70b11e6bc2f26623ddf615ad51abd6a8c22169d5af0ab9722"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/deferred/cross_version_eleventh_batch_plugin_deferred.inc",
+      "sha256": "cc6cbdce411d9172ec9005e40a80a391945a43321cc3ae2b823923a7ffe5812c"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/deferred/cross_version_ninth_batch_deferred.inc",
+      "sha256": "843e21446461c8e9ec581b030ae2f88e712f2be12931dc7afcb982e902a44e66"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/deferred/cross_version_seventh_batch_deferred.inc",
+      "sha256": "77822388c23533cedb4e13069e69ca305e9b42e3480e598e467bb7b155784a02"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/deferred/cross_version_tenth_batch_other_deferred.inc",
+      "sha256": "cd0c6fb7a1d1afaacce5d4bd79bd9da04f09f8adeac612a3d185401d77cdfbc8"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/deferred/twenty_third_batch_deferred.inc",
+      "sha256": "1a00767c1951248b852855522bcd3d7201d7f7c903abaa1ab5b45de39ba80f54"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/deployment/cross_version_tenth_other_safe.inc",
+      "sha256": "d11b9f67c47d37aa904bce1b83bd849b9ec353390455452cbfefa2bb1bdba25c"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/deployment/global_runtime_version_probe.inc",
+      "sha256": "1f31605283c1d53b8dd2c0094305e26d26cc908c9b8e0c39b794df2337d25c48"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/deployment/legacy_binding_aliases.inc",
+      "sha256": "6f3bdfc150bff7bf2073ced77b8d3afb7e0f399fbb447d0e6cfdb9d146741507"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/deployment/legacy_parser_readonly_diagnostics.inc",
+      "sha256": "55aac8d7cbb03ca4ebfaaf6bf2f94ec6cba463e4741ac27a1846a4ee0d7c10e7"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/layers/control_flow_compat.inc",
+      "sha256": "a4ada0c141770eb5ec3967c0de8b9ac46740c2f8f1b3ec74e673681c2d543d97"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/layers/convolution_scale_padding.inc",
+      "sha256": "9136ae6d42cbbe28a5d600118e3e1ea7a525f78e6c1308a19e73f2a1fc89310a"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/layers/cross_version_ninth_network_layer.inc",
+      "sha256": "793aa47944158749a1f52faafc2977029417efafaca94ccac2c1a3fb6872fe6a"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/layers/deconvolution.inc",
+      "sha256": "a0629cdac0ab7a023a0eb231079be671e8812992928c9365e4da2c9097e9c769"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/layers/deployment_metadata_compat.inc",
+      "sha256": "c1129f1ba50d03b3e8860a8201fddfe02387f2725c9ca8b1a392928cd9740499"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/layers/lrn.inc",
+      "sha256": "d9a541adb6a2e2391ed870937ca7fdde35485bfbcec176f1f13e24a29841c8ff"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/layers/quantization.inc",
+      "sha256": "45cbedb3f5495fc80cb90a7582838a0783ae6b23e11067ae1e062756c3f79c93"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/layers/rnn_v2_readonly.inc",
+      "sha256": "88e23fbdb6ea9f4f62316cc327d8bbaff3e0c756697fab8fbd6c308e27fd78d4"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/layers/rnn_v2_setters.inc",
+      "sha256": "48854df1fa7122832c50ddccfdfb5609abbaa0f4e080642a2551036b4b4a5673"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/layers/scatter_layer_compat.inc",
+      "sha256": "3d604b7add9fe22ef434184769be086d4565bcf71ce34cbbddaeb8ceedc0c075"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/layers/weight_info_metadata.inc",
+      "sha256": "e112b821a52441417896b6e93af84e44246f6e819b8e28ebee8d29fa81d110d7"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/network/network_tensor.inc",
+      "sha256": "d2c1b63a8a6f60bdeedbed2a300080b1575c2b9b0bf72e55bdd6b4cfc098e7f8"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/parser/parser_inspector.inc",
+      "sha256": "e611004527a99c370be593df2fb11edec5fc6d7452d6d7645a547297b163d219"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/plugin/trt8_builder_capability_plugin_registry.inc",
+      "sha256": "9856953a1262346b42dc1c06ffbf4abad4aa2069924aac17f562ad0862601106"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/plugin/trt8_global_plugin_registry_inventory.inc",
+      "sha256": "99d0ac321592d3b3a1f0a46a7a97a663c5121888d7c6f483e46d8c6c76cd61b2"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/plugin/trt8_plugin_registry_inventory.inc",
+      "sha256": "7a8b06f9f5c96d82d3b49f45922658f7f0d242caebc3fa77c8dd0e32cabffe4d"
+    },
+    {
+      "path": "native/src/tensorrt/v8/modules/README.md",
+      "sha256": "0bb1ae32f9d8b32a59bee099045d1df2b361ed631e5a70a5166950e5f65a85a6"
+    },
+    {
+      "path": "native/src/tensorrt/v8/README.md",
+      "sha256": "016d9380b8d2ce1f93c9a1e44e4ecf05400b614f5245541806f4e1b3af97d2c2"
+    },
+    {
+      "path": "native/templates/bridge_api_catalog.h.tpl",
+      "sha256": "94df89cef5ebd8db2e7de0124c5ed73348e12b3cf8b62cb455fa8a9eeec9979a"
+    },
+    {
+      "path": "native/templates/bridge_entrypoints.h.tpl",
+      "sha256": "8bbd9b1acfd7befc209a549b0bad2dbef05347b02ae656c43eb20fedb796fc7d"
+    },
+    {
+      "path": "native/templates/generated_api_catalog.cs.tpl",
+      "sha256": "e7999fa5cd5b59e32df9a6eaccccdbb55bcb76e5b3572485be3332408f1dcfc3"
+    },
+    {
+      "path": "native/templates/generated_entrypoint_names.cs.tpl",
+      "sha256": "a81e9f096cb0958749f9a4fdc6bc40d733b2c7c84c985cc3e33eed1ac5972815"
+    },
+    {
+      "path": "native/templates/generated_module_native_methods.cs.tpl",
+      "sha256": "d063f5039a8c05742be554034ffa28cd8f1be01d6493de6272bc8cf1cc01c0a3"
+    },
+    {
+      "path": "native/templates/generated_native_bridge_api_common.cs.tpl",
+      "sha256": "78c5cead3cabbb7e3f211b35c56f18d6699967efc0465f5e10063114319a8006"
+    },
+    {
+      "path": "native/templates/generated_native_cuda_api.cs.tpl",
+      "sha256": "f49989df3ee394438306a8002a992f36bab0443de50892f8fcaf9f67f6a5eae2"
+    },
+    {
+      "path": "native/templates/generated_native_methods.cs.tpl",
+      "sha256": "291b57dac52f4599912959e6201879cd0d34f062def47939ac58ee32392489fb"
+    },
+    {
+      "path": "native/templates/generated_tensorrt_line_bindings.cs.tpl",
+      "sha256": "2e7e0163018941477b9aa372b12b4babf5700363ab19ca6136245cf7b7c4bf4d"
+    },
+    {
+      "path": "native/templates/generated_tensorrt_line_helpers.cs.tpl",
+      "sha256": "33be6057f7c70301ce6a94310aa750b732b1fbaf78abb6214a9dfb9c14312145"
+    },
+    {
+      "path": "native/templates/README.md",
+      "sha256": "e71c782e65856d5c21e016e3a4ec5afed6f39cfda8d95b2328354ef5341c5468"
+    },
+    {
+      "path": "native/tests/README.md",
+      "sha256": "fe8872ea497cdb446e67d30badb55ae75e29915c7ad78d7019753d7dd7e6348c"
+    },
+    {
+      "path": "native/tests/trt8_create_network_probe.cpp",
+      "sha256": "2144e60cee893f4dfec01a5ae03bac572cbb0468b3e5facb7b99e9ae0e77c084"
+    }
+  ],
+  "binaries": {
+    "schemaVersion": 1,
+    "recordedAtUtc": "2026-12-10T09:55:31.694Z",
+    "status": "passed",
+    "productionTestSeparatelyCompiled": true,
+    "production": {
+      "sha256": "c0967ca0da769075d517d95d314fbdd687e080be636538fbc2a56934342e30ce",
+      "hostShapeExport": true,
+      "testFaultExport": false
+    },
+    "test": {
+      "sha256": "594dfd94f1471f640f23e0bcfa6a42d099e5c2b58db3d1b0e42acb109c8e6300",
+      "hostShapeExport": true,
+      "testFaultExport": true
+    }
+  },
+  "headersInstalledSdk": "TensorRT10.11.0.33/CUDA12.9.41",
+  "logs": [
+    {
+      "name": "native-production-build.log",
+      "sha256": "916cb4c351b0e149cb2a830f96562366e527fd6eab1c3f3ef7115c8d9976c4bc"
+    },
+    {
+      "name": "native-production-configure.log",
+      "sha256": "2a9ad1e72a68e48b0b0659d86207bf426d68801a76a1dd76b5b0a817b3dd316c"
+    },
+    {
+      "name": "native-production-exports.log",
+      "sha256": "841231d7edebd88394ac1b904eb4bb469e6037375396cc73c58719257861384d"
+    },
+    {
+      "name": "native-test-build.log",
+      "sha256": "3eb698e9b239b6de22610a2da516f53ee29d2eb260aa4b3dcf10f3da9475a785"
+    },
+    {
+      "name": "native-test-configure.log",
+      "sha256": "766f4172ab8fa7ac198f4937cc372be0ceae3c3438ba9466b547b34fb2f2ead3"
+    },
+    {
+      "name": "native-test-exports.log",
+      "sha256": "bbba14f9865ccfc34af95e464cfeba2bc82800777436362ed78b32e2c36fa4bd"
+    }
+  ]
+}

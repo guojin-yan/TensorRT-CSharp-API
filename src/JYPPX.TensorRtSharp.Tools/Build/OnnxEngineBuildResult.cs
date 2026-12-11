@@ -9,8 +9,10 @@ using JYPPX.TensorRtSharp;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Contains the observed build, reload, runtime and diagnostic outcomes.</summary>
 public sealed class OnnxEngineBuildResult
 {
+    /// <summary>Creates onnx engine build result from the supplied values.</summary>
     public OnnxEngineBuildResult(
         bool success,
         bool skipped,
@@ -83,6 +85,7 @@ public sealed class OnnxEngineBuildResult
     {
     }
 
+    /// <summary>Creates onnx engine build result from the supplied values.</summary>
     public OnnxEngineBuildResult(
         bool success,
         bool skipped,
@@ -155,56 +158,82 @@ public sealed class OnnxEngineBuildResult
         EvidenceSidecar = evidenceSidecar ?? OnnxEngineBuildEvidenceSidecarReader.Empty;
     }
 
+    /// <summary>Gets success.</summary>
     public bool Success { get; }
 
+    /// <summary>Gets whether the operation was skipped, with its reason recorded separately.</summary>
     public bool Skipped { get; }
 
+    /// <summary>Gets state.</summary>
     public string State { get; }
 
+    /// <summary>Gets tensor rt line.</summary>
     public TensorRtApiLine TensorRtLine { get; }
 
+    /// <summary>Gets model source.</summary>
     public string ModelSource { get; }
 
+    /// <summary>Gets engine path.</summary>
     public string EnginePath { get; }
 
+    /// <summary>Gets whether the native ONNX parser accepted the model.</summary>
     public bool Parsed { get; }
 
+    /// <summary>Gets whether serialized engine output was written.</summary>
     public bool EngineSaved { get; }
 
+    /// <summary>Gets whether an engine file was serialized and independently reloaded.</summary>
     public bool EngineFileRoundTrip { get; }
 
+    /// <summary>Gets whether inference was actually executed.</summary>
     public bool InferenceRan { get; }
 
+    /// <summary>Gets whether the performed output comparison matched its reference.</summary>
     public bool OutputMatch { get; }
 
+    /// <summary>Gets whether captured runtime output passed the performed validation.</summary>
     public bool OutputValidated { get; }
 
+    /// <summary>Gets identity output match.</summary>
     public bool IdentityOutputMatch { get; }
 
+    /// <summary>Gets profile index.</summary>
     public int ProfileIndex { get; }
 
+    /// <summary>Gets elapsed milliseconds.</summary>
     public float? ElapsedMilliseconds { get; }
 
+    /// <summary>Gets skip reason.</summary>
     public string SkipReason { get; }
 
+    /// <summary>Gets normalized command line.</summary>
     public string NormalizedCommandLine { get; }
 
+    /// <summary>Gets normalized command sha256.</summary>
     public string NormalizedCommandSha256 => ComputeSha256(NormalizedCommandLine);
 
+    /// <summary>Gets deployment options.</summary>
     public TrtexecLikeDeploymentOptions DeploymentOptions { get; }
 
+    /// <summary>Gets runtime options.</summary>
     public TrtexecLikeRuntimeOptions RuntimeOptions { get; }
 
+    /// <summary>Gets benchmark summary.</summary>
     public OnnxEngineBenchmarkSummary BenchmarkSummary { get; }
 
+    /// <summary>Gets preflight metadata.</summary>
     public OnnxEnginePreflightMetadata PreflightMetadata { get; }
 
+    /// <summary>Gets loaded engine diagnostics.</summary>
     public OnnxLoadedEngineDiagnostics LoadedEngineDiagnostics { get; }
 
+    /// <summary>Gets timing cache artifact.</summary>
     public OnnxEngineTimingCacheArtifact TimingCacheArtifact { get; }
 
+    /// <summary>Gets capability probe.</summary>
     public OnnxEngineCapabilityProbe CapabilityProbe { get; }
 
+    /// <summary>Gets the builder workspace limit in bytes.</summary>
     public ulong WorkspaceBytes { get; }
 
     /// <summary>
@@ -217,6 +246,7 @@ public sealed class OnnxEngineBuildResult
     /// </remarks>
     public TensorRtBuilderConfigDeploymentSnapshot? BuilderConfigDeploymentSnapshot { get; }
 
+    /// <summary>Gets parser preflight snapshot.</summary>
     public OnnxEngineParserPreflightSnapshot ParserPreflightSnapshot { get; }
 
     /// <summary>
@@ -236,14 +266,18 @@ public sealed class OnnxEngineBuildResult
     /// </summary>
     public OnnxEngineBindingMetadata BindingMetadata { get; }
 
+    /// <summary>Gets layer info artifact.</summary>
     public OnnxEngineLayerInfoArtifact LayerInfoArtifact { get; }
 
+    /// <summary>Gets is runtime execution proof.</summary>
     public bool IsRuntimeExecutionProof => InferenceRan && OutputMatch;
 
+    /// <summary>Gets build evidence only.</summary>
     public bool BuildEvidenceOnly => string.Equals(ProofClassification, "build-only", StringComparison.Ordinal) ||
         string.Equals(ProofClassification, "dependency-probe-only", StringComparison.Ordinal) ||
         string.Equals(ProofClassification, "precheck", StringComparison.Ordinal);
 
+    /// <summary>Gets the evidence category assigned to this record.</summary>
     public string ProofClassification
     {
         get
@@ -269,6 +303,7 @@ public sealed class OnnxEngineBuildResult
         }
     }
 
+    /// <summary>Gets evidence classifications.</summary>
     public IReadOnlyList<string> EvidenceClassifications { get; } = new[]
     {
         "build-only",
@@ -279,22 +314,30 @@ public sealed class OnnxEngineBuildResult
         "package-consumer-runtime"
     };
 
+    /// <summary>Gets is real model runtime proof.</summary>
     public bool IsRealModelRuntimeProof => string.Equals(ProofClassification, "real-model-runtime", StringComparison.Ordinal);
 
+    /// <summary>Gets is package consumer runtime proof.</summary>
     public bool IsPackageConsumerRuntimeProof => string.Equals(ProofClassification, "package-consumer-runtime", StringComparison.Ordinal);
 
+    /// <summary>Gets stdout summary.</summary>
     public string StdoutSummary => string.IsNullOrWhiteSpace(EvidenceSidecar.StdoutSummary) ? CreateSummary(LogLines) : EvidenceSidecar.StdoutSummary;
 
+    /// <summary>Gets stderr summary.</summary>
     public string StderrSummary => EvidenceSidecar.StderrSummary;
 
+    /// <summary>Gets model evidence.</summary>
     public OnnxEngineBuildModelEvidence ModelEvidence => EvidenceSidecar.HasModelEvidence
         ? EvidenceSidecar.ToModelEvidence(ModelSource)
         : new OnnxEngineBuildModelEvidence(ModelSource, string.Empty, string.Empty, string.Empty, string.Empty);
 
+    /// <summary>Gets evidence sidecar.</summary>
     public OnnxEngineBuildEvidenceSidecar EvidenceSidecar { get; }
 
+    /// <summary>Gets diagnostics.</summary>
     public IReadOnlyList<string> Diagnostics { get; }
 
+    /// <summary>Gets log lines.</summary>
     public IReadOnlyList<string> LogLines { get; }
 
     private static string CreateSummary(IReadOnlyList<string> lines)

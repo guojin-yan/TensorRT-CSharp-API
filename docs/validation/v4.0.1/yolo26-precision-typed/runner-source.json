@@ -1,0 +1,12 @@
+{
+  "recordedAtUtc": "2026-12-08T09:54:00.8662564+00:00",
+  "runnerSha256": "f4063c330ac0163072b40808adb9a43a92f8bf10255c84935e0415a4d2e7542b",
+  "policy": "strongly-typed-fp32-with-explicit-backbone-convolution-half-casts-v1",
+  "tasks": [
+    "segment",
+    "classify",
+    "detect"
+  ],
+  "tf32": false,
+  "originalModelsUnchanged": true
+}

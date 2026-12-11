@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T09:57:20.578271+00:00",
+  "logs": [
+    {
+      "pathUnderTaskRoot": "candidate-build.log",
+      "sizeBytes": 79,
+      "sha256": "84c86e7c72f3c948b5acb9e2bba9f031c517716bbe3ecd191c733311e6afb935"
+    },
+    {
+      "pathUnderTaskRoot": "candidate15/build-core.log",
+      "sizeBytes": 251,
+      "sha256": "9460e0895d18459441f0c0f7f89c59dca1d62eb401d0621ee3fc8948f501497e"
+    },
+    {
+      "pathUnderTaskRoot": "candidate15/build-tools.log",
+      "sizeBytes": 252,
+      "sha256": "519bf4fe77b3c86f24696bd4f8e4be0bcb0f959256bbfe25d0e899d76620bea0"
+    },
+    {
+      "pathUnderTaskRoot": "candidate15/core-pack.log",
+      "sizeBytes": 8807,
+      "sha256": "413b3e99d6810bd1cb17556209b7ba438b6ce5c1c4d242cb42866c4dd281bd72"
+    },
+    {
+      "pathUnderTaskRoot": "candidate15/Microsoft.NET.Workload_15840_20261210_174453_459.log",
+      "sizeBytes": 1352,
+      "sha256": "177367c00b1addaf86a52853caffadf257cb3eaf94de8107d96fb9c93ec1aea7"
+    },
+    {
+      "pathUnderTaskRoot": "candidate15/Microsoft.NET.Workload_16092_20261210_174639_646.log",
+      "sizeBytes": 1431,
+      "sha256": "e1545137f5ae162bbfd2074caba3752e73137485eddd2e9d2da5ac295896e05c"
+    },
+    {
+      "pathUnderTaskRoot": "candidate15/Microsoft.NET.Workload_25792_20261210_174655_697.log",
+      "sizeBytes": 1547,
+      "sha256": "cc69a44e7ad99d511528d569cb90153e376644fe12210d4e73f7160afa18296e"
+    },
+    {
+      "pathUnderTaskRoot": "candidate15/restore-core.log",
+      "sizeBytes": 195,
+      "sha256": "1f86f01da7a353e23d0cdb18c9477f441605966fecda0afa6b771dd9de1ac564"
+    },
+    {
+      "pathUnderTaskRoot": "candidate15/restore-tools.log",
+      "sizeBytes": 196,
+      "sha256": "39fcfb8bc23a5355a5862cc037b8b2c224e8079dc8596d9eb782ecd3e6262dcb"
+    },
+    {
+      "pathUnderTaskRoot": "candidate15/tools-pack.log",
+      "sizeBytes": 2217,
+      "sha256": "a97fb8c36c5694d37cea789b0ff468445f1931193c8f5117b76069555b5b12d7"
+    },
+    {
+      "pathUnderTaskRoot": "candidate15/windows-bridge-pack.log",
+      "sizeBytes": 863,
+      "sha256": "939e82e33d79f5791b1a8f1e668c3f006b3e777898251d53685720b49579114a"
+    },
+    {
+      "pathUnderTaskRoot": "controls-build.log",
+      "sizeBytes": 1045,
+      "sha256": "8365b536d80d08e9f5002f3532871801f590ee6af4d30d79d51cca1691e00244"
+    },
+    {
+      "pathUnderTaskRoot": "development-build.log",
+      "sizeBytes": 2358,
+      "sha256": "af29ad0a150ce9286324c55a8f7f6139dbccf89ef1758777fd700769fb88c04e"
+    },
+    {
+      "pathUnderTaskRoot": "development-controls-1.log",
+      "sizeBytes": 1880,
+      "sha256": "3749913676f1c22a172219a6365d8b7ae5b9e3b6299eac609bbc64d5ad0c648f"
+    },
+    {
+      "pathUnderTaskRoot": "development-controls-2.log",
+      "sizeBytes": 153,
+      "sha256": "1499db00de0a762d532e90561737430ffb3316d24ad08d03d76118d2d172bfb7"
+    },
+    {
+      "pathUnderTaskRoot": "focused-restore.log",
+      "sizeBytes": 172,
+      "sha256": "7ebf7ae5b9544f1600216b68e233b7843dc86ac111204f2074bd5bb0a9d5bceb"
+    },
+    {
+      "pathUnderTaskRoot": "focused-tests-final.log",
+      "sizeBytes": 800,
+      "sha256": "830a3e6fd382c0289061ae00cd68173533a63ec3109213f46bdee7d05b737a63"
+    },
+    {
+      "pathUnderTaskRoot": "focused-tests.log",
+      "sizeBytes": 1625,
+      "sha256": "82193ec1affde68ad34f018932213cdb470d2814358173ec87916f277f8688f2"
+    },
+    {
+      "pathUnderTaskRoot": "loader-build.log",
+      "sizeBytes": 367,
+      "sha256": "728a9bfa5faae1726ad64bd1b71b377345c8b00734b28c6334c83ee60b522fba"
+    },
+    {
+      "pathUnderTaskRoot": "native-production-build.log",
+      "sizeBytes": 126224,
+      "sha256": "916cb4c351b0e149cb2a830f96562366e527fd6eab1c3f3ef7115c8d9976c4bc"
+    },
+    {
+      "pathUnderTaskRoot": "native-production-configure.log",
+      "sizeBytes": 1493,
+      "sha256": "2a9ad1e72a68e48b0b0659d86207bf426d68801a76a1dd76b5b0a817b3dd316c"
+    },
+    {
+      "pathUnderTaskRoot": "native-production-exports.log",
+      "sizeBytes": 196135,
+      "sha256": "841231d7edebd88394ac1b904eb4bb469e6037375396cc73c58719257861384d"
+    },
+    {
+      "pathUnderTaskRoot": "native-test-build.log",
+      "sizeBytes": 124610,
+      "sha256": "3eb698e9b239b6de22610a2da516f53ee29d2eb260aa4b3dcf10f3da9475a785"
+    },
+    {
+      "pathUnderTaskRoot": "native-test-configure.log",
+      "sizeBytes": 1487,
+      "sha256": "766f4172ab8fa7ac198f4937cc372be0ceae3c3438ba9466b547b34fb2f2ead3"
+    },
+    {
+      "pathUnderTaskRoot": "native-test-exports.log",
+      "sizeBytes": 196215,
+      "sha256": "bbba14f9865ccfc34af95e464cfeba2bc82800777436362ed78b32e2c36fa4bd"
+    },
+    {
+      "pathUnderTaskRoot": "package-budget-diagnostics.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "pathUnderTaskRoot": "package-consumers-build.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "pathUnderTaskRoot": "package-controls.log",
+      "sizeBytes": 153,
+      "sha256": "1499db00de0a762d532e90561737430ffb3316d24ad08d03d76118d2d172bfb7"
+    },
+    {
+      "pathUnderTaskRoot": "package-core-dynamic.log",
+      "sizeBytes": 7007,
+      "sha256": "d98985872ad2ea9a7b6f87b103321ea36d4c61d2cbec36e2f40ede66768c0b96"
+    },
+    {
+      "pathUnderTaskRoot": "package-core-host-shapes.log",
+      "sizeBytes": 3863,
+      "sha256": "6a157d0608ed1dc46ef9765ee614bcafd1c1e033d83bfc85244e8eef479193e7"
+    },
+    {
+      "pathUnderTaskRoot": "package-core-mixed.log",
+      "sizeBytes": 2462,
+      "sha256": "75fedc1c9adbf3e0ef4516d4e9e97de175d57c131e3bdad5d33a8b9a42ef6c7e"
+    },
+    {
+      "pathUnderTaskRoot": "package-core-numeric.log",
+      "sizeBytes": 4574,
+      "sha256": "1e6d2dc2f229cd5792b6fa4095956d8a5e535207ee1c7554ebce625dc470210d"
+    },
+    {
+      "pathUnderTaskRoot": "package-result-validation-recovery.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "pathUnderTaskRoot": "temp/Microsoft.NET.Workload_10968_20261210_174933_532.log",
+      "sizeBytes": 1192,
+      "sha256": "49123c0a038a9198ab19cee2f07246539db303e94801d40d8b9fcb0a4e80a451"
+    },
+    {
+      "pathUnderTaskRoot": "temp/Microsoft.NET.Workload_14812_20261210_172405_435.log",
+      "sizeBytes": 1254,
+      "sha256": "d89561a0a7c2cf3c5c69134babbb445f83a2c255fcc929a7a050f4b1367c75df"
+    },
+    {
+      "pathUnderTaskRoot": "temp/Microsoft.NET.Workload_14812_20261210_172405_556.log",
+      "sizeBytes": 1255,
+      "sha256": "998052df5426521b9811b14001d61afc511ba5d43823e39ba2d9d5771de68f8c"
+    },
+    {
+      "pathUnderTaskRoot": "temp/Microsoft.NET.Workload_16868_20261210_174018_961.log",
+      "sizeBytes": 1255,
+      "sha256": "4e1b24cb5b2940577bfb1dca61366211ae659bd62eef1060336b0c4a33364383"
+    },
+    {
+      "pathUnderTaskRoot": "temp/Microsoft.NET.Workload_21232_20261210_173928_946.log",
+      "sizeBytes": 1255,
+      "sha256": "0d8faa5c2929e477049b635c99bd39523e88bdb575d3c3d6a3f5cec2e7b910e8"
+    },
+    {
+      "pathUnderTaskRoot": "temp/Microsoft.NET.Workload_21264_20261210_175118_706.log",
+      "sizeBytes": 1192,
+      "sha256": "d57914f7606df790bc740a9a56124ddc6803da2787c664c110a112e0705cb8da"
+    },
+    {
+      "pathUnderTaskRoot": "temp/Microsoft.NET.Workload_24156_20261210_173952_642.log",
+      "sizeBytes": 1111,
+      "sha256": "5d4e4e2c7cb18ffcee2c5a94c5f64232f9cb5de145e1f1320a41fdc97f840d45"
+    },
+    {
+      "pathUnderTaskRoot": "temp/Microsoft.NET.Workload_27344_20261210_174747_854.log",
+      "sizeBytes": 1079,
+      "sha256": "a0e8e533a0e2b7a59ea70353674ed8406086b9c51b0f6306813a20af96d50bd8"
+    },
+    {
+      "pathUnderTaskRoot": "temp/Microsoft.NET.Workload_29456_20261210_174740_426.log",
+      "sizeBytes": 1078,
+      "sha256": "eaffac26dcdc97d624d2fa45ec1a6cf27b61872e29cf11f9ed37d98a33bba366"
+    },
+    {
+      "pathUnderTaskRoot": "temp/Microsoft.NET.Workload_30652_20261210_174201_041.log",
+      "sizeBytes": 1255,
+      "sha256": "21cf7527dbd520179ecf05c87a29dec12afc9522ee0c9fa4b7cf56b240b9ce59"
+    }
+  ]
+}

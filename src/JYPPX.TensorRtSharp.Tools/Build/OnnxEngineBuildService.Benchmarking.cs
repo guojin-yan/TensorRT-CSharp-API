@@ -15,6 +15,7 @@ using JYPPX.TensorRtSharp;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Parses ONNX and builds or reloads TensorRT engines using explicit deployment options.</summary>
 public sealed partial class OnnxEngineBuildService
 {
     private static OnnxEngineBenchmarkRun RunBoundedBenchmark(

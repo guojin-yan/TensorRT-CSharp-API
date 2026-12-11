@@ -1,0 +1,140 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-07T15:25:13.138495+08:00",
+  "baseCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "scope": "real-async-allocation-method-evidence-and-cuda-boundary-fault-recovery",
+  "status": "source-test-hook-build-and-production-package-consumer-passed",
+  "candidateVersion": "4.0.1-dev.20261207.4",
+  "actualVendorCallbackCounts": {
+    "Synchronous": 0,
+    "Asynchronous": 1005,
+    "NondefaultAsyncStreams": 1005
+  },
+  "faultTests": {
+    "passed": 35,
+    "testBridgeSha256": "e4c139d94450d6abba753871ba03452bfd699ce749300cb304b9488757a9b439",
+    "hardwareFaultsTriggered": false,
+    "faultCases": [
+      "cudaMalloc-return-code",
+      "D2H-return-code",
+      "completion-sync-retry-and-caller-lease-retention",
+      "detach-sync-retry-and-output-ledger-retention"
+    ],
+    "failed": 0,
+    "skipped": 0
+  },
+  "normalBridgeTestHookExportAbsent": true,
+  "corePackageConsumer": "passed",
+  "compilerDocumentationWarnings": 0,
+  "bilingualFindings": 0,
+  "managedPackageContent": "passed-all-15-frameworks",
+  "generator": {
+    "manifests": 215,
+    "apiRecords": 4056,
+    "status": "passed",
+    "generatedTreeMatchesValidatedSnapshot": true
+  },
+  "nativeCompatibilityCompiles": [
+    {
+      "tensorRt": "8.6",
+      "newSessionRuntimeExecuted": false,
+      "status": "passed"
+    },
+    {
+      "tensorRt": "10.11",
+      "newSessionRuntimeExecuted": true,
+      "status": "passed"
+    },
+    {
+      "tensorRt": "11.0",
+      "newSessionRuntimeExecuted": false,
+      "status": "passed"
+    }
+  ],
+  "all24ReleaseGatesRemainPending": true,
+  "fullOwnershipGatePassed": false,
+  "continuousGoal": "active",
+  "next": [
+    "wp0-seven-task-e2e-export-contracts",
+    "linux-and-multiple-gpu-runtime-evidence",
+    "visual-dense-maximum-profile-budget-matrix",
+    "wp2-contract-inspector-and-cache"
+  ],
+  "sourceFiles": [
+    {
+      "path": "CMakeLists.txt",
+      "sha256": "d439b94662c70db08da6d90dcdc337c38b93843a7b842c62eae4106de090ebab"
+    },
+    {
+      "path": "native/src/tensorrt/common/output_allocator_callback_owner.inc",
+      "sha256": "cd55a8719439efc8695f8c6ac3d3707ebfbc8df3a8a4f72702ae608c4d1309cc"
+    },
+    {
+      "path": "native/src/tensorrt/common/output_allocator_readback_methods.inc",
+      "sha256": "6ed8665104646e99812e34b6bc58fc88cee2b62495bbe8734897eeda4c61c74b"
+    },
+    {
+      "path": "native/src/tensorrt/common/output_allocator_readback_api.inc",
+      "sha256": "f7b9fb6cb4f0bd9ab07b5ae370e346364261c17fcbea95f906399d3add346e6b"
+    },
+    {
+      "path": "native/include/jyppx/tensorrt/trt10.h",
+      "sha256": "7bb337b79501f88ad079c3c5733a7a5635928ca5c7169a1f71367e872fbe9450"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-output-allocator-readback.manifest.json",
+      "sha256": "f828d2e54cd92caa490828781e29073983fd38c595a8c745923e068c49f3d59b"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDynamicOutputSession.cs",
+      "sha256": "4880c5af8c0c933222be31a2a58c354b88a43f02ff268da1be812011f3197884"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDynamicOutputCallbackCounts.cs",
+      "sha256": "68f91bb455f842e2c40db629c4c4575d77dd26f155dfe4d13a713f17e22a217b"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp/Internal/Interop/Callbacks/NativeBridgeApi.DynamicOutputReadback.cs",
+      "sha256": "c39ce530b3b5e06af264e488e4cd4a13f3ed78ece8ec436a0839371779ca776d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputFaultInjectionRuntimeTests.cs",
+      "sha256": "0c019eaeb1322503b29d6f456f33e8f7b74ae05ff427c46169a1edbcc8f38f66"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputNativeRuntimeTests.cs",
+      "sha256": "dca0d1985eaee8e30036650ce1625121218cd9f0a3522f263619e8e8d38edfb0"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputSessionValidationTests.cs",
+      "sha256": "3a2ab23a4d24ee0c7dd87504ac11e441e077a9feded0f5bf91b3d9a7bd695c0c"
+    },
+    {
+      "path": "eng/Test-DynamicOutputFaults.ps1",
+      "sha256": "9e0977807c1470076ca1efa107d7dc3cc166de4fb5f217e07c3f9b487e537ee5"
+    },
+    {
+      "path": "eng/Test-DynamicOutputRuntime.ps1",
+      "sha256": "55274cb75e55c6ccb9859d96e273783fabea7e0969eec5eecaa7513b6b4c57c8"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.Dynamic.cs",
+      "sha256": "0d959a79a25baafcc12ef7daf4a4cc2ba3309948da4bd92ea96f8eaac10ed37a"
+    }
+  ],
+  "cleanup": {
+    "status": "passed",
+    "verifiedAtUtc": "2026-12-07T07:25:55.4643829+00:00",
+    "temporaryRoot": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-faults-20261207",
+    "temporaryRootRemoved": true,
+    "productionAndTestBridgesRemoved": true,
+    "temporaryNativeManagedBuildsFeedsAndCachesRemoved": true,
+    "temporaryLogsRemoved": true,
+    "engineFilesCreated": false,
+    "acceptanceJsonAndTrxRetained": true,
+    "protectedCopyCount": 6,
+    "protectedCopyHashesUnchanged": true,
+    "newGeneratedSourceDirectories": [],
+    "userNuGetConfigurationChanged": false
+  }
+}

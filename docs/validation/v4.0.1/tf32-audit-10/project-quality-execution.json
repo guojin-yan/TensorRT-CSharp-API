@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "startedAtUtc": "2026-12-09T20:49:18.1632998+08:00",
+  "status": "passed-with-explicit-native-opt-in-skips",
+  "candidate": "4.0.1-dev.20261209.10",
+  "testAssemblySha256": "f167ae97e82e80226bfa5e24e23f5430611f8590935e4961380caf82e3ff9b83",
+  "command": [
+    "dotnet",
+    "vstest",
+    "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\.codex-qa-v401-10\\JYPPX.ProjectQuality.Tests.dll",
+    "/Logger:trx;LogFileName=project-quality-final.trx",
+    "/ResultsDirectory:E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\tf32-audit-10"
+  ],
+  "buildReused": true,
+  "sourceProjectQuality": true,
+  "notPackageConsumptionProof": true,
+  "allNewArtifactsOnE": true,
+  "noPublish": true,
+  "finishedAtUtc": "2026-12-09T21:02:04.7271458+08:00",
+  "exitCode": 0,
+  "finalReport": "project-quality-summary.json"
+}

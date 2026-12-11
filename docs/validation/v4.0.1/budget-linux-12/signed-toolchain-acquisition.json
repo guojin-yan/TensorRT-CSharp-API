@@ -1,0 +1,29 @@
+{
+  "downloadLogSha256": "23b941ba0eb31933c85006bbb39c1103020d0ce126dd1138c4f878aecca1799d",
+  "scope": "APT verified signed Ubuntu jammy repositories; downloaded deb hashes retained and archives removed immediately after dpkg-deb extraction",
+  "schemaVersion": 1,
+  "packageShaList": "linux-compiler-and-runtime-package-sha256.txt",
+  "debArchivesRemaining": 0,
+  "signedIndexFiles": [
+    {
+      "name": "archive.ubuntu.com_ubuntu_dists_jammy_InRelease",
+      "sha256": "c14060cd8c6d625874dfcb9523a35a395bf4865c28b6b6a82569ef326fe92dc6"
+    },
+    {
+      "name": "archive.ubuntu.com_ubuntu_dists_jammy-backports_InRelease",
+      "sha256": "c32a9ab8314280ef99032d35b81831adba394f7e0c0ea61ef12f9585965ac5ea"
+    },
+    {
+      "name": "archive.ubuntu.com_ubuntu_dists_jammy-updates_InRelease",
+      "sha256": "b2f9396c753832af422824cfb46fe7e2a700e7828e90459e4f7953e7680d4b17"
+    },
+    {
+      "name": "security.ubuntu.com_ubuntu_dists_jammy-security_InRelease",
+      "sha256": "2ea80fd1d1b8da6504cde31ec01f1d3e574c453b3e66930d5d73b563094a94ea"
+    }
+  ],
+  "updateLogSha256": "0904c3388781fd18462e2e4e95f6fea0b39711766ef01b85d087c071909d97de",
+  "packageVersions": "linux-compiler-and-runtime-packages.txt",
+  "nativeCompilerSubsequentlyInvokedSuccessfully": true,
+  "status": "passed"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "restore Microsoft.NETCore.App.Ref 8.0.31 from retained owned SHA512-verified archive",
+  "recordedAtUtc": "2026-12-09T05:07:13.6613351+00:00",
+  "archiveSha256": "a02862c2af079dbd11f85c7ad4f94ed55305530e0cf0671de279f1a1294f20c6",
+  "sha512Verified": true,
+  "containerNetworkUsed": false,
+  "linuxConsumerBuildWarnings": 0,
+  "source": "existing temporary archive"
+}

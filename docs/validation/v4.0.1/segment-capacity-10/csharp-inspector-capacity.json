@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "Current C# Inspector against capacity variants, default unchanged 512MiB budgets",
+  "records": [
+    {
+      "name": "m50",
+      "status": "passed",
+      "expectedCompatible": true,
+      "actualCompatible": true,
+      "OnnxSha256": "fd0ab46de809eab407a2eb260f90c97dd5bc88b1fb333b873e75e803d3187715",
+      "diagnostics": [],
+      "maximumOutputBytes": 209716404,
+      "nativeParserExecuted": false,
+      "deviceAllocationAttempted": false
+    },
+    {
+      "name": "m100",
+      "status": "passed",
+      "expectedCompatible": true,
+      "actualCompatible": true,
+      "OnnxSha256": "0ff7128ea305211a19f1b58fc950d766db68ff6a2f06ce47df91f5a59277e497",
+      "diagnostics": [],
+      "maximumOutputBytes": 419432804,
+      "nativeParserExecuted": false,
+      "deviceAllocationAttempted": false
+    },
+    {
+      "name": "m300",
+      "status": "passed",
+      "expectedCompatible": true,
+      "actualCompatible": true,
+      "OnnxSha256": "8510b1d31572b4af64dd5eb5c2f97c67c548134cdc4c21735def450a13cecf6b",
+      "diagnostics": [],
+      "maximumOutputBytes": 491527204,
+      "nativeParserExecuted": false,
+      "deviceAllocationAttempted": false
+    },
+    {
+      "name": "m300-oversized",
+      "status": "passed",
+      "expectedCompatible": false,
+      "actualCompatible": false,
+      "OnnxSha256": "ae302889acb61c91633b8462bccee8467be577e69f2a8d46f1945c2410894a3f",
+      "diagnostics": [
+        {
+          "Code": "ResourceLimitExceeded",
+          "Message": "MaxTensorElements exceeded for masks",
+          "Stage": "Inspect"
+        }
+      ],
+      "maximumOutputBytes": null,
+      "nativeParserExecuted": false,
+      "deviceAllocationAttempted": false
+    }
+  ],
+  "coreAssemblySha256": "3E30B198C01377A86E19F25693792EBF186DE97C8D2942520E04239FDB7B84B6",
+  "toolsAssemblySha256": "56E4B904347793121872CA0F163C9A5FE135E345A8E1925297CAA23A8387F1FC",
+  "isPackageConsumerProof": false,
+  "releaseGatesPromoted": false
+}

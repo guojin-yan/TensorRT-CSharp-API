@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-07T04:31:23.0698745+00:00",
+  "status": "failed",
+  "nativeBridge": {
+    "sha256": "f57ea61f34ec4e5b4086d77c05a7a78dc9e66783266f0038a270dfafda37bb36",
+    "sizeBytes": 1186816
+  },
+  "nativeCompilerWarningCount": 38,
+  "runtimeStatus": "passed",
+  "failure": "dotnet failed (exit 1).",
+  "temporaryDirectoryRemoved": true
+}

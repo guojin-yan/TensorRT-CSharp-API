@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "real GPU generic typed layer editing",
+  "maximumAbsoluteError": 0.0007805526256561279,
+  "copiedWeightsExact": true,
+  "replacementCopiesSurviveSourceMutation": true,
+  "invalidCountsAndInputSlotRejected": true,
+  "engineSha256": "3b4188f3262aba9901d6bd0c7b57eced5efdc008a1432983cc1ecad430347612",
+  "canPromoteReleaseGate": false
+}

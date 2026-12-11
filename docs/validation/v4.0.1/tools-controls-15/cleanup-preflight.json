@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T10:01:17.0060951+00:00",
+  "status": "passed",
+  "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tools-controls-15",
+  "owner": "86506ac67d86419b9321e74ce7a7fd65",
+  "files": 9542,
+  "logicalBytes": 2688260894.0,
+  "links": 0,
+  "activeTaskProcesses": [],
+  "newTaskContainers": 0,
+  "newLinuxWorkStarted": false,
+  "taskFileListSha256": "318fe301036c8c8357e7f03f16968550302b8879b113b3a5909fa7c034536184",
+  "allTaskOutputsUnderRepositoryDrive": true,
+  "sharedCachesAndInstalledSdkReadOnly": true,
+  "preservationAudit": "final-preservation-audit.json"
+}

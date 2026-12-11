@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "candidateVersion": "4.0.1-dev.20261209.8",
+  "records": [
+    {
+      "case": "missing-bridge",
+      "status": "passed",
+      "code": "NativeBridgeUnavailable",
+      "stage": "BridgeLoad",
+      "expected": {
+        "tensorRt": "10.11",
+        "bridgeAbi": 1,
+        "vendorRuntimeBundled": false
+      },
+      "actual": {
+        "bridgeAbi": null,
+        "tensorRt": null,
+        "coreVersion": "4.0.1.0",
+        "coreSha256": "736299d89cb452f866283ed424d7ddb600528e930c06f954d5eccbbbdcccb0c6"
+      },
+      "containsInputPayload": false,
+      "report": "linux-diagnostic-missing-bridge.json",
+      "network": "none",
+      "readOnlyRoot": true,
+      "vendorRuntimeMounted": false,
+      "copiedNegativeDeployment": true,
+      "isPackageReferenceConsumptionProof": false
+    },
+    {
+      "case": "abi-mismatch",
+      "status": "passed",
+      "code": "BridgeAbiMismatch",
+      "stage": "BridgeAbiCompatibility",
+      "expected": {
+        "tensorRt": "10.11",
+        "bridgeAbi": 1,
+        "vendorRuntimeBundled": false
+      },
+      "actual": {
+        "bridgeAbi": 999,
+        "tensorRt": null,
+        "coreVersion": "4.0.1.0",
+        "coreSha256": "736299d89cb452f866283ed424d7ddb600528e930c06f954d5eccbbbdcccb0c6"
+      },
+      "containsInputPayload": false,
+      "report": "linux-diagnostic-abi-mismatch.json",
+      "network": "none",
+      "readOnlyRoot": true,
+      "vendorRuntimeMounted": false,
+      "copiedNegativeDeployment": true,
+      "isPackageReferenceConsumptionProof": false
+    },
+    {
+      "case": "missing-vendor",
+      "status": "passed",
+      "code": "VendorRuntimeUnavailable",
+      "stage": "BridgeLoad",
+      "expected": {
+        "tensorRt": "10.11",
+        "bridgeAbi": 1,
+        "vendorRuntimeBundled": false
+      },
+      "actual": {
+        "bridgeAbi": null,
+        "tensorRt": null,
+        "coreVersion": "4.0.1.0",
+        "coreSha256": "736299d89cb452f866283ed424d7ddb600528e930c06f954d5eccbbbdcccb0c6"
+      },
+      "containsInputPayload": false,
+      "report": "linux-diagnostic-missing-vendor.json",
+      "network": "none",
+      "readOnlyRoot": true,
+      "vendorRuntimeMounted": false,
+      "copiedNegativeDeployment": true,
+      "isPackageReferenceConsumptionProof": false
+    }
+  ],
+  "allTaskContainersRemoved": true,
+  "releaseGatesPromoted": false
+}

@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:43:03.3164034+00:00",
+  "version": "4.0.1-dev.20261209.5",
+  "allGpuValidationIncludingPerformanceCompleted": true,
+  "releaseGatesPromoted": false
+}

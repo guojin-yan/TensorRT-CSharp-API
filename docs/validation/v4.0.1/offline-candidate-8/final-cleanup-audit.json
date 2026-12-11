@@ -1,0 +1,1635 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T18:23:20.9827916+08:00",
+  "taskRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8",
+  "owner": "02f9a59994774d2d840b266850c87472",
+  "allWorkFinished": true,
+  "knownTaskContainers": [],
+  "productSourceFiles": 940,
+  "productSourceMatchesCandidate": true,
+  "verificationSourceFiles": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\CacheInitializationFixture.cs",
+      "sha256": "4a48b3c1d5831bc067209718fab9a1acf085ee447795d0bf70fee970187099aa"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\CacheInitializationOrderChecks.cs",
+      "sha256": "a00d83741e8ed5185c3eab53a4ccd4cba13e61197fafca527dbc8c9009e86dfa"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\CacheMatrix.cs",
+      "sha256": "4b3af50add7e668b6ef609af9aedf3e86a69a69ff25e1f0033c05d464b5572b4"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\ClassificationPrecisionSweep.cs",
+      "sha256": "fedda1ff98e99de0527d2e06211796d7bcd782aded600acead294ca53191c970"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\OfflineConsumerChecks.cs",
+      "sha256": "1496152aabf4db3afa9044cc0e97db7cc7fcc741620937b10ca9790283af390e"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\PerformanceMatrix.cs",
+      "sha256": "d1afc1006b49edbbc95d657d087e129c6837993d978ce8aea9317652938906ad"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\Program.cs",
+      "sha256": "a9b947e6e92bf566f0312ee549015095c2d61d9b8a74e752319978f1d068ac9d"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\PublicSessionSoak.cs",
+      "sha256": "0a49f51824a22803cea16b81950fef960757d42704b00ebb5ef140a932819e60"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\RuntimeChecks.cs",
+      "sha256": "1f8eda544c7f798984c773a96e334b23ca3b3dd9dc4107ca38617ca7f8bc1eca"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\RuntimeSoak.cs",
+      "sha256": "0c32f3b45a0120aadd3fc45147989355e63df10bb565286271117cdc835c7542"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\SessionLifecycleChecks.cs",
+      "sha256": "04b4516c92bc8899391ade8624a1ddcc88cc5931eb0192c11181d3c9a2c4187a"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\TaskPrecisionSweep.cs",
+      "sha256": "0c48e49f5b4cdcf76963c3d4d74851f62a5c5fbb60180b9d1de8c74197daee97"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\eng\\yolo26\\pytorch_raw_reference.py",
+      "sha256": "a6b5254a63cf2706c5c200b77bac4f9bc50b7659bca09a5f5fe344046f91e573"
+    }
+  ],
+  "protectedUserCopies": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-004-onnx-build-and-run - 副本.md",
+      "sha256": "39eb1417296e10d1a365d446f64657fb0eef486648e394fc8620ec2f49371915",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-005-refitted-plan - 副本.md",
+      "sha256": "c124c4dbdd66c62695ed896a229e1cb5d65e055a7f48b55a9e02ac97f9d0ce5d",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-006-cuda-runtime-compilation - 副本.md",
+      "sha256": "e4a12a0992370570db00b558dd65a2bde837a0c51db6c98cc695f25d6a0cf877",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-007-cuda-multistream - 副本.md",
+      "sha256": "5e3ed9f93fea3e241eb1c7b364e635efc197983c7ce1e315538a240785899fa3",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-008-callback-lifecycle - 副本.md",
+      "sha256": "927cd3f776ccba00d2840d245da43ec16e537b22fd5aa9effc85f597659ab4ac",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-009-resnet18-classification - 副本.md",
+      "sha256": "4ac7484bcbb5e0bce9eeac25a16c81c1b8cb3c1287569e149e8c6f08ae17da68",
+      "unchanged": true
+    }
+  ],
+  "remainingFiles": 15862,
+  "remainingLogicalBytes": 4368935578.0,
+  "inventory": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\assets",
+      "logicalBytes": 33457906.0,
+      "files": 117
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\candidate",
+      "logicalBytes": 17778646.0,
+      "files": 18
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\dotnet-home",
+      "logicalBytes": 0.0,
+      "files": 3
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux",
+      "logicalBytes": 4254284754.0,
+      "files": 12341
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\logs",
+      "logicalBytes": 322821.0,
+      "files": 38
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\matplotlib",
+      "logicalBytes": 146914.0,
+      "files": 1
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\nuget-scratch",
+      "logicalBytes": null,
+      "files": 0
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\temp",
+      "logicalBytes": 3203.0,
+      "files": 3
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\uv-python",
+      "logicalBytes": 62932145.0,
+      "files": 3335
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\build-linux-native.sh",
+      "logicalBytes": 2529.0,
+      "files": 1
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\env.ps1",
+      "logicalBytes": 1108.0,
+      "files": 1
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\extract-linux-assets.py",
+      "logicalBytes": 1760.0,
+      "files": 1
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\owner.txt",
+      "logicalBytes": 34.0,
+      "files": 1
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\prepare-toolchain.sh",
+      "logicalBytes": 940.0,
+      "files": 1
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\run-linux-offline.sh",
+      "logicalBytes": 2818.0,
+      "files": 1
+    }
+  ],
+  "links": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\TensorRT-10.11.0",
+      "linkType": null,
+      "target": null,
+      "directory": true,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "tensorrt"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\cuda\\lib\\libcudart.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libcudart.so.12"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\tensorrt\\lib\\libnvinfer_plugin.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/work/linux/vendor/tensorrt_libs/libnvinfer_plugin.so.10"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\tensorrt\\lib\\libnvinfer.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/work/linux/vendor/tensorrt_libs/libnvinfer.so.10"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\tensorrt\\lib\\libnvonnxparser.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/work/linux/vendor/tensorrt_libs/libnvonnxparser.so.10"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\lib64\\ld-linux-x86-64.so.2",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\addr2line",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-addr2line"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\ar",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-ar"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\as",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-as"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\c++filt",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-c++filt"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\cpp",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "cpp-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\cpp-11",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-cpp-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\dwp",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-dwp"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\elfedit",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-elfedit"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\g++",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "g++-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\g++-11",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-g++-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-11",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcc-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-ar",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-ar-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-ar-11",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcc-ar-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-nm",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-nm-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-nm-11",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcc-nm-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-ranlib",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-ranlib-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-ranlib-11",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcc-ranlib-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcov",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcov-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcov-11",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcov-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcov-dump",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcov-dump-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcov-dump-11",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcov-dump-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcov-tool",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcov-tool-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcov-tool-11",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcov-tool-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gmake",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "make"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gold",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gold"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gprof",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gprof"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\ld",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-ld"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\ld.bfd",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-ld.bfd"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\ld.gold",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-ld.gold"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\lto-dump-11",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-lto-dump-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\nm",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-nm"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\objcopy",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-objcopy"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\objdump",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-objdump"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\ranlib",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-ranlib"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\readelf",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-readelf"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\size",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-size"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\strings",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-strings"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\strip",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-strip"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-cpp",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "cpp-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-g++",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "g++-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcc",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcc-ar",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-ar-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcc-nm",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-nm-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcc-ranlib",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-ranlib-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcov",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcov-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcov-dump",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcov-dump-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcov-tool",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcov-tool-11"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gold",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-ld.gold"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-ld",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-ld.bfd"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\bfd-plugins\\liblto_plugin.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../gcc/x86_64-linux-gnu/11/liblto_plugin.so"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\compat-ld\\ld",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../../bin/ld.bfd"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libasan.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../../../x86_64-linux-gnu/libasan.so.6"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libatomic.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../../../x86_64-linux-gnu/libatomic.so.1"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libcc1.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../../../x86_64-linux-gnu/libcc1.so.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libgomp.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../../../x86_64-linux-gnu/libgomp.so.1"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libitm.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../../../x86_64-linux-gnu/libitm.so.1"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\liblsan.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../../../x86_64-linux-gnu/liblsan.so.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libquadmath.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../../../x86_64-linux-gnu/libquadmath.so.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libstdc++.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../../../x86_64-linux-gnu/libstdc++.so.6"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libtsan.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../../../x86_64-linux-gnu/libtsan.so.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libubsan.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../../../x86_64-linux-gnu/libubsan.so.1"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcc1plugin.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libcc1plugin.so.0.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcc1plugin.so.0",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libcc1plugin.so.0.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcp1plugin.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libcp1plugin.so.0.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcp1plugin.so.0",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libcp1plugin.so.0.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gold-ld\\ld",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../../bin/ld.gold"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libanl.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/lib/x86_64-linux-gnu/libanl.so.1"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libasan.so.6",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libasan.so.6.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libatomic.so.1",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libatomic.so.1.2.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libBrokenLocale.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/lib/x86_64-linux-gnu/libBrokenLocale.so.1"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libc_malloc_debug.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/lib/x86_64-linux-gnu/libc_malloc_debug.so.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libcc1.so.0",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libcc1.so.0.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libcrypt.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/lib/x86_64-linux-gnu/libcrypt.so.1"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libctf-nobfd.so.0",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libctf-nobfd.so.0.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libctf.so.0",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libctf.so.0.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libgomp.so.1",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libgomp.so.1.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libisl.so.23",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libisl.so.23.1.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libitm.so.1",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libitm.so.1.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\liblsan.so.0",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "liblsan.so.0.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libmpc.so.3",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libmpc.so.3.2.1"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libmpfr.so.6",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libmpfr.so.6.1.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libmvec.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/lib/x86_64-linux-gnu/libmvec.so.1"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libnsl.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libnsl.so.2.0.1"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libnss_compat.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/lib/x86_64-linux-gnu/libnss_compat.so.2"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libnss_hesiod.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/lib/x86_64-linux-gnu/libnss_hesiod.so.2"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libquadmath.so.0",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libquadmath.so.0.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libresolv.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/lib/x86_64-linux-gnu/libresolv.so.2"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libthread_db.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/lib/x86_64-linux-gnu/libthread_db.so.1"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libtirpc.so",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/lib/x86_64-linux-gnu/libtirpc.so.3.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libtsan.so.0",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libtsan.so.0.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libubsan.so.1",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libubsan.so.1.0.0"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\pkgconfig\\libcrypt.pc",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libxcrypt.pc"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\g++",
+      "linkType": null,
+      "target": null,
+      "directory": true,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "cpp"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\g++-11",
+      "linkType": null,
+      "target": null,
+      "directory": true,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-11-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\gcc",
+      "linkType": null,
+      "target": null,
+      "directory": true,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "cpp"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\gcc-11",
+      "linkType": null,
+      "target": null,
+      "directory": true,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-11-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libasan6",
+      "linkType": null,
+      "target": null,
+      "directory": true,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-11-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libbinutils",
+      "linkType": null,
+      "target": null,
+      "directory": true,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "binutils-common"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libcrypt-dev",
+      "linkType": null,
+      "target": null,
+      "directory": true,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libcrypt1"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libgcc-11-dev",
+      "linkType": null,
+      "target": null,
+      "directory": true,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-11-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libstdc++-11-dev",
+      "linkType": null,
+      "target": null,
+      "directory": true,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-11-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libtsan0",
+      "linkType": null,
+      "target": null,
+      "directory": true,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-11-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\binutils-x86-64-linux-gnu",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libbinutils"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\cpp-11",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-11-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libatomic1",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-12-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libcc1-0",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-12-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libctf0",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "libbinutils"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libgomp1",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-12-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libitm1",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-12-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\liblsan0",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-12-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libquadmath0",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-12-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libubsan1",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-12-base"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\binutils\\changelog.Debian.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../binutils-common/changelog.Debian.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\cpp\\README.Bugs",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../gcc-11/README.Bugs"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libc-dev-bin\\changelog.Debian.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../libc6/changelog.Debian.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libc6-dev\\changelog.Debian.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../libc6/changelog.Debian.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libnsl-dev\\changelog.Debian.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../libnsl2/changelog.Debian.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libtirpc-dev\\changelog.Debian.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../libtirpc3/changelog.Debian.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libtirpc-dev\\NEWS.Debian.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "../libtirpc3/NEWS.Debian.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\cpp-11.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-cpp-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\cpp.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "cpp-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\g++-11.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-g++-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\g++.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "g++-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-11.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcc-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-ar-11.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcc-ar-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-ar.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-ar-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-nm-11.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcc-nm-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-nm.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-nm-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-ranlib-11.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcc-ranlib-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-ranlib.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-ranlib-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-11.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcov-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-dump-11.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcov-dump-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-dump.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcov-dump-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-tool-11.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-gcov-tool-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-tool.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcov-tool-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcov.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcov-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gmake.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "make.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gold.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "ld.gold.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\ld.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "ld.bfd.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\lto-dump-11.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "x86_64-linux-gnu-lto-dump-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-addr2line.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "addr2line.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ar.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "ar.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-as.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "as.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-c++filt.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "c++filt.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-cpp.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "cpp-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-dwp.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "dwp.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-elfedit.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "elfedit.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-g++.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "g++-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcc-ar.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-ar-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcc-nm.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-nm-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcc-ranlib.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-ranlib-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcc.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcc-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcov-dump.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcov-dump-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcov-tool.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcov-tool-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcov.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gcov-11.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gold.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gold.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gprof.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "gprof.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ld.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "ld.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ld.bfd.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "ld.bfd.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ld.gold.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "ld.gold.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-nm.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "nm.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-objcopy.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "objcopy.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-objdump.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "objdump.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ranlib.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "ranlib.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-readelf.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "readelf.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-size.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "size.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-strings.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "strings.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-strip.1.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "strip.1.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_gensalt_ra.3.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "crypt_gensalt.3.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_gensalt_rn.3.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "crypt_gensalt.3.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_r.3.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "crypt.3.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_ra.3.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "crypt.3.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_rn.3.gz",
+      "linkType": null,
+      "target": null,
+      "directory": false,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "crypt.3.gz"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\uv-python\\cpython-3.12-windows-x86_64-none",
+      "linkType": "Junction",
+      "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\uv-python\\cpython-3.12.13-windows-x86_64-none",
+      "directory": true,
+      "removal": "Remove exact E path without recursion; never follow target",
+      "auditedLinuxTarget": "/mnt/host/e/GitSpace/TensorRT-CSharp-API-4.0/.codex-tmp/v401-offline-8/uv-python/cpython-3.12.13-windows-x86_64-none"
+    }
+  ],
+  "deletionProcedure": "First remove the exact listed links without recursion, then recheck for zero links and remove this owned E root recursively",
+  "preserved": "Repository source, plan/acceptance evidence, original files, all six user copies, existing C/D SDKs and shared caches, unrelated containers"
+}

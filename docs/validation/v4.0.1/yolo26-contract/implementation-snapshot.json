@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "models": {
+    "environment.json": "dbb1c62f04571aa885bf709c711e5fc518a6ecc3a9ed2a395c846f15cc3d0acf",
+    "detect.json": "11d2bf747e71c6f1196b211fc81de55b3da89c5de0006da1c9dd6d97681f7724",
+    "segment.json": "9014be17e1c35791817dd7100ef16433abba7add369d9523d77343fa73a38753",
+    "semantic.json": "832d7f768ccd0a0070c8ad53a77924dec69dd47e5d25d0714cfcdbfcdc8bd28c",
+    "depth.json": "50a770a70b51800a7e8e2ed4c5f0cd407cc67454df1f07879e3c4714f7a545c8",
+    "classify.json": "f754785d4a3dd0c754ef9b62ea64893e8cf959afe8eee4e994f685b825ebdcd9",
+    "pose.json": "8b0124a7d75ed5122a6fb2f19980ee158e3c0d63abae7edc03ca3dbcf171b6f5",
+    "obb.json": "9311f49dcb4ac975ef92ad1b04bf188afe636d7d2031ab3d29c9edf915adba75"
+  },
+  "sourceFiles": {
+    "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Build/Yolo26EngineBuilder.cs": "dd68aefd1ed3cb02de0841034029cb6bc01701586f0330d1429734b58f7eeb81",
+    "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Contract/Yolo26CanonicalJson.cs": "734c5a133635ac30c2c12710d147fbc8465ed1ed6e381d946c8a7a705fd56d39",
+    "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Contract/Yolo26ContractTypes.cs": "b513d94758dbbdb66cb6a0136ef2d6e49942f651e096a44ce81bb229ffc35245",
+    "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Contract/Yolo26OnnxInspector.cs": "322868cf845de60a505ca37d5b0c513e5bfec39391237d8cd34a99c35091d165",
+    "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Contract/Yolo26OnnxProtoReader.cs": "7e92d24645e8928c0e26141eb004c40415d094cdf6786bacfb90973dc7e67c7b",
+    "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Results/Yolo26Results.cs": "b909f2dc4eaa2dc87805c022cf717b6be520068d04205e318a9d28167da7b9f9",
+    "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Session/Yolo26Session.cs": "0e020fd0cbc5186cfad8c4d2d897e4f8986c7085be284d8427280d8cee7b8873",
+    "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Session/Yolo26Session.Results.cs": "f4634b0d99ac9841cd0d7be8cc7595e270b0a6a2c1dea8d8fe65973680129a56"
+  },
+  "limitations": [
+    "Tools legacy public API XML documentation gaps remain",
+    "FP16 precision and Linux validation active",
+    "same-GPU Windows/Linux runtime phases execute sequentially"
+  ]
+}

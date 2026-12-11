@@ -1,0 +1,186 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-07T03:39:13.3319643+00:00",
+  "status": "passed",
+  "corePackage": {
+    "id": "JYPPX.TensorRT.CSharp.API",
+    "sha256": "e2d43a52ac13f37c6506fc1892fd95225dec08b6ad159aa4173f7a0422fda543",
+    "version": "4.0.1-dev.20261207.1"
+  },
+  "managedPackageContentGate": "passed-all-15-frameworks",
+  "compilerDocumentation": {
+    "generatedOn": "2026-12-07 11:40:54",
+    "projectSummaries": [],
+    "warningCount": 0,
+    "fileSummaries": [],
+    "warnings": []
+  },
+  "bilingualDocumentation": {
+    "generatedOn": "2026-12-07 11:40:56",
+    "findingCount": 0,
+    "projectSummaries": [],
+    "findings": []
+  },
+  "bridgePackage": {
+    "sha256": "e34d8bf283ce5c4948f607bb8c2d105dec0a8281cfd071f8722c6ad06a4616d0",
+    "version": "4.0.0"
+  },
+  "dependencies": [
+    "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261207.1",
+    "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.0"
+  ],
+  "emptyPackageCache": true,
+  "onlyLocalFeed": true,
+  "projectReferences": false,
+  "toolsRequired": false,
+  "numeric": {
+    "status": "passed",
+    "tensorRt": "10.11.0",
+    "cuda": "12.9",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cudaRuntimeVersion": 12090,
+    "cudaDriverApiVersion": 12090,
+    "engineSha256": "da6bbd06befed49f7369ffc84a204d45bf93880ee7711fa64560b15eb2fa7ccf",
+    "controlTensors": {
+      "uint8": "passed",
+      "int32": "passed",
+      "float32Scalar": "passed",
+      "repeatedRuns": 2
+    },
+    "model": "core-builder-named-add-sub-fp32-no-tf32",
+    "profileL": {
+      "min": 1,
+      "opt": 2,
+      "max": 8
+    },
+    "allocationMeasurementBoundary": "Current-thread managed bytes for two typed H2D copies, synchronous enqueue/readiness, two typed D2H reads and exact CPU checks; not a zero-allocation inference claim.",
+    "submissionOrder": [
+      "right",
+      "left"
+    ],
+    "runs": [
+      {
+        "length": 1,
+        "elementCount": 4,
+        "shape": [
+          1,
+          4
+        ],
+        "activeBytesPerTensor": 16,
+        "capacityBytesPerTensor": 16,
+        "allocationCount": 4,
+        "inferenceWarmup": 8,
+        "inferenceIterations": 64,
+        "managedAllocatedBytes": 1523712,
+        "managedBytesPerInference": 23808,
+        "exact": true,
+        "inactiveTailUnchanged": true,
+        "synchronized": true
+      },
+      {
+        "length": 2,
+        "elementCount": 8,
+        "shape": [
+          2,
+          4
+        ],
+        "activeBytesPerTensor": 32,
+        "capacityBytesPerTensor": 32,
+        "allocationCount": 8,
+        "inferenceWarmup": 8,
+        "inferenceIterations": 64,
+        "managedAllocatedBytes": 1523712,
+        "managedBytesPerInference": 23808,
+        "exact": true,
+        "inactiveTailUnchanged": true,
+        "synchronized": true
+      },
+      {
+        "length": 8,
+        "elementCount": 32,
+        "shape": [
+          8,
+          4
+        ],
+        "activeBytesPerTensor": 128,
+        "capacityBytesPerTensor": 128,
+        "allocationCount": 12,
+        "inferenceWarmup": 8,
+        "inferenceIterations": 64,
+        "managedAllocatedBytes": 1523712,
+        "managedBytesPerInference": 23808,
+        "exact": true,
+        "inactiveTailUnchanged": true,
+        "synchronized": true
+      },
+      {
+        "length": 1,
+        "elementCount": 4,
+        "shape": [
+          1,
+          4
+        ],
+        "activeBytesPerTensor": 16,
+        "capacityBytesPerTensor": 128,
+        "allocationCount": 12,
+        "inferenceWarmup": 8,
+        "inferenceIterations": 64,
+        "managedAllocatedBytes": 1523712,
+        "managedBytesPerInference": 23808,
+        "exact": true,
+        "inactiveTailUnchanged": true,
+        "synchronized": true
+      }
+    ],
+    "exact": true,
+    "gpuSkipped": false,
+    "checks": [
+      "typed-device-byte-int32-float32",
+      "wrong-dtype",
+      "short-source",
+      "short-destination",
+      "missing-input",
+      "profile-out-of-range",
+      "shape-shrink-no-stale-tail",
+      "borrowed-buffer-preserved",
+      "disposed-buffer",
+      "disposed-bindings"
+    ]
+  },
+  "pinnedMeasurements": [
+    {
+      "elementCount": 1,
+      "payloadBytes": 4,
+      "iterations": 256,
+      "allocatedBytes": 0,
+      "bytesPerRoundTrip": 0,
+      "exact": true
+    },
+    {
+      "elementCount": 256,
+      "payloadBytes": 1024,
+      "iterations": 256,
+      "allocatedBytes": 0,
+      "bytesPerRoundTrip": 0,
+      "exact": true
+    },
+    {
+      "elementCount": 16384,
+      "payloadBytes": 65536,
+      "iterations": 256,
+      "allocatedBytes": 0,
+      "bytesPerRoundTrip": 0,
+      "exact": true
+    },
+    {
+      "elementCount": 262144,
+      "payloadBytes": 1048576,
+      "iterations": 256,
+      "allocatedBytes": 0,
+      "bytesPerRoundTrip": 0,
+      "exact": true
+    }
+  ],
+  "evidenceBoundary": "Local candidate core-and-Bridge consumer only; not post-publish or Tools/seven-task evidence.",
+  "temporaryDirectoryRemoved": true
+}

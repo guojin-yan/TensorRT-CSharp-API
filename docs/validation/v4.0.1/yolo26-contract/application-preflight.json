@@ -1,0 +1,58 @@
+[
+  {
+    "task": "detect",
+    "exitCode": 0,
+    "output": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=detect HostModelSemantics=False AdditionalNms=False",
+      "{\"IsCompatible\":true,\"OnnxSha256\":\"12a91291ee9136a32fbb38f409ef16e93f704a8b595c914e258ccfa79e4fdc52\",\"Sha256\":\"3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4\",\"Task\":\"detect\",\"parserExecuted\":false,\"runtimeValidated\":false}"
+    ]
+  },
+  {
+    "task": "segment",
+    "exitCode": 0,
+    "output": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=segment HostModelSemantics=False AdditionalNms=False",
+      "{\"IsCompatible\":true,\"OnnxSha256\":\"0ab88ec43c823e482410b76596bc5de3e0bf933dd2fdef273bf7eb3b331d9067\",\"Sha256\":\"e612482086ab270e1d55bf24566ee7f60e5d63a3e0228b4a2982b83da50388a1\",\"Task\":\"segment\",\"parserExecuted\":false,\"runtimeValidated\":false}"
+    ]
+  },
+  {
+    "task": "semantic",
+    "exitCode": 0,
+    "output": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=semantic HostModelSemantics=False AdditionalNms=False",
+      "{\"IsCompatible\":true,\"OnnxSha256\":\"441b47b60ddb35091a817b3af15b928984d89934d1aeeb70cef5f878d3949bc8\",\"Sha256\":\"2c325fc83fe00058292be2291beaec20bea75606f5793b41ce73b8513eeb2a2e\",\"Task\":\"semantic\",\"parserExecuted\":false,\"runtimeValidated\":false}"
+    ]
+  },
+  {
+    "task": "depth",
+    "exitCode": 0,
+    "output": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=depth HostModelSemantics=False AdditionalNms=False",
+      "{\"IsCompatible\":true,\"OnnxSha256\":\"05fecb7f32caa97d387fef71d6b5326f7a32d82bc5d8d8882fb98fdb4d087ab1\",\"Sha256\":\"dbedb09bdf9de989694d1d3fea6ac9b5c2dc4cee14890bbe0a7d8e1771ec8835\",\"Task\":\"depth\",\"parserExecuted\":false,\"runtimeValidated\":false}"
+    ]
+  },
+  {
+    "task": "classify",
+    "exitCode": 0,
+    "output": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=classify HostModelSemantics=False AdditionalNms=False",
+      "{\"IsCompatible\":true,\"OnnxSha256\":\"2856526c0cfd97094caf2f1fdf75a42324fea20ae03739a0d7bafc7458ac917c\",\"Sha256\":\"087f49b533caddb892763c0f3447cb21659963c6ec517bb8f4241ab9063daaac\",\"Task\":\"classify\",\"parserExecuted\":false,\"runtimeValidated\":false}"
+    ]
+  },
+  {
+    "task": "pose",
+    "exitCode": 0,
+    "output": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=pose HostModelSemantics=False AdditionalNms=False",
+      "{\"IsCompatible\":true,\"OnnxSha256\":\"e9669a14199a5014854d86e90da65da96522ad625ba7458331d4b55f30872a12\",\"Sha256\":\"711b616f66ae052ab287d7738a436277dbb18d1b1c7f5d00a3d527117ee97aff\",\"Task\":\"pose\",\"parserExecuted\":false,\"runtimeValidated\":false}"
+    ]
+  },
+  {
+    "task": "obb",
+    "exitCode": 0,
+    "output": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=obb HostModelSemantics=False AdditionalNms=False",
+      "{\"IsCompatible\":true,\"OnnxSha256\":\"3e9e50de2a587bebe92cf9f230659b9b3b60b6762efb68daf84cfbccd3082022\",\"Sha256\":\"27f98832113185fbe91068d9f5d77850b0830030c51d059195367446463b024f\",\"Task\":\"obb\",\"parserExecuted\":false,\"runtimeValidated\":false}"
+    ]
+  }
+]

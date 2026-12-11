@@ -1,0 +1,242 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:07:24.162606+00:00",
+  "scope": "Remove completed Python checker/reference dependencies; current GPU validation is C# and report capture uses Python stdlib",
+  "records": [
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/google",
+      "removedFiles": 88,
+      "removedBytes": 1950453,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/ml_dtypes-0.7.0.dist-info",
+      "removedFiles": 8,
+      "removedBytes": 42589,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/__pycache__",
+      "removedFiles": 1,
+      "removedBytes": 166627,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/ml_dtypes",
+      "removedFiles": 8,
+      "removedBytes": 2189910,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/typing_extensions-4.16.0.dist-info",
+      "removedFiles": 7,
+      "removedBytes": 18344,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/isympy.py",
+      "removedFiles": 1,
+      "removedBytes": 11220,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/onnx-1.19.1.dist-info",
+      "removedFiles": 9,
+      "removedBytes": 1149638,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/onnxruntime-1.23.2.dist-info",
+      "removedFiles": 8,
+      "removedBytes": 41285,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/coloredlogs-15.0.1.dist-info",
+      "removedFiles": 9,
+      "removedBytes": 15434,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/typing_extensions.py",
+      "removedFiles": 1,
+      "removedBytes": 165012,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/nvidia_cuda_runtime_cu12-12.9.79.dist-info",
+      "removedFiles": 8,
+      "removedBytes": 72872,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/nvidia_cuda_nvcc_cu12-12.9.86.dist-info",
+      "removedFiles": 8,
+      "removedBytes": 65265,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/pip",
+      "removedFiles": 993,
+      "removedBytes": 13158209,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/opencv_python_headless-4.12.0.88.dist-info",
+      "removedFiles": 9,
+      "removedBytes": 205004,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/flatbuffers",
+      "removedFiles": 10,
+      "removedBytes": 85743,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/mpmath",
+      "removedFiles": 87,
+      "removedBytes": 1932254,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/sympy-1.14.0.dist-info",
+      "removedFiles": 10,
+      "removedBytes": 224170,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/protobuf-7.36.2.dist-info",
+      "removedFiles": 7,
+      "removedBytes": 8774,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/mpmath-1.3.0.dist-info",
+      "removedFiles": 8,
+      "removedBytes": 18571,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/tensorrt_cu12_libs-10.11.0.33.dist-info",
+      "removedFiles": 9,
+      "removedBytes": 49499,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/onnx",
+      "removedFiles": 8244,
+      "removedBytes": 33387765,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/flatbuffers-25.12.19.dist-info",
+      "removedFiles": 7,
+      "removedBytes": 2831,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/numpy.libs",
+      "removedFiles": 3,
+      "removedBytes": 28106059,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/coloredlogs.pth",
+      "removedFiles": 1,
+      "removedBytes": 147,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/humanfriendly",
+      "removedFiles": 16,
+      "removedBytes": 286697,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/opencv_python_headless.libs",
+      "removedFiles": 14,
+      "removedBytes": 73869630,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/sympy",
+      "removedFiles": 1561,
+      "removedBytes": 26601980,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/pip-24.0.dist-info",
+      "removedFiles": 9,
+      "removedBytes": 92603,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/packaging-26.4.dist-info",
+      "removedFiles": 9,
+      "removedBytes": 18229,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/tensorrt_cu12_bindings-10.11.0.33.dist-info",
+      "removedFiles": 9,
+      "removedBytes": 50609,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/packaging",
+      "removedFiles": 23,
+      "removedBytes": 515991,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/numpy-2.2.6.dist-info",
+      "removedFiles": 8,
+      "removedBytes": 192549,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/coloredlogs",
+      "removedFiles": 7,
+      "removedBytes": 136121,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/tensorrt_bindings",
+      "removedFiles": 21,
+      "removedBytes": 4837404,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/numpy",
+      "removedFiles": 956,
+      "removedBytes": 31598815,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/onnxruntime",
+      "removedFiles": 322,
+      "removedBytes": 49661827,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/humanfriendly-10.1.dist-info",
+      "removedFiles": 9,
+      "removedBytes": 12953,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-venv/lib/python3.12/site-packages/cv2",
+      "removedFiles": 89,
+      "removedBytes": 77085799,
+      "removed": true
+    }
+  ],
+  "preservedVendorRuntimeRoots": [
+    "/opt/jyppx-venv/lib/python3.12/site-packages/nvidia",
+    "/opt/jyppx-venv/lib/python3.12/site-packages/tensorrt_libs"
+  ],
+  "allProtectedTensorRtTargetsRemainPresent": true,
+  "userImagesAndOtherContainersUnchanged": true
+}

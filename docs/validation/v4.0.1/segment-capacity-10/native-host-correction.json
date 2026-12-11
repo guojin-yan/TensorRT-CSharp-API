@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "initialAttempt": "failed-before-native-build",
+  "cause": "TensorRT Python loader searches PATH in addition to add_dll_directory",
+  "corrected": "Explicit installed TensorRT/CUDA paths added within the measurement process",
+  "productSourceChanged": false,
+  "referenceRegenerated": false,
+  "failureLogSha256": "472e9314009c3163d7439cd27c526a86ee29947b5c8ef19c0faeece70ec52948"
+}

@@ -1,0 +1,290 @@
+[
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Artifacts/OnnxEngineBuildEvidenceSidecar.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "a916fcce99b9d1c85cfab2150aa05c8e8b39fcc3e8212dd706b320751ff0c967",
+    "currentImplementationSha256": "a916fcce99b9d1c85cfab2150aa05c8e8b39fcc3e8212dd706b320751ff0c967"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Artifacts/OnnxEngineRuntimeArtifactData.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "ce50290e7ba8e30512b6152fd1d1fd7e6b00f436bad1a462a4001fb1159c64c4",
+    "currentImplementationSha256": "ce50290e7ba8e30512b6152fd1d1fd7e6b00f436bad1a462a4001fb1159c64c4"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Artifacts/OnnxEngineRuntimeArtifactWriter.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "c6028e4f6f4aaa913cc0bae2140d96bb0a19a1ef5a7124365c635a278f7edc42",
+    "currentImplementationSha256": "c6028e4f6f4aaa913cc0bae2140d96bb0a19a1ef5a7124365c635a278f7edc42"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Artifacts/OnnxEngineRuntimeOutputArtifact.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "c0f59f7bc16330d274c20e9c448d97e8ef58105bd88ab18b4a843c2864da35c1",
+    "currentImplementationSha256": "c0f59f7bc16330d274c20e9c448d97e8ef58105bd88ab18b4a843c2864da35c1"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Artifacts/OnnxEngineRuntimeValidationArtifacts.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "42cc6cd9467b8dd09935952b89b296fc3031cc2bec2838409b5c9038131b233d",
+    "currentImplementationSha256": "42cc6cd9467b8dd09935952b89b296fc3031cc2bec2838409b5c9038131b233d"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/EngineBuildProfile.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "11f8f57e19ac6e89acf593e5ae1f3679f01968d8c6eb382f251d2318da076b85",
+    "currentImplementationSha256": "11f8f57e19ac6e89acf593e5ae1f3679f01968d8c6eb382f251d2318da076b85"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/EngineBuildReport.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "467bc03f5b00f9b0b7529fa116db6be662b668c769bffae13f87d7f03a07235d",
+    "currentImplementationSha256": "467bc03f5b00f9b0b7529fa116db6be662b668c769bffae13f87d7f03a07235d"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/EngineBuildShape.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "a5b44516d179bef8035fd694c89fdb5f6716ed02283c48d44f6799a897b3afba",
+    "currentImplementationSha256": "a5b44516d179bef8035fd694c89fdb5f6716ed02283c48d44f6799a897b3afba"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineBenchmarkSummary.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "67f4462ec58e218d006fae27ede25c2b9c99c4148d9c7fd3ae11a8a0223e4e44",
+    "currentImplementationSha256": "67f4462ec58e218d006fae27ede25c2b9c99c4148d9c7fd3ae11a8a0223e4e44"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineBindingMetadata.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "ccdc8ef2ee8b10a61508258b9b0ed2ee4db478a858633a1a85728e4363da69c6",
+    "currentImplementationSha256": "ccdc8ef2ee8b10a61508258b9b0ed2ee4db478a858633a1a85728e4363da69c6"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineBindingTensorMetadata.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "ade89529e97724260add110b7ef00f3358f3655647de4c03298ac1a7f09a65c7",
+    "currentImplementationSha256": "ade89529e97724260add110b7ef00f3358f3655647de4c03298ac1a7f09a65c7"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineBuildDiagnostics.Json.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "079ec317127d7f2046f139778bf9e515fec99739a4a68b8da12a42d1059ea896",
+    "currentImplementationSha256": "079ec317127d7f2046f139778bf9e515fec99739a4a68b8da12a42d1059ea896"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineBuildDiagnostics.Markdown.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "8f37861d494a960eef6ae02d6b10b00800b4e20e19bf9dd18d74bd7b76898a31",
+    "currentImplementationSha256": "8f37861d494a960eef6ae02d6b10b00800b4e20e19bf9dd18d74bd7b76898a31"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineBuildDiagnostics.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "37ff959f1e155c4983c841196d7977ad47d16440226dfc284b35733a76628b31",
+    "currentImplementationSha256": "37ff959f1e155c4983c841196d7977ad47d16440226dfc284b35733a76628b31"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineBuildModelEvidence.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "6d88b4f4793711a7c541b8d5da622054dca47c600a848e129b5be66869f5675e",
+    "currentImplementationSha256": "6d88b4f4793711a7c541b8d5da622054dca47c600a848e129b5be66869f5675e"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineBuildOptionImplementationStatus.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "d691e81a9a9bc394b7173df48fe7125eb790f1ac46d2ff89bd63000872aeefe8",
+    "currentImplementationSha256": "d691e81a9a9bc394b7173df48fe7125eb790f1ac46d2ff89bd63000872aeefe8"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineBuildOptions.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "7c9d428374e1003117897cab79969b0e97a9eea4cc692aabb5292db38ae18c41",
+    "currentImplementationSha256": "7c9d428374e1003117897cab79969b0e97a9eea4cc692aabb5292db38ae18c41"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineBuildReportBoundary.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "dcdec1bd91e7432659e60e66b5e0634b372f11322bc69d371a7e7a6f33484878",
+    "currentImplementationSha256": "dcdec1bd91e7432659e60e66b5e0634b372f11322bc69d371a7e7a6f33484878"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineBuildResult.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "4b099a492cfa40bf97bfbfb34f87ec68b156f9faa30abc65d8472b806d85ec2f",
+    "currentImplementationSha256": "4b099a492cfa40bf97bfbfb34f87ec68b156f9faa30abc65d8472b806d85ec2f"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineBuildService.Benchmarking.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "740e8ede64979cd2893b1979d73ee44fb62e960aad1701597378b6eb2f0dd514",
+    "currentImplementationSha256": "740e8ede64979cd2893b1979d73ee44fb62e960aad1701597378b6eb2f0dd514"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineBuildService.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": false,
+    "baselineImplementationSha256": "a8fc4447f4b661e04cbae2c313a1c28cf3046ff8b1794bd007dce868669a4e06",
+    "currentImplementationSha256": "a561fce45464a3877dea3b32a22ab35dca253ae0af68fa63ef80c989e4330faa"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineCapabilityProbe.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "7fd711e3d94f089be6e39a0de5dfb2aca15289a15f503342c6004fd719405e76",
+    "currentImplementationSha256": "7fd711e3d94f089be6e39a0de5dfb2aca15289a15f503342c6004fd719405e76"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineLayerInfoArtifact.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "969213ea2fd3eb7d5bb5394cd1ac3114e07077b1cfe45b5a36b39bdb59a8848e",
+    "currentImplementationSha256": "969213ea2fd3eb7d5bb5394cd1ac3114e07077b1cfe45b5a36b39bdb59a8848e"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineParserPreflightSnapshot.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "e91468a3c7ba0dc0d2cb9f9c25c13a8e17626a6b1b9bd9518fb9b05d1d47a9ba",
+    "currentImplementationSha256": "e91468a3c7ba0dc0d2cb9f9c25c13a8e17626a6b1b9bd9518fb9b05d1d47a9ba"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEnginePreflightMetadata.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "e5feeba1283ab71c82478fff8358ab19a00aad6d77dafd6cef297c62cd779bee",
+    "currentImplementationSha256": "e5feeba1283ab71c82478fff8358ab19a00aad6d77dafd6cef297c62cd779bee"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxEngineTimingCacheArtifact.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "a22d6167e16a0239dd4ecab25a7995442e35f9ba5f74941186583d5c98fa9839",
+    "currentImplementationSha256": "a22d6167e16a0239dd4ecab25a7995442e35f9ba5f74941186583d5c98fa9839"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Build/OnnxLoadedEngineDiagnostics.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "0ebdf960b99d1901ca789d925a16d4e57a6c6910d88fe2637198a236b4c117e3",
+    "currentImplementationSha256": "0ebdf960b99d1901ca789d925a16d4e57a6c6910d88fe2637198a236b4c117e3"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Core/TensorRtToolSupport.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "64e255bfa1f1c28493833edd6a025c18e40a0ea2c3140871bb83c277eacfe97b",
+    "currentImplementationSha256": "64e255bfa1f1c28493833edd6a025c18e40a0ea2c3140871bb83c277eacfe97b"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Refit/OnnxEngineRefitPersistenceSnapshot.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "a3d3bcd9e17df660c320ce8a7e36d4060701e0aad5dfd5c37242088d90cfc7e9",
+    "currentImplementationSha256": "a3d3bcd9e17df660c320ce8a7e36d4060701e0aad5dfd5c37242088d90cfc7e9"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Refit/OnnxEngineRefitSnapshot.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "52e15f5414b5220cbd5b2e154598125e267b88c09589bd12f4ad0603ae8fbffa",
+    "currentImplementationSha256": "52e15f5414b5220cbd5b2e154598125e267b88c09589bd12f4ad0603ae8fbffa"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Runtime/MnistClassification.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "8e317f744916f875a79becce8b0d636f9e0cedad3d4d7303b55d1cf9c51f5288",
+    "currentImplementationSha256": "8e317f744916f875a79becce8b0d636f9e0cedad3d4d7303b55d1cf9c51f5288"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Runtime/MnistOnnxRuntimeDiagnostics.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "811a171478716d195826aad0edbd385c827503db8c33104672e64a84320ad419",
+    "currentImplementationSha256": "811a171478716d195826aad0edbd385c827503db8c33104672e64a84320ad419"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Runtime/MnistOnnxRuntimeOptions.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "c19b29768a64873dfd6c7cc29fadb3342f3b5981820ffa6547c3461be0e9fd51",
+    "currentImplementationSha256": "c19b29768a64873dfd6c7cc29fadb3342f3b5981820ffa6547c3461be0e9fd51"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Runtime/MnistOnnxRuntimeResult.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "3f531fe363071ccac3d50f67025bf68bb3b71c40b51fe17f90992fe093f576c3",
+    "currentImplementationSha256": "3f531fe363071ccac3d50f67025bf68bb3b71c40b51fe17f90992fe093f576c3"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Runtime/MnistOnnxRuntimeService.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "1f75b9e2f883b5d6bdaf3c96e6542513974e897a2765a614f91a0781564cc209",
+    "currentImplementationSha256": "1f75b9e2f883b5d6bdaf3c96e6542513974e897a2765a614f91a0781564cc209"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Runtime/MnistOutputClassifier.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "50355af819b8df37f51443b62dc2a1dcfdbc404f6b583a3a718c5a94cb376803",
+    "currentImplementationSha256": "50355af819b8df37f51443b62dc2a1dcfdbc404f6b583a3a718c5a94cb376803"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Runtime/MnistPgmImage.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "831dec86dc61aea9884e3034d436fe5398ee214e92481403376823dd08d30a29",
+    "currentImplementationSha256": "831dec86dc61aea9884e3034d436fe5398ee214e92481403376823dd08d30a29"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Runtime/MnistPgmReader.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "71673755b5c5255f9179b431be2df12d467131ef706a3de75af22329a49559de",
+    "currentImplementationSha256": "71673755b5c5255f9179b431be2df12d467131ef706a3de75af22329a49559de"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Runtime/MnistRuntimeEnvironment.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "79c9c096e70b7f4cb641479e975ca4af25829f4f731c4d34f1554c3dc6c00b56",
+    "currentImplementationSha256": "79c9c096e70b7f4cb641479e975ca4af25829f4f731c4d34f1554c3dc6c00b56"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Trtexec/TrtexecLikeDeploymentOptions.Arguments.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "af18e200207dbb12d8ea84bec6644534ccf7b08d4ca721fc7fedd965b014747b",
+    "currentImplementationSha256": "af18e200207dbb12d8ea84bec6644534ccf7b08d4ca721fc7fedd965b014747b"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Trtexec/TrtexecLikeDeploymentOptions.Diagnostics.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "02f8c18e9923f2bf01d3bb99f51826d0d559dad8ae7a5732819d1cdb88daa198",
+    "currentImplementationSha256": "02f8c18e9923f2bf01d3bb99f51826d0d559dad8ae7a5732819d1cdb88daa198"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Trtexec/TrtexecLikeDeploymentOptions.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "3b54182416b206b4a6af7d604f2d94e76811ffacdba8ee3302d974efe997b409",
+    "currentImplementationSha256": "3b54182416b206b4a6af7d604f2d94e76811ffacdba8ee3302d974efe997b409"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Trtexec/TrtexecLikeMemoryPoolSize.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "0b046edab611ad400bfff26314774b8e2ee11d38416308fd938296aaefb9b341",
+    "currentImplementationSha256": "0b046edab611ad400bfff26314774b8e2ee11d38416308fd938296aaefb9b341"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Trtexec/TrtexecLikeOptionCapabilities.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "6a6e8cb2f8939b8340ead3788d95550bbfe44d50a3eac6afa61107dcbe60ef3a",
+    "currentImplementationSha256": "6a6e8cb2f8939b8340ead3788d95550bbfe44d50a3eac6afa61107dcbe60ef3a"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Trtexec/TrtexecLikeOptions.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "1a9e925e20dc6927625836a32495e73c2616abbca815ff48879710963fca4250",
+    "currentImplementationSha256": "1a9e925e20dc6927625836a32495e73c2616abbca815ff48879710963fca4250"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Trtexec/TrtexecLikeParser.Arguments.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "398b5f4019daed1219bcb4983afeb5a9bc6f877eb15df6ad73944f97a931f4ba",
+    "currentImplementationSha256": "398b5f4019daed1219bcb4983afeb5a9bc6f877eb15df6ad73944f97a931f4ba"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Trtexec/TrtexecLikeParser.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "504c4c9f38f26b30350f6efbc742565c5c7c6aa831f9a7ced2bd1efced1224be",
+    "currentImplementationSha256": "504c4c9f38f26b30350f6efbc742565c5c7c6aa831f9a7ced2bd1efced1224be"
+  },
+  {
+    "path": "src/JYPPX.TensorRtSharp.Tools/Trtexec/TrtexecLikeRuntimeOptions.cs",
+    "implementationUnchangedIgnoringXmlDocsAndBlankLines": true,
+    "baselineImplementationSha256": "e729693e92e9b879f0823ba454a12399b696503bef15b01dfaf65f5484192298",
+    "currentImplementationSha256": "e729693e92e9b879f0823ba454a12399b696503bef15b01dfaf65f5484192298"
+  }
+]

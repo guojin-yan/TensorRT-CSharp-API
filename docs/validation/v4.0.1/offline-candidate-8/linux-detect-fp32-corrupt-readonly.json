@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T10:16:11.9716009+00:00",
+  "status": "passed",
+  "mode": "corrupt-readonly",
+  "precision": "fp32",
+  "processId": 342,
+  "platform": "Ubuntu 22.04.5 LTS",
+  "runtime": ".NET 8.0.34",
+  "networkInterfaces": [
+    {
+      "Name": "lo",
+      "type": "Loopback",
+      "addresses": [
+        "127.0.0.1",
+        "::1"
+      ]
+    }
+  ],
+  "coreAssemblySha256": "736299d89cb452f866283ed424d7ddb600528e930c06f954d5eccbbbdcccb0c6",
+  "toolsAssemblySha256": "1bd69064d2cacd553f1a33e76f71a12c622ff8d41885db006e9ed617908e0a5a",
+  "onnxSha256": "1a5f6d642d9fa53c2d526e59a4ddf073236385e0148a46ce752ff974c3986189",
+  "releaseGatesPromoted": false,
+  "diagnostic": {
+    "stage": "EngineCacheValidation",
+    "Code": "EngineCacheCorrupted",
+    "Message": "Read-only cache entry failed integrity checks: /work/linux/official-cache/4f1e167e68f492b5983c8677eb110487076ace784fadd123756f796cfe9492e2",
+    "expectedCode": "EngineCacheCorrupted",
+    "readOnlyCacheUnchanged": true,
+    "containsInputPayload": false,
+    "nextAction": "Restore intact matching cache assets or explicitly permit a verified rebuild."
+  }
+}

@@ -1,0 +1,54 @@
+{
+  "schemaVersion": 1,
+  "status": "passed-current-scope-assessment-with-recorded-user-exceptions",
+  "recordedAtUtc": "2026-12-10T13:39:52.144803+00:00",
+  "candidate": "4.0.1-dev.20261210.15",
+  "productFilesChecked": 942,
+  "nativeBuildInputsChecked": 425,
+  "historicalEvidenceOutsideFourCurrentIndexesPreserved": true,
+  "protectedCopiesChecked": 6,
+  "currentOfficialMatrix": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/precision-matrix-summary.json",
+    "sha256": "56196e501c8440e211778c6fe755c9d43a7dbb88c9e2edec60cb1eb14ac94e1f"
+  },
+  "currentRuntime": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/final-runtime-summary.json",
+    "sha256": "579c3329af1729724145fa709e7093bce848584d9ec775f3c40d2880fc0d670e"
+  },
+  "currentApplication": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/yolovision-seven-runtime.json",
+    "sha256": "8a5bcd76211cee58181d8b8f2d44ee580c41dbc90193682e9811e89f5824c3f6"
+  },
+  "currentDocumentation": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/documentation-final-summary.json",
+    "sha256": "5f6d7191a8c19c49d550128e6c4d118ffdef5344d1ce3e24593bfb6027dc1ba5"
+  },
+  "currentVerifierTests": {
+    "total": 18,
+    "passed": 18,
+    "failed": 0,
+    "skipped": 0,
+    "evidence": {
+      "path": "docs/validation/v4.0.1/official-matrix-15/recorded-user-waiver-tests.trx",
+      "sha256": "46b167969c23b12b1b7ca522340d5780c8c832e7d4f1b5e30826b50145ef9936"
+    }
+  },
+  "inheritedScaleEvidence": {
+    "path": "docs/validation/v4.0.1/yolo26-scale-preflight/retry/scale-runtime-and-cleanup.json",
+    "sha256": "f11c99898be1685bb5575bfa4eac8d28d3672d8529ae934a935e547615581c41"
+  },
+  "inheritedScaleRunRepeated": false,
+  "inheritedScaleAcceptanceReason": "Scale preflight exercises graph contracts and the unchanged external TensorRT10.11 Parser/Builder baseline. Current n graphs and synthetic controls separately exercise candidate15 Inspector/profile changes. Larger-scale accuracy is not claimed.",
+  "knownOpenSoftwareP0OrP1": [],
+  "qualifications": [
+    "Optional TF32 retains its historical fixed-threshold failures and is not qualified.",
+    "Actual Linux qualification is Ubuntu 22.04.5 WSL GPU with a private matching Bridge, not Ubuntu 24.04 or arbitrary distributions.",
+    "Windows qualification uses explicit installed-vendor DLL directories; bare startup is not qualified.",
+    "Second physical GPU was user-waived, not executed or passed; additional manual license review was user-waived, not performed.",
+    "Large-scale s/m/l Parser and x Build/Serialize/Reload evidence retains original dates/assets and native TensorRT 10.11 scope; this is not a new candidate15 scale run.",
+    "Current 2396-pass complete suite predates the verifier-only and measurement-fixture maintenance; 18 verifier tests and current two-platform runtime measurements separately validate those later changes.",
+    "Native-owned output/transfer counters do not measure all vendor Engine/Context/GPU allocations.",
+    "Host deletion was rejected by automatic approval as blocked by policy; E-drive temporary files remain."
+  ],
+  "formalPublicationAuthorized": false
+}

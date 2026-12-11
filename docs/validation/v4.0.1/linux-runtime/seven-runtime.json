@@ -1,0 +1,290 @@
+{
+  "status": "passed",
+  "tasks": [
+    {
+      "task": "detect",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "d2ef2ede4a3dab0941b5d8ff07256610499966f46eadf6e739d2ec03b8ccca41",
+      "EngineSha256": "8069fe2aa1711a510d6904c06689e2b3a107f41dc03bfe60ec1de8668d7777d5",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              810
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9999991615939607,
+              "maximumScoreError": 9.5367431640625E-07,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "shape": [
+              359,
+              641
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9999992336753696,
+              "maximumScoreError": 7.748603820800781E-07,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "classify",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "a851ca1fb328ea8ce136815567ea58023f5a253e9acfe2d437cafcf9e3e47ec5",
+      "EngineSha256": "cfb5773e2f6aaff61d39cc447ac8ab959dd6137c6896851d0fb5b83ed45781c9",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              810
+            ],
+            "validation": {
+              "maximumScoreError": 0.00046813488
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "shape": [
+              359,
+              641
+            ],
+            "validation": {
+              "maximumScoreError": 0.00059592724
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "semantic",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "bbcd46a55799e8dc17d7d64fb2eed0162909ab904fd85783f7f2d2c33a7b997c",
+      "EngineSha256": "1f2c614e955b4c818b23a6a0075b7c3ce0cdffe6aa5d782e9836c802b313188d",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              810
+            ],
+            "validation": {
+              "pixelAgreement": 0.999998856881573
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "shape": [
+              359,
+              641
+            ],
+            "validation": {
+              "pixelAgreement": 1
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "depth",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "15ad25fe338af8152304fd128438ade8b3fb920f01382efcce1ebe44d02a63cd",
+      "EngineSha256": "4be62e612b8d218af6fcfc70df73fa601b4b64e03f61dca7d3693065a9e1b91e",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              810
+            ],
+            "validation": {
+              "maximumAbsoluteMeters": 0.0001373291015625,
+              "maximumRelativeError": 1.9012088031817462E-05
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "shape": [
+              359,
+              641
+            ],
+            "validation": {
+              "maximumAbsoluteMeters": 1.811981201171875E-05,
+              "maximumRelativeError": 1.0431840648209542E-05
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "pose",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "95fcc6f122924cb51b582322698868c88f0d3a491b1476ca53e868241d6a8f17",
+      "EngineSha256": "6e1d687c1e1771b540ceec5a0bd11b289bf29b6e67fef8a084429fd986ed2271",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              810
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9999995010476751,
+              "maximumScoreError": 1.4901161193847656E-06,
+              "taskError": 0.00013647875839232116
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "shape": [
+              359,
+              641
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9999990536088026,
+              "maximumScoreError": 1.7881393432617188E-07,
+              "taskError": 6.823937919616058E-05
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "obb",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "5835fd07c89ccd1219621c42ff68a2b7ef0a2feab7b6eb3923966dea9649ecdc",
+      "EngineSha256": "fb82669850037a7be224f80848a56d682d46fd94f4b9d85c0ee360b28a692381",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              1920
+            ],
+            "validation": {
+              "maximumCoordinatePixels": 0.0001220703125,
+              "maximumAngleRadians": 3.5762786865234375E-07,
+              "maximumScoreError": 1.2516975402832031E-06
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "segment",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "b578187ef9c910e648a6e542f13b7d82fa02403054a93d7b856e619cebf83589",
+      "EngineSha256": "247bc67348b60c2eee695f0e1a91cefa9f753efd56a9be31797155daa85432f0",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              810
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9999996551330117,
+              "maximumScoreError": 3.993511199951172E-06,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "shape": [
+              359,
+              641
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9999992100007584,
+              "maximumScoreError": 1.3709068298339844E-06,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    }
+  ],
+  "canPromoteReleaseGate": false
+}

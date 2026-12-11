@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "sourceArchiveSha256": "81ace8d3284fdbef0804c444a4d7555343ee079370e79c93cb328c7d9b08f968",
+  "files": [
+    {
+      "path": "sdk\\TensorRT-10.11.0\\lib\\libnvinfer.so.10",
+      "bytes": 722222104,
+      "sha256": "b738f51c20eb21c328e1456404ad23c781c6e02164a158e37f54605d3aadcc0d"
+    },
+    {
+      "path": "sdk\\TensorRT-10.11.0\\lib\\libnvinfer_builder_resource.so.10.11.0",
+      "bytes": 2068383248,
+      "sha256": "ad3995b6d411cc72b732da6cb933fcd4acfb54ea9cd841106643164251c1415e"
+    },
+    {
+      "path": "sdk\\TensorRT-10.11.0\\lib\\libnvinfer_builder_resource_win.so.10.11.0",
+      "bytes": 1791133216,
+      "sha256": "6189baa02b793036ec0c9ec118c3250c6d2580685667a299765cf69c22f303d9"
+    },
+    {
+      "path": "sdk\\TensorRT-10.11.0\\lib\\libnvinfer_plugin.so.10",
+      "bytes": 57040592,
+      "sha256": "7d20f901c507081b76669660a545924192f87329fe6929148e99dd7e48caa477"
+    },
+    {
+      "path": "sdk\\TensorRT-10.11.0\\lib\\libnvonnxparser.so.10",
+      "bytes": 4514632,
+      "sha256": "098e9f452e960131e900207760c569a899f3a99fee38300a7c5308c55311df9f"
+    },
+    {
+      "path": "sdk\\TensorRT-10.11.0\\LICENSE.vendor.txt",
+      "bytes": 46961,
+      "sha256": "64bd290f0251405f783ba1d2e155c500542be69795e51147a1d9f11a57bda8cc"
+    }
+  ],
+  "archiveRemovedAfterVerifiedExtraction": true
+}

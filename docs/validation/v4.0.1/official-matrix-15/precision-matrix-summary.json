@@ -1,0 +1,591 @@
+{
+  "schemaVersion": 1,
+  "status": "passed-required-fp32-and-explicit-mixed-fp16",
+  "recordedAtUtc": "2026-12-10T12:33:07.993751+00:00",
+  "candidate": "4.0.1-dev.20261210.15",
+  "scope": "Fresh official n-model graphs and63freshORT/directPTfixtures on actual Windows x64 and Ubuntu22.04.5 x64 GPU; four required matrix cells",
+  "gpu": "NVIDIA GeForce RTX3060Laptop6GiB",
+  "reports": [
+    {
+      "platform": "windows",
+      "precision": "fp32",
+      "status": "passed",
+      "tasks": [
+        {
+          "task": "detect",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "5f022cd7549b875b6fda61303acc15288b6066b2fe79c1021b49f09e1590072a",
+          "engineSha256": "56d53532c084ac2734720f4830f00592cc7792827b216270f29c592d9ed7495b",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 335,
+          "integerOrOtherOutputLayers": 2,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp32-detect.json",
+            "sha256": "c619f250f6015a6bf49ed55155c0386ef5f7301e4395b934a8148f9529b190f8"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "segment",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "d4de97a1af392d9fdfdab3ab862bf0cb6038eb3c1a77a2cd75138cdfd9f4c0c1",
+          "engineSha256": "d1e83f06a6c61b7d7de06197ca540fbddf598eb11edb63b57002da525bca92eb",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 373,
+          "integerOrOtherOutputLayers": 10,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp32-segment.json",
+            "sha256": "9826a2fe88f5b494dc1f03c1346b633456108fab356341823a61664047e51038"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "semantic",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "b2f719805de2b8c4c5086152a8fa1945c3c9dfccc5cc32dd292926de3b9798b1",
+          "engineSha256": "47dd8899386a3ed6d38b08bd6eab1a25cf67ae14a3dee89da252b89bad7901ab",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 200,
+          "integerOrOtherOutputLayers": 4,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp32-semantic.json",
+            "sha256": "053d0bb3e67199c8106c84dc98cd59277583238c1aa0e8c31e411643e7829178"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "depth",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "28e8d61f84534e9287c696f832738403c00214860165510405cb32e32c77d51a",
+          "engineSha256": "8e997426c66f3ccdc40ef800cef8a0d96ea241957e198c13f32c3b34e92f3f27",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 314,
+          "integerOrOtherOutputLayers": 2,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp32-depth.json",
+            "sha256": "6cb3cd149038910de44a625161870c65ae005267b60b120d10c976afd54ef589"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "classify",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "d317c1eab4a0f89c655ddb90c8212d3aee38f3041c16ef4b0bee35e44453c77c",
+          "engineSha256": "09e451808ef39dcf65bb949b1203faf3f8d1d1be3aba578e5b9d3d6cfd2048d9",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 147,
+          "integerOrOtherOutputLayers": 14,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp32-classify.json",
+            "sha256": "e6451e1eee6b3013bf096b877772e2213177023a5c32e180e9dc0a687cb0b0d5"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "pose",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "502a400baa5efccee719956640850b6820e3f332c54f038c050cb76f50f761c1",
+          "engineSha256": "77b794de492ff2144d1cba0f6cd0857c25434d910c8c1d0f159a19d65aec5574",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 327,
+          "integerOrOtherOutputLayers": 3,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp32-pose.json",
+            "sha256": "879044f6bf51a8c7908d26998050e32ad5a52ab7e47a9b219fca5767024d94c1"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "obb",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "79deb47d79b81d97daf424727fe225530b156bcdd050efe3ce6ef6a0fd699a38",
+          "engineSha256": "c94069934dbeaa43b294db34795a07840fd5bedf970a20e485fa3a6c73b94d50",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 328,
+          "integerOrOtherOutputLayers": 1,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp32-obb.json",
+            "sha256": "fb5e61512c9484bed1ac215f85ceab62573df0e9c0b845b136c11ba573f2fc64"
+          },
+          "accumulatorPrecisionExposed": false
+        }
+      ],
+      "cases": 63,
+      "passed": 63,
+      "evidence": {
+        "path": "docs/validation/v4.0.1/official-matrix-15/windows-fp32-seven.json",
+        "sha256": "3a45e993acdd5b65a5092602758364dd3a8a646ffd204c71ce12c244b263969c"
+      }
+    },
+    {
+      "platform": "windows",
+      "precision": "fp16",
+      "status": "passed",
+      "tasks": [
+        {
+          "task": "detect",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "c12b4c5f661009cfa8e36989059e247e3c729daaebaa6681a7ab1b34e4814e12",
+          "engineSha256": "7c8a8e0b73e1c1e7b932e1a21cc3f35c78aea0d9893e256e297bd78de8f98085",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 219,
+          "integerOrOtherOutputLayers": 6,
+          "selectedFp16Convolutions": [
+            "/model.0/conv/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp16-detect.json",
+            "sha256": "5ceb578acc69c531860d9a517b90ea8d6e3f5b4b251b670f7793a5c8bf4e409f"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "segment",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "f5e01526b68dcf2ee510830d654afce7bae4e94bb107bcfd54443757986f5fff",
+          "engineSha256": "239ae41249be8f7dd5ff2fe4211558644acd25cc2c5d58f8d96f10c40089cdec",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 247,
+          "integerOrOtherOutputLayers": 12,
+          "selectedFp16Convolutions": [
+            "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp16-segment.json",
+            "sha256": "d4c9b73e55eac355d64b6b0c7ab180ecb255c11f73027c37bf02a5dd9a336ebc"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "semantic",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "7bd183bacb5b6eb3208f235a23287a9f66c02695f65ee328c460490f8e69cd51",
+          "engineSha256": "f3acf120ce66a690f8ff7aed769e02f92d28c208034cb84bcce2ec2d74dd5d62",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 131,
+          "integerOrOtherOutputLayers": 8,
+          "selectedFp16Convolutions": [
+            "/model.0/conv/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp16-semantic.json",
+            "sha256": "64785611b71b00975318cbf698cb0c2b35277428e4e0d9c383438741e31e60f3"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "depth",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "ad31856d17c43ddb6c563373958158efd4ce7a53d75370e2f30184db3694ac1f",
+          "engineSha256": "66a12bdfdda48e972f5943299545db11a6ae16d44299ee1cc82fb84a9b1e4719",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 181,
+          "integerOrOtherOutputLayers": 6,
+          "selectedFp16Convolutions": [
+            "/model.0/conv/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp16-depth.json",
+            "sha256": "830e62d6141c5e1cd7434a8eaa903b742fd9583b444f738ad63b377d4c01aefb"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "classify",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "2925d5ace5ef6525b292b5bcb37094f6907e24c00ddff567adc9e8cbc96613ca",
+          "engineSha256": "d717844dd20561ea958c3f23a968da10f764ecc21cdcc4b32caa8c9d703a0f0a",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 100,
+          "integerOrOtherOutputLayers": 16,
+          "selectedFp16Convolutions": [
+            "/model.10/conv/conv/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp16-classify.json",
+            "sha256": "8270c69fd7904471d5648f5620f8b395ec8dcdd67b6415e8742e33adfe9aebff"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "pose",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "6ff089bb90d5dd4b86c04b26c6f60f382986af19b18853d3e1be5fb7d9cf21a5",
+          "engineSha256": "33115a9e01bf681213e2eb794ac6ab431309f05d01b35315d1f9c4123aefc6c5",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 229,
+          "integerOrOtherOutputLayers": 5,
+          "selectedFp16Convolutions": [
+            "/model.23/one2one_cv4_kpts.0/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp16-pose.json",
+            "sha256": "52a1262c06d399fcee76d7bc317a5577f966e50abb99edc78777259b2585c10f"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "obb",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "005c2a5ad49773367217c12bec14dd11a47934b6bcc6a7b2adaf1d797f65abd1",
+          "engineSha256": "7a95a70de95ad94cf7a3e619240e663203b2c9ee2781bf3439a91408000e8e91",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 226,
+          "integerOrOtherOutputLayers": 4,
+          "selectedFp16Convolutions": [
+            "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/windows-fp16-obb.json",
+            "sha256": "ed58e5657e5356c3ed5169f485017f69631fcb1c80b7aa94dec91ae37e930f89"
+          },
+          "accumulatorPrecisionExposed": false
+        }
+      ],
+      "cases": 63,
+      "passed": 63,
+      "evidence": {
+        "path": "docs/validation/v4.0.1/official-matrix-15/windows-fp16-seven.json",
+        "sha256": "5554811db45ee937847551e9ae82ae452160e893a6d7b3dab1447a75d003dd95"
+      }
+    },
+    {
+      "platform": "linux",
+      "precision": "fp32",
+      "status": "passed",
+      "tasks": [
+        {
+          "task": "detect",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "7fe9c5da2ba532cef47d7dc5ea31a1cc94d9323a17fcde9dddc61468a853331c",
+          "engineSha256": "8d7748b392e0a5642467b211ac85dfaf71a5fcbf38c9cb8df936ff4e73eb668a",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 349,
+          "integerOrOtherOutputLayers": 2,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp32-detect.json",
+            "sha256": "629fc9b115d4b5f413dc05d41fac58770fe94c569c429d0e194b64417cc82ba3"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "segment",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "aa5bdee283dbf7d13e404fc42161abdc0c41343f78850264caee9f7598101e37",
+          "engineSha256": "da82d2379f66b3ecb4066494dd6a7bb858260d5fc57468793790bc735e13d719",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 372,
+          "integerOrOtherOutputLayers": 10,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp32-segment.json",
+            "sha256": "8ce6b57eb5944ada6aba3581601533a4455ee733257e6943d454256bc66356e7"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "semantic",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "5f8dd80a9cf8e15d8c897fae63459490348b74172acbd34ad8fe0bed65dcc97a",
+          "engineSha256": "d6d561b949e30100af36a6cc5897fad5562712489bf75ab66aa35d5aa7ebb77e",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 203,
+          "integerOrOtherOutputLayers": 4,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp32-semantic.json",
+            "sha256": "cf6b16e2730ee21091ca1e54ab112ca2f8074a09fca792b2f0a4635c1cfe04af"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "depth",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "7803ea0a21320b0cae10760e92a7c77e2d41347b8346ac41ea374f561f3b517d",
+          "engineSha256": "b41653cbb7e17a2f150e6b597f3cc42fe3d436848cf84cc05b859f345b72ba49",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 305,
+          "integerOrOtherOutputLayers": 2,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp32-depth.json",
+            "sha256": "d542b9a59a62425b28a58932c6ad4c071f50b22c0e4918fa034b8e73ee72e3aa"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "classify",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "555e71e12a57ee981b98e553e25676eebb1d492c095246cf572266a6d4a38c46",
+          "engineSha256": "8031b5b3a15eaed35036c2a2de2bcfb26656cab3ce3df67fe8d95da3065b9887",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 155,
+          "integerOrOtherOutputLayers": 14,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp32-classify.json",
+            "sha256": "72167d1fdb3d0ad675cf313172d453dd7dedbfcae9ef0feb0166647e2787abdc"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "pose",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "8c00e91455581644321526346e121245ce50d38111d4aa7431c0e2ac662d90d3",
+          "engineSha256": "653ad5302a48c4bece39001b5c82f406b7941cdfc909ae9b301fb50402dc0ac0",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 356,
+          "integerOrOtherOutputLayers": 3,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp32-pose.json",
+            "sha256": "a333c9007e2c0b15541f26d85f66ce16a9391d064edc17fa057f6a0fd56ee7d9"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "obb",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "b5fcc42d1982ad38edfff3ed9ef6dbd57643d121774363e5c4a03c7ef7dbfa4c",
+          "engineSha256": "b57ada5c2c244752075ccedb6a0c25f397fba2e5665596d8231e879059caec85",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 341,
+          "integerOrOtherOutputLayers": 1,
+          "selectedFp16Convolutions": [],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp32-obb.json",
+            "sha256": "3d97ea518ea55c58d495566ed8f6a33bc45ed5a4d9c7254a6f4739cbb29c211f"
+          },
+          "accumulatorPrecisionExposed": false
+        }
+      ],
+      "cases": 63,
+      "passed": 63,
+      "evidence": {
+        "path": "docs/validation/v4.0.1/official-matrix-15/linux-fp32-seven.json",
+        "sha256": "582fc53f4562dc014e905c67237504bc459a746eee6c47c793aefab291018921"
+      }
+    },
+    {
+      "platform": "linux",
+      "precision": "fp16",
+      "status": "passed",
+      "tasks": [
+        {
+          "task": "detect",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "bbedb74d5d4a70b9c19747ed5fd0ade9f74a9c7cfde61909f2a77a856ea0f3a8",
+          "engineSha256": "809d10a3bc1b69b3a7a08a45da705cee568a128f5aa4f465b631af213d41a7b9",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 218,
+          "integerOrOtherOutputLayers": 6,
+          "selectedFp16Convolutions": [
+            "/model.0/conv/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp16-detect.json",
+            "sha256": "bd2b4ac2b557e1b2b83689c54959b001a068a5d88740229417766ccabc3cc7b7"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "segment",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "8c6eb5f6690f1f81719831c2e52acb627a62757267bced1593495d9889dd7ab9",
+          "engineSha256": "ed3d33458ea58a4778c18235178a228e1c4074a263e51afc5f02b4a6d1ee78a1",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 259,
+          "integerOrOtherOutputLayers": 12,
+          "selectedFp16Convolutions": [
+            "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp16-segment.json",
+            "sha256": "43356172572b95ef5e83b7c64814be7646775fd4dd198c4e7e732823e38855bc"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "semantic",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "a81446814f28d6b32d12518076cde4b1103e71a8e5f5e797f062378af73c557c",
+          "engineSha256": "7ffb418e51a703581105e0d2c84ceb41baec2bedb8c9be6229630f791bec8758",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 134,
+          "integerOrOtherOutputLayers": 8,
+          "selectedFp16Convolutions": [
+            "/model.0/conv/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp16-semantic.json",
+            "sha256": "95d41a24560e3a86698d1cbdde083f0caf96c3920d9b484bd614167f7d75fc02"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "depth",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "5c6b433fbae247652f2fc710bb730df988646fc50cc05e52fd67cdf6faf381e3",
+          "engineSha256": "989f0156965286e42d958740621bd8818050032e1e6383ca2c803877cd3bd2db",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 208,
+          "integerOrOtherOutputLayers": 6,
+          "selectedFp16Convolutions": [
+            "/model.0/conv/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp16-depth.json",
+            "sha256": "e5de15c89fcfa2f5be613b37efa52a6dcae6543ce5dcf635ba12b090086df753"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "classify",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "7227f5bffa66397cba2eda0122fd857e5d046659a761f07faaf57436bc2dac1c",
+          "engineSha256": "cc02fbf9a83b978cea4d91fd14612ca38a628cb162d4269c5beea00a4de37851",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 98,
+          "integerOrOtherOutputLayers": 15,
+          "selectedFp16Convolutions": [
+            "/model.10/conv/conv/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp16-classify.json",
+            "sha256": "ec59713cbf794063ae89216355bf79db519ff59d88f4316f127feb949ea4e4a1"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "pose",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "87b609e4b0e9b08417f748d10304de023f68f21852051df01421640f4116d441",
+          "engineSha256": "86b9db4cb62339f6e8cc6c2dd59ee876cdd4a244ca2604b805340c2b94470866",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 234,
+          "integerOrOtherOutputLayers": 5,
+          "selectedFp16Convolutions": [
+            "/model.23/one2one_cv4_kpts.0/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp16-pose.json",
+            "sha256": "ff815611739578506899c61fc02848c80860a44d3e92b7f95489b55358c4d126"
+          },
+          "accumulatorPrecisionExposed": false
+        },
+        {
+          "task": "obb",
+          "cases": 9,
+          "passed": 9,
+          "cacheKey": "11a8bc63d3a6452bc5861e1b9b48c72dd8d97e85fc3f4f9201138caf7c9fb575",
+          "engineSha256": "cc9f1e1c06591f40fc58618d3ace1084dbf3556d85784c16daea17a8e52342e4",
+          "verifiedSecondCacheHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 234,
+          "integerOrOtherOutputLayers": 4,
+          "selectedFp16Convolutions": [
+            "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv"
+          ],
+          "inspectorLayerInfo": {
+            "path": "docs/validation/v4.0.1/official-matrix-15/layer-info/linux-fp16-obb.json",
+            "sha256": "ec8a7c63a6a3bca45683392124e5ead56815e6c5439e779e85a9be20cc3b025c"
+          },
+          "accumulatorPrecisionExposed": false
+        }
+      ],
+      "cases": 63,
+      "passed": 63,
+      "evidence": {
+        "path": "docs/validation/v4.0.1/official-matrix-15/linux-fp16-seven.json",
+        "sha256": "1d55f079ed6228df77064564c8eeacf7a9ef1303b0fea6e783931467009ad2a7"
+      }
+    }
+  ],
+  "requiredCaseCount": 252,
+  "requiredCasePassed": 252,
+  "hostDevicePaddedComparisons": 252,
+  "inferencesAcrossThreeInputPaths": 756,
+  "thresholdsChanged": false,
+  "tf32EnabledInRequiredMatrix": false,
+  "optionalTf32Requalified": false,
+  "optionalTf32HistoricalLimitation": "Candidate10 optional TF32 fixed-threshold failures remain recorded and unqualified; no fresh TF32-enabled run is claimed",
+  "fp16Meaning": "Explicit mixed FP16 with actual Half convolution layers and retained Float/other layers; no all-FP16 or accumulator precision claim",
+  "coreAssemblySha256": "dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a",
+  "toolsAssemblySha256": "bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551",
+  "references": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/reference-provenance-audit.json",
+    "sha256": "fbb974444b13ced772007040ad534b14d9ef0f5d8714ed8e0e07d6c428c185c5"
+  },
+  "newOfficialOnnxBytesClaimedEqualToHistorical": false,
+  "linuxIndependentConsumerReusedAfterPriorEmptyCacheValidation": true,
+  "linuxIndependentConsumerProvenance": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/package-binary-provenance.json",
+    "sha256": "9b53f177ef5cdbdd2c243b501d5a0a0e1076f81f933a6b23898f8f0b3f3b1ca0"
+  },
+  "windowsExplicitInstalledVendorDllDirectorySetup": true,
+  "bareWindowsLoaderStartupQualified": false,
+  "formalGatesPromoted": false,
+  "published": false
+}

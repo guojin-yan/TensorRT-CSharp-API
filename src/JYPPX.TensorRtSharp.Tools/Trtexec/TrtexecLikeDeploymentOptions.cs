@@ -8,6 +8,7 @@ namespace JYPPX.TensorRtSharp.Tools;
 
 public sealed partial class TrtexecLikeDeploymentOptions
 {
+    /// <summary>Creates trtexec like deployment options from the supplied values.</summary>
     public TrtexecLikeDeploymentOptions(
         int? deviceOrdinal,
         int builderOptimizationLevel,
@@ -96,6 +97,7 @@ public sealed partial class TrtexecLikeDeploymentOptions
         SaveRefittedEnginePath = saveRefittedEnginePath ?? string.Empty;
     }
 
+    /// <summary>Gets the default option values.</summary>
     public static TrtexecLikeDeploymentOptions Default { get; } = new TrtexecLikeDeploymentOptions(
         null,
         3,
@@ -132,62 +134,91 @@ public sealed partial class TrtexecLikeDeploymentOptions
         false,
         false);
 
+    /// <summary>Gets the optional CUDA device ordinal for execution.</summary>
     public int? DeviceOrdinal { get; }
 
+    /// <summary>Gets the TensorRT builder optimization level.</summary>
     public int BuilderOptimizationLevel { get; }
 
+    /// <summary>Gets the optional limit for TensorRT auxiliary streams.</summary>
     public int? MaxAuxStreams { get; }
 
+    /// <summary>Gets the requested DLA core, when supported.</summary>
     public int? DlaCore { get; }
 
+    /// <summary>Gets allow gpu fallback.</summary>
     public bool AllowGpuFallback { get; }
 
+    /// <summary>Gets the selected tactic-source names, or an empty value for TensorRT defaults.</summary>
     public string TacticSources { get; }
 
+    /// <summary>Gets memory pool sizes.</summary>
     public IReadOnlyList<TrtexecLikeMemoryPoolSize> MemoryPoolSizes { get; }
 
+    /// <summary>Gets requested input tensor type and storage-format rules.</summary>
     public string InputIOFormats { get; }
 
+    /// <summary>Gets requested output tensor type and storage-format rules.</summary>
     public string OutputIOFormats { get; }
 
+    /// <summary>Gets calibration cache file.</summary>
     public string CalibrationCacheFile { get; }
 
+    /// <summary>Gets direct io.</summary>
     public bool DirectIO { get; }
 
+    /// <summary>Gets sparsity.</summary>
     public string Sparsity { get; }
 
+    /// <summary>Gets whether graph tensor types determine precision without weak layer constraints.</summary>
     public bool StronglyTyped { get; }
 
+    /// <summary>Gets min timing.</summary>
     public int? MinTiming { get; }
 
+    /// <summary>Gets avg timing.</summary>
     public int? AvgTiming { get; }
 
+    /// <summary>Gets the requested precision-constraint policy: none, prefer or obey.</summary>
     public string PrecisionConstraints { get; }
 
+    /// <summary>Gets exact or pattern-based per-layer compute-precision rules.</summary>
     public string LayerPrecisions { get; }
 
+    /// <summary>Gets requested per-layer output type rules.</summary>
     public string LayerOutputTypes { get; }
 
+    /// <summary>Gets whether FP8 tactics were requested on a supported API line.</summary>
     public bool Fp8 { get; }
 
+    /// <summary>Gets best.</summary>
     public bool Best { get; }
 
+    /// <summary>Gets dump refit.</summary>
     public bool DumpRefit { get; }
 
+    /// <summary>Gets allow weight streaming.</summary>
     public bool AllowWeightStreaming { get; }
 
+    /// <summary>Gets mark debug.</summary>
     public string MarkDebug { get; }
 
+    /// <summary>Gets dump debug tensors.</summary>
     public bool DumpDebugTensors { get; }
 
+    /// <summary>Gets version compatible.</summary>
     public bool VersionCompatible { get; }
 
+    /// <summary>Gets exclude lean runtime.</summary>
     public bool ExcludeLeanRuntime { get; }
 
+    /// <summary>Gets strip weights.</summary>
     public bool StripWeights { get; }
 
+    /// <summary>Gets refit.</summary>
     public bool Refit { get; }
 
+    /// <summary>Gets weight streaming budget bytes.</summary>
     public ulong? WeightStreamingBudgetBytes { get; }
 
     /// <summary>
@@ -196,22 +227,31 @@ public sealed partial class TrtexecLikeDeploymentOptions
     /// </summary>
     public TrtexecLikeWeightStreamingBudget WeightStreamingBudget { get; }
 
+    /// <summary>Gets the optional path for serialized timing-cache output.</summary>
     public string ExportTimingCachePath { get; }
 
+    /// <summary>Gets safe.</summary>
     public bool Safe { get; }
 
+    /// <summary>Gets consistency.</summary>
     public bool Consistency { get; }
 
+    /// <summary>Gets builder cache.</summary>
     public bool BuilderCache { get; }
 
+    /// <summary>Gets no builder cache.</summary>
     public bool NoBuilderCache { get; }
 
+    /// <summary>Gets max nb tactics.</summary>
     public int? MaxNbTactics { get; }
 
+    /// <summary>Gets tiling optimization level.</summary>
     public TensorRtTilingOptimizationLevel? TilingOptimizationLevel { get; }
 
+    /// <summary>Gets l2 limit for tiling bytes.</summary>
     public long? L2LimitForTilingBytes { get; }
 
+    /// <summary>Gets quantization flags.</summary>
     public TensorRtQuantizationFlags? QuantizationFlags { get; }
 
     /// <summary>

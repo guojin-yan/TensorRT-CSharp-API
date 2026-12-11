@@ -1,0 +1,16 @@
+{
+  "status": "failed",
+  "tasks": [
+    {
+      "task": "detect",
+      "passed": false,
+      "error": "System.Collections.Generic.KeyNotFoundException: The given key was not present in the dictionary.\r\n   at System.Text.Json.JsonElement.GetProperty(String propertyName)\r\n   at JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26EngineBuilder.PrecisionEvidence(String path, Boolean halfRequested) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Models\\Yolo26\\Build\\Yolo26EngineBuilder.cs:line 207\r\n   at JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26EngineBuilder.\u003C\u003Ec__DisplayClass0_0.\u003CBuild\u003Eb__1(String directory) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Models\\Yolo26\\Build\\Yolo26EngineBuilder.cs:line 184\r\n   at JYPPX.TensorRtSharp.Tools.EngineArtifactCache.GetOrBuild(String key, Action\u00601 build, CancellationToken cancellationToken) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Core\\Cache\\EngineArtifactCache.cs:line 116\r\n   at JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26EngineBuilder.Build(String onnxPath, Yolo26EngineBuildOptions options) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Models\\Yolo26\\Build\\Yolo26EngineBuilder.cs:line 150\r\n   at Program.\u003CMain\u003E$(String[] args) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\Program.cs:line 20"
+    },
+    {
+      "task": "classify",
+      "passed": false,
+      "error": "System.Collections.Generic.KeyNotFoundException: The given key was not present in the dictionary.\r\n   at System.Text.Json.JsonElement.GetProperty(String propertyName)\r\n   at JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26EngineBuilder.PrecisionEvidence(String path, Boolean halfRequested) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Models\\Yolo26\\Build\\Yolo26EngineBuilder.cs:line 207\r\n   at JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26EngineBuilder.\u003C\u003Ec__DisplayClass0_0.\u003CBuild\u003Eb__1(String directory) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Models\\Yolo26\\Build\\Yolo26EngineBuilder.cs:line 184\r\n   at JYPPX.TensorRtSharp.Tools.EngineArtifactCache.GetOrBuild(String key, Action\u00601 build, CancellationToken cancellationToken) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Core\\Cache\\EngineArtifactCache.cs:line 116\r\n   at JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26EngineBuilder.Build(String onnxPath, Yolo26EngineBuildOptions options) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Models\\Yolo26\\Build\\Yolo26EngineBuilder.cs:line 150\r\n   at Program.\u003CMain\u003E$(String[] args) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\Program.cs:line 20"
+    }
+  ],
+  "canPromoteReleaseGate": false
+}

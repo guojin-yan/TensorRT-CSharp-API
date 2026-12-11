@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-08T11:34:21.8702810+00:00",
+  "sources": [
+    {
+      "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Build/Yolo26EngineBuilder.cs",
+      "sha256": "a7a1094561f75e5b23e2a3e66fef8e7dfdebf11255ea8d884ebe16bcb55836cb"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Build/Yolo26PrecisionEditScope.cs",
+      "sha256": "7f67b733a621afd3813afd512a303287afb287865c83f7577a8d21ef7e5d6a0d"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp/Layers/TensorRtLayer.ConvolutionWeights.cs",
+      "sha256": "4074e1a7b3216e3e05590c7c32b79fa808b17bf531357919029bb6168ed86773"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp/Internal/Interop/Layers/NativeBridgeApi.ConvolutionWeights.cs",
+      "sha256": "5b991e0ee8dd32a26549fc16b8becb1b2050394e291ec9b1ace0878391338fd0"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp/Weights/TensorRtWeights.cs",
+      "sha256": "1b0bbe116306357ff24ab3692ce4766e00925bdea8196a6b9dee2dfd53c8d649"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/layers/build_layer_editing.inc",
+      "sha256": "5358c91db964fcfb5569b287b477d0e66348eda95b5db8ab857b917a09e23ed2"
+    },
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-build-layer-editing.manifest.json",
+      "sha256": "c068da297c9ad2735837ded3fd054815b245c8ba3ef336ec6a97e74d4b81e6ba"
+    }
+  ],
+  "nativeBridgeSha256": "53238f50ae5f0da338ea5a6bb0c8400edc06618d3eb8dc94570d89411243b661",
+  "frameworksPassed": 15,
+  "staticTestsPassed": 136,
+  "pythonTestsPassed": 10,
+  "protectedCopyCount": 6,
+  "releaseGatesPromoted": false,
+  "remaining": [
+    "Windows managed seven mixed-precision runtime active",
+    "Linux managed same-source mixed-precision runtime",
+    "GPU Profile and negative matrices",
+    "candidate .2 package consumers",
+    "long-run metrics and offline deployment",
+    "x-model scale coverage",
+    "final documentation and licensing readiness"
+  ]
+}

@@ -1,0 +1,46 @@
+{
+  "policyId": "external-vendor-runtime-not-redistributed",
+  "policyPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\pack\\external-vendor-runtime-policy.json",
+  "staticOnly": false,
+  "requireExactPackageSet": false,
+  "expectedPackageIds": [],
+  "expectedPackageVersion": "4.0.1-dev.20261208.2",
+  "inspectedPackageCount": 4,
+  "inspectedPackages": [
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-feed-2\\JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261208.2.nupkg",
+      "packageId": "JYPPX.TensorRT.CSharp.API",
+      "packageVersion": "4.0.1-dev.20261208.2",
+      "kind": "managed",
+      "nativeEntries": []
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-feed-2\\JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1-dev.20261208.2.nupkg",
+      "packageId": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.Bridge",
+      "packageVersion": "4.0.1-dev.20261208.2",
+      "kind": "bridge",
+      "nativeEntries": [
+        "libjyppxtrtbridge.so"
+      ]
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-feed-2\\JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1-dev.20261208.2.nupkg",
+      "packageId": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge",
+      "packageVersion": "4.0.1-dev.20261208.2",
+      "kind": "bridge",
+      "nativeEntries": [
+        "jyppxtrtbridge.dll"
+      ]
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-feed-2\\JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261208.2.nupkg",
+      "packageId": "JYPPX.TensorRT.CSharp.API.Tools",
+      "packageVersion": "4.0.1-dev.20261208.2",
+      "kind": "managed",
+      "nativeEntries": []
+    }
+  ],
+  "failureCount": 0,
+  "failures": [],
+  "passed": true
+}

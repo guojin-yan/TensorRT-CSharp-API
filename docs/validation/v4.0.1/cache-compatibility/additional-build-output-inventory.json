@@ -1,0 +1,2163 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T07:22:12.0647682+00:00",
+  "status": "verified-before-cleanup",
+  "directories": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\ComputerVision\\01.Classification\\bin",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\ComputerVision\\01.Classification\\Classification.csproj",
+      "fileCount": 56,
+      "bytes": 127942264,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "Debug\\net8.0\\Classification.deps.json",
+          "bytes": 5721
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.dll",
+          "bytes": 135168
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.pdb",
+          "bytes": 44520
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.runtimeconfig.json",
+          "bytes": 268
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.xml",
+          "bytes": 139
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327680
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.OpenCV.CSharp.API.dll",
+          "bytes": 2242048
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1782272
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1595392
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\JYPPX.OpenCV.Native.dll",
+          "bytes": 1646080
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_calib500.dll",
+          "bytes": 1099776
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_core500.dll",
+          "bytes": 5803520
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_dnn500.dll",
+          "bytes": 17764352
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_features500.dll",
+          "bytes": 1371136
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_flann500.dll",
+          "bytes": 809984
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_geometry500.dll",
+          "bytes": 3350016
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_highgui500.dll",
+          "bytes": 679936
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_imgcodecs500.dll",
+          "bytes": 3500032
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_imgproc500.dll",
+          "bytes": 11042304
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_ml500.dll",
+          "bytes": 1054208
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_objdetect500.dll",
+          "bytes": 2651648
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_photo500.dll",
+          "bytes": 1441792
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_ptcloud500.dll",
+          "bytes": 1358848
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_stereo500.dll",
+          "bytes": 329216
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_stitching500.dll",
+          "bytes": 1558016
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_video500.dll",
+          "bytes": 1244160
+        },
+        {
+          "path": "Debug\\net8.0\\runtimes\\win-x64\\native\\opencv_videoio500.dll",
+          "bytes": 989184
+        },
+        {
+          "path": "Release\\net8.0\\Classification.deps.json",
+          "bytes": 5721
+        },
+        {
+          "path": "Release\\net8.0\\Classification.dll",
+          "bytes": 126976
+        },
+        {
+          "path": "Release\\net8.0\\Classification.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\Classification.pdb",
+          "bytes": 36968
+        },
+        {
+          "path": "Release\\net8.0\\Classification.runtimeconfig.json",
+          "bytes": 340
+        },
+        {
+          "path": "Release\\net8.0\\Classification.xml",
+          "bytes": 139
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327680
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.OpenCV.CSharp.API.dll",
+          "bytes": 2242048
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1782272
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1595392
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\JYPPX.OpenCV.Native.dll",
+          "bytes": 1646080
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_calib500.dll",
+          "bytes": 1099776
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_core500.dll",
+          "bytes": 5803520
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_dnn500.dll",
+          "bytes": 17764352
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_features500.dll",
+          "bytes": 1371136
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_flann500.dll",
+          "bytes": 809984
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_geometry500.dll",
+          "bytes": 3350016
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_highgui500.dll",
+          "bytes": 679936
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_imgcodecs500.dll",
+          "bytes": 3500032
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_imgproc500.dll",
+          "bytes": 11042304
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_ml500.dll",
+          "bytes": 1054208
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_objdetect500.dll",
+          "bytes": 2651648
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_photo500.dll",
+          "bytes": 1441792
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_ptcloud500.dll",
+          "bytes": 1358848
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_stereo500.dll",
+          "bytes": 329216
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_stitching500.dll",
+          "bytes": 1558016
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_video500.dll",
+          "bytes": 1244160
+        },
+        {
+          "path": "Release\\net8.0\\runtimes\\win-x64\\native\\opencv_videoio500.dll",
+          "bytes": 989184
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\ComputerVision\\01.Classification\\obj",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\ComputerVision\\01.Classification\\Classification.csproj",
+      "fileCount": 39,
+      "bytes": 798903,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "Classification.csproj.nuget.dgspec.json",
+          "bytes": 3173
+        },
+        {
+          "path": "Classification.csproj.nuget.g.props",
+          "bytes": 1135
+        },
+        {
+          "path": "Classification.csproj.nuget.g.targets",
+          "bytes": 150
+        },
+        {
+          "path": "project.assets.json",
+          "bytes": 15954
+        },
+        {
+          "path": "project.nuget.cache",
+          "bytes": 641
+        },
+        {
+          "path": "Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Debug\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\Classifi.EF226DE7.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.AssemblyInfo.cs",
+          "bytes": 1016
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.assets.cache",
+          "bytes": 7628
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.csproj.AssemblyReference.cache",
+          "bytes": 1083
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.csproj.FileListAbsolute.txt",
+          "bytes": 6054
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.dll",
+          "bytes": 135168
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 885
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.pdb",
+          "bytes": 44520
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Debug\\net8.0\\Classification.xml",
+          "bytes": 139
+        },
+        {
+          "path": "Debug\\net8.0\\ref\\Classification.dll",
+          "bytes": 24064
+        },
+        {
+          "path": "Debug\\net8.0\\refint\\Classification.dll",
+          "bytes": 24064
+        },
+        {
+          "path": "Release\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Release\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\Classifi.EF226DE7.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Release\\net8.0\\Classification.AssemblyInfo.cs",
+          "bytes": 1018
+        },
+        {
+          "path": "Release\\net8.0\\Classification.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\Classification.assets.cache",
+          "bytes": 7628
+        },
+        {
+          "path": "Release\\net8.0\\Classification.csproj.AssemblyReference.cache",
+          "bytes": 1083
+        },
+        {
+          "path": "Release\\net8.0\\Classification.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\Classification.csproj.FileListAbsolute.txt",
+          "bytes": 6136
+        },
+        {
+          "path": "Release\\net8.0\\Classification.dll",
+          "bytes": 126976
+        },
+        {
+          "path": "Release\\net8.0\\Classification.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 885
+        },
+        {
+          "path": "Release\\net8.0\\Classification.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\Classification.pdb",
+          "bytes": 36968
+        },
+        {
+          "path": "Release\\net8.0\\Classification.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Release\\net8.0\\Classification.xml",
+          "bytes": 139
+        },
+        {
+          "path": "Release\\net8.0\\ref\\Classification.dll",
+          "bytes": 24064
+        },
+        {
+          "path": "Release\\net8.0\\refint\\Classification.dll",
+          "bytes": 24064
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Cuda\\01.RuntimeCompilation\\bin",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Cuda\\01.RuntimeCompilation\\CudaRuntimeCompilation.csproj",
+      "fileCount": 16,
+      "bytes": 7674164,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.deps.json",
+          "bytes": 1394
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.dll",
+          "bytes": 19968
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.exe",
+          "bytes": 152064
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.pdb",
+          "bytes": 16544
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.runtimeconfig.json",
+          "bytes": 268
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.deps.json",
+          "bytes": 1394
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.dll",
+          "bytes": 19456
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.exe",
+          "bytes": 152064
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.pdb",
+          "bytes": 15696
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.runtimeconfig.json",
+          "bytes": 340
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Cuda\\01.RuntimeCompilation\\obj",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Cuda\\01.RuntimeCompilation\\CudaRuntimeCompilation.csproj",
+      "fileCount": 39,
+      "bytes": 431191,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "CudaRuntimeCompilation.csproj.nuget.dgspec.json",
+          "bytes": 2914
+        },
+        {
+          "path": "CudaRuntimeCompilation.csproj.nuget.g.props",
+          "bytes": 1135
+        },
+        {
+          "path": "CudaRuntimeCompilation.csproj.nuget.g.targets",
+          "bytes": 150
+        },
+        {
+          "path": "project.assets.json",
+          "bytes": 7773
+        },
+        {
+          "path": "project.nuget.cache",
+          "bytes": 395
+        },
+        {
+          "path": "Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Debug\\net8.0\\apphost.exe",
+          "bytes": 152064
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRunt.3EA9580B.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.AssemblyInfo.cs",
+          "bytes": 1040
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.csproj.FileListAbsolute.txt",
+          "bytes": 2827
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.dll",
+          "bytes": 19968
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 881
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.GlobalUsings.g.cs",
+          "bytes": 239
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.pdb",
+          "bytes": 16544
+        },
+        {
+          "path": "Debug\\net8.0\\CudaRuntimeCompilation.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Debug\\net8.0\\ref\\CudaRuntimeCompilation.dll",
+          "bytes": 6656
+        },
+        {
+          "path": "Debug\\net8.0\\refint\\CudaRuntimeCompilation.dll",
+          "bytes": 6656
+        },
+        {
+          "path": "Release\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Release\\net8.0\\apphost.exe",
+          "bytes": 152064
+        },
+        {
+          "path": "Release\\net8.0\\CudaRunt.3EA9580B.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.AssemblyInfo.cs",
+          "bytes": 1042
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.csproj.FileListAbsolute.txt",
+          "bytes": 2867
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.dll",
+          "bytes": 19456
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 881
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.GlobalUsings.g.cs",
+          "bytes": 239
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.pdb",
+          "bytes": 15696
+        },
+        {
+          "path": "Release\\net8.0\\CudaRuntimeCompilation.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Release\\net8.0\\ref\\CudaRuntimeCompilation.dll",
+          "bytes": 6656
+        },
+        {
+          "path": "Release\\net8.0\\refint\\CudaRuntimeCompilation.dll",
+          "bytes": 6656
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Diagnostics\\01.CallbackLifecycle\\bin",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Diagnostics\\01.CallbackLifecycle\\CallbackLifecycle.csproj",
+      "fileCount": 16,
+      "bytes": 7706782,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.deps.json",
+          "bytes": 1379
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.dll",
+          "bytes": 38400
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.pdb",
+          "bytes": 15960
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.runtimeconfig.json",
+          "bytes": 268
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.deps.json",
+          "bytes": 1379
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.dll",
+          "bytes": 35840
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.pdb",
+          "bytes": 15136
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.runtimeconfig.json",
+          "bytes": 340
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Diagnostics\\01.CallbackLifecycle\\obj",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Diagnostics\\01.CallbackLifecycle\\CallbackLifecycle.csproj",
+      "fileCount": 37,
+      "bytes": 469578,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "CallbackLifecycle.csproj.nuget.dgspec.json",
+          "bytes": 2919
+        },
+        {
+          "path": "CallbackLifecycle.csproj.nuget.g.props",
+          "bytes": 1135
+        },
+        {
+          "path": "CallbackLifecycle.csproj.nuget.g.targets",
+          "bytes": 150
+        },
+        {
+          "path": "project.assets.json",
+          "bytes": 7776
+        },
+        {
+          "path": "project.nuget.cache",
+          "bytes": 396
+        },
+        {
+          "path": "Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Debug\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\Callback.A2EA8D88.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.AssemblyInfo.cs",
+          "bytes": 1025
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.csproj.FileListAbsolute.txt",
+          "bytes": 2867
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.dll",
+          "bytes": 38400
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 888
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.pdb",
+          "bytes": 15960
+        },
+        {
+          "path": "Debug\\net8.0\\CallbackLifecycle.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Debug\\net8.0\\ref\\CallbackLifecycle.dll",
+          "bytes": 8192
+        },
+        {
+          "path": "Debug\\net8.0\\refint\\CallbackLifecycle.dll",
+          "bytes": 8192
+        },
+        {
+          "path": "Release\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Release\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\Callback.A2EA8D88.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.AssemblyInfo.cs",
+          "bytes": 1027
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.csproj.FileListAbsolute.txt",
+          "bytes": 2907
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.dll",
+          "bytes": 35840
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 888
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.pdb",
+          "bytes": 15136
+        },
+        {
+          "path": "Release\\net8.0\\CallbackLifecycle.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Release\\net8.0\\ref\\CallbackLifecycle.dll",
+          "bytes": 8192
+        },
+        {
+          "path": "Release\\net8.0\\refint\\CallbackLifecycle.dll",
+          "bytes": 8192
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\01.Bindings\\bin",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\01.Bindings\\InferenceBindings.csproj",
+      "fileCount": 16,
+      "bytes": 7655786,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.deps.json",
+          "bytes": 1379
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.dll",
+          "bytes": 13824
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.pdb",
+          "bytes": 13592
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.runtimeconfig.json",
+          "bytes": 268
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.deps.json",
+          "bytes": 1379
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.dll",
+          "bytes": 13824
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.pdb",
+          "bytes": 13100
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.runtimeconfig.json",
+          "bytes": 340
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\01.Bindings\\obj",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\01.Bindings\\InferenceBindings.csproj",
+      "fileCount": 37,
+      "bytes": 411865,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "InferenceBindings.csproj.nuget.dgspec.json",
+          "bytes": 2864
+        },
+        {
+          "path": "InferenceBindings.csproj.nuget.g.props",
+          "bytes": 1135
+        },
+        {
+          "path": "InferenceBindings.csproj.nuget.g.targets",
+          "bytes": 150
+        },
+        {
+          "path": "project.assets.json",
+          "bytes": 7743
+        },
+        {
+          "path": "project.nuget.cache",
+          "bytes": 385
+        },
+        {
+          "path": "Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Debug\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\Inferenc.C3CE152E.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.AssemblyInfo.cs",
+          "bytes": 1025
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.csproj.FileListAbsolute.txt",
+          "bytes": 2647
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.dll",
+          "bytes": 13824
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 871
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.pdb",
+          "bytes": 13592
+        },
+        {
+          "path": "Debug\\net8.0\\InferenceBindings.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Debug\\net8.0\\ref\\InferenceBindings.dll",
+          "bytes": 6656
+        },
+        {
+          "path": "Debug\\net8.0\\refint\\InferenceBindings.dll",
+          "bytes": 6656
+        },
+        {
+          "path": "Release\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Release\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\Inferenc.C3CE152E.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.AssemblyInfo.cs",
+          "bytes": 1027
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.csproj.FileListAbsolute.txt",
+          "bytes": 2687
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.dll",
+          "bytes": 13824
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 871
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.pdb",
+          "bytes": 13100
+        },
+        {
+          "path": "Release\\net8.0\\InferenceBindings.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Release\\net8.0\\ref\\InferenceBindings.dll",
+          "bytes": 6656
+        },
+        {
+          "path": "Release\\net8.0\\refint\\InferenceBindings.dll",
+          "bytes": 6656
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\02.DynamicShapes\\bin",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\02.DynamicShapes\\DynamicShape.csproj",
+      "fileCount": 16,
+      "bytes": 7658676,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "Debug\\net8.0\\DynamicShape.deps.json",
+          "bytes": 1364
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.dll",
+          "bytes": 15360
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.pdb",
+          "bytes": 13808
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.runtimeconfig.json",
+          "bytes": 268
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.deps.json",
+          "bytes": 1364
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.dll",
+          "bytes": 14848
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.pdb",
+          "bytes": 13244
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.runtimeconfig.json",
+          "bytes": 340
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\02.DynamicShapes\\obj",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\02.DynamicShapes\\DynamicShape.csproj",
+      "fileCount": 37,
+      "bytes": 416843,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "DynamicShape.csproj.nuget.dgspec.json",
+          "bytes": 2864
+        },
+        {
+          "path": "DynamicShape.csproj.nuget.g.props",
+          "bytes": 1135
+        },
+        {
+          "path": "DynamicShape.csproj.nuget.g.targets",
+          "bytes": 150
+        },
+        {
+          "path": "project.assets.json",
+          "bytes": 7743
+        },
+        {
+          "path": "project.nuget.cache",
+          "bytes": 385
+        },
+        {
+          "path": "Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Debug\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicS.57DDC7EC.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.AssemblyInfo.cs",
+          "bytes": 1010
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.csproj.FileListAbsolute.txt",
+          "bytes": 2667
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.dll",
+          "bytes": 15360
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 871
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.pdb",
+          "bytes": 13808
+        },
+        {
+          "path": "Debug\\net8.0\\DynamicShape.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Debug\\net8.0\\ref\\DynamicShape.dll",
+          "bytes": 7168
+        },
+        {
+          "path": "Debug\\net8.0\\refint\\DynamicShape.dll",
+          "bytes": 7168
+        },
+        {
+          "path": "Release\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Release\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\DynamicS.57DDC7EC.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.AssemblyInfo.cs",
+          "bytes": 1012
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.csproj.FileListAbsolute.txt",
+          "bytes": 2707
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.dll",
+          "bytes": 14848
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 871
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.pdb",
+          "bytes": 13244
+        },
+        {
+          "path": "Release\\net8.0\\DynamicShape.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Release\\net8.0\\ref\\DynamicShape.dll",
+          "bytes": 7168
+        },
+        {
+          "path": "Release\\net8.0\\refint\\DynamicShape.dll",
+          "bytes": 7168
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\03.OnnxBuildAndRun\\bin",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\03.OnnxBuildAndRun\\OnnxBuildAndRun.csproj",
+      "fileCount": 16,
+      "bytes": 7812438,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "Debug\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.deps.json",
+          "bytes": 1373
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.dll",
+          "bytes": 77312
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.pdb",
+          "bytes": 32604
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.runtimeconfig.json",
+          "bytes": 268
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.deps.json",
+          "bytes": 1373
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.dll",
+          "bytes": 73216
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.pdb",
+          "bytes": 27872
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.runtimeconfig.json",
+          "bytes": 340
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\03.OnnxBuildAndRun\\obj",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\03.OnnxBuildAndRun\\OnnxBuildAndRun.csproj",
+      "fileCount": 37,
+      "bytes": 613856,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "OnnxBuildAndRun.csproj.nuget.dgspec.json",
+          "bytes": 2889
+        },
+        {
+          "path": "OnnxBuildAndRun.csproj.nuget.g.props",
+          "bytes": 1135
+        },
+        {
+          "path": "OnnxBuildAndRun.csproj.nuget.g.targets",
+          "bytes": 150
+        },
+        {
+          "path": "project.assets.json",
+          "bytes": 7758
+        },
+        {
+          "path": "project.nuget.cache",
+          "bytes": 390
+        },
+        {
+          "path": "Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Debug\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuil.B453569A.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.AssemblyInfo.cs",
+          "bytes": 1019
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.csproj.FileListAbsolute.txt",
+          "bytes": 2755
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.dll",
+          "bytes": 77312
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 882
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.pdb",
+          "bytes": 32604
+        },
+        {
+          "path": "Debug\\net8.0\\OnnxBuildAndRun.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Debug\\net8.0\\ref\\OnnxBuildAndRun.dll",
+          "bytes": 17920
+        },
+        {
+          "path": "Debug\\net8.0\\refint\\OnnxBuildAndRun.dll",
+          "bytes": 17920
+        },
+        {
+          "path": "Release\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Release\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuil.B453569A.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.AssemblyInfo.cs",
+          "bytes": 1021
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.csproj.FileListAbsolute.txt",
+          "bytes": 2795
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.dll",
+          "bytes": 73216
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 882
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.pdb",
+          "bytes": 27872
+        },
+        {
+          "path": "Release\\net8.0\\OnnxBuildAndRun.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Release\\net8.0\\ref\\OnnxBuildAndRun.dll",
+          "bytes": 17920
+        },
+        {
+          "path": "Release\\net8.0\\refint\\OnnxBuildAndRun.dll",
+          "bytes": 17920
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\04.RefittedPlan\\bin",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\04.RefittedPlan\\RefittedPlan.csproj",
+      "fileCount": 16,
+      "bytes": 7704160,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "Debug\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.deps.json",
+          "bytes": 1364
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.dll",
+          "bytes": 35840
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.pdb",
+          "bytes": 17144
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.runtimeconfig.json",
+          "bytes": 268
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.deps.json",
+          "bytes": 1364
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.dll",
+          "bytes": 33792
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.pdb",
+          "bytes": 15968
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.runtimeconfig.json",
+          "bytes": 340
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\04.RefittedPlan\\obj",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Inference\\04.RefittedPlan\\RefittedPlan.csproj",
+      "fileCount": 37,
+      "bytes": 464336,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "project.assets.json",
+          "bytes": 7740
+        },
+        {
+          "path": "project.nuget.cache",
+          "bytes": 384
+        },
+        {
+          "path": "RefittedPlan.csproj.nuget.dgspec.json",
+          "bytes": 2859
+        },
+        {
+          "path": "RefittedPlan.csproj.nuget.g.props",
+          "bytes": 1135
+        },
+        {
+          "path": "RefittedPlan.csproj.nuget.g.targets",
+          "bytes": 150
+        },
+        {
+          "path": "Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Debug\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\Refitted.996CAFA1.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.AssemblyInfo.cs",
+          "bytes": 1010
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.csproj.FileListAbsolute.txt",
+          "bytes": 2647
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.dll",
+          "bytes": 35840
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 876
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.pdb",
+          "bytes": 17144
+        },
+        {
+          "path": "Debug\\net8.0\\RefittedPlan.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Debug\\net8.0\\ref\\RefittedPlan.dll",
+          "bytes": 7680
+        },
+        {
+          "path": "Debug\\net8.0\\refint\\RefittedPlan.dll",
+          "bytes": 7680
+        },
+        {
+          "path": "Release\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Release\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\Refitted.996CAFA1.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.AssemblyInfo.cs",
+          "bytes": 1012
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.csproj.FileListAbsolute.txt",
+          "bytes": 2687
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.dll",
+          "bytes": 33792
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 876
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.pdb",
+          "bytes": 15968
+        },
+        {
+          "path": "Release\\net8.0\\RefittedPlan.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Release\\net8.0\\ref\\RefittedPlan.dll",
+          "bytes": 7680
+        },
+        {
+          "path": "Release\\net8.0\\refint\\RefittedPlan.dll",
+          "bytes": 7680
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Performance\\01.MultiStream\\bin",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Performance\\01.MultiStream\\MultiStream.csproj",
+      "fileCount": 16,
+      "bytes": 7645706,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "Debug\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.deps.json",
+          "bytes": 1361
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.dll",
+          "bytes": 9728
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.pdb",
+          "bytes": 12832
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.runtimeconfig.json",
+          "bytes": 268
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.CudaSharp.dll",
+          "bytes": 327168
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.Shared.dll",
+          "bytes": 1767424
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "bytes": 1552896
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.deps.json",
+          "bytes": 1361
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.dll",
+          "bytes": 9216
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.pdb",
+          "bytes": 12520
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.runtimeconfig.json",
+          "bytes": 340
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Performance\\01.MultiStream\\obj",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\samples\\Performance\\01.MultiStream\\MultiStream.csproj",
+      "fileCount": 37,
+      "bytes": 399734,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "MultiStream.csproj.nuget.dgspec.json",
+          "bytes": 2859
+        },
+        {
+          "path": "MultiStream.csproj.nuget.g.props",
+          "bytes": 1135
+        },
+        {
+          "path": "MultiStream.csproj.nuget.g.targets",
+          "bytes": 150
+        },
+        {
+          "path": "project.assets.json",
+          "bytes": 7740
+        },
+        {
+          "path": "project.nuget.cache",
+          "bytes": 384
+        },
+        {
+          "path": "Debug\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Debug\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStr.D830C83B.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.AssemblyInfo.cs",
+          "bytes": 1007
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.csproj.FileListAbsolute.txt",
+          "bytes": 2651
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.dll",
+          "bytes": 9728
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 870
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.pdb",
+          "bytes": 12832
+        },
+        {
+          "path": "Debug\\net8.0\\MultiStream.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Debug\\net8.0\\ref\\MultiStream.dll",
+          "bytes": 6144
+        },
+        {
+          "path": "Debug\\net8.0\\refint\\MultiStream.dll",
+          "bytes": 6144
+        },
+        {
+          "path": "Release\\net8.0\\.NETCoreApp,Version=v8.0.AssemblyAttributes.cs",
+          "bytes": 198
+        },
+        {
+          "path": "Release\\net8.0\\apphost.exe",
+          "bytes": 151552
+        },
+        {
+          "path": "Release\\net8.0\\MultiStr.D830C83B.Up2Date",
+          "bytes": 0
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.AssemblyInfo.cs",
+          "bytes": 1009
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.assets.cache",
+          "bytes": 1816
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.csproj.AssemblyReference.cache",
+          "bytes": 798
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.csproj.FileListAbsolute.txt",
+          "bytes": 2691
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.dll",
+          "bytes": 9216
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 870
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.genruntimeconfig.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.pdb",
+          "bytes": 12520
+        },
+        {
+          "path": "Release\\net8.0\\MultiStream.sourcelink.json",
+          "bytes": 186
+        },
+        {
+          "path": "Release\\net8.0\\ref\\MultiStream.dll",
+          "bytes": 6144
+        },
+        {
+          "path": "Release\\net8.0\\refint\\MultiStream.dll",
+          "bytes": 6144
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\pack\\JYPPX.TensorRT.CSharp.API\\bin",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\pack\\JYPPX.TensorRT.CSharp.API\\JYPPX.TensorRT.CSharp.API.csproj",
+      "fileCount": 4,
+      "bytes": 16001,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.deps.json",
+          "bytes": 471
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.dll",
+          "bytes": 4608
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.pdb",
+          "bytes": 10772
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.xml",
+          "bytes": 150
+        }
+      ]
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\pack\\JYPPX.TensorRT.CSharp.API\\obj",
+      "project": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\pack\\JYPPX.TensorRT.CSharp.API\\JYPPX.TensorRT.CSharp.API.csproj",
+      "fileCount": 22,
+      "bytes": 57356,
+      "trackedFiles": 0,
+      "reparsePoints": 0,
+      "files": [
+        {
+          "path": "JYPPX.TensorRT.CSharp.API.csproj.nuget.dgspec.json",
+          "bytes": 2787
+        },
+        {
+          "path": "JYPPX.TensorRT.CSharp.API.csproj.nuget.g.props",
+          "bytes": 1135
+        },
+        {
+          "path": "JYPPX.TensorRT.CSharp.API.csproj.nuget.g.targets",
+          "bytes": 150
+        },
+        {
+          "path": "project.assets.json",
+          "bytes": 2554
+        },
+        {
+          "path": "project.nuget.cache",
+          "bytes": 267
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.TensorRT.CSharp.API.AssemblyInfo.cs",
+          "bytes": 1276
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.TensorRT.CSharp.API.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.TensorRT.CSharp.API.assets.cache",
+          "bytes": 152
+        },
+        {
+          "path": "Debug\\net8.0\\JYPPX.TensorRT.CSharp.API.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 880
+        },
+        {
+          "path": "Release\\JYPPX.TensorRT.CSharp.API.4.0.0.1.nuspec",
+          "bytes": 16716
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.AssemblyInfo.cs",
+          "bytes": 1280
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.AssemblyInfoInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.assets.cache",
+          "bytes": 152
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.csproj.CoreCompileInputs.cache",
+          "bytes": 66
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.csproj.FileListAbsolute.txt",
+          "bytes": 2003
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.dll",
+          "bytes": 4608
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.GeneratedMSBuildEditorConfig.editorconfig",
+          "bytes": 880
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.pdb",
+          "bytes": 10772
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.sourcelink.json",
+          "bytes": 132
+        },
+        {
+          "path": "Release\\net8.0\\JYPPX.TensorRT.CSharp.API.xml",
+          "bytes": 150
+        },
+        {
+          "path": "Release\\net8.0\\ref\\JYPPX.TensorRT.CSharp.API.dll",
+          "bytes": 5632
+        },
+        {
+          "path": "Release\\net8.0\\refint\\JYPPX.TensorRT.CSharp.API.dll",
+          "bytes": 5632
+        }
+      ]
+    }
+  ]
+}

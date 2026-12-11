@@ -99,9 +99,8 @@ public sealed class CudaPinnedMemory : IDisposable
         }
 
         int byteCount = checked(source.Length * sizeof(float));
-        byte[] bytes = new byte[byteCount];
-        Buffer.BlockCopy(source, 0, bytes, 0, byteCount);
-        CopyFrom(bytes, byteCount);
+        ValidateCount(byteCount, byteCount, "count");
+        Marshal.Copy(source, 0, Pointer, source.Length);
     }
 
     /// <summary>
@@ -149,9 +148,8 @@ public sealed class CudaPinnedMemory : IDisposable
         }
 
         int byteCount = checked(destination.Length * sizeof(float));
-        byte[] bytes = new byte[byteCount];
-        CopyTo(bytes, byteCount);
-        Buffer.BlockCopy(bytes, 0, destination, 0, byteCount);
+        ValidateCount(byteCount, byteCount, "count");
+        Marshal.Copy(Pointer, destination, 0, destination.Length);
     }
 
     /// <summary>

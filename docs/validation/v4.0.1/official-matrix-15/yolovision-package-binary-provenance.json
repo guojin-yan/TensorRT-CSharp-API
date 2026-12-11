@@ -1,0 +1,271 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "checks": [
+    {
+      "package": "JYPPX.OpenCV.CSharp.API/5.0.0",
+      "entry": "lib/net8.0/JYPPX.OpenCV.CSharp.API.dll",
+      "consumerPath": "JYPPX.OpenCV.CSharp.API.dll",
+      "sha256": "4840e7567f4d2cfac302439a05aa8224322a35a44438ac3a09dfcccd0e07fefa",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/JYPPX.OpenCV.Native.dll",
+      "consumerPath": "runtimes/win-x64/native/JYPPX.OpenCV.Native.dll",
+      "sha256": "522e5ca18591bc510661a69cd1b1d9f1b937b266bcbe9230a6dd00e720581d59",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_calib500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_calib500.dll",
+      "sha256": "966f6c8ecfd0659f2a5ff28a0280958413ea3fb0dad59461d8e161666ee8c472",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_core500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_core500.dll",
+      "sha256": "3b8709f4dc4478cb2fa1af97b14e50a5756c601e8623f426fe3478330b50b68a",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_dnn500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_dnn500.dll",
+      "sha256": "c8467204f81dd7e8e5ad29123b5d01273f509a7331d55bdde6e0a05dbc3a7c51",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_features500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_features500.dll",
+      "sha256": "724a6dd07b09ffbce5f384d21eea30b62f8c53d5f5b729234b7ad92e663e1de3",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_flann500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_flann500.dll",
+      "sha256": "1cadc60f1bedec53245665663768209a67feb3bfc49ce84691fb1672a9ef7ce4",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_geometry500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_geometry500.dll",
+      "sha256": "642679ea6260e7a11560b2c532c72aa932e0eeb55de717e773731ee669b44f8b",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_highgui500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_highgui500.dll",
+      "sha256": "11d07e5b8d86c6d1aa3dea5490c80f7714159be7ea18f17406312e984abc10d3",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_imgcodecs500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_imgcodecs500.dll",
+      "sha256": "82460749076373cf81073c2a374854a6d78362a0c52a0886c8291bcf4973422f",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_imgproc500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_imgproc500.dll",
+      "sha256": "72e542fb4fcba81e75a30eefa708966b3168a144424416092c507a37e666ea1b",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_ml500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_ml500.dll",
+      "sha256": "a2962b72333b039ca48875106b3b839f8ecdcf9a8e6b2b036307225c7e585095",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_objdetect500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_objdetect500.dll",
+      "sha256": "7af553b712e163e09dd7b17b714293cee4fb68da32d318735b05415079873432",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_photo500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_photo500.dll",
+      "sha256": "43c94da5c28d1b92c10cabd867c41334d06685c65aea183542a2f7125051259d",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_ptcloud500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_ptcloud500.dll",
+      "sha256": "31268ee2f8e42b751ad114573fb9ad04a4346462e9de71e0b280241b95786487",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_stereo500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_stereo500.dll",
+      "sha256": "b2f31140874101bb96a7185a61ed997418975770936483cdc20fbe21de61dd48",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_stitching500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_stitching500.dll",
+      "sha256": "e383b3433597a7dee121f1ada6944be5b3036535c27cbd778839019f5f5b41f8",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_video500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_video500.dll",
+      "sha256": "ca6bdf798a8c425183ed119544fcd4278e7b0aab37c21b82ef0eb7e6e17c7ec8",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+      "entry": "runtimes/win-x64/native/opencv_videoio500.dll",
+      "consumerPath": "runtimes/win-x64/native/opencv_videoio500.dll",
+      "sha256": "438fa0e7fe474ee435afaafab46ef63852073625f4c1e4c4aac1ddc0c8b6564e",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": true,
+      "archiveRawSha512MatchesNugetContentHash": false
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261210.15",
+      "entry": "lib/net8.0/JYPPX.CudaSharp.dll",
+      "consumerPath": "JYPPX.CudaSharp.dll",
+      "sha256": "7c9022f14b680d1c8af3cf9171531867f75881837e502f33f821abce399e2179",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": false,
+      "archiveRawSha512MatchesNugetContentHash": true
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261210.15",
+      "entry": "lib/net8.0/JYPPX.Shared.dll",
+      "consumerPath": "JYPPX.Shared.dll",
+      "sha256": "6617e7a7ac40a940d9194ac9b408ceb189ff59c7ba70f7c2f9caa53e3505c1bc",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": false,
+      "archiveRawSha512MatchesNugetContentHash": true
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261210.15",
+      "entry": "lib/net8.0/JYPPX.TensorRtSharp.dll",
+      "consumerPath": "JYPPX.TensorRtSharp.dll",
+      "sha256": "dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": false,
+      "archiveRawSha512MatchesNugetContentHash": true
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261210.15",
+      "entry": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "consumerPath": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "sha256": "e3af11fcebf506cc069eb26866199120e6f9c580167e31c0ef4e9c62c70b609c",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": false,
+      "archiveRawSha512MatchesNugetContentHash": true
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.Tools/4.0.1-dev.20261210.15",
+      "entry": "lib/net8.0/JYPPX.TensorRtSharp.Tools.dll",
+      "consumerPath": "JYPPX.TensorRtSharp.Tools.dll",
+      "sha256": "bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551",
+      "exactPackageBytes": true,
+      "cachePackageBytesMatchFeed": true,
+      "nugetContentHashMatchesRestoredMetadata": true,
+      "signaturePresent": false,
+      "archiveRawSha512MatchesNugetContentHash": true
+    }
+  ]
+}

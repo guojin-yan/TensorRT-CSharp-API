@@ -1,0 +1,130 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:30:02.2544489+00:00",
+  "candidateVersion": "4.0.1-dev.20261209.5",
+  "productSnapshotMatchesCurrent": true,
+  "productSnapshotFileCount": 940,
+  "hosts": [
+    {
+      "consumer": "tools",
+      "sourceFiles": [
+        {
+          "file": "CacheMatrix.cs",
+          "sha256": "4b3af50add7e668b6ef609af9aedf3e86a69a69ff25e1f0033c05d464b5572b4"
+        },
+        {
+          "file": "ClassificationPrecisionSweep.cs",
+          "sha256": "fedda1ff98e99de0527d2e06211796d7bcd782aded600acead294ca53191c970"
+        },
+        {
+          "file": "PerformanceMatrix.cs",
+          "sha256": "f0dd777326d15e9dd041c8723134c6bf30eb82e843fe7514fbce3497a90b5f51"
+        },
+        {
+          "file": "Program.cs",
+          "sha256": "f13845c5bbc77b624eba78242d761cce5f464e74e840a1e5968f419b904d5693"
+        },
+        {
+          "file": "PublicSessionSoak.cs",
+          "sha256": "0a49f51824a22803cea16b81950fef960757d42704b00ebb5ef140a932819e60"
+        },
+        {
+          "file": "RuntimeChecks.cs",
+          "sha256": "1f8eda544c7f798984c773a96e334b23ca3b3dd9dc4107ca38617ca7f8bc1eca"
+        },
+        {
+          "file": "RuntimeSoak.cs",
+          "sha256": "0c32f3b45a0120aadd3fc45147989355e63df10bb565286271117cdc835c7542"
+        },
+        {
+          "file": "SessionLifecycleChecks.cs",
+          "sha256": "04b4516c92bc8899391ade8624a1ddcc88cc5931eb0192c11181d3c9a2c4187a"
+        },
+        {
+          "file": "TaskPrecisionSweep.cs",
+          "sha256": "0c48e49f5b4cdcf76963c3d4d74851f62a5c5fbb60180b9d1de8c74197daee97"
+        }
+      ],
+      "managedFiles": [
+        {
+          "file": "JYPPX.CudaSharp.dll",
+          "sha256": "a6ed16891c13f0016c63c0811a64f9c0991bf94a4a380c82e2048b54f15f2a44"
+        },
+        {
+          "file": "JYPPX.Shared.dll",
+          "sha256": "2b5096601ab962726347c54be676bd2e820dc55c1394e5cad3d505494bc60ab1"
+        },
+        {
+          "file": "JYPPX.TensorRtSharp.dll",
+          "sha256": "762d523459b7c1080d5fbf43a067e04b99dfd58d887f241cd0c0a9050e166ca1"
+        },
+        {
+          "file": "JYPPX.TensorRtSharp.Tools.dll",
+          "sha256": "48d5915e0d6db4dd5024ff5045a5933d73b27d09a24a4f6ea2b587ab2a7d08e7"
+        },
+        {
+          "file": "V401.PackageConsumer.dll",
+          "sha256": "5e64b6269afe4bb8dc02e89bfb88dca30ccc58ea93bc0253184162c7b8f96f74"
+        }
+      ]
+    },
+    {
+      "consumer": "core",
+      "sourceFiles": [
+        {
+          "file": "Program.AllocatorPreflight.cs",
+          "sha256": "14172c1aedfe90542e05a6880f29f281466f058587b4ebadd9932e055a6e8915"
+        },
+        {
+          "file": "Program.BorrowedInputs.cs",
+          "sha256": "5159e7a684f8d071b2c00326962b7f672e18decb4d833e71c9fe4dd49faf88fd"
+        },
+        {
+          "file": "Program.cs",
+          "sha256": "eae44fb4a2ce90e2284b569a117224c3f6a619b2d85769ae42788384fac24ff0"
+        },
+        {
+          "file": "Program.Diagnostics.cs",
+          "sha256": "0dd414f56596b5c16662f4620cb1e13c0ff5e457a15210e093bcd778085c8da8"
+        },
+        {
+          "file": "Program.Dynamic.cs",
+          "sha256": "0d959a79a25baafcc12ef7daf4a4cc2ba3309948da4bd92ea96f8eaac10ed37a"
+        },
+        {
+          "file": "Program.DynamicLifecycle.cs",
+          "sha256": "0684d716662918472487549c4eba99378f9e3b34e7816ee3826de6cc3bb1b3de"
+        },
+        {
+          "file": "Program.Numeric.cs",
+          "sha256": "b923a1d6239c825d04c15a31a374699045ad97bd1a6e04dd2e377673a47d3314"
+        },
+        {
+          "file": "Program.Precision.cs",
+          "sha256": "b4934442b2011c06b2df0bc7ddc4fe5d8cf5687eb7715e0d13af31e060e504c8"
+        }
+      ],
+      "managedFiles": [
+        {
+          "file": "JYPPX.CudaSharp.dll",
+          "sha256": "a6ed16891c13f0016c63c0811a64f9c0991bf94a4a380c82e2048b54f15f2a44"
+        },
+        {
+          "file": "JYPPX.Shared.dll",
+          "sha256": "2b5096601ab962726347c54be676bd2e820dc55c1394e5cad3d505494bc60ab1"
+        },
+        {
+          "file": "JYPPX.TensorRtSharp.dll",
+          "sha256": "762d523459b7c1080d5fbf43a067e04b99dfd58d887f241cd0c0a9050e166ca1"
+        },
+        {
+          "file": "V401.PackageConsumer.dll",
+          "sha256": "0653d5aba5a1d066209e9c1432a36da3332c35c9334b5bc8517971965ec7a9df"
+        }
+      ]
+    }
+  ],
+  "testOnlyHostChangesDoNotRebuildProductPackages": true,
+  "releaseGatesPromoted": false
+}

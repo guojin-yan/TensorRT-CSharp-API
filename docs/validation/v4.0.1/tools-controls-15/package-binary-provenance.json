@@ -1,0 +1,121 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T09:57:20.578271+00:00",
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "checks": [
+    {
+      "consumer": "core",
+      "binary": "JYPPX.Shared.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.Shared.dll",
+      "sha256": "6617e7a7ac40a940d9194ac9b408ceb189ff59c7ba70f7c2f9caa53e3505c1bc",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "core",
+      "binary": "JYPPX.CudaSharp.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.CudaSharp.dll",
+      "sha256": "7c9022f14b680d1c8af3cf9171531867f75881837e502f33f821abce399e2179",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "core",
+      "binary": "JYPPX.TensorRtSharp.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.TensorRtSharp.dll",
+      "sha256": "dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "core",
+      "binary": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1-dev.20261210.15.nupkg",
+      "entry": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "sha256": "c0967ca0da769075d517d95d314fbdd687e080be636538fbc2a56934342e30ce",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "tools",
+      "binary": "JYPPX.Shared.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.Shared.dll",
+      "sha256": "6617e7a7ac40a940d9194ac9b408ceb189ff59c7ba70f7c2f9caa53e3505c1bc",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "tools",
+      "binary": "JYPPX.CudaSharp.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.CudaSharp.dll",
+      "sha256": "7c9022f14b680d1c8af3cf9171531867f75881837e502f33f821abce399e2179",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "tools",
+      "binary": "JYPPX.TensorRtSharp.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.TensorRtSharp.dll",
+      "sha256": "dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "tools",
+      "binary": "JYPPX.TensorRtSharp.Tools.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.TensorRtSharp.Tools.dll",
+      "sha256": "bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "tools",
+      "binary": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1-dev.20261210.15.nupkg",
+      "entry": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "sha256": "c0967ca0da769075d517d95d314fbdd687e080be636538fbc2a56934342e30ce",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "focused-tests",
+      "binary": "JYPPX.Shared.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.Shared.dll",
+      "sha256": "6617e7a7ac40a940d9194ac9b408ceb189ff59c7ba70f7c2f9caa53e3505c1bc",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "focused-tests",
+      "binary": "JYPPX.CudaSharp.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.CudaSharp.dll",
+      "sha256": "7c9022f14b680d1c8af3cf9171531867f75881837e502f33f821abce399e2179",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "focused-tests",
+      "binary": "JYPPX.TensorRtSharp.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.TensorRtSharp.dll",
+      "sha256": "dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a",
+      "exactPackageBytes": true
+    },
+    {
+      "consumer": "focused-tests",
+      "binary": "JYPPX.TensorRtSharp.Tools.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261210.15.nupkg",
+      "entry": "lib/net8.0/JYPPX.TensorRtSharp.Tools.dll",
+      "sha256": "bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551",
+      "exactPackageBytes": true
+    }
+  ],
+  "productProjectReferences": false,
+  "productionNativeOverride": false,
+  "nativeOverrideOnlyForExplicitFaultTestBridge": true,
+  "vendorDllsPackaged": false,
+  "loaderDirectorySetupExplicit": true,
+  "bareLoaderStartupQualified": false,
+  "loaderHookSource": "using System.Runtime.InteropServices;\ninternal static class StartupHook\n{\n    [DllImport(\"kernel32.dll\", SetLastError=true)] private static extern bool SetDefaultDllDirectories(uint flags);\n    [DllImport(\"kernel32.dll\", CharSet=CharSet.Unicode, SetLastError=true)] private static extern IntPtr AddDllDirectory(string path);\n    public static void Initialize()\n    {\n        if (!OperatingSystem.IsWindows()) return;\n        if (!SetDefaultDllDirectories(0x1000)) throw new InvalidOperationException(\"Fixture loader configuration failed.\");\n        foreach(string name in new[]{\"JYPPX_TENSORRT_ROOT\",\"JYPPX_CUDA_ROOT\",\"JYPPX_CUDNN_ROOT\"})\n        {\n            string? root=Environment.GetEnvironmentVariable(name);\n            if(string.IsNullOrWhiteSpace(root))continue;\n            foreach(string leaf in new[]{\"bin\",\"lib\"})\n            {\n                string directory=Path.Combine(root,leaf);\n                if(Directory.Exists(directory)&&AddDllDirectory(directory)==IntPtr.Zero)throw new InvalidOperationException(\"Fixture dependency directory failed: \"+directory);\n            }\n        }\n    }\n}",
+  "loaderHookSourceSha256": "b94d76388cbc55ddb690d447293cd18031953852a43428eb5f2b7acc4052513c",
+  "loaderHookDllSha256": "c820673db88037fa8240831ac42c035b1ac2161181005117b6c78791d8bdfe86"
+}

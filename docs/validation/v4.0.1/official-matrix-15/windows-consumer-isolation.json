@@ -1,0 +1,98 @@
+{
+  "allNewOutputsOnEDrive": true,
+  "packageSources": [
+    "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\feed"
+  ],
+  "bareLoaderStartupQualified": false,
+  "libraries": [
+    "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261210.15",
+    "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261210.15",
+    "JYPPX.TensorRT.CSharp.API.Tools/4.0.1-dev.20261210.15"
+  ],
+  "privateLoaderSourceSha256": "a6b62eb3dbfce40f46bdb66e6978c9888cf29a918319498216c5679697210649",
+  "status": "passed-build-not-runtime",
+  "recordedAtUtc": "2026-12-10T11:49:58.1273618+00:00",
+  "productNativeOverride": false,
+  "candidate": "4.0.1-dev.20261210.15",
+  "startupHooks": false,
+  "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\windows-consumer",
+  "explicitInstalledVendorDllDirectories": true,
+  "projectReferences": false,
+  "cache": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\windows-packages",
+  "startedWithEmptyCache": true,
+  "sourceFiles": [
+    {
+      "sha256": "34d69cf90c5ea7531b536d8d84d1327d241fe93affeb39210cc5de8d6ed7963e",
+      "path": "smoke/Yolo26BuildSmokeRunner/BudgetDiagnosticChecks.cs"
+    },
+    {
+      "sha256": "e9549fe9ed64b2e3f3be87f7c78e096ab794449640fec20c18b4815a8cfea122",
+      "path": "smoke/Yolo26BuildSmokeRunner/CacheInitializationFixture.cs"
+    },
+    {
+      "sha256": "a00d83741e8ed5185c3eab53a4ccd4cba13e61197fafca527dbc8c9009e86dfa",
+      "path": "smoke/Yolo26BuildSmokeRunner/CacheInitializationOrderChecks.cs"
+    },
+    {
+      "sha256": "4b3af50add7e668b6ef609af9aedf3e86a69a69ff25e1f0033c05d464b5572b4",
+      "path": "smoke/Yolo26BuildSmokeRunner/CacheMatrix.cs"
+    },
+    {
+      "sha256": "fedda1ff98e99de0527d2e06211796d7bcd782aded600acead294ca53191c970",
+      "path": "smoke/Yolo26BuildSmokeRunner/ClassificationPrecisionSweep.cs"
+    },
+    {
+      "sha256": "fb220815b7d89e998a2e3b3f05df0a33bf849d0612fd7be0f588661ee9c64ab2",
+      "path": "smoke/Yolo26BuildSmokeRunner/ControlInputChecks.cs"
+    },
+    {
+      "sha256": "eb0e84351b563eb07fede38a69109d69499c3a44f8bfc52c217a0ddd7b3d0db1",
+      "path": "smoke/Yolo26BuildSmokeRunner/ControlInputFixture.cs"
+    },
+    {
+      "sha256": "1496152aabf4db3afa9044cc0e97db7cc7fcc741620937b10ca9790283af390e",
+      "path": "smoke/Yolo26BuildSmokeRunner/OfflineConsumerChecks.cs"
+    },
+    {
+      "sha256": "d1afc1006b49edbbc95d657d087e129c6837993d978ce8aea9317652938906ad",
+      "path": "smoke/Yolo26BuildSmokeRunner/PerformanceMatrix.cs"
+    },
+    {
+      "sha256": "f93f0b399760d2c529cd9cdc8963fb8a440262affcd54182ee7ffff29e585d90",
+      "path": "smoke/Yolo26BuildSmokeRunner/PrecisionObservations.cs"
+    },
+    {
+      "sha256": "3410d89a0a907fed06fea4d55c9bea1721fd471278b98eb06cac1df27388309d",
+      "path": "smoke/Yolo26BuildSmokeRunner/Program.cs"
+    },
+    {
+      "sha256": "0a49f51824a22803cea16b81950fef960757d42704b00ebb5ef140a932819e60",
+      "path": "smoke/Yolo26BuildSmokeRunner/PublicSessionSoak.cs"
+    },
+    {
+      "sha256": "42edf202ad5096295c59fd0b2269aefb1ddca051c3e50e291c80a0049368ea9f",
+      "path": "smoke/Yolo26BuildSmokeRunner/ResultValidationRecoveryChecks.cs"
+    },
+    {
+      "sha256": "4cf5b37be987403be39346e15ca6adff201d16fc627a68aff4c73e7db03764d4",
+      "path": "smoke/Yolo26BuildSmokeRunner/RuntimeChecks.cs"
+    },
+    {
+      "sha256": "0c32f3b45a0120aadd3fc45147989355e63df10bb565286271117cdc835c7542",
+      "path": "smoke/Yolo26BuildSmokeRunner/RuntimeSoak.cs"
+    },
+    {
+      "sha256": "04b4516c92bc8899391ade8624a1ddcc88cc5931eb0192c11181d3c9a2c4187a",
+      "path": "smoke/Yolo26BuildSmokeRunner/SessionLifecycleChecks.cs"
+    },
+    {
+      "sha256": "0c48e49f5b4cdcf76963c3d4d74851f62a5c5fbb60180b9d1de8c74197daee97",
+      "path": "smoke/Yolo26BuildSmokeRunner/TaskPrecisionSweep.cs"
+    },
+    {
+      "sha256": "b70e1a7fc4a2f5d78e631416f8ac9a769b1e7729a62f42f027026ae531ffe3b1",
+      "path": "smoke/Yolo26BuildSmokeRunner/TimingEnvironmentChecks.cs"
+    }
+  ],
+  "schemaVersion": 1
+}

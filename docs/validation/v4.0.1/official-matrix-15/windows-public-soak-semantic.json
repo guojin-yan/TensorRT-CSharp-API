@@ -1,0 +1,760 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T12:47:10.8153937+00:00",
+  "status": "passed",
+  "task": "semantic",
+  "iterations": 1000,
+  "completed": 1000,
+  "warmup": 32,
+  "shapeSequence": [
+    {
+      "fixture": "semantic.00.min.json",
+      "shape": [
+        32,
+        32
+      ]
+    },
+    {
+      "fixture": "semantic.01.opt.json",
+      "shape": [
+        640,
+        640
+      ]
+    },
+    {
+      "fixture": "semantic.02.max.json",
+      "shape": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "fixture": "semantic.03.return-min.json",
+      "shape": [
+        32,
+        32
+      ]
+    },
+    {
+      "fixture": "semantic.04.zero.json",
+      "shape": [
+        640,
+        640
+      ]
+    },
+    {
+      "fixture": "semantic.10.landscape-non32.json",
+      "shape": [
+        35,
+        67
+      ]
+    },
+    {
+      "fixture": "semantic.11.portrait-non32.json",
+      "shape": [
+        67,
+        35
+      ]
+    },
+    {
+      "fixture": "semantic.12.white-square-non32.json",
+      "shape": [
+        641,
+        641
+      ]
+    },
+    {
+      "fixture": "semantic.13.noise-non32.json",
+      "shape": [
+        257,
+        513
+      ]
+    }
+  ],
+  "publicSynchronousRun": true,
+  "referenceChecks": [
+    {
+      "fixture": "semantic.00.min.json",
+      "validation": {
+        "onnxRuntime": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 2,
+              "intersection": 1023,
+              "union": 1023,
+              "iou": 1
+            },
+            {
+              "classId": 13,
+              "intersection": 1,
+              "union": 1,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "pytorch": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 2,
+              "intersection": 1023,
+              "union": 1023,
+              "iou": 1
+            },
+            {
+              "classId": 13,
+              "intersection": 1,
+              "union": 1,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "semantic.01.opt.json",
+      "validation": {
+        "onnxRuntime": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "intersection": 117685,
+              "union": 117685,
+              "iou": 1
+            },
+            {
+              "classId": 1,
+              "intersection": 5345,
+              "union": 5345,
+              "iou": 1
+            },
+            {
+              "classId": 2,
+              "intersection": 79931,
+              "union": 79931,
+              "iou": 1
+            },
+            {
+              "classId": 5,
+              "intersection": 2137,
+              "union": 2137,
+              "iou": 1
+            },
+            {
+              "classId": 6,
+              "intersection": 2,
+              "union": 2,
+              "iou": 1
+            },
+            {
+              "classId": 7,
+              "intersection": 2643,
+              "union": 2643,
+              "iou": 1
+            },
+            {
+              "classId": 8,
+              "intersection": 18191,
+              "union": 18191,
+              "iou": 1
+            },
+            {
+              "classId": 11,
+              "intersection": 59693,
+              "union": 59693,
+              "iou": 1
+            },
+            {
+              "classId": 13,
+              "intersection": 4081,
+              "union": 4081,
+              "iou": 1
+            },
+            {
+              "classId": 15,
+              "intersection": 3298,
+              "union": 3298,
+              "iou": 1
+            },
+            {
+              "classId": 16,
+              "intersection": 116594,
+              "union": 116594,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "pytorch": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "intersection": 117685,
+              "union": 117685,
+              "iou": 1
+            },
+            {
+              "classId": 1,
+              "intersection": 5345,
+              "union": 5345,
+              "iou": 1
+            },
+            {
+              "classId": 2,
+              "intersection": 79931,
+              "union": 79931,
+              "iou": 1
+            },
+            {
+              "classId": 5,
+              "intersection": 2137,
+              "union": 2137,
+              "iou": 1
+            },
+            {
+              "classId": 6,
+              "intersection": 2,
+              "union": 2,
+              "iou": 1
+            },
+            {
+              "classId": 7,
+              "intersection": 2643,
+              "union": 2643,
+              "iou": 1
+            },
+            {
+              "classId": 8,
+              "intersection": 18191,
+              "union": 18191,
+              "iou": 1
+            },
+            {
+              "classId": 11,
+              "intersection": 59693,
+              "union": 59693,
+              "iou": 1
+            },
+            {
+              "classId": 13,
+              "intersection": 4081,
+              "union": 4081,
+              "iou": 1
+            },
+            {
+              "classId": 15,
+              "intersection": 3298,
+              "union": 3298,
+              "iou": 1
+            },
+            {
+              "classId": 16,
+              "intersection": 116594,
+              "union": 116594,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "semantic.02.max.json",
+      "validation": {
+        "onnxRuntime": {
+          "pixelAgreement": 0.9999997615814209,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "intersection": 1195782,
+              "union": 1195782,
+              "iou": 1
+            },
+            {
+              "classId": 1,
+              "intersection": 51851,
+              "union": 51851,
+              "iou": 1
+            },
+            {
+              "classId": 2,
+              "intersection": 812061,
+              "union": 812061,
+              "iou": 1
+            },
+            {
+              "classId": 5,
+              "intersection": 14883,
+              "union": 14883,
+              "iou": 1
+            },
+            {
+              "classId": 7,
+              "intersection": 30029,
+              "union": 30030,
+              "iou": 0.9999666999667
+            },
+            {
+              "classId": 8,
+              "intersection": 188988,
+              "union": 188988,
+              "iou": 1
+            },
+            {
+              "classId": 11,
+              "intersection": 601768,
+              "union": 601768,
+              "iou": 1
+            },
+            {
+              "classId": 13,
+              "intersection": 75674,
+              "union": 75674,
+              "iou": 1
+            },
+            {
+              "classId": 16,
+              "intersection": 1223267,
+              "union": 1223268,
+              "iou": 0.9999991825176494
+            }
+          ],
+          "meanIoU": 0.9999962091649278
+        },
+        "pytorch": {
+          "pixelAgreement": 0.9999997615814209,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "intersection": 1195782,
+              "union": 1195782,
+              "iou": 1
+            },
+            {
+              "classId": 1,
+              "intersection": 51851,
+              "union": 51851,
+              "iou": 1
+            },
+            {
+              "classId": 2,
+              "intersection": 812061,
+              "union": 812061,
+              "iou": 1
+            },
+            {
+              "classId": 5,
+              "intersection": 14883,
+              "union": 14883,
+              "iou": 1
+            },
+            {
+              "classId": 7,
+              "intersection": 30029,
+              "union": 30030,
+              "iou": 0.9999666999667
+            },
+            {
+              "classId": 8,
+              "intersection": 188988,
+              "union": 188988,
+              "iou": 1
+            },
+            {
+              "classId": 11,
+              "intersection": 601768,
+              "union": 601768,
+              "iou": 1
+            },
+            {
+              "classId": 13,
+              "intersection": 75674,
+              "union": 75674,
+              "iou": 1
+            },
+            {
+              "classId": 16,
+              "intersection": 1223267,
+              "union": 1223268,
+              "iou": 0.9999991825176494
+            }
+          ],
+          "meanIoU": 0.9999962091649278
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "semantic.03.return-min.json",
+      "validation": {
+        "onnxRuntime": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 2,
+              "intersection": 1023,
+              "union": 1023,
+              "iou": 1
+            },
+            {
+              "classId": 13,
+              "intersection": 1,
+              "union": 1,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "pytorch": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 2,
+              "intersection": 1023,
+              "union": 1023,
+              "iou": 1
+            },
+            {
+              "classId": 13,
+              "intersection": 1,
+              "union": 1,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "semantic.04.zero.json",
+      "validation": {
+        "onnxRuntime": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 2,
+              "intersection": 409600,
+              "union": 409600,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "pytorch": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 2,
+              "intersection": 409600,
+              "union": 409600,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "semantic.10.landscape-non32.json",
+      "validation": {
+        "onnxRuntime": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "intersection": 245,
+              "union": 245,
+              "iou": 1
+            },
+            {
+              "classId": 2,
+              "intersection": 2054,
+              "union": 2054,
+              "iou": 1
+            },
+            {
+              "classId": 13,
+              "intersection": 46,
+              "union": 46,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "pytorch": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "intersection": 245,
+              "union": 245,
+              "iou": 1
+            },
+            {
+              "classId": 2,
+              "intersection": 2054,
+              "union": 2054,
+              "iou": 1
+            },
+            {
+              "classId": 13,
+              "intersection": 46,
+              "union": 46,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "semantic.11.portrait-non32.json",
+      "validation": {
+        "onnxRuntime": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "intersection": 14,
+              "union": 14,
+              "iou": 1
+            },
+            {
+              "classId": 1,
+              "intersection": 1,
+              "union": 1,
+              "iou": 1
+            },
+            {
+              "classId": 2,
+              "intersection": 1558,
+              "union": 1558,
+              "iou": 1
+            },
+            {
+              "classId": 13,
+              "intersection": 772,
+              "union": 772,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "pytorch": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "intersection": 14,
+              "union": 14,
+              "iou": 1
+            },
+            {
+              "classId": 1,
+              "intersection": 1,
+              "union": 1,
+              "iou": 1
+            },
+            {
+              "classId": 2,
+              "intersection": 1558,
+              "union": 1558,
+              "iou": 1
+            },
+            {
+              "classId": 13,
+              "intersection": 772,
+              "union": 772,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "semantic.12.white-square-non32.json",
+      "validation": {
+        "onnxRuntime": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 2,
+              "intersection": 410881,
+              "union": 410881,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "pytorch": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 2,
+              "intersection": 410881,
+              "union": 410881,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "semantic.13.noise-non32.json",
+      "validation": {
+        "onnxRuntime": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 3,
+              "intersection": 68,
+              "union": 68,
+              "iou": 1
+            },
+            {
+              "classId": 8,
+              "intersection": 131773,
+              "union": 131773,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "pytorch": {
+          "pixelAgreement": 1,
+          "perClassIoU": [
+            {
+              "classId": 3,
+              "intersection": 68,
+              "union": 68,
+              "iou": 1
+            },
+            {
+              "classId": 8,
+              "intersection": 131773,
+              "union": 131773,
+              "iou": 1
+            }
+          ],
+          "meanIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    }
+  ],
+  "CacheKey": "b2f719805de2b8c4c5086152a8fa1945c3c9dfccc5cc32dd292926de3b9798b1",
+  "EngineSha256": "47dd8899386a3ed6d38b08bd6eab1a25cf67ae14a3dee89da252b89bad7901ab",
+  "canonicalIdentity": "{\u0022contractSha256\u0022:\u00222c325fc83fe00058292be2291beaec20bea75606f5793b41ce73b8513eeb2a2e\u0022,\u0022controls\u0022:[],\u0022environment\u0022:{\u0022architecture\u0022:\u0022X64\u0022,\u0022bridgeAbiVersion\u0022:1,\u0022builderOptimizationLevel\u0022:3,\u0022coreAssemblySha256\u0022:\u0022dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a\u0022,\u0022coreVersion\u0022:\u00224.0.1-dev.20261210.15\u0022,\u0022cudaDriver\u0022:12090,\u0022cudaRuntime\u0022:12090,\u0022cudaVersion\u0022:\u00224.0.1-dev.20261210.15\u0022,\u0022fp16ConvolutionLayers\u0022:[],\u0022fp16LayerSelection\u0022:\u0022none\u0022,\u0022gpu\u0022:{\u0022Major\u0022:8,\u0022Minor\u0022:6,\u0022Name\u0022:\u0022NVIDIA GeForce RTX 3060 Laptop GPU\u0022,\u0022TotalGlobalMemory\u0022:6441926656},\u0022nativeBridgeSha256\u0022:\u0022e3af11fcebf506cc069eb26866199120e6f9c580167e31c0ef4e9c62c70b609c\u0022,\u0022os\u0022:\u0022Microsoft Windows 10.0.26300\u0022,\u0022plugins\u0022:[],\u0022precision\u0022:\u0022fp32\u0022,\u0022precisionPolicy\u0022:{\u0022nvidiaTf32Override\u0022:null,\u0022schemaVersion\u0022:1,\u0022tf32Allowed\u0022:false},\u0022tacticSources\u0022:\u0022TensorRT-default\u0022,\u0022tensorRt\u0022:{\u0022apiLine\u0022:\u0022TensorRt10\u0022,\u0022build\u0022:33,\u0022inferLibVersion\u0022:101100,\u0022major\u0022:10,\u0022minor\u0022:11,\u0022onnxParserVersion\u0022:100,\u0022patch\u0022:0},\u0022tf32\u0022:false,\u0022toolsAssemblySha256\u0022:\u0022bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551\u0022,\u0022toolsVersion\u0022:\u00224.0.1-dev.20261210.15\u0022,\u0022workspaceBytes\u0022:536870912},\u0022onnxSha256\u0022:\u0022edeaf686a9040be8bc9cb52ab45bda6020ae154c7e9c17fdad0a74a2f3464f04\u0022,\u0022profile\u0022:{\u0022max\u0022:[1,2048,2048,3],\u0022min\u0022:[1,32,32,3],\u0022opt\u0022:[1,640,640,3]},\u0022schemaVersion\u0022:3,\u0022timingCacheInputSha256\u0022:\u0022\u0022}",
+  "hostRunMeanMilliseconds": 10.449110500000003,
+  "hostRunMaximumMilliseconds": 50.8118,
+  "quantiles": [
+    {
+      "probability": 0.5,
+      "exactMilliseconds": 7.372,
+      "interval": {
+        "LowerMilliseconds": 7.3547517932329995,
+        "UpperMilliseconds": 7.648941864962319,
+        "Rank": 500
+      }
+    },
+    {
+      "probability": 0.9,
+      "exactMilliseconds": 21.0235,
+      "interval": {
+        "LowerMilliseconds": 20.390827121051714,
+        "UpperMilliseconds": 21.206460205893784,
+        "Rank": 900
+      }
+    },
+    {
+      "probability": 0.95,
+      "exactMilliseconds": 43.3499,
+      "interval": {
+        "LowerMilliseconds": 42.960397317817254,
+        "UpperMilliseconds": 44.678813210529945,
+        "Rank": 950
+      }
+    },
+    {
+      "probability": 0.99,
+      "exactMilliseconds": 45.6199,
+      "interval": {
+        "LowerMilliseconds": 44.678813210529945,
+        "UpperMilliseconds": 46.46596573895115,
+        "Rank": 990
+      }
+    }
+  ],
+  "histogramBuckets": 512,
+  "managedBytesInRun": 4345979992,
+  "peakLiveOutputBytes": 16777727,
+  "nativeOutputAllocationEvents": 3,
+  "loadedModelFileRemovedBeforeSession": true,
+  "repeatedSummaryExports": 10,
+  "releasedOutputSnapshots": {
+    "class_map": {
+      "Line": 10,
+      "OwnerId": 1,
+      "InvocationCount": 2082,
+      "NotifyShapeCount": 1041,
+      "ReallocateOutputCount": 1041,
+      "FailureCount": 0,
+      "InFlightCallbackCount": 0,
+      "MaxInFlightCallbackCount": 1,
+      "AttachCount": 1,
+      "DetachCount": 1,
+      "AllocationCount": 3,
+      "ReuseCount": 1038,
+      "ReleaseCount": 3,
+      "LiveAllocationCount": 0,
+      "LiveAllocationBytes": 0,
+      "PeakLiveAllocationBytes": 18416638,
+      "LastRequestedSize": 0,
+      "LastAlignment": 0,
+      "LastStatus": 0,
+      "IsAttached": false,
+      "LastCallbackSucceeded": true,
+      "LastAllocationSucceeded": true,
+      "LastHadCurrentMemory": false,
+      "LastHadStream": false,
+      "LastCallbackKind": 1,
+      "TensorName": "class_map",
+      "ShapeDimensions": [
+        1,
+        32,
+        32
+      ],
+      "Diagnostic": "Native output allocator detached after CUDA work completed and released all owned allocations.",
+      "NativePointerExposed": false,
+      "RealCallbackRuntime": true,
+      "RuntimeEvidenceKind": "local-tensorrt-output-allocator-runtime"
+    }
+  },
+  "allocatorCallbacks": {
+    "class_map": {
+      "Synchronous": 0,
+      "Asynchronous": 1041,
+      "NondefaultAsyncStreams": 1041
+    }
+  },
+  "retainedResultsIndependent": true,
+  "initialWorkingSetBytes": 314093568,
+  "finalWorkingSetBytes": 632160256,
+  "counterScope": "Native output allocators only; vendor Context/Engine allocations are not included. Host timing covers public Run including readback/materialization; per-stage CUDA events are in the separate explicit-buffer soak.",
+  "failure": null,
+  "releaseGatesPromoted": false
+}

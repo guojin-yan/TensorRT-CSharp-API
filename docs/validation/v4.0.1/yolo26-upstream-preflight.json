@@ -1,0 +1,126 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-07T03:30:46.1364475+00:00",
+  "status": "assets-verified-contracts-pending",
+  "upstream": {
+    "owner": "ultralytics",
+    "repository": "https://github.com/ultralytics/ultralytics",
+    "version": "8.4.120",
+    "tagObject": "f61c4cddb86b52ab46e885f707400744cd679226",
+    "commit": "b103ba8d0944bfd8de69bfded9778ac5daadd956",
+    "snapshotDate": "2026-08-14"
+  },
+  "officialAssetsRelease": "v8.4.0",
+  "packageArtifacts": [
+    {
+      "filename": "ultralytics-8.4.120-py3-none-any.whl",
+      "url": "https://files.pythonhosted.org/packages/cd/d2/cdbb826de49f2c000808b9ed8d43dd779618f0e4387f5b06521db2c4033b/ultralytics-8.4.120-py3-none-any.whl",
+      "sha256": "d1872e5ee295c5cdbcdd1309199f2326b4d3c72a871af272bf6218e4d747ee72"
+    },
+    {
+      "filename": "ultralytics-8.4.120.tar.gz",
+      "url": "https://files.pythonhosted.org/packages/7a/d7/bee7f5a1bd6bcecaf173eca5fdc092cfa79fd39001a96ff272c88eefc710/ultralytics-8.4.120.tar.gz",
+      "sha256": "e6eec3adfcbe8623360d3eea949e98a0d143d00f4cdf72d130b013f5c11ed19c"
+    }
+  ],
+  "models": [
+    {
+      "task": "detect",
+      "model": "yolo26n.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt",
+      "sizeBytes": 5544453,
+      "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "githubAdvertisedSha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "downloadVerified": true,
+      "runtimeStatus": "pending",
+      "onnxContractStatus": "pending"
+    },
+    {
+      "task": "segment",
+      "model": "yolo26n-seg.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.pt",
+      "sizeBytes": 6719965,
+      "sha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+      "githubAdvertisedSha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+      "downloadVerified": true,
+      "runtimeStatus": "pending",
+      "onnxContractStatus": "pending"
+    },
+    {
+      "task": "semantic",
+      "model": "yolo26n-sem.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-sem.pt",
+      "sizeBytes": 3487283,
+      "sha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+      "githubAdvertisedSha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+      "downloadVerified": true,
+      "runtimeStatus": "pending",
+      "onnxContractStatus": "pending"
+    },
+    {
+      "task": "depth",
+      "model": "yolo26n-depth.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-depth.pt",
+      "sizeBytes": 12998295,
+      "sha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+      "githubAdvertisedSha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+      "downloadVerified": true,
+      "runtimeStatus": "pending",
+      "onnxContractStatus": "pending"
+    },
+    {
+      "task": "classify",
+      "model": "yolo26n-cls.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-cls.pt",
+      "sizeBytes": 5786434,
+      "sha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+      "githubAdvertisedSha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+      "downloadVerified": true,
+      "runtimeStatus": "pending",
+      "onnxContractStatus": "pending"
+    },
+    {
+      "task": "pose",
+      "model": "yolo26n-pose.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-pose.pt",
+      "sizeBytes": 7878574,
+      "sha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+      "githubAdvertisedSha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+      "downloadVerified": true,
+      "runtimeStatus": "pending",
+      "onnxContractStatus": "pending"
+    },
+    {
+      "task": "obb",
+      "model": "yolo26n-obb.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-obb.pt",
+      "sizeBytes": 5907357,
+      "sha256": "6f51c78197aacda4a33be77294065a9001675fb893f56227a179731b53dbd2b0",
+      "githubAdvertisedSha256": "6f51c78197aacda4a33be77294065a9001675fb893f56227a179731b53dbd2b0",
+      "downloadVerified": true,
+      "runtimeStatus": "pending",
+      "onnxContractStatus": "pending"
+    }
+  ],
+  "failure": null,
+  "temporaryDirectoryRemoved": true,
+  "license": {
+    "redistributionPerformed": false,
+    "codeAndModelTerms": "AGPL-3.0 / Ultralytics commercial licensing; review pending"
+  },
+  "pending": [
+    "python-torch-onnx-onnxruntime-environment-lock",
+    "seven-uint8-nhwc-end-to-end-export-wrappers",
+    "onnx-checker-and-onnxruntime-reference",
+    "tensorrt-10.11-parser-build-reload",
+    "license-review"
+  ],
+  "canPromoteSevenTaskGate": false
+}

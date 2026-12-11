@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:47:01.7127065+00:00",
+  "productSnapshotFileCount": 940,
+  "productSourceUnchanged": true,
+  "runtimeReferenceFiles": 685,
+  "runtimeReferenceHashesUnchanged": true,
+  "protectedUserFiles": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-004-onnx-build-and-run - 副本.md",
+      "sha256": "39eb1417296e10d1a365d446f64657fb0eef486648e394fc8620ec2f49371915",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-005-refitted-plan - 副本.md",
+      "sha256": "c124c4dbdd66c62695ed896a229e1cb5d65e055a7f48b55a9e02ac97f9d0ce5d",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-006-cuda-runtime-compilation - 副本.md",
+      "sha256": "e4a12a0992370570db00b558dd65a2bde837a0c51db6c98cc695f25d6a0cf877",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-007-cuda-multistream - 副本.md",
+      "sha256": "5e3ed9f93fea3e241eb1c7b364e635efc197983c7ce1e315538a240785899fa3",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-008-callback-lifecycle - 副本.md",
+      "sha256": "927cd3f776ccba00d2840d245da43ec16e537b22fd5aa9effc85f597659ab4ac",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-009-resnet18-classification - 副本.md",
+      "sha256": "4ac7484bcbb5e0bce9eeac25a16c81c1b8cb3c1287569e149e8c6f08ae17da68",
+      "unchanged": true
+    }
+  ],
+  "sourceState": "Uncommitted working tree; candidate-build.json records actual tested product files, Git HEAD is the base commit",
+  "baseCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "tagCreated": false,
+  "packagesPublished": false
+}

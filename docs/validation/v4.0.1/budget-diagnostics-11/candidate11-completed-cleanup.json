@@ -1,0 +1,13 @@
+{
+  "reportsPreserved": true,
+  "processes": 0,
+  "schemaVersion": 1,
+  "owner": "df14e42593d943e092fff68fb542a348",
+  "status": "passed",
+  "absolutePathAndOwnerVerified": true,
+  "bytesReclaimed": 1959543097.0,
+  "removed": true,
+  "links": 0,
+  "files": 5118,
+  "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\candidate"
+}

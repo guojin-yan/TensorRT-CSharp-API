@@ -38,6 +38,18 @@ public static class YoloVisionCommand
             throw new ArgumentNullException(nameof(args));
         }
 
+        if (SampleCommandLine.HasSwitch(args, "--yolo26"))
+        {
+#if JYPPX_YOLO26_TOOLS || JYPPX_PROJECT_QUALITY_SOURCE_HOST
+            return Yolo26Command.Run(args);
+#else
+            Console.Error.WriteLine("YOLO26 requires a build with the optional 4.0.1 Tools module.");
+            return 2;
+#endif
+        }
+
+        Console.WriteLine("YoloVision Pipeline=legacy-host-postprocess");
+
         if (SampleCommandLine.HasSwitch(args, "--help"))
         {
             PrintUsage();

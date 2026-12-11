@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "status": "host-environment-failure",
+  "containerId": "216ee42f7390ba670a8ff37c889cd850528e75d891ffa9d993b3f847a7e00636",
+  "exitCode": 1,
+  "rootReadOnly": true,
+  "network": "none",
+  "writableLayerBytes": 20480,
+  "reason": "NuGet first-use named mutex failed with temporary IPC state on the NTFS bind mount; move IPC to bounded RAM tmpfs and isolate XDG data/config on E:",
+  "productTestsExecuted": false,
+  "sourceUnchanged": true,
+  "removed": true
+}

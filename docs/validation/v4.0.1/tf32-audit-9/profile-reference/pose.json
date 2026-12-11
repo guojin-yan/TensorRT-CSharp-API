@@ -1,0 +1,307 @@
+{
+  "task": "pose",
+  "status": "ort-reference-passed",
+  "modelSha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+  "opset": 20,
+  "upstreamAutomaticOpset": 22,
+  "opsetSelectionReason": "TorchScript supported-symbolic ceiling 20",
+  "onnxSha256": "c1d6e2b1ab44413331f60af485be8c97b4a52a05c11c2b5cbb1ef21c593325f2",
+  "sizeBytes": 12104307,
+  "contractSha256": "711b616f66ae052ab287d7738a436277dbb18d1b1c7f5d00a3d527117ee97aff",
+  "graphSignatureSha256": "6d1639e49b8d965ba1185bc3f10bd41885202aaffbfd8c834401490d54025757",
+  "operators": [
+    "ai.onnx::Add",
+    "ai.onnx::Cast",
+    "ai.onnx::Concat",
+    "ai.onnx::Constant",
+    "ai.onnx::ConstantOfShape",
+    "ai.onnx::Conv",
+    "ai.onnx::Div",
+    "ai.onnx::Equal",
+    "ai.onnx::Expand",
+    "ai.onnx::Flatten",
+    "ai.onnx::Floor",
+    "ai.onnx::Gather",
+    "ai.onnx::GatherElements",
+    "ai.onnx::Greater",
+    "ai.onnx::GreaterOrEqual",
+    "ai.onnx::Identity",
+    "ai.onnx::Less",
+    "ai.onnx::MatMul",
+    "ai.onnx::Max",
+    "ai.onnx::MaxPool",
+    "ai.onnx::Min",
+    "ai.onnx::Mod",
+    "ai.onnx::Mul",
+    "ai.onnx::Or",
+    "ai.onnx::Pad",
+    "ai.onnx::Range",
+    "ai.onnx::ReduceMax",
+    "ai.onnx::ReduceMin",
+    "ai.onnx::ReduceSum",
+    "ai.onnx::Reshape",
+    "ai.onnx::Resize",
+    "ai.onnx::Round",
+    "ai.onnx::Shape",
+    "ai.onnx::Sigmoid",
+    "ai.onnx::Slice",
+    "ai.onnx::Softmax",
+    "ai.onnx::Split",
+    "ai.onnx::Sub",
+    "ai.onnx::TopK",
+    "ai.onnx::Transpose",
+    "ai.onnx::Unsqueeze",
+    "ai.onnx::Where"
+  ],
+  "nodeCount": 777,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "num_detections",
+      "dtype": "INT32",
+      "shape": [
+        1
+      ],
+      "maximumElements": 1,
+      "maximumBytes": 4
+    },
+    {
+      "name": "boxes",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        100,
+        4
+      ],
+      "maximumElements": 400,
+      "maximumBytes": 1600
+    },
+    {
+      "name": "scores",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        100
+      ],
+      "maximumElements": 100,
+      "maximumBytes": 400
+    },
+    {
+      "name": "class_ids",
+      "dtype": "INT32",
+      "shape": [
+        1,
+        100
+      ],
+      "maximumElements": 100,
+      "maximumBytes": 400
+    },
+    {
+      "name": "keypoints",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        100,
+        17,
+        3
+      ],
+      "maximumElements": 5100,
+      "maximumBytes": 20400
+    }
+  ],
+  "onnxChecker": "passed",
+  "references": [
+    {
+      "case": "pose.00.min",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "decodedRgbSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0,
+          "minimumBoxIoU": 1.0,
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 0.0,
+          "maximumKeypointConfidenceError": 0.0
+        },
+        "passed": true
+      },
+      "actualDetectionCount": 0,
+      "zeroImage": false,
+      "kind": "min",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "pose.01.opt",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "decodedRgbSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 1.1920928955078125e-07,
+          "minimumBoxIoU": 0.9999992251396179,
+          "worstBox": {
+            "index": 2,
+            "actual": [
+              177.99136352539062,
+              238.2053985595703,
+              271.903564453125,
+              511.3348388671875
+            ],
+            "expected": [
+              177.99136352539062,
+              238.2054443359375,
+              271.9035339355469,
+              511.33477783203125
+            ]
+          },
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 8.63167442730628e-05,
+          "maximumKeypointConfidenceError": 4.470348358154297e-06
+        },
+        "passed": true
+      },
+      "actualDetectionCount": 4,
+      "zeroImage": false,
+      "kind": "opt",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "pose.02.max",
+      "inputShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "decodedRgbSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 2.384185791015625e-07,
+          "minimumBoxIoU": 0.9999988675117493,
+          "worstBox": {
+            "index": 0,
+            "actual": [
+              1700.425048828125,
+              739.1674194335938,
+              2048.0,
+              1670.6484375
+            ],
+            "expected": [
+              1700.4248046875,
+              739.1673583984375,
+              2048.0,
+              1670.648193359375
+            ]
+          },
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 0.00027295752079226077,
+          "maximumKeypointConfidenceError": 1.9371509552001953e-06
+        },
+        "passed": true
+      },
+      "actualDetectionCount": 4,
+      "zeroImage": false,
+      "kind": "max",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "pose.03.return-min",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "decodedRgbSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0,
+          "minimumBoxIoU": 1.0,
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 0.0,
+          "maximumKeypointConfidenceError": 0.0
+        },
+        "passed": true
+      },
+      "actualDetectionCount": 0,
+      "zeroImage": false,
+      "kind": "return-min",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "pose.04.zero",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "decodedRgbSha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 0.0,
+          "minimumBoxIoU": 1.0,
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 0.0,
+          "maximumKeypointConfidenceError": 0.0
+        },
+        "passed": true
+      },
+      "actualDetectionCount": 0,
+      "zeroImage": true,
+      "kind": "zero",
+      "randomSeed": null,
+      "sourceFileSha256": null
+    }
+  ],
+  "tensorrt": {
+    "status": "pending"
+  },
+  "operatorConclusion": "profile-reference-pending",
+  "inputMatrix": "min-opt-max-min-zero-opt",
+  "baselineReportSha256": "35adb012f5d45e8c79484e355f83db106ed866fbd90a2d84d8d22d0e218e8192"
+}

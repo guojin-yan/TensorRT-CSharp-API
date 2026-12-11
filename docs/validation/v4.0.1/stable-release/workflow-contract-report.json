@@ -1,0 +1,1802 @@
+[
+  {
+    "workflow": ".github\\workflows\\docs-release.yml",
+    "requirement": "manual trigger",
+    "status": "passed",
+    "detail": "workflow_dispatch"
+  },
+  {
+    "workflow": ".github\\workflows\\docs-release.yml",
+    "requirement": "explicit Owner documentation deployment approval",
+    "status": "passed",
+    "detail": "owner_publish_approved"
+  },
+  {
+    "workflow": ".github\\workflows\\docs-release.yml",
+    "requirement": "protected production release Environment",
+    "status": "passed",
+    "detail": "name: production-release"
+  },
+  {
+    "workflow": ".github\\workflows\\docs-release.yml",
+    "requirement": "fail-closed production Environment readiness gate",
+    "status": "passed",
+    "detail": "Test-ProductionReleaseEnvironment.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\docs-release.yml",
+    "requirement": "restore local tools",
+    "status": "passed",
+    "detail": "dotnet tool restore"
+  },
+  {
+    "workflow": ".github\\workflows\\docs-release.yml",
+    "requirement": "DocFX build",
+    "status": "passed",
+    "detail": "dotnet docfx"
+  },
+  {
+    "workflow": ".github\\workflows\\docs-release.yml",
+    "requirement": "GitHub Pages deploy",
+    "status": "passed",
+    "detail": "actions/deploy-pages"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "reusable workflow entrypoint",
+    "status": "passed",
+    "detail": "workflow_call"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "manual trigger",
+    "status": "passed",
+    "detail": "workflow_dispatch"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "version normalization",
+    "status": "passed",
+    "detail": "Resolve-PackageVersion.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "binding generator determinism",
+    "status": "passed",
+    "detail": "Test-BindingGeneratorOutputs.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "managed package content validation",
+    "status": "passed",
+    "detail": "Test-ManagedPackageContent.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "core managed API package",
+    "status": "passed",
+    "detail": "JYPPX.TensorRT.CSharp.API"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "bounded managed publication contract tests",
+    "status": "passed",
+    "detail": "FullyQualifiedName~YoloVisionManagedPackagePublicationTests"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "strict managed package allowlist",
+    "status": "passed",
+    "detail": "RequireExactPackageSet"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "explicit Owner publication approval",
+    "status": "passed",
+    "detail": "owner_publish_approved"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "package publication",
+    "status": "passed",
+    "detail": "Push-NuGetPackages.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "GitHub Release tag input",
+    "status": "passed",
+    "detail": "release_tag"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "GitHub Release asset upload toggle",
+    "status": "passed",
+    "detail": "attach_to_github_release"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "managed package release asset upload",
+    "status": "passed",
+    "detail": "gh release upload"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "nuget.org publish uses temporary credential",
+    "status": "passed",
+    "detail": "-ApiKeyEnvironmentVariable NUGET_API_KEY"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "NuGet Trusted Publishing login",
+    "status": "passed",
+    "detail": "NuGet/login@v1"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "publishing job can request GitHub OIDC token",
+    "status": "passed",
+    "detail": "id-token: write"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "publishing uses login output",
+    "status": "passed",
+    "detail": "steps.nuget-login.outputs.NUGET_API_KEY"
+  },
+  {
+    "workflow": ".github\\workflows\\package-managed.yml",
+    "requirement": "missing OIDC credential cannot fall back to local configuration",
+    "status": "passed",
+    "detail": "-RequireApiKey"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "reusable workflow entrypoint",
+    "status": "passed",
+    "detail": "workflow_call"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "manual trigger",
+    "status": "passed",
+    "detail": "workflow_dispatch"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "self-hosted runner",
+    "status": "passed",
+    "detail": "self-hosted"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "windows runner label",
+    "status": "passed",
+    "detail": "windows"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "split runtime packaging entrypoint",
+    "status": "passed",
+    "detail": "Invoke-LocalSplitRuntimePackage.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "published stable dependency release asset package source",
+    "status": "passed",
+    "detail": "Restore-PublishedSplitPackageSource.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "CUDA/cuDNN split version input",
+    "status": "passed",
+    "detail": "cuda_cudnn_package_version"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "CUDA/cuDNN split runtime-key version map input",
+    "status": "passed",
+    "detail": "cuda_cudnn_package_version_map"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "TensorRT split version input",
+    "status": "passed",
+    "detail": "tensorrt_package_version"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "TensorRT split runtime-key version map input",
+    "status": "passed",
+    "detail": "tensorrt_package_version_map"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "CUDA/cuDNN split release tag input",
+    "status": "passed",
+    "detail": "cuda_cudnn_package_release_tag"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "CUDA/cuDNN split runtime-key release tag map input",
+    "status": "passed",
+    "detail": "cuda_cudnn_package_release_tag_map"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "TensorRT split release tag input",
+    "status": "passed",
+    "detail": "tensorrt_package_release_tag"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "TensorRT split runtime-key release tag map input",
+    "status": "passed",
+    "detail": "tensorrt_package_release_tag_map"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "consumer signing toggle",
+    "status": "passed",
+    "detail": "sign_consumer_output"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "explicit Owner publication approval",
+    "status": "passed",
+    "detail": "owner_publish_approved"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "publication side-effect guard",
+    "status": "passed",
+    "detail": "Package or Release publication requires owner_publish_approved=true"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-windows.yml",
+    "requirement": "package publication",
+    "status": "passed",
+    "detail": "Push-NuGetPackages.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "reusable workflow entrypoint",
+    "status": "passed",
+    "detail": "workflow_call"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "manual trigger",
+    "status": "passed",
+    "detail": "workflow_dispatch"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "runtime matrix generation",
+    "status": "passed",
+    "detail": "Resolve-RuntimeMatrix.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "runtime key set generation",
+    "status": "passed",
+    "detail": "Resolve-RuntimeKeySet.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "Linux runtime key set input",
+    "status": "passed",
+    "detail": "runtime_key_set"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "runtime root resolution",
+    "status": "passed",
+    "detail": "Resolve-RuntimeRoots.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "Linux runtime managed package artifact build",
+    "status": "passed",
+    "detail": "Pack managed package"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "Linux runtime managed package artifact",
+    "status": "passed",
+    "detail": "managed-packages-runtime-linux"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "hosted/self-hosted runner mode",
+    "status": "passed",
+    "detail": "runner_mode"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "hosted container runner mode",
+    "status": "passed",
+    "detail": "hosted-container"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "matrix-driven Ubuntu container",
+    "status": "passed",
+    "detail": "container: ${{ matrix.containerImage }}"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "container bootstrap before checkout",
+    "status": "passed",
+    "detail": "Bootstrap Ubuntu container tools"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "GitHub CLI repository is bootstrapped inside Ubuntu containers",
+    "status": "passed",
+    "detail": "githubcli-archive-keyring.gpg"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "GitHub CLI is installed inside Ubuntu containers",
+    "status": "passed",
+    "detail": "apt-get install -y --no-install-recommends powershell gh"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "GitHub CLI availability is validated before release upload",
+    "status": "passed",
+    "detail": "Verify GitHub CLI"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "hosted Linux NVIDIA dependency preparation",
+    "status": "passed",
+    "detail": "Prepare-LinuxNvidiaDependencies.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "manifest-driven Linux runner labels",
+    "status": "passed",
+    "detail": "fromJson(matrix.runsOnJson)"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "published stable dependency release asset package source",
+    "status": "passed",
+    "detail": "Restore-PublishedSplitPackageSource.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "Linux split CUDA/cuDNN runtime-key version map input",
+    "status": "passed",
+    "detail": "cuda_cudnn_package_version_map"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "Linux split CUDA/cuDNN release tag input",
+    "status": "passed",
+    "detail": "cuda_cudnn_package_release_tag"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "Linux split CUDA/cuDNN runtime-key release tag map input",
+    "status": "passed",
+    "detail": "cuda_cudnn_package_release_tag_map"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "Linux split TensorRT runtime-key version map input",
+    "status": "passed",
+    "detail": "tensorrt_package_version_map"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "Linux split TensorRT release tag input",
+    "status": "passed",
+    "detail": "tensorrt_package_release_tag"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "Linux split TensorRT runtime-key release tag map input",
+    "status": "passed",
+    "detail": "tensorrt_package_release_tag_map"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "linux runner label",
+    "status": "passed",
+    "detail": "linux"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "Linux input validation",
+    "status": "passed",
+    "detail": "Validate-LinuxRuntimeInputs.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "Linux cuDNN input validation",
+    "status": "passed",
+    "detail": "CudnnRoot"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "Linux dry-run",
+    "status": "passed",
+    "detail": "Invoke-LinuxRuntimeDryRun.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "explicit Owner publication approval",
+    "status": "passed",
+    "detail": "owner_publish_approved"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "publication side-effect guard",
+    "status": "passed",
+    "detail": "Package or Release publication requires owner_publish_approved=true"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "package publication",
+    "status": "passed",
+    "detail": "Push-NuGetPackages.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "official NVIDIA apt dependency preparation is driven by manifest dependency mode",
+    "status": "passed",
+    "detail": "matrix.nvidiaDependencyMode == 'apt'"
+  },
+  {
+    "workflow": ".github\\workflows\\runtime-linux.yml",
+    "requirement": "Linux NVIDIA dependency preparation",
+    "status": "passed",
+    "detail": "Prepare-LinuxNvidiaDependencies.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "manual trigger",
+    "status": "passed",
+    "detail": "workflow_dispatch"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "child workflow dispatch",
+    "status": "passed",
+    "detail": "gh workflow run"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "managed package child workflow",
+    "status": "passed",
+    "detail": "package-managed"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "explicit Owner publication approval",
+    "status": "passed",
+    "detail": "owner_publish_approved"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "managed and Bridge NuGet Trusted Publishing configuration preflight",
+    "status": "passed",
+    "detail": "Test-NuGetTrustedPublishingConfiguration.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Windows runtime child workflow",
+    "status": "passed",
+    "detail": "runtime-windows"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux runtime child workflow",
+    "status": "passed",
+    "detail": "runtime-linux"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "release asset upload",
+    "status": "passed",
+    "detail": "gh release upload"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "centralized package publication",
+    "status": "passed",
+    "detail": "Push-NuGetPackages.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "child workflows are build-only",
+    "status": "passed",
+    "detail": "publish_to_nuget=false"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "child workflows cannot mutate the centralized Release",
+    "status": "passed",
+    "detail": "attach_to_github_release=false"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "exact formal package inventory guard",
+    "status": "passed",
+    "detail": "exactly 19 NuGet packages: 1 managed package and 18 Bridge packages"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "exact runtime matrix inventory guard",
+    "status": "passed",
+    "detail": "fixed 6 Windows + 12 Linux runtime manifest"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "exact source archive guard",
+    "status": "passed",
+    "detail": "TensorRtSharp4.0-source-$RELEASE_VERSION.zip"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "stable Release title",
+    "status": "passed",
+    "detail": "TensorRT-CSharp-API "
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "versioned Release notes",
+    "status": "passed",
+    "detail": "docs/releases/$RELEASE_VERSION.md"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "incomplete Release stays private while assets upload",
+    "status": "passed",
+    "detail": "--draft"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "public non-draft Release enforcement",
+    "status": "passed",
+    "detail": "draft:false"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "stable non-prerelease enforcement",
+    "status": "passed",
+    "detail": "prerelease:false"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "post-release API documentation deployment",
+    "status": "passed",
+    "detail": "gh workflow run docs-release.yml"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux runner mode input",
+    "status": "passed",
+    "detail": "linux_runner_mode"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux runtime key set input",
+    "status": "passed",
+    "detail": "linux_runtime_key_set"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux split package roles input",
+    "status": "passed",
+    "detail": "linux_split_package_roles"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Ubuntu 20.04 hosted-container Linux packaging toggle",
+    "status": "passed",
+    "detail": "run_linux_ubuntu20_runtime_packaging"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "advanced release configuration JSON input",
+    "status": "passed",
+    "detail": "release_config_json"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "advanced release configuration parser",
+    "status": "passed",
+    "detail": "get_config"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "runner availability preflight",
+    "status": "passed",
+    "detail": "Test-GitHubRunnerAvailability.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "runner audit token secret",
+    "status": "passed",
+    "detail": "RUNNER_AUDIT_TOKEN"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Windows self-hosted runner label preflight",
+    "status": "passed",
+    "detail": "self-hosted,windows,x64"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Ubuntu 20.04 hosted-container key set",
+    "status": "passed",
+    "detail": "hosted-container-ubuntu20"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux split CUDA/cuDNN version input",
+    "status": "passed",
+    "detail": "linux_cuda_cudnn_package_version"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux split CUDA/cuDNN runtime-key version map input",
+    "status": "passed",
+    "detail": "linux_cuda_cudnn_package_version_map"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux split CUDA/cuDNN runtime-key release tag map input",
+    "status": "passed",
+    "detail": "linux_cuda_cudnn_package_release_tag_map"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux split TensorRT version input",
+    "status": "passed",
+    "detail": "linux_tensorrt_package_version"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux split TensorRT runtime-key version map input",
+    "status": "passed",
+    "detail": "linux_tensorrt_package_version_map"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux split TensorRT runtime-key release tag map input",
+    "status": "passed",
+    "detail": "linux_tensorrt_package_release_tag_map"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "hosted Linux child workflow label",
+    "status": "passed",
+    "detail": "runtime-linux-hosted"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Ubuntu 20.04 hosted-container Linux child workflow label",
+    "status": "passed",
+    "detail": "runtime-linux-hosted-container-ubuntu20"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "hosted Linux default key set",
+    "status": "passed",
+    "detail": "hosted-all"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Ubuntu 20.04 hosted-container key set",
+    "status": "passed",
+    "detail": "hosted-container-ubuntu20"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux runtime key set dispatch",
+    "status": "passed",
+    "detail": "runtime_key_set="
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux runner mode dispatch",
+    "status": "passed",
+    "detail": "runner_mode="
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Ubuntu 20.04 hosted-container Linux runtime key set dispatch",
+    "status": "passed",
+    "detail": "runtime_key_set="
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Ubuntu 20.04 hosted-container Linux runner mode dispatch",
+    "status": "passed",
+    "detail": "runner_mode=hosted-container"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux split collection CUDA/cuDNN version guard",
+    "status": "passed",
+    "detail": "linux_split_package_roles includes collection/meta but no CUDA/cuDNN package version was provided"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "Linux split collection TensorRT version guard",
+    "status": "passed",
+    "detail": "linux_split_package_roles includes collection/meta but no TensorRT package version was provided"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "split collection CUDA/cuDNN version guard",
+    "status": "passed",
+    "detail": "windows_split_package_roles includes collection/meta but no CUDA/cuDNN package version was provided"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "split collection TensorRT version guard",
+    "status": "passed",
+    "detail": "windows_split_package_roles includes collection/meta but no TensorRT package version was provided"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "split collection same-run CUDA/cuDNN refresh guidance",
+    "status": "passed",
+    "detail": "include cuda-cudnn/all in windows_split_package_roles"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "split collection same-run TensorRT refresh guidance",
+    "status": "passed",
+    "detail": "include tensorrt/all in windows_split_package_roles"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "split collection CUDA/cuDNN release tag override",
+    "status": "passed",
+    "detail": "windows_cuda_cudnn_package_release_tag"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "split collection CUDA/cuDNN version map override",
+    "status": "passed",
+    "detail": "windows_cuda_cudnn_package_version_map"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "split collection CUDA/cuDNN release tag map override",
+    "status": "passed",
+    "detail": "windows_cuda_cudnn_package_release_tag_map"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "split collection TensorRT release tag override",
+    "status": "passed",
+    "detail": "windows_tensorrt_package_release_tag"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "split collection TensorRT version map override",
+    "status": "passed",
+    "detail": "windows_tensorrt_package_version_map"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "split collection TensorRT release tag map override",
+    "status": "passed",
+    "detail": "windows_tensorrt_package_release_tag_map"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "centralized Release mutation boundary",
+    "status": "passed",
+    "detail": "attach_to_github_release=false"
+  },
+  {
+    "workflow": ".github\\workflows\\release-bundle.yml",
+    "requirement": "NuGet username guard before child workflow dispatch",
+    "status": "passed",
+    "detail": "-NuGetUser"
+  },
+  {
+    "workflow": "eng\\Invoke-RemoteReleaseBundle.ps1",
+    "requirement": "advanced release config serialization",
+    "status": "passed",
+    "detail": "release_config_json"
+  },
+  {
+    "workflow": "eng\\Invoke-RemoteReleaseBundle.ps1",
+    "requirement": "dry-run dispatch mode",
+    "status": "passed",
+    "detail": "DryRun"
+  },
+  {
+    "workflow": "eng\\Invoke-RemoteReleaseBundle.ps1",
+    "requirement": "windows/linux runtime delivery mode mapping",
+    "status": "passed",
+    "detail": "runtime_delivery_mode"
+  },
+  {
+    "workflow": "eng\\Invoke-RemoteReleaseBundle.ps1",
+    "requirement": "Windows split dependency version map parameter",
+    "status": "passed",
+    "detail": "WindowsCudaCudnnPackageVersionMap"
+  },
+  {
+    "workflow": "eng\\Invoke-RemoteReleaseBundle.ps1",
+    "requirement": "Windows split TensorRT version map parameter",
+    "status": "passed",
+    "detail": "WindowsTensorRtPackageVersionMap"
+  },
+  {
+    "workflow": "eng\\Invoke-RemoteReleaseBundle.ps1",
+    "requirement": "Linux split dependency version map parameter",
+    "status": "passed",
+    "detail": "LinuxCudaCudnnPackageVersionMap"
+  },
+  {
+    "workflow": "eng\\Invoke-RemoteReleaseBundle.ps1",
+    "requirement": "Linux split TensorRT version map parameter",
+    "status": "passed",
+    "detail": "LinuxTensorRtPackageVersionMap"
+  },
+  {
+    "workflow": "eng\\Invoke-RemoteReleaseBundle.ps1",
+    "requirement": "remote workflow dispatch command",
+    "status": "passed",
+    "detail": "gh workflow run release-bundle.yml"
+  },
+  {
+    "workflow": "eng\\Resolve-SplitPackagePins.ps1",
+    "requirement": "CUDA/cuDNN version map parameter",
+    "status": "passed",
+    "detail": "CudaCudnnPackageVersionMap"
+  },
+  {
+    "workflow": "eng\\Resolve-SplitPackagePins.ps1",
+    "requirement": "TensorRT version map parameter",
+    "status": "passed",
+    "detail": "TensorRtPackageVersionMap"
+  },
+  {
+    "workflow": "eng\\Resolve-SplitPackagePins.ps1",
+    "requirement": "CUDA/cuDNN release tag map parameter",
+    "status": "passed",
+    "detail": "CudaCudnnPackageReleaseTagMap"
+  },
+  {
+    "workflow": "eng\\Resolve-SplitPackagePins.ps1",
+    "requirement": "TensorRT release tag map parameter",
+    "status": "passed",
+    "detail": "TensorRtPackageReleaseTagMap"
+  },
+  {
+    "workflow": "eng\\Resolve-SplitPackagePins.ps1",
+    "requirement": "map parser",
+    "status": "passed",
+    "detail": "ConvertFrom-PinMap"
+  },
+  {
+    "workflow": "eng\\Resolve-SplitPackagePins.ps1",
+    "requirement": "exact and wildcard runtime-key map resolver",
+    "status": "passed",
+    "detail": "Resolve-PinValue"
+  },
+  {
+    "workflow": "eng\\Resolve-SplitPackagePins.ps1",
+    "requirement": "wildcard match provenance",
+    "status": "passed",
+    "detail": "map-wildcard"
+  },
+  {
+    "workflow": "eng\\Invoke-LocalSplitRuntimePackage.ps1",
+    "requirement": "split runtime packaging requires an explicit source key",
+    "status": "passed",
+    "detail": "SourceRuntimeKey is required"
+  },
+  {
+    "workflow": "eng\\Invoke-LocalSplitRuntimePackage.ps1",
+    "requirement": "shared split package pin resolver",
+    "status": "passed",
+    "detail": "Resolve-SplitPackagePins.ps1"
+  },
+  {
+    "workflow": "eng\\Invoke-LocalSplitRuntimePackage.ps1",
+    "requirement": "CUDA/cuDNN version map parameter",
+    "status": "passed",
+    "detail": "CudaCudnnPackageVersionMap"
+  },
+  {
+    "workflow": "eng\\Invoke-LocalSplitRuntimePackage.ps1",
+    "requirement": "TensorRT version map parameter",
+    "status": "passed",
+    "detail": "TensorRtPackageVersionMap"
+  },
+  {
+    "workflow": "eng\\Invoke-LocalSplitRuntimePackage.ps1",
+    "requirement": "meta package guard accepts version map",
+    "status": "passed",
+    "detail": "Pass -CudaCudnnPackageVersion or -CudaCudnnPackageVersionMap"
+  },
+  {
+    "workflow": "eng\\Invoke-LocalSplitRuntimePackage.ps1",
+    "requirement": "meta package TensorRT guard accepts version map",
+    "status": "passed",
+    "detail": "Pass -TensorRtPackageVersion or -TensorRtPackageVersionMap"
+  },
+  {
+    "workflow": "eng\\Invoke-LocalRuntimePackage.ps1",
+    "requirement": "local runtime packaging resolves the host matrix from the manifest",
+    "status": "passed",
+    "detail": "Resolve-DefaultRuntimeKeys"
+  },
+  {
+    "workflow": "eng\\Invoke-LocalRuntimePackage.ps1",
+    "requirement": "local runtime package key resolution without build side effects",
+    "status": "passed",
+    "detail": "ResolveOnly"
+  },
+  {
+    "workflow": "eng\\Invoke-LocalRuntimePackage.ps1",
+    "requirement": "default runtime key resolution is logged",
+    "status": "passed",
+    "detail": "No -RuntimePackageKey was provided"
+  },
+  {
+    "workflow": "eng\\Invoke-LocalRuntimePackage.ps1",
+    "requirement": "future Linux package lines require explicit runtime keys",
+    "status": "passed",
+    "detail": "ARM/SBSA, Jetson/L4T, or non-Ubuntu"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "Linux target catalog is consulted",
+    "status": "passed",
+    "detail": "linux-runtime-targets.manifest.json"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "future Linux key sets fail with explicit guidance",
+    "status": "passed",
+    "detail": "future package line"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "ARM/SBSA key set is recognized as future",
+    "status": "passed",
+    "detail": "arm64-sbsa"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "Jetson/L4T key set is recognized as future",
+    "status": "passed",
+    "detail": "jetson-l4t"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "non-Ubuntu key set is recognized as future",
+    "status": "passed",
+    "detail": "non-ubuntu"
+  },
+  {
+    "workflow": "eng\\Export-RuntimePublicationIndex.ps1",
+    "requirement": "publication index report title",
+    "status": "passed",
+    "detail": "Runtime Publication Index"
+  },
+  {
+    "workflow": "eng\\Export-RuntimePublicationIndex.ps1",
+    "requirement": "publication index artifact output",
+    "status": "passed",
+    "detail": "runtime-publication-index"
+  },
+  {
+    "workflow": "eng\\Export-RuntimePublicationIndex.ps1",
+    "requirement": "release-tag split guidance",
+    "status": "passed",
+    "detail": "latest managed release does not necessarily contain every runtime asset"
+  },
+  {
+    "workflow": "eng\\Export-RuntimePublicationIndex.ps1",
+    "requirement": "Ubuntu 20.04 hosted-container guidance",
+    "status": "passed",
+    "detail": "Ubuntu 20.04 is a separate hosted-container package line"
+  },
+  {
+    "workflow": "eng\\Export-RuntimeReleasePlan.ps1",
+    "requirement": "runtime release plan report title",
+    "status": "passed",
+    "detail": "Runtime Release Plan"
+  },
+  {
+    "workflow": "eng\\Export-RuntimeReleasePlan.ps1",
+    "requirement": "runtime release plan artifact output",
+    "status": "passed",
+    "detail": "runtime-release-plan"
+  },
+  {
+    "workflow": "eng\\Export-RuntimeReleasePlan.ps1",
+    "requirement": "dispatchable next-target reporting",
+    "status": "passed",
+    "detail": "dispatchableNextTargets"
+  },
+  {
+    "workflow": "eng\\Export-RuntimeReleasePlan.ps1",
+    "requirement": "retired vendor dependency pin maps remain empty",
+    "status": "passed",
+    "detail": "retiredStableDependencyPinMaps"
+  },
+  {
+    "workflow": "eng\\Export-RuntimeReleasePlan.ps1",
+    "requirement": "bridge-only vendor package boundary",
+    "status": "passed",
+    "detail": "vendorRuntimePackagesForbidden"
+  },
+  {
+    "workflow": "eng\\Export-RuntimeReleasePlan.ps1",
+    "requirement": "bridge-only workflow command",
+    "status": "passed",
+    "detail": "split_package_roles=bridge"
+  },
+  {
+    "workflow": "eng\\Export-RuntimeReleasePlan.ps1",
+    "requirement": "Ubuntu 20.04 hosted-container command",
+    "status": "passed",
+    "detail": "ubuntu20-hosted-container"
+  },
+  {
+    "workflow": "eng\\Export-RuntimeReleasePlan.ps1",
+    "requirement": "future ARM/Jetson/non-Ubuntu release planning",
+    "status": "passed",
+    "detail": "future separate package lines"
+  },
+  {
+    "workflow": "eng\\Restore-PublishedSplitPackageSource.ps1",
+    "requirement": "shared split package pin resolver",
+    "status": "passed",
+    "detail": "Resolve-SplitPackagePins.ps1"
+  },
+  {
+    "workflow": "eng\\Restore-PublishedSplitPackageSource.ps1",
+    "requirement": "CUDA/cuDNN version map parameter",
+    "status": "passed",
+    "detail": "CudaCudnnPackageVersionMap"
+  },
+  {
+    "workflow": "eng\\Restore-PublishedSplitPackageSource.ps1",
+    "requirement": "TensorRT version map parameter",
+    "status": "passed",
+    "detail": "TensorRtPackageVersionMap"
+  },
+  {
+    "workflow": "eng\\Restore-PublishedSplitPackageSource.ps1",
+    "requirement": "CUDA/cuDNN release tag map parameter",
+    "status": "passed",
+    "detail": "CudaCudnnPackageReleaseTagMap"
+  },
+  {
+    "workflow": "eng\\Restore-PublishedSplitPackageSource.ps1",
+    "requirement": "TensorRT release tag map parameter",
+    "status": "passed",
+    "detail": "TensorRtPackageReleaseTagMap"
+  },
+  {
+    "workflow": "eng\\Test-RemoteReleasePrerequisites.ps1",
+    "requirement": "NuGet Trusted Publishing configuration prerequisite",
+    "status": "passed",
+    "detail": "Test-NuGetTrustedPublishingConfiguration.ps1"
+  },
+  {
+    "workflow": "eng\\Test-RemoteReleasePrerequisites.ps1",
+    "requirement": "workflow-provided NuGet username",
+    "status": "passed",
+    "detail": "NuGetUser"
+  },
+  {
+    "workflow": "eng\\Test-RemoteReleasePrerequisites.ps1",
+    "requirement": "workflow-provided runner audit token availability",
+    "status": "passed",
+    "detail": "RunnerAuditTokenAvailable"
+  },
+  {
+    "workflow": "eng\\Test-RemoteReleasePrerequisites.ps1",
+    "requirement": "runner query source report",
+    "status": "passed",
+    "detail": "runnerQuerySource"
+  },
+  {
+    "workflow": "eng\\Test-RemoteReleasePrerequisites.ps1",
+    "requirement": "Windows runner prerequisite",
+    "status": "passed",
+    "detail": "self-hosted,windows,x64"
+  },
+  {
+    "workflow": "eng\\Test-RemoteReleasePrerequisites.ps1",
+    "requirement": "prerequisite artifact output",
+    "status": "passed",
+    "detail": "remote-release-prerequisites"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "auto key set selection",
+    "status": "passed",
+    "detail": "auto"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "hosted Linux all key set",
+    "status": "passed",
+    "detail": "hosted-all"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "Ubuntu 24.04 hosted key set",
+    "status": "passed",
+    "detail": "ubuntu24-hosted"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "Ubuntu 20.04 hosted-container key set",
+    "status": "passed",
+    "detail": "hosted-container-ubuntu20"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "manual trigger",
+    "status": "passed",
+    "detail": "workflow_dispatch"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "release publication state audit script",
+    "status": "passed",
+    "detail": "Test-ReleasePublicationState.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "NuGet username is provided by Actions variable",
+    "status": "passed",
+    "detail": "vars.NUGET_USER"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "current managed package version is audited by default",
+    "status": "passed",
+    "detail": "default: \"4.0.0-preview.1\""
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "current release tag and strict inventory are audited by default",
+    "status": "passed",
+    "detail": "default: \"v4.0.0-preview.1\""
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "runtime assets attached to the current release can be audited explicitly",
+    "status": "passed",
+    "detail": "runtime_release_tags"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "nuget.org managed package gate",
+    "status": "passed",
+    "detail": "require_managed_nuget_org"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "NuGet Trusted Publishing configuration gate",
+    "status": "passed",
+    "detail": "require_nuget_trusted_publishing_configuration"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "warn-only mode is documented as a preparation-only audit",
+    "status": "passed",
+    "detail": "use only for infrastructure preparation audits"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "publication audit is a hard gate by default",
+    "status": "passed",
+    "detail": "default: false"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "runner label audit input",
+    "status": "passed",
+    "detail": "runner_required_label_sets"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "runner availability label-set aggregation",
+    "status": "passed",
+    "detail": "RequiredLabelSet"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "runner audit token secret",
+    "status": "passed",
+    "detail": "RUNNER_AUDIT_TOKEN"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "runner availability audit script",
+    "status": "passed",
+    "detail": "Test-GitHubRunnerAvailability.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "publication inventory audit script",
+    "status": "passed",
+    "detail": "Test-GitHubPublicationInventory.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "publication inventory strictness gate",
+    "status": "passed",
+    "detail": "require_publication_inventory_clean"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "package repository association gate",
+    "status": "passed",
+    "detail": "require_package_repository_association"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "runtime publication index export script",
+    "status": "passed",
+    "detail": "Export-RuntimePublicationIndex.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "runtime publication index artifact output",
+    "status": "passed",
+    "detail": "publication-index"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "runtime release plan export script",
+    "status": "passed",
+    "detail": "Export-RuntimeReleasePlan.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "runtime release plan artifact output",
+    "status": "passed",
+    "detail": "runtime-release-plan"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "external release readiness audit script",
+    "status": "passed",
+    "detail": "Test-ReleaseReadiness.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "release readiness audit toggle",
+    "status": "passed",
+    "detail": "include_release_readiness"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "remote prerequisite audit toggle",
+    "status": "passed",
+    "detail": "check_remote_release_prerequisites"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "runner availability audit toggle",
+    "status": "passed",
+    "detail": "check_runner_availability"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "remote release prerequisites audit script",
+    "status": "passed",
+    "detail": "Test-RemoteReleasePrerequisites.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "remote release prerequisites artifact output",
+    "status": "passed",
+    "detail": "remote-release-prerequisites"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "Linux target coverage audit script",
+    "status": "passed",
+    "detail": "Test-LinuxRuntimeTargetCoverage.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "runtime publication target coverage audit script",
+    "status": "passed",
+    "detail": "Test-RuntimePublicationTargetCoverage.ps1"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "runtime GitHub Packages coverage gate",
+    "status": "passed",
+    "detail": "RequireRuntimeGitHubPackagesCoverage"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "audit artifact upload",
+    "status": "passed",
+    "detail": "actions/upload-artifact"
+  },
+  {
+    "workflow": ".github\\workflows\\release-publication-audit.yml",
+    "requirement": "GitHub Packages read permission",
+    "status": "passed",
+    "detail": "packages: read"
+  },
+  {
+    "workflow": "eng\\Publish-ReleaseNuGetAssetsToGitHubPackages.ps1",
+    "requirement": "fail-fast PowerShell errors",
+    "status": "passed",
+    "detail": "$ErrorActionPreference = \"Stop\""
+  },
+  {
+    "workflow": "eng\\Publish-ReleaseNuGetAssetsToGitHubPackages.ps1",
+    "requirement": "empty release asset guard",
+    "status": "passed",
+    "detail": "A selected release asset has an empty name"
+  },
+  {
+    "workflow": "eng\\Publish-ReleaseNuGetAssetsToGitHubPackages.ps1",
+    "requirement": "NuGet push exit-code guard",
+    "status": "passed",
+    "detail": "Failed to publish release asset"
+  },
+  {
+    "workflow": "eng\\Publish-ReleaseNuGetAssetsToGitHubPackages.ps1",
+    "requirement": "selected asset count logging",
+    "status": "passed",
+    "detail": "Selected $("
+  },
+  {
+    "workflow": "eng\\Test-GitHubPackagesCoverage.ps1",
+    "requirement": "automatic user/org package owner detection",
+    "status": "passed",
+    "detail": "$PackageOwnerKind = \"auto\""
+  },
+  {
+    "workflow": "eng\\Test-GitHubPackagesCoverage.ps1",
+    "requirement": "coverage report generation",
+    "status": "passed",
+    "detail": "GitHub Packages coverage audit"
+  },
+  {
+    "workflow": "eng\\Test-GitHubPackagesCoverage.ps1",
+    "requirement": "missing package version reporting",
+    "status": "passed",
+    "detail": "Missing package versions"
+  },
+  {
+    "workflow": "eng\\Test-GitHubPackagesCoverage.ps1",
+    "requirement": "package version presence check",
+    "status": "passed",
+    "detail": "versionExists"
+  },
+  {
+    "workflow": "eng\\Test-GitHubPackagesCoverage.ps1",
+    "requirement": "exact asset name filtering",
+    "status": "passed",
+    "detail": "AssetName"
+  },
+  {
+    "workflow": "eng\\Test-ReleasePublicationState.ps1",
+    "requirement": "NuGet Trusted Publishing configuration audit",
+    "status": "passed",
+    "detail": "Test-NuGetTrustedPublishingConfiguration.ps1"
+  },
+  {
+    "workflow": "eng\\Test-ReleasePublicationState.ps1",
+    "requirement": "configuration report distinguishes optional and required gates",
+    "status": "passed",
+    "detail": "NuGet Trusted Publishing configuration (NUGET_USER)"
+  },
+  {
+    "workflow": "eng\\Test-ReleasePublicationState.ps1",
+    "requirement": "workflow-provided NuGet username",
+    "status": "passed",
+    "detail": "NuGetUser"
+  },
+  {
+    "workflow": "eng\\Test-ReleasePublicationState.ps1",
+    "requirement": "runtime GitHub Packages coverage delegation",
+    "status": "passed",
+    "detail": "Test-GitHubPackagesCoverage.ps1"
+  },
+  {
+    "workflow": "eng\\Test-ReleasePublicationState.ps1",
+    "requirement": "nuget.org managed package visibility audit",
+    "status": "passed",
+    "detail": "api.nuget.org/v3-flatcontainer"
+  },
+  {
+    "workflow": "eng\\Test-ReleasePublicationState.ps1",
+    "requirement": "failed workflow run audit",
+    "status": "passed",
+    "detail": "CheckFailedWorkflowRuns"
+  },
+  {
+    "workflow": "eng\\Test-ReleasePublicationState.ps1",
+    "requirement": "managed release asset gate",
+    "status": "passed",
+    "detail": "RequireManagedReleaseAsset"
+  },
+  {
+    "workflow": "eng\\Test-GitHubRunnerAvailability.ps1",
+    "requirement": "GitHub Actions runner API query",
+    "status": "passed",
+    "detail": "actions/runners"
+  },
+  {
+    "workflow": "eng\\Test-GitHubRunnerAvailability.ps1",
+    "requirement": "required runner label set input",
+    "status": "passed",
+    "detail": "RequiredLabelSet"
+  },
+  {
+    "workflow": "eng\\Test-GitHubRunnerAvailability.ps1",
+    "requirement": "recover accidentally joined required label set arguments",
+    "status": "passed",
+    "detail": "Expand-RequestedLabelSets"
+  },
+  {
+    "workflow": "eng\\Test-GitHubRunnerAvailability.ps1",
+    "requirement": "online matching runner audit",
+    "status": "passed",
+    "detail": "onlineMatchingRunnerCount"
+  },
+  {
+    "workflow": "eng\\Test-GitHubRunnerAvailability.ps1",
+    "requirement": "runner availability report",
+    "status": "passed",
+    "detail": "github-runner-availability"
+  },
+  {
+    "workflow": "eng\\Test-GitHubRunnerAvailability.ps1",
+    "requirement": "non-failing audit mode",
+    "status": "passed",
+    "detail": "WarnOnly"
+  },
+  {
+    "workflow": "eng\\Test-GitHubPublicationInventory.ps1",
+    "requirement": "expected release whitelist input",
+    "status": "passed",
+    "detail": "ExpectedReleaseTag"
+  },
+  {
+    "workflow": "eng\\Test-GitHubPublicationInventory.ps1",
+    "requirement": "strict release inventory gate",
+    "status": "passed",
+    "detail": "RequireOnlyExpectedReleases"
+  },
+  {
+    "workflow": "eng\\Test-GitHubPublicationInventory.ps1",
+    "requirement": "strict package version inventory gate",
+    "status": "passed",
+    "detail": "RequireOnlyExpectedPackageVersions"
+  },
+  {
+    "workflow": "eng\\Test-GitHubPublicationInventory.ps1",
+    "requirement": "package repository association gate",
+    "status": "passed",
+    "detail": "RequirePackageRepositoryAssociation"
+  },
+  {
+    "workflow": "eng\\Test-GitHubPublicationInventory.ps1",
+    "requirement": "publication inventory artifact output",
+    "status": "passed",
+    "detail": "publication-inventory"
+  },
+  {
+    "workflow": "eng\\Test-GitHubPublicationInventory.ps1",
+    "requirement": "stale package version reporting",
+    "status": "passed",
+    "detail": "Unexpected GitHub Package versions"
+  },
+  {
+    "workflow": "eng\\Test-GitHubPublicationInventory.ps1",
+    "requirement": "runtime package matrix inventory report",
+    "status": "passed",
+    "detail": "Runtime Matrix Summary"
+  },
+  {
+    "workflow": "eng\\Test-GitHubPublicationInventory.ps1",
+    "requirement": "runtime target summary JSON output",
+    "status": "passed",
+    "detail": "runtimeTargetSummary"
+  },
+  {
+    "workflow": "eng\\Test-ReleaseReadiness.ps1",
+    "requirement": "NuGet Trusted Publishing configuration readiness",
+    "status": "passed",
+    "detail": "nuget-trusted-publishing-configuration"
+  },
+  {
+    "workflow": "eng\\Test-ReleaseReadiness.ps1",
+    "requirement": "runner audit token readiness",
+    "status": "passed",
+    "detail": "RUNNER_AUDIT_TOKEN"
+  },
+  {
+    "workflow": "eng\\Test-ReleaseReadiness.ps1",
+    "requirement": "runner query source reporting",
+    "status": "passed",
+    "detail": "runnerQuerySource"
+  },
+  {
+    "workflow": "eng\\Test-ReleaseReadiness.ps1",
+    "requirement": "local gh-auth runner query fallback",
+    "status": "passed",
+    "detail": "gh-auth"
+  },
+  {
+    "workflow": "eng\\Test-ReleaseReadiness.ps1",
+    "requirement": "required readiness gates still fail hard",
+    "status": "passed",
+    "detail": "gate = \"required\""
+  },
+  {
+    "workflow": "eng\\Test-ReleaseReadiness.ps1",
+    "requirement": "future and runner readiness rows are advisory",
+    "status": "passed",
+    "detail": "gate = \"advisory\""
+  },
+  {
+    "workflow": "eng\\Test-ReleaseReadiness.ps1",
+    "requirement": "blocking readiness count is reported separately",
+    "status": "passed",
+    "detail": "blockingNotReadyCount"
+  },
+  {
+    "workflow": "eng\\Test-ReleaseReadiness.ps1",
+    "requirement": "future SBSA readiness advisory",
+    "status": "passed",
+    "detail": "future-target:linux-arm64-sbsa"
+  },
+  {
+    "workflow": "eng\\Test-ReleaseReadiness.ps1",
+    "requirement": "future Jetson readiness advisory",
+    "status": "passed",
+    "detail": "future-target:linux-jetson-l4t"
+  },
+  {
+    "workflow": "eng\\Test-ReleaseReadiness.ps1",
+    "requirement": "future non-Ubuntu readiness advisory",
+    "status": "passed",
+    "detail": "future-target:non-ubuntu-linux"
+  },
+  {
+    "workflow": "eng\\Test-ReleaseReadiness.ps1",
+    "requirement": "release readiness artifact output",
+    "status": "passed",
+    "detail": "release-readiness"
+  },
+  {
+    "workflow": "eng\\Test-ReleaseReadiness.ps1",
+    "requirement": "non-failing readiness mode",
+    "status": "passed",
+    "detail": "WarnOnly"
+  },
+  {
+    "workflow": "eng\\Test-LinuxRuntimeTargetCoverage.ps1",
+    "requirement": "target coverage is generated from the Linux target catalog",
+    "status": "passed",
+    "detail": "linux-runtime-targets.manifest.json"
+  },
+  {
+    "workflow": "eng\\Test-LinuxRuntimeTargetCoverage.ps1",
+    "requirement": "modeled target rows come from the target catalog",
+    "status": "passed",
+    "detail": "targetCatalog.targets"
+  },
+  {
+    "workflow": "eng\\Test-LinuxRuntimeTargetCoverage.ps1",
+    "requirement": "future target rows come from the target catalog",
+    "status": "passed",
+    "detail": "targetCatalog.futureTargets"
+  },
+  {
+    "workflow": "eng\\Test-LinuxRuntimeTargetCoverage.ps1",
+    "requirement": "structured future-target evidence checklist",
+    "status": "passed",
+    "detail": "requiredEvidenceItems"
+  },
+  {
+    "workflow": "eng\\Test-LinuxRuntimeTargetCoverage.ps1",
+    "requirement": "target coverage report",
+    "status": "passed",
+    "detail": "linux-runtime-target-coverage"
+  },
+  {
+    "workflow": "pack\\runtime\\linux-runtime-targets.manifest.json",
+    "requirement": "Ubuntu 22.04 hosted target is cataloged",
+    "status": "passed",
+    "detail": "ubuntu22.04-x64-hosted"
+  },
+  {
+    "workflow": "pack\\runtime\\linux-runtime-targets.manifest.json",
+    "requirement": "Ubuntu 24.04 hosted target is cataloged",
+    "status": "passed",
+    "detail": "ubuntu24.04-x64-hosted"
+  },
+  {
+    "workflow": "pack\\runtime\\linux-runtime-targets.manifest.json",
+    "requirement": "Ubuntu 20.04 hosted-container target is cataloged",
+    "status": "passed",
+    "detail": "ubuntu20.04-x64-hosted-container"
+  },
+  {
+    "workflow": "pack\\runtime\\linux-runtime-targets.manifest.json",
+    "requirement": "future SBSA package line is cataloged",
+    "status": "passed",
+    "detail": "linux-arm64-sbsa"
+  },
+  {
+    "workflow": "pack\\runtime\\linux-runtime-targets.manifest.json",
+    "requirement": "future Jetson/L4T package line is cataloged",
+    "status": "passed",
+    "detail": "linux-jetson-l4t"
+  },
+  {
+    "workflow": "pack\\runtime\\linux-runtime-targets.manifest.json",
+    "requirement": "future non-Ubuntu package line is cataloged",
+    "status": "passed",
+    "detail": "non-ubuntu-linux"
+  },
+  {
+    "workflow": "pack\\runtime\\linux-runtime-targets.manifest.json",
+    "requirement": "future targets document package identity rules",
+    "status": "passed",
+    "detail": "packageIdentityRule"
+  },
+  {
+    "workflow": "eng\\Test-RuntimePublicationTargetCoverage.ps1",
+    "requirement": "published target requirement classification",
+    "status": "passed",
+    "detail": "published-required"
+  },
+  {
+    "workflow": "eng\\Test-RuntimePublicationTargetCoverage.ps1",
+    "requirement": "Ubuntu 20.04 publication target coverage",
+    "status": "passed",
+    "detail": "linux-x64.ubuntu20.04"
+  },
+  {
+    "workflow": "eng\\Test-RuntimePublicationTargetCoverage.ps1",
+    "requirement": "Ubuntu 22.04 publication target coverage",
+    "status": "passed",
+    "detail": "linux-x64.ubuntu22.04"
+  },
+  {
+    "workflow": "eng\\Test-RuntimePublicationTargetCoverage.ps1",
+    "requirement": "Ubuntu 24.04 publication target coverage",
+    "status": "passed",
+    "detail": "linux-x64.ubuntu24.04"
+  },
+  {
+    "workflow": "eng\\Test-RuntimePublicationTargetCoverage.ps1",
+    "requirement": "future SBSA package line coverage",
+    "status": "passed",
+    "detail": "linux-arm64-sbsa"
+  },
+  {
+    "workflow": "eng\\Test-RuntimePublicationTargetCoverage.ps1",
+    "requirement": "future Jetson/L4T package line coverage",
+    "status": "passed",
+    "detail": "linux-jetson-l4t"
+  },
+  {
+    "workflow": "eng\\Test-RuntimePublicationTargetCoverage.ps1",
+    "requirement": "publication target coverage report",
+    "status": "passed",
+    "detail": "runtime-publication-target-coverage"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeMatrix.ps1",
+    "requirement": "single runtime key emits a JSON array",
+    "status": "passed",
+    "detail": "linux-x64-ubuntu22.04-trt11.0-cuda12.9-cudnn9.22"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "Auto hosted Linux key set resolves all six Ubuntu 22.04 dependency combinations",
+    "status": "passed",
+    "detail": "linux-x64-ubuntu22.04-trt8.6-cuda11.8-cudnn8.9, linux-x64-ubuntu22.04-trt8.6-cuda12.1-cudnn8.9, linux-x64-ubuntu22.04-trt10.11-cuda11.8-cudnn8.9, linux-x64-ubuntu22.04-trt10.11-cuda12.9-cudnn9.22, linux-x64-ubuntu22.04-trt11.0-cuda12.9-cudnn9.22, linux-x64-ubuntu22.04-trt11.0-cuda13.2-cudnn9.22"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "Hosted-all Linux key set includes Ubuntu 22.04 and Ubuntu 24.04 package lines",
+    "status": "passed",
+    "detail": "linux-x64-ubuntu22.04-trt8.6-cuda11.8-cudnn8.9, linux-x64-ubuntu22.04-trt8.6-cuda12.1-cudnn8.9, linux-x64-ubuntu22.04-trt10.11-cuda11.8-cudnn8.9, linux-x64-ubuntu22.04-trt10.11-cuda12.9-cudnn9.22, linux-x64-ubuntu22.04-trt11.0-cuda12.9-cudnn9.22, linux-x64-ubuntu22.04-trt11.0-cuda13.2-cudnn9.22, linux-x64-ubuntu24.04-trt10.11-cuda12.9-cudnn9.22, linux-x64-ubuntu24.04-trt11.0-cuda12.9-cudnn9.22, linux-x64-ubuntu24.04-trt11.0-cuda13.2-cudnn9.22"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "Ubuntu 24.04 hosted key set resolves the modern hosted package line",
+    "status": "passed",
+    "detail": "linux-x64-ubuntu24.04-trt10.11-cuda12.9-cudnn9.22, linux-x64-ubuntu24.04-trt11.0-cuda12.9-cudnn9.22, linux-x64-ubuntu24.04-trt11.0-cuda13.2-cudnn9.22"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "Ubuntu 20.04 hosted-container key set resolves the modeled hosted-container package line",
+    "status": "passed",
+    "detail": "linux-x64-ubuntu20.04-trt8.6-cuda11.8-cudnn8.9, linux-x64-ubuntu20.04-trt8.6-cuda12.1-cudnn8.9, linux-x64-ubuntu20.04-trt10.11-cuda11.8-cudnn8.9"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeKeySet.ps1",
+    "requirement": "Future Linux key sets fail with package-line readiness guidance instead of silently dispatching",
+    "status": "passed",
+    "detail": "Exception: E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\eng\\Resolve-RuntimeKeySet.ps1:89\r\nLine |\r\n  89 |          throw \"Linux runtime key set '$RuntimeKeySet' maps to future  …\r\n     |          ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~\r\n     | Linux runtime key set 'arm64-sbsa' maps to future package line 'linux-arm64-sbsa' from\r\n     | pack/runtime/linux-runtime-targets.manifest.json, but that line is not dispatchable yet. Package identity rule:\r\n     | Use distro-qualified arm64/SBSA package IDs such as linux-arm64-ubuntu22.04-sbsa-trt...; do not reuse linux-x64\r\n     | package IDs. Required evidence before enabling: runtime package IDs include linux-arm64-sbsa or a more specific\r\n     | distro-qualified arm64/SBSA target; runner labels identify an arm64/SBSA Linux runner pool; NVIDIA repository\r\n     | architecture is modeled as sbsa or the official equivalent; dependency plan is generated from official NVIDIA\r\n     | arm64/SBSA packages; package consumer validation evidence exists for the arm64/SBSA runtime package line"
+  },
+  {
+    "workflow": "eng\\Test-LinuxRuntimeTargetCoverage.ps1",
+    "requirement": "Linux runtime target coverage models Ubuntu 20.04, 22.04, and 24.04 while holding future ARM/Jetson lines",
+    "status": "passed",
+    "detail": "failed=0; modeled=3; future=3"
+  },
+  {
+    "workflow": "eng\\Test-RuntimePublicationTargetCoverage.ps1",
+    "requirement": "Runtime publication target coverage requires Windows, Ubuntu 20.04, Ubuntu 22.04, and Ubuntu 24.04 publication",
+    "status": "passed",
+    "detail": "failed=0; publishedTargets=4; blockedTargets=0"
+  },
+  {
+    "workflow": "eng\\Resolve-RuntimeMatrix.ps1",
+    "requirement": "Ubuntu 22.04 hosted matrix emits the matching runner label",
+    "status": "passed",
+    "detail": "runsOn=[\"ubuntu-22.04\"]; containerImage=ubuntu:22.04"
+  },
+  {
+    "workflow": "eng\\Prepare-LinuxNvidiaDependencies.ps1",
+    "requirement": "TensorRT runtime dependencies are pinned to CUDA 12.9",
+    "status": "passed",
+    "detail": "linux-x64-ubuntu22.04-trt11.0-cuda12.9-cudnn9.22"
+  },
+  {
+    "workflow": "eng\\Prepare-LinuxNvidiaDependencies.ps1",
+    "requirement": "Modern CUDA host compiler headers use cuda-crt",
+    "status": "passed",
+    "detail": "cuda-crt-12-9"
+  },
+  {
+    "workflow": "eng\\Prepare-LinuxNvidiaDependencies.ps1",
+    "requirement": "CUDA 13.2 host compiler headers use cuda-crt",
+    "status": "passed",
+    "detail": "cuda-crt-13-2"
+  },
+  {
+    "workflow": "eng\\Prepare-LinuxNvidiaDependencies.ps1",
+    "requirement": "Legacy CUDA 11.8 host compiler headers use cuda-nvcc",
+    "status": "passed",
+    "detail": "cuda-nvcc-11-8"
+  },
+  {
+    "workflow": "eng\\Prepare-LinuxNvidiaDependencies.ps1",
+    "requirement": "TensorRT 8.6 dependency plan pins vc plugin to CUDA 11.8",
+    "status": "passed",
+    "detail": "libnvinfer-vc-plugin8=8.6.1.6-1+cuda11.8*"
+  },
+  {
+    "workflow": "eng\\Prepare-LinuxNvidiaDependencies.ps1",
+    "requirement": "CUDA 12.1 host compiler headers use cuda-nvcc",
+    "status": "passed",
+    "detail": "cuda-nvcc-12-1"
+  },
+  {
+    "workflow": "eng\\Prepare-LinuxNvidiaDependencies.ps1",
+    "requirement": "TensorRT 8.6 and 10.11 dependency plans omit unavailable safe headers package",
+    "status": "passed",
+    "detail": "trt8.6/trt10.11"
+  }
+]

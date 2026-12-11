@@ -1,0 +1,10 @@
+{
+  "removed": true,
+  "exitCode": 0,
+  "schemaVersion": 1,
+  "owner": "4205a09685184ca5882b509f44e8ebe1",
+  "testBridgeSha256": "d20f2901c5563658293ae234dd075e4d4269a88878e8970a5c1ae402d344a6f0",
+  "productionBytesUnchangedAfterHooksBuild": true,
+  "container": "jyppx-v40112-hooks-build",
+  "status": "passed"
+}

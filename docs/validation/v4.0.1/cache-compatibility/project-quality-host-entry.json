@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\out\\v401-cache-quality-20261209-6",
+  "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-quality-20261209-6\\managed\\bin\\JYPPX.ProjectQuality.Tests\\release",
+  "type": "Junction",
+  "owner": "TensorRtSharp401-cache-quality-20261209-6",
+  "sameDrive": true,
+  "purpose": "Provide the repository parent chain required by legacy AppContext.BaseDirectory tests; no artifact duplication",
+  "linkRemoved": true
+}

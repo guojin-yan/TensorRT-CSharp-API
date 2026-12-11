@@ -1,0 +1,30 @@
+{
+  "schemaVersion": 1,
+  "status": "running-not-release-proof",
+  "candidateVersion": "4.0.1-dev.20261209.9",
+  "temporaryRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9",
+  "owner": "9d3c2175d7994731b3e78f246f26df04",
+  "activeSessionHandles": {
+    "windowsThreePrecisionSevenTasks": 95861,
+    "linuxNativeBuild": 4900
+  },
+  "completed": {
+    "staticPackageTests": 84,
+    "strictObservationHarnessChecks": 15,
+    "officialGraphs": 7,
+    "directOrtAndPtFixtures": 63,
+    "linuxDownloadsVerified": true,
+    "linuxAssetsExtracted": true,
+    "windowsBuildAndPythonEnvironmentCleaned": true
+  },
+  "pending": [
+    "Finish Windows three-precision matrices",
+    "Extract Linux SDK; create Linux package consumers; run same matrices after Windows releases GPU",
+    "Real fresh-process NVIDIA_TF32_OVERRIDE=0 key/timing isolation check",
+    "Compiled documentation",
+    "Final source/evidence/cleanup audit"
+  ],
+  "protectedCopies": 6,
+  "formalGateStates": "all24pending",
+  "canCreateReleaseTag": false
+}

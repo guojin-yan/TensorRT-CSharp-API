@@ -1,0 +1,20 @@
+{
+  "absoluteTaskRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-config-8",
+  "owner": "v4018-config-containment-regression",
+  "linkCount": 0,
+  "allChecksFinished": true,
+  "sourceFiles": [
+    {
+      "path": "eng/yolo26/export.py",
+      "sha256": "117017f904258f5e30329da59f377c1a7bd992b04c30d8f689d2f52c15df0a26"
+    },
+    {
+      "path": "eng/yolo26/input_matrix.py",
+      "sha256": "f3e2629f1d202a0212c1016d26de50078e27d714ab2ea3596af3fc9ea9c12343"
+    },
+    {
+      "path": "eng/yolo26/pytorch_raw_reference.py",
+      "sha256": "ea681bd564225035da90b37e36208681358b5d77fd9cc2a4d2e9a882d939a370"
+    }
+  ]
+}

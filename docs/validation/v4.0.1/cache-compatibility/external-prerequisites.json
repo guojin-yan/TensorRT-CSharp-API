@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T07:38:20.7896275+00:00",
+  "state": "external-prerequisites-pending",
+  "secondDevice": {
+    "actualEnvironment": "One RTX 3060 Laptop GPU",
+    "actualTestResult": "pending-single-gpu",
+    "userConfirmed": "目前没有，保留该项 pending",
+    "confirmationSource": "Direct user reply in this task on 2026-12-09",
+    "additionalEnvironmentAvailable": false,
+    "status": "pending",
+    "doNotTreatSameDeviceForeignContextAsSecondDevice": true
+  },
+  "upstreamLicenseReview": {
+    "status": "owner-review-pending",
+    "evidence": "docs/validation/v4.0.1/final-candidate-5/upstream-asset-redistribution-review.json",
+    "payloadExclusionPassed": true,
+    "maintainerApprovalRecorded": false
+  },
+  "publication": {
+    "toolsTrustedPublishing": "maintainer-configuration-and-authorization-pending",
+    "tagAuthorized": false,
+    "formalPackageUploadAuthorized": false,
+    "postPublishEvidence": "pending",
+    "noReleaseActionsPerformed": true
+  },
+  "cacheInitializationOrder": {
+    "status": "fixed-and-validated-on-windows-candidate-6",
+    "evidence": "windows-package-cache-initialization.json",
+    "schema": 2
+  },
+  "formalReleaseGatesPromoted": false
+}

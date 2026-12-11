@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T17:52:22.5439756+08:00",
+  "version": "4.0.1-dev.20261209.8",
+  "productSourceFiles": 940,
+  "productSourceMatchesSnapshot": true,
+  "deltaFromCandidate7": [
+    {
+      "path": "README.md",
+      "sha256": "ef3903c714d610b7717d889d93e0489ed6735976e746132f29796b1dc806d4fc"
+    }
+  ],
+  "runtimeCodeUnchangedSinceCandidate7": true,
+  "nativeBridgeSha256": "043ba71cffcd7db8d1d918c5c3cdff4ca146963c65cc873ea19c0e86f81bbbc2",
+  "nativeWarnings": [
+    {
+      "code": "C4100",
+      "lines": 5
+    },
+    {
+      "code": "C4244",
+      "lines": 9
+    },
+    {
+      "code": "C4702",
+      "lines": 18
+    },
+    {
+      "code": "C4996",
+      "lines": 6
+    }
+  ],
+  "managedPackLogs": [
+    {
+      "name": "core-pack.log",
+      "sha256": "a8eb45f2faf8723459753556577e89ba21b74d8ea76ef8e4b5d1e24c33287593",
+      "warnings": 0
+    },
+    {
+      "name": "tools-pack.log",
+      "sha256": "bfdeb7c07396cc98f8559feb0566f6c5bba5220a56105dbb2152a335030dd68f",
+      "warnings": 0
+    },
+    {
+      "name": "windows-bridge-pack.log",
+      "sha256": "f8f533c49563e527a7abc30361b3fd27c14349054a8fe0f427cad3d97ad69544",
+      "warnings": 0
+    }
+  ],
+  "hostSources": [
+    {
+      "name": "CacheInitializationFixture.cs",
+      "sha256": "4a48b3c1d5831bc067209718fab9a1acf085ee447795d0bf70fee970187099aa"
+    },
+    {
+      "name": "CacheInitializationOrderChecks.cs",
+      "sha256": "a00d83741e8ed5185c3eab53a4ccd4cba13e61197fafca527dbc8c9009e86dfa"
+    },
+    {
+      "name": "CacheMatrix.cs",
+      "sha256": "4b3af50add7e668b6ef609af9aedf3e86a69a69ff25e1f0033c05d464b5572b4"
+    },
+    {
+      "name": "ClassificationPrecisionSweep.cs",
+      "sha256": "fedda1ff98e99de0527d2e06211796d7bcd782aded600acead294ca53191c970"
+    },
+    {
+      "name": "OfflineConsumerChecks.cs",
+      "sha256": "1496152aabf4db3afa9044cc0e97db7cc7fcc741620937b10ca9790283af390e"
+    },
+    {
+      "name": "PerformanceMatrix.cs",
+      "sha256": "d1afc1006b49edbbc95d657d087e129c6837993d978ce8aea9317652938906ad"
+    },
+    {
+      "name": "Program.cs",
+      "sha256": "a9b947e6e92bf566f0312ee549015095c2d61d9b8a74e752319978f1d068ac9d"
+    },
+    {
+      "name": "PublicSessionSoak.cs",
+      "sha256": "0a49f51824a22803cea16b81950fef960757d42704b00ebb5ef140a932819e60"
+    },
+    {
+      "name": "RuntimeChecks.cs",
+      "sha256": "1f8eda544c7f798984c773a96e334b23ca3b3dd9dc4107ca38617ca7f8bc1eca"
+    },
+    {
+      "name": "RuntimeSoak.cs",
+      "sha256": "0c32f3b45a0120aadd3fc45147989355e63df10bb565286271117cdc835c7542"
+    },
+    {
+      "name": "SessionLifecycleChecks.cs",
+      "sha256": "04b4516c92bc8899391ade8624a1ddcc88cc5931eb0192c11181d3c9a2c4187a"
+    },
+    {
+      "name": "TaskPrecisionSweep.cs",
+      "sha256": "0c48e49f5b4cdcf76963c3d4d74851f62a5c5fbb60180b9d1de8c74197daee97"
+    }
+  ],
+  "failedAuditAttempt": "An initial README assertion incorrectly compared the dedicated Tools README against the root README; corrected to each package csproj source and both exact hashes passed. This was a verification-script assertion, not a package change."
+}

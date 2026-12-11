@@ -1,0 +1,26 @@
+[
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\linux\\strace\\usr\\lib\\x86_64-linux-gnu\\libunwind-coredump.so.0",
+    "linkType": null,
+    "target": null,
+    "leafOnly": true
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\linux\\strace\\usr\\lib\\x86_64-linux-gnu\\libunwind-ptrace.so.0",
+    "linkType": null,
+    "target": null,
+    "leafOnly": true
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\linux\\strace\\usr\\lib\\x86_64-linux-gnu\\libunwind-x86_64.so.8",
+    "linkType": null,
+    "target": null,
+    "leafOnly": true
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\linux\\strace\\usr\\lib\\x86_64-linux-gnu\\libunwind.so.8",
+    "linkType": null,
+    "target": null,
+    "leafOnly": true
+  }
+]

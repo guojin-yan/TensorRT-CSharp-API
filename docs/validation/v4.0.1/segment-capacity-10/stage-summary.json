@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T15:19:57.551372+00:00",
+  "status": "passed-for-explicit-resource-policy",
+  "candidateProductSource": "4.0.1-dev.20261209.10",
+  "productSourceUnchanged": true,
+  "requiredRisk": "R-005",
+  "platform": "Windows x64 / RTX3060 Laptop6GiB / TensorRT10.11.0.33 / CUDA12.9",
+  "scope": "Official Segment full-graph capacity variants with ORT/directPT CPU qualification, C# bounded Inspector, and separate TensorRT Python native GPU memory/timing",
+  "variants": [
+    {
+      "name": "m50",
+      "capacity": 50,
+      "profile": {
+        "min": [
+          1,
+          32,
+          32,
+          3
+        ],
+        "opt": [
+          1,
+          640,
+          640,
+          3
+        ],
+        "max": [
+          1,
+          2048,
+          2048,
+          3
+        ]
+      },
+      "cases": [
+        {
+          "sourceSize": 32,
+          "outputBytes": 52404,
+          "maskBytes": 51200,
+          "d2hP99Milliseconds": 0.13737599551677704,
+          "actualDetections": 0,
+          "observedWholeDevicePeakBytes": 2209873920,
+          "sampleCount": 89,
+          "isExactDeviceHighWaterMark": false,
+          "allTrackedBuffersReleased": true
+        },
+        {
+          "sourceSize": 640,
+          "outputBytes": 20481204,
+          "maskBytes": 20480000,
+          "d2hP99Milliseconds": 3.2540159225463867,
+          "actualDetections": 5,
+          "observedWholeDevicePeakBytes": 2232942592,
+          "sampleCount": 173,
+          "isExactDeviceHighWaterMark": false,
+          "allTrackedBuffersReleased": true
+        },
+        {
+          "sourceSize": 2048,
+          "outputBytes": 209716404,
+          "maskBytes": 209715200,
+          "d2hP99Milliseconds": 32.00572967529297,
+          "actualDetections": 5,
+          "observedWholeDevicePeakBytes": 2432172032,
+          "sampleCount": 978,
+          "isExactDeviceHighWaterMark": false,
+          "allTrackedBuffersReleased": true
+        }
+      ]
+    },
+    {
+      "name": "m100",
+      "capacity": 100,
+      "profile": {
+        "min": [
+          1,
+          32,
+          32,
+          3
+        ],
+        "opt": [
+          1,
+          640,
+          640,
+          3
+        ],
+        "max": [
+          1,
+          2048,
+          2048,
+          3
+        ]
+      },
+      "cases": [
+        {
+          "sourceSize": 32,
+          "outputBytes": 104804,
+          "maskBytes": 102400,
+          "d2hP99Milliseconds": 0.15459200739860535,
+          "actualDetections": 0,
+          "observedWholeDevicePeakBytes": 3262644224,
+          "sampleCount": 89,
+          "isExactDeviceHighWaterMark": false,
+          "allTrackedBuffersReleased": true
+        },
+        {
+          "sourceSize": 640,
+          "outputBytes": 40962404,
+          "maskBytes": 40960000,
+          "d2hP99Milliseconds": 6.340832233428955,
+          "actualDetections": 5,
+          "observedWholeDevicePeakBytes": 3306684416,
+          "sampleCount": 253,
+          "isExactDeviceHighWaterMark": false,
+          "allTrackedBuffersReleased": true
+        },
+        {
+          "sourceSize": 2048,
+          "outputBytes": 419432804,
+          "maskBytes": 419430400,
+          "d2hP99Milliseconds": 63.797760009765625,
+          "actualDetections": 5,
+          "observedWholeDevicePeakBytes": 3694657536,
+          "sampleCount": 1852,
+          "isExactDeviceHighWaterMark": false,
+          "allTrackedBuffersReleased": true
+        }
+      ]
+    },
+    {
+      "name": "m300",
+      "capacity": 300,
+      "profile": {
+        "min": [
+          1,
+          32,
+          32,
+          3
+        ],
+        "opt": [
+          1,
+          640,
+          640,
+          3
+        ],
+        "max": [
+          1,
+          1280,
+          1280,
+          3
+        ]
+      },
+      "cases": [
+        {
+          "sourceSize": 32,
+          "outputBytes": 314404,
+          "maskBytes": 307200,
+          "d2hP99Milliseconds": 0.16473600268363953,
+          "actualDetections": 0,
+          "observedWholeDevicePeakBytes": 3625451520,
+          "sampleCount": 95,
+          "isExactDeviceHighWaterMark": false,
+          "allTrackedBuffersReleased": true
+        },
+        {
+          "sourceSize": 640,
+          "outputBytes": 122887204,
+          "maskBytes": 122880000,
+          "d2hP99Milliseconds": 18.76736068725586,
+          "actualDetections": 5,
+          "observedWholeDevicePeakBytes": 3751280640,
+          "sampleCount": 610,
+          "isExactDeviceHighWaterMark": false,
+          "allTrackedBuffersReleased": true
+        },
+        {
+          "sourceSize": 1280,
+          "outputBytes": 491527204,
+          "maskBytes": 491520000,
+          "d2hP99Milliseconds": 74.76294708251953,
+          "actualDetections": 5,
+          "observedWholeDevicePeakBytes": 4124573696,
+          "sampleCount": 2316,
+          "isExactDeviceHighWaterMark": false,
+          "allTrackedBuffersReleased": true
+        }
+      ]
+    }
+  ],
+  "referenceCases": 9,
+  "gpuCases": 9,
+  "measurementIterationsPerCase": 256,
+  "totalMeasuredRuns": 2304,
+  "precision": "fp32-tf32-disabled",
+  "thresholdsChanged": false,
+  "defaultPolicyDecision": {
+    "defaultExportCapacity": 100,
+    "defaultMaximumSource": [
+      2048,
+      2048
+    ],
+    "defaultOutputBudgetBytes": 536870912,
+    "unchanged": true,
+    "rationale": "Default100 final-mask allocation fits recorded budget, max payload419432804bytes and original C#Session resource/soak proof; larger capacities require an explicit bounded deployment contract"
+  },
+  "oversizedOriginalProfile": {
+    "capacity": 300,
+    "sourceSize": 2048,
+    "maskElements": 1258291200,
+    "totalFinalOutputBytes": 1258298404,
+    "defaultMaximumTensorElements": 1073741824,
+    "defaultOutputBudgetBytes": 536870912,
+    "actualDiagnostic": [
+      {
+        "Code": "ResourceLimitExceeded",
+        "Message": "MaxTensorElements exceeded for masks",
+        "Stage": "Inspect"
+      }
+    ],
+    "nativeParserExecuted": false,
+    "deviceAllocationAttempted": false,
+    "outcome": "rejected-before-native-work"
+  },
+  "additionalProfile": {
+    "capacity": 300,
+    "maxSource": [
+      1280,
+      1280
+    ],
+    "maximumOutputBytes": 491527204,
+    "separatelyNamed": true,
+    "original2048RunClaimedPassed": false
+  },
+  "memoryEvidenceScope": "Explicit Device/pinnedHost byte counters are exact for owned transfer buffers; sampled whole-device usage includes other applications/vendor internals and is not an exact allocation high-water mark",
+  "csharpEvidenceScope": "Current Inspector compiled from unchanged source; existing C#Session/package runtime remains at its original evidence scope. Python native measurements do not replace those proofs.",
+  "cleanupAlreadyPerformed": {
+    "downloadCachesAndWheelsRemoved": true,
+    "officialWeightAndSourceImageFilesRemoved": true,
+    "intermediateBaseGraphsRemoved": true,
+    "allUsedReferenceArchivesRemoved": true,
+    "allEngineFilesRemoved": true,
+    "inspectorBuildRemoved": true
+  },
+  "sourceFiles": [
+    {
+      "path": "eng/yolo26/segment_capacity_export.py",
+      "sha256": "921179850c324a18da59054de38afcd01c38b42534c4063b349fab8f55d1be8d"
+    },
+    {
+      "path": "eng/yolo26/segment_capacity_runtime.py",
+      "sha256": "2a98af82ff3c60208e5f72012bff9b4c73ceb38b6b9d4f18760619a95fbf8825"
+    },
+    {
+      "path": "eng/yolo26/test_segment_capacity_contract.py",
+      "sha256": "f85789c88ffb29c16b351acd44a1efaf6534cba06680a98e63549da6fed3f4d7"
+    },
+    {
+      "path": "eng/yolo26/export.py",
+      "sha256": "117017f904258f5e30329da59f377c1a7bd992b04c30d8f689d2f52c15df0a26"
+    },
+    {
+      "path": "eng/yolo26/onnx_graph.py",
+      "sha256": "85dbbaef3c0cefee591d41dc9182574d6bff19f467ba37789fed652f9b1c4139"
+    },
+    {
+      "path": "eng/yolo26/compare.py",
+      "sha256": "f3e5f5396a64d163efc0654d4e4c7f4d40b49080c771ef672674394bd948cd6a"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "export-summary.json",
+      "sha256": "b324eeb62687d130f7c432e4fd3d195a1ef44653a7015c14054211ec365693e3"
+    },
+    {
+      "path": "native-runtime-summary.json",
+      "sha256": "d41b5df79f964bbca1127b1393026ac119c27a117c79c4ccd2a5af252ef520e5"
+    },
+    {
+      "path": "csharp-inspector-capacity.json",
+      "sha256": "d43d6b239d684972e0fc297bdabd664a69c3d11eb667abf8eec767c0dfcaea4e"
+    },
+    {
+      "path": "planned-capacity-budget-grid.json",
+      "sha256": "0acae6614b11ffe9e74caa154f6c5642a3ddcbdd219f2778814e0aabed7d6174"
+    },
+    {
+      "path": "assets.json",
+      "sha256": "1eff2840488d241ae64ec37b5da7c512f345467ed6c23291aa5b8a16f4ca8043"
+    },
+    {
+      "path": "dependency-mirror-downloads.json",
+      "sha256": "dfa3ebdba8bc296a3c81a406ff6159893a66acbf76f4b8507aad887dcc561c25"
+    },
+    {
+      "path": "contract-tests.txt",
+      "sha256": "5991a19690c766c74e1cca7512b278966c1ba2c8f31aec7d6793f4cf048b28ee"
+    },
+    {
+      "path": "installed-download-cleanup.json",
+      "sha256": "4183a4280ba02ef6cf02499cbc23973fd03aae3014d7b6a35f1d23ac229cff16"
+    },
+    {
+      "path": "completed-export-and-inspector-cleanup.json",
+      "sha256": "84f118e879869e9360b114c72817aa53ee9fdc6a9a04de56c70166c9783dd91b"
+    }
+  ],
+  "formalGatesPromoted": false,
+  "finalCleanup": {
+    "report": "final-cleanup.json",
+    "sha256": "f2b9361912e73318f949bc90c37586fbd361263f3f5a1e31b5a0e6c82f9fd921",
+    "allOwnedTaskFilesRemoved": true
+  },
+  "finalPreservation": {
+    "report": "final-preservation-audit.json",
+    "sha256": "22f9cc15ef73fe3a2b508c741a3db79bd0566156e8d2cb8f1b2269958287ed15"
+  }
+}

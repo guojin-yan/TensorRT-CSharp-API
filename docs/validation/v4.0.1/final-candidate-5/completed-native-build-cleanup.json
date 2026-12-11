@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:23:46.7661147+00:00",
+  "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\linux\\native",
+  "ownerVerified": true,
+  "removedFiles": 60,
+  "removedBytes": 5559355.0,
+  "removed": true,
+  "reason": "Native builds finished; actual loaded Bridge verified in isolated PackageReference output",
+  "runtimeBridgePath": "/opt/jyppx-linux-core-consumer-5/bin/Release/net8.0/runtimes/linux-x64/native/libjyppxtrtbridge.so"
+}

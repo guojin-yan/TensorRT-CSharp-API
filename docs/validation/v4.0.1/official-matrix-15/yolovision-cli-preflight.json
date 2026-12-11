@@ -1,0 +1,82 @@
+{
+  "candidate": "4.0.1-dev.20261210.15",
+  "status": "passed-cpu-cli-preflight-only",
+  "records": [
+    {
+      "gpuExecuted": false,
+      "exitCode": 0,
+      "mode": "yolo26-help",
+      "logSha256": "638c0d7d5ac9461f18ecf5ee4baf8059448ba88a0ac3925ad6662866f9419c15"
+    },
+    {
+      "gpuExecuted": false,
+      "exitCode": 0,
+      "mode": "legacy-help",
+      "logSha256": "478126f609f1c663d608faf2d137995ddb9cbc191ebb63a9d4fc9bc0e3f66713"
+    },
+    {
+      "gpuExecuted": false,
+      "exitCode": 0,
+      "mode": "legacy-capabilities",
+      "logSha256": "0bca0feb8bc9fb22528b6dae4a033b84d6eb4fa0308ecb93173848700fbdadb8"
+    },
+    {
+      "task": "detect",
+      "gpuExecuted": false,
+      "exitCode": 0,
+      "logSha256": "d6237435c14c107343b33f5d2cd215625137f6943dff6bf686fcdc2125d11baa",
+      "parserExecuted": false,
+      "mode": "yolo26-preflight"
+    },
+    {
+      "task": "segment",
+      "gpuExecuted": false,
+      "exitCode": 0,
+      "logSha256": "5250203c8512b506316ff8e8788247cffa5ea83d0081242efe26cca3be04b5be",
+      "parserExecuted": false,
+      "mode": "yolo26-preflight"
+    },
+    {
+      "task": "semantic",
+      "gpuExecuted": false,
+      "exitCode": 0,
+      "logSha256": "eb957c3c61b68d7b2188cda02abe4e2236134012c4048a45f5e7165c7fc4dea3",
+      "parserExecuted": false,
+      "mode": "yolo26-preflight"
+    },
+    {
+      "task": "depth",
+      "gpuExecuted": false,
+      "exitCode": 0,
+      "logSha256": "460fbb3405a527174590dcbbbf6dd1cd0c0292a8b1cc68349c137bb2fdaf3ac8",
+      "parserExecuted": false,
+      "mode": "yolo26-preflight"
+    },
+    {
+      "task": "classify",
+      "gpuExecuted": false,
+      "exitCode": 0,
+      "logSha256": "1646de1021226481cefebe42146d3b882b8bb63ca471218d7e5468f68ee6dc4b",
+      "parserExecuted": false,
+      "mode": "yolo26-preflight"
+    },
+    {
+      "task": "pose",
+      "gpuExecuted": false,
+      "exitCode": 0,
+      "logSha256": "bec4baf34e965de071d11291148af87474331dc989d7c156054782980a285328",
+      "parserExecuted": false,
+      "mode": "yolo26-preflight"
+    },
+    {
+      "task": "obb",
+      "gpuExecuted": false,
+      "exitCode": 0,
+      "logSha256": "fa7ac31cacc177799c0cc7c0b7e0d88ebf845b0cd208a0a17842ba98c77431b1",
+      "parserExecuted": false,
+      "mode": "yolo26-preflight"
+    }
+  ],
+  "schemaVersion": 1,
+  "formalGatesPromoted": false
+}

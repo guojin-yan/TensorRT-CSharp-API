@@ -1,0 +1,32 @@
+[
+  {
+    "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\v401-release-readiness",
+    "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\artifacts\\v401-release-readiness",
+    "files": 120,
+    "bytes": 8567895.0
+  },
+  {
+    "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\v401-release-readiness-stable",
+    "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\artifacts\\v401-release-readiness-stable",
+    "files": 123,
+    "bytes": 9473978.0
+  },
+  {
+    "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\workflow-contracts",
+    "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\artifacts\\workflow-contracts",
+    "files": 2,
+    "bytes": 102882.0
+  },
+  {
+    "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\linux-target-coverage",
+    "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\artifacts\\linux-target-coverage",
+    "files": 2,
+    "bytes": 12073.0
+  },
+  {
+    "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\runtime-publication-target-coverage",
+    "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\artifacts\\runtime-publication-target-coverage",
+    "files": 2,
+    "bytes": 58524.0
+  }
+]

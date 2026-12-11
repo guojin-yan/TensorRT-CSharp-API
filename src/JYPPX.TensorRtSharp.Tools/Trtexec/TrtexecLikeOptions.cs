@@ -6,8 +6,10 @@ using JYPPX.TensorRtSharp.Shared.Interop;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Contains parsed command options for TensorRT build and explicit inference.</summary>
 public sealed class TrtexecLikeOptions
 {
+    /// <summary>Creates trtexec like options from the supplied values.</summary>
     public TrtexecLikeOptions(
         TensorRtApiLine tensorRtLine,
         string onnxPath,
@@ -76,74 +78,109 @@ public sealed class TrtexecLikeOptions
         Diagnostics = diagnostics ?? Array.Empty<string>();
     }
 
+    /// <summary>Gets tensor rt line.</summary>
     public TensorRtApiLine TensorRtLine { get; }
 
+    /// <summary>Gets onnx path.</summary>
     public string OnnxPath { get; }
 
+    /// <summary>Gets save engine path.</summary>
     public string SaveEnginePath { get; }
 
+    /// <summary>Gets load engine path.</summary>
     public string LoadEnginePath { get; }
 
+    /// <summary>Gets explicit batch.</summary>
     public bool ExplicitBatch { get; }
 
+    /// <summary>Gets whether the general builder may select FP16 tactics; actual layer precision requires Inspector evidence.</summary>
     public bool Fp16 { get; }
 
+    /// <summary>Gets whether INT8 tactics were requested; calibration requirements still apply.</summary>
     public bool Int8 { get; }
 
+    /// <summary>Gets whether BF16 tactics were requested.</summary>
     public bool Bf16 { get; }
 
+    /// <summary>Gets whether TF32 tactics are explicitly allowed.</summary>
     public bool Tf32 { get; }
 
+    /// <summary>Gets the builder workspace limit in bytes.</summary>
     public ulong WorkspaceBytes { get; }
 
+    /// <summary>Gets the optional timing-cache input path; this is separate from an engine cache.</summary>
     public string TimingCacheFile { get; }
 
+    /// <summary>Gets plugins.</summary>
     public IReadOnlyList<string> Plugins { get; }
 
+    /// <summary>Gets profiling verbosity.</summary>
     public string ProfilingVerbosity { get; }
 
+    /// <summary>Gets dump layer info.</summary>
     public bool DumpLayerInfo { get; }
 
+    /// <summary>Gets export layer info path.</summary>
     public string ExportLayerInfoPath { get; }
 
+    /// <summary>Gets dump profile.</summary>
     public bool DumpProfile { get; }
 
+    /// <summary>Gets separate profile run.</summary>
     public bool SeparateProfileRun { get; }
 
+    /// <summary>Gets build only.</summary>
     public bool BuildOnly { get; }
 
+    /// <summary>Gets skip inference.</summary>
     public bool SkipInference { get; }
 
+    /// <summary>Gets dry run.</summary>
     public bool DryRun { get; }
 
+    /// <summary>Gets iterations.</summary>
     public int Iterations { get; }
 
+    /// <summary>Gets the requested warmup duration in milliseconds.</summary>
     public int WarmUpMilliseconds { get; }
 
+    /// <summary>Gets the requested benchmark duration in seconds.</summary>
     public int DurationSeconds { get; }
 
+    /// <summary>Gets streams.</summary>
     public int Streams { get; }
 
+    /// <summary>Gets whether benchmark execution requests CUDA Graph capture.</summary>
     public bool UseCudaGraph { get; }
 
+    /// <summary>Gets batch.</summary>
     public int Batch { get; }
 
+    /// <summary>Gets shape profile.</summary>
     public EngineBuildProfile ShapeProfile { get; }
 
+    /// <summary>Gets export report path.</summary>
     public string ExportReportPath { get; }
 
+    /// <summary>Gets evidence sidecar path.</summary>
     public string EvidenceSidecarPath { get; }
 
+    /// <summary>Gets deployment options.</summary>
     public TrtexecLikeDeploymentOptions DeploymentOptions { get; }
 
+    /// <summary>Gets runtime options.</summary>
     public TrtexecLikeRuntimeOptions RuntimeOptions { get; }
 
+    /// <summary>Gets diagnostics.</summary>
     public IReadOnlyList<string> Diagnostics { get; }
 
+    /// <summary>Gets whether the build uses a caller-provided ONNX model.</summary>
     public bool UsesExternalOnnx => !string.IsNullOrWhiteSpace(OnnxPath);
 
+    /// <summary>Gets whether the request reloads a serialized engine instead of building one.</summary>
     public bool LoadsExistingEngine => !string.IsNullOrWhiteSpace(LoadEnginePath);
 
+    /// <summary>Formats the configured deployment controls as one argument line.</summary>
     public string ToArgumentLine()
     {
         List<string> args = new List<string>();

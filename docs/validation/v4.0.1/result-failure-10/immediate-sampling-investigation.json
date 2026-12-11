@@ -1,0 +1,15 @@
+{
+  "currentWholeGpuSamples": [
+    "0, GPU-34943fb3-11cd-dd8c-7dec-248781e47353, 708, 6144"
+  ],
+  "allFiveFunctionalAndOwnedAllocationChecksPassed": true,
+  "exactOutputAllocationsReleased": true,
+  "attribution": "Transient whole-device readings not attributed to a specific process; WDDM process bytes unavailable. Do not claim an external workload caused them.",
+  "originalReportSha256": "682c81bbfa86715b68eda2d43bca8eb8d5c0d6fa81576139b3a196896cb06d69",
+  "followupPolicy": "Keep original failure. Same 64 MiB growth limit; explicitly add at most 30 seconds post-exit convergence, retain all initial/final samples and elapsed time. Product and test assembly unchanged.",
+  "recordedAtUtc": "2026-12-10T01:06:23.0743355+00:00",
+  "originalReport": "process-repeat.json",
+  "status": "initial-immediate-sampling-failed-followup-required",
+  "schemaVersion": 1,
+  "originalWorkerProcessesRemaining": []
+}

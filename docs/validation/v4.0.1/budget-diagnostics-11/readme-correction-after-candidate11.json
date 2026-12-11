@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "nextCandidate": "4.0.1-dev.20261210.12",
+  "sourceDeltas": [
+    {
+      "path": "README.md",
+      "candidate11Sha256": "ef3903c714d610b7717d889d93e0489ed6735976e746132f29796b1dc806d4fc",
+      "currentSha256": "aaaaed0bbdd59b8abf2ed98662c3dc1c1a93af47a2d7fd0147778c726365ea51"
+    }
+  ],
+  "scope": "Only root package README changed after candidate11; native and all managed runtime source bytes unchanged",
+  "reason": "Correct obsolete review-pending wording to reflect direct user waiver; keep all machine gate and external second-device states pending",
+  "publicApiCompatibility": {
+    "wrapperExitReason": "Inherited LASTEXITCODE from expected failing removed-member negative control; authoritative validator report is passed and its root cleanup completed",
+    "wrapperExitCode": 1,
+    "targetFrameworks": 15,
+    "negativeControl": "passed",
+    "assemblies": 45,
+    "status": "passed"
+  },
+  "candidate11HistoricalEvidencePreserved": true,
+  "status": "passed"
+}

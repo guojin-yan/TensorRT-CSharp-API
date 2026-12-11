@@ -1,0 +1,101 @@
+{
+  "status": "passed",
+  "lengths": [
+    1,
+    2,
+    8,
+    1
+  ],
+  "inputOrder": [
+    "right",
+    "left"
+  ],
+  "exact": true,
+  "outputCount": 2,
+  "mixed": {
+    "status": "passed",
+    "runs": [
+      {
+        "length": 1,
+        "host": "left",
+        "device": "right",
+        "exact": true,
+        "queuedProducerNotManuallySynchronized": true
+      },
+      {
+        "length": 1,
+        "host": "right",
+        "device": "left",
+        "exact": true,
+        "queuedProducerNotManuallySynchronized": true
+      },
+      {
+        "length": 2,
+        "host": "left",
+        "device": "right",
+        "exact": true,
+        "queuedProducerNotManuallySynchronized": true
+      },
+      {
+        "length": 2,
+        "host": "right",
+        "device": "left",
+        "exact": true,
+        "queuedProducerNotManuallySynchronized": true
+      },
+      {
+        "length": 8,
+        "host": "left",
+        "device": "right",
+        "exact": true,
+        "queuedProducerNotManuallySynchronized": true
+      },
+      {
+        "length": 8,
+        "host": "right",
+        "device": "left",
+        "exact": true,
+        "queuedProducerNotManuallySynchronized": true
+      },
+      {
+        "length": 1,
+        "host": "left",
+        "device": "right",
+        "exact": true,
+        "queuedProducerNotManuallySynchronized": true
+      },
+      {
+        "length": 1,
+        "host": "right",
+        "device": "left",
+        "exact": true,
+        "queuedProducerNotManuallySynchronized": true
+      }
+    ],
+    "negativeCases": 10,
+    "combinedBudgetBoundaryBytes": 32,
+    "budgetRejectionBeforeEnqueue": true,
+    "recoveryAfterRejection": true,
+    "emptyListsEquivalent": true,
+    "callerResourcesPreserved": true,
+    "postDisposeLiveBytes": 0,
+    "affinity": {
+      "status": "passed",
+      "sessionMemoryStreamMismatchBeforeUpload": true,
+      "secondPhysicalDeviceTestExecuted": false,
+      "availablePhysicalDevices": 1
+    },
+    "lifetime": {
+      "status": "passed",
+      "actualGpuWorkBlocked": true,
+      "wrappersDisposedDuringRun": true,
+      "concurrentRunRejected": true,
+      "concurrentDisposeWaited": true,
+      "independentResultsExactAfterDispose": true,
+      "liveOutputBytes": 0
+    }
+  },
+  "hostAndDeviceEquivalent": true,
+  "queuedH2DOnCallerStream": true,
+  "callerResourcesSurviveSessionDispose": true
+}

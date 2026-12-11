@@ -1,0 +1,2732 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T12:58:39.1763712+00:00",
+  "status": "passed",
+  "scope": "real TensorRT FP32 engine and timing cache",
+  "platform": "Ubuntu 22.04.5 LTS",
+  "temporary": "/work/official/linux-cache-matrix",
+  "checks": [
+    {
+      "name": "contention-observations",
+      "buildCount": 1,
+      "workerCount": 4,
+      "workers": [
+        {
+          "CacheHit": false,
+          "CacheKey": "7fe9c5da2ba532cef47d7dc5ea31a1cc94d9323a17fcde9dddc61468a853331c",
+          "EngineSha256": "9107d7ad0da4d9f9dac54d3b9aef7498723885eb03311e068d6ee43b1f29a24b"
+        },
+        {
+          "CacheHit": true,
+          "CacheKey": "7fe9c5da2ba532cef47d7dc5ea31a1cc94d9323a17fcde9dddc61468a853331c",
+          "EngineSha256": "9107d7ad0da4d9f9dac54d3b9aef7498723885eb03311e068d6ee43b1f29a24b"
+        },
+        {
+          "CacheHit": true,
+          "CacheKey": "7fe9c5da2ba532cef47d7dc5ea31a1cc94d9323a17fcde9dddc61468a853331c",
+          "EngineSha256": "9107d7ad0da4d9f9dac54d3b9aef7498723885eb03311e068d6ee43b1f29a24b"
+        },
+        {
+          "CacheHit": true,
+          "CacheKey": "7fe9c5da2ba532cef47d7dc5ea31a1cc94d9323a17fcde9dddc61468a853331c",
+          "EngineSha256": "9107d7ad0da4d9f9dac54d3b9aef7498723885eb03311e068d6ee43b1f29a24b"
+        }
+      ]
+    },
+    {
+      "name": "four-process-real-build-single-publication",
+      "passed": true
+    },
+    {
+      "name": "real-build-provenance",
+      "EngineSha256": "9107d7ad0da4d9f9dac54d3b9aef7498723885eb03311e068d6ee43b1f29a24b",
+      "identity": {
+        "contractSha256": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4",
+        "controls": [],
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a",
+          "coreVersion": "4.0.1-dev.20261210.15",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261210.15",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "none",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "1120a68530705c166278fa51cc8aa2c8022506afae977cdcc872f2f14a5dffd7",
+          "os": "Ubuntu 22.04.5 LTS",
+          "plugins": [],
+          "precision": "fp32",
+          "precisionPolicy": {
+            "nvidiaTf32Override": null,
+            "schemaVersion": 1,
+            "tf32Allowed": false
+          },
+          "tacticSources": "TensorRT-default",
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "build": 33,
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "onnxParserVersion": 100,
+            "patch": 0
+          },
+          "tf32": false,
+          "toolsAssemblySha256": "bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551",
+          "toolsVersion": "4.0.1-dev.20261210.15",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "932694efd4c4450346e33e9a32405b6fe0b03db632ea5e8d7c3463493a326745",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 3,
+        "timingCacheInputSha256": ""
+      },
+      "manifest": {
+        "schemaVersion": 1,
+        "key": "7fe9c5da2ba532cef47d7dc5ea31a1cc94d9323a17fcde9dddc61468a853331c",
+        "files": {
+          "build-report.json": "d29772a7f9b432e115866f6cbfdd87cb8cdaa06d92a695d812138417168fad7b",
+          "contract.snapshot.json": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4",
+          "identity.json": "7fe9c5da2ba532cef47d7dc5ea31a1cc94d9323a17fcde9dddc61468a853331c",
+          "layer-info.json": "9bfea84cb7db8cc210fdb0d5d3a36d2a2be07cbc556fa18cb772fe29898c83c1",
+          "model.engine": "9107d7ad0da4d9f9dac54d3b9aef7498723885eb03311e068d6ee43b1f29a24b",
+          "timing-cache.manifest.json": "e52569dc06d5c89e16e580e4db2a43680634860effac0f61bd06791473876527",
+          "timing.cache": "a216f314bd25a2bd2bd55f14f3fff213d9d01ecda06f81fc4fab441698d564fa"
+        }
+      },
+      "build": {
+        "State": "external-onnx-build-only",
+        "ParserPreflightSnapshot": {
+          "Line": 10,
+          "ParseAttempted": true,
+          "ParseSucceeded": true,
+          "DiagnosticsState": "copied-readback",
+          "ErrorCount": 0,
+          "CopiedDiagnosticCount": 0,
+          "DiagnosticSummary": "ONNX parser reported no errors.",
+          "IdentityOperatorSupported": true,
+          "ModelSupportAttempted": true,
+          "ModelSupportState": "copied-readback",
+          "ModelSupported": false,
+          "SupportedSubgraphCount": 0,
+          "UnsupportedSubgraphCount": 1,
+          "CopiedSubgraphCount": 1,
+          "CopiedSupportedSubgraphCount": 0,
+          "CopiedUnsupportedSubgraphCount": 1,
+          "CopiedNodeCount": 702,
+          "EvidenceKind": "copied-parser-preflight",
+          "EvidenceBoundary": "copied parser diagnostics and support counters are build/preflight evidence only; they do not prove real-model-runtime or package-consumer-runtime.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false,
+          "CanDeleteDeferredRecord": false
+        },
+        "BindingMetadata": {
+          "Attempted": true,
+          "Succeeded": true,
+          "State": "build-engine-readback",
+          "EngineName": "Unnamed Network 0",
+          "ProfileIndex": 0,
+          "ContextReadinessAttached": false,
+          "IsReadyForEnqueue": false,
+          "TensorCount": 5,
+          "InputCount": 1,
+          "OutputCount": 4,
+          "Tensors": [
+            {
+              "Index": 0,
+              "Name": "images",
+              "IOMode": "Input",
+              "DataType": "UInt8",
+              "EngineShape": [
+                1,
+                -1,
+                -1,
+                3
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 1,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear UINT8 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": [
+                1,
+                32,
+                32,
+                3
+              ],
+              "ProfileOptShape": [
+                1,
+                640,
+                640,
+                3
+              ],
+              "ProfileMaxShape": [
+                1,
+                2048,
+                2048,
+                3
+              ],
+              "Diagnostics": []
+            },
+            {
+              "Index": 1,
+              "Name": "num_detections",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            },
+            {
+              "Index": 2,
+              "Name": "boxes",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100,
+                4
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            },
+            {
+              "Index": 3,
+              "Name": "scores",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            },
+            {
+              "Index": 4,
+              "Name": "class_ids",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            }
+          ],
+          "Diagnostics": [
+            "num_detections: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "num_detections: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "num_detections: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "boxes: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "boxes: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "boxes: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "scores: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "scores: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "scores: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "class_ids: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "class_ids: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "class_ids: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+          ],
+          "EvidenceKind": "copied-pointer-free-TensorRtEngineBindingReport",
+          "EvidenceBoundary": "Copied pointer-free engine binding metadata is deployment diagnostics only. It does not validate tensor semantics, output correctness, real-model-runtime, package-consumer-runtime, or release readiness.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "LayerInfoArtifact": {
+          "Requested": true,
+          "Collected": true,
+          "Source": "Build",
+          "State": "export-written",
+          "InformationFormat": "Json",
+          "ContentKind": "json-document",
+          "RequestedProfilingVerbosity": "detailed",
+          "LayerCount": 306,
+          "DumpRequested": false,
+          "ExportRequested": true,
+          "ExportWritten": true,
+          "ExportPath": "/work/official/linux-cache-matrix/engine-cache/.7fe9c5da2ba532cef47d7dc5ea31a1cc94d9323a17fcde9dddc61468a853331c.build-1e097a876562412980f61f202a3be033/layer-info.json",
+          "LengthBytes": 488457,
+          "Sha256": "9bfea84cb7db8cc210fdb0d5d3a36d2a2be07cbc556fa18cb772fe29898c83c1",
+          "Diagnostics": [],
+          "EvidenceBoundary": "Copied TensorRT engine-inspector layer metadata only. It cannot promote runtime, model, package-consumer, or release proof.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "TimingCacheArtifact": {
+          "InputRequested": false,
+          "InputApplied": true,
+          "InputPath": "",
+          "InputLengthBytes": 0,
+          "InputSha256": "",
+          "OutputRequested": true,
+          "OutputWritten": true,
+          "OutputPath": "/work/official/linux-cache-matrix/engine-cache/.7fe9c5da2ba532cef47d7dc5ea31a1cc94d9323a17fcde9dddc61468a853331c.build-1e097a876562412980f61f202a3be033/timing.cache",
+          "OutputLengthBytes": 464996,
+          "OutputSha256": "a216f314bd25a2bd2bd55f14f3fff213d9d01ecda06f81fc4fab441698d564fa",
+          "State": "imported-and-exported",
+          "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+        },
+        "fingerprint": {
+          "tensorRt": {
+            "apiLine": "TensorRt10",
+            "inferLibVersion": 101100,
+            "major": 10,
+            "minor": 11,
+            "patch": 0,
+            "build": 33,
+            "onnxParserVersion": 100
+          },
+          "cudaRuntime": 12090,
+          "cudaDriver": 12090,
+          "gpu": {
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "Major": 8,
+            "Minor": 6,
+            "TotalGlobalMemory": 6441926656
+          },
+          "os": "Ubuntu 22.04.5 LTS",
+          "architecture": "X64",
+          "coreVersion": "4.0.1-dev.20261210.15",
+          "cudaVersion": "4.0.1-dev.20261210.15",
+          "toolsVersion": "4.0.1-dev.20261210.15",
+          "coreAssemblySha256": "dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a",
+          "toolsAssemblySha256": "bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551",
+          "nativeBridgeSha256": "1120a68530705c166278fa51cc8aa2c8022506afae977cdcc872f2f14a5dffd7",
+          "bridgeAbiVersion": 1,
+          "precision": "fp32",
+          "tf32": false,
+          "workspaceBytes": 536870912,
+          "builderOptimizationLevel": 3,
+          "precisionPolicy": {
+            "schemaVersion": 1,
+            "tf32Allowed": false,
+            "nvidiaTf32Override": null
+          },
+          "fp16LayerSelection": "none",
+          "fp16ConvolutionLayers": [],
+          "tacticSources": "TensorRT-default",
+          "plugins": []
+        },
+        "precisionEvidence": {
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 304,
+          "integerOrOtherOutputLayers": 2,
+          "fp16Convolutions": [],
+          "fp32Layers": [
+            {
+              "name": "[ShapeHostToDeviceCopy 0]",
+              "type": "ShapeHostToDevice",
+              "formats": "Int64 Int64 Int64 Int64 Int64 Float Int64",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_MoveMoveMoveMoveIotaCastIotaCastMulAddMulAddMulSubCastMulSubCastMulDivCastMulSubCastCastDivEtc_myl1_2",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.0/act/Sigmoid), PWN(/model.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.0/act/Sigmoid), PWN(/model.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.1/act/Sigmoid), PWN(/model.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.1/act/Sigmoid), PWN(/model.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.2/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.2/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.2/cv1/act/Sigmoid), PWN(/model.2/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.2/cv1/act/Sigmoid), PWN(/model.2/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.2/cv1/act/Sigmoid), PWN(/model.2/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.2/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.2/m.0/cv1/act/Sigmoid), PWN(/model.2/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.2/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.2/m.0/cv2/act/Sigmoid), PWN(/model.2/m.0/cv2/act/Mul)), PWN(/model.2/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.2/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.2/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.2/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.2/cv2/act/Sigmoid), PWN(/model.2/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.2/cv2/act/Sigmoid), PWN(/model.2/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.3/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.3/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.3/act/Sigmoid), PWN(/model.3/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.3/act/Sigmoid), PWN(/model.3/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.4/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.4/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.4/cv1/act/Sigmoid), PWN(/model.4/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.4/cv1/act/Sigmoid), PWN(/model.4/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.4/cv1/act/Sigmoid), PWN(/model.4/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.4/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.4/m.0/cv1/act/Sigmoid), PWN(/model.4/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.4/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.4/m.0/cv2/act/Sigmoid), PWN(/model.4/m.0/cv2/act/Mul)), PWN(/model.4/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.4/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.4/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.4/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.4/cv2/act/Sigmoid), PWN(/model.4/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.5/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.5/act/Sigmoid), PWN(/model.5/act/Mul))",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.5/act/Sigmoid), PWN(/model.5/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.6/cv1/conv/Conv",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.6/cv1/act/Sigmoid), PWN(/model.6/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.6/cv1/act/Sigmoid), PWN(/model.6/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.6/m.0/cv2/conv/Conv || /model.6/m.0/cv1/conv/Conv",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.6/m.0/cv2/conv/Conv || /model.6/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.6/m.0/cv1/act/Sigmoid), PWN(/model.6/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.6/m.0/m/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.6/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.6/m.0/m/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.6/m.0/m/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.6/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.0/cv2/act/Mul)), PWN(/model.6/m.0/m/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.6/m.0/m/m.1/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.6/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.6/m.0/m/m.1/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.6/m.0/m/m.1/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.6/m.0/cv2/act/Sigmoid), PWN(/model.6/m.0/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.6/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.1/cv2/act/Mul)), PWN(/model.6/m.0/m/m.1/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.6/m.0/cv3/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.6/m.0/cv3/act/Sigmoid), PWN(/model.6/m.0/cv3/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.6/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.6/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.6/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.6/cv2/act/Sigmoid), PWN(/model.6/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.7/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.7/act/Sigmoid), PWN(/model.7/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.8/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.8/cv1/act/Sigmoid), PWN(/model.8/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.8/cv1/act/Sigmoid), PWN(/model.8/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.0/cv2/conv/Conv || /model.8/m.0/cv1/conv/Conv",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.8/m.0/cv2/conv/Conv || /model.8/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.8/m.0/cv2/conv/Conv || /model.8/m.0/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.8/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.8/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.8/m.0/m/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.8/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.0/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.8/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.0/m/m.0/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.8/m.0/m/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.8/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.0/cv2/act/Mul)), PWN(/model.8/m.0/m/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.8/m.0/m/m.1/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.8/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.8/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.0/m/m.1/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.8/m.0/m/m.1/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.8/m.0/cv2/act/Sigmoid), PWN(/model.8/m.0/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.8/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv2/act/Mul)), PWN(/model.8/m.0/m/m.1/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.8/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv2/act/Mul)), PWN(/model.8/m.0/m/m.1/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.8/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv2/act/Mul)), PWN(/model.8/m.0/m/m.1/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.0/cv3/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.8/m.0/cv3/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.8/m.0/cv3/act/Sigmoid), PWN(/model.8/m.0/cv3/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.8/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.8/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.8/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.8/cv2/act/Sigmoid), PWN(/model.8/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.9/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.9/m/MaxPool",
+              "type": "CaskPooling",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.9/m_1/MaxPool",
+              "type": "CaskPooling",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.9/m_2/MaxPool",
+              "type": "CaskPooling",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.9/cv1/conv/Conv_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.9/m/MaxPool_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.9/m_1/MaxPool_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.9/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.9/cv2/act/Sigmoid), PWN(/model.9/cv2/act/Mul)), PWN(/model.9/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.9/cv2/act/Sigmoid), PWN(/model.9/cv2/act/Mul)), PWN(/model.9/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.9/cv2/act/Sigmoid), PWN(/model.9/cv2/act/Mul)), PWN(/model.9/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.10/cv1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.10/cv1/act/Sigmoid), PWN(/model.10/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/Split_375",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/qkv/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/Reshape",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/Split_381",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/Reshape_2",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/pe/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_MoveSlicSlicTran_myl116_0",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model_10/m/m_0/attn/MatMul_myl116_1",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_MaxrSubExpSum_myl116_2",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_DivMulTran_myl116_3",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model_10/m/m_0/attn/MatMul_1_myl116_4",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_Add_myl116_5",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/proj/conv/Conv \u002B /model.10/m/m.0/Add",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/m/m.0/ffn/ffn.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.10/m/m.0/ffn/ffn.0/act/Sigmoid), PWN(/model.10/m/m.0/ffn/ffn.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/m/m.0/ffn/ffn.1/conv/Conv \u002B /model.10/m/m.0/Add_1",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/Split_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/m/m.0/Add_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.10/cv2/act/Sigmoid), PWN(/model.10/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.10/cv2/act/Sigmoid), PWN(/model.10/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.11/Resize",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.11/Resize",
+              "type": "Resize",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.11/Resize_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.13/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.13/cv1/act/Sigmoid), PWN(/model.13/cv1/act/Mul))",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.13/cv1/act/Sigmoid), PWN(/model.13/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.13/cv1/act/Sigmoid), PWN(/model.13/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.13/m.0/cv2/conv/Conv || /model.13/m.0/cv1/conv/Conv",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.13/m.0/cv2/conv/Conv || /model.13/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.13/m.0/cv1/act/Sigmoid), PWN(/model.13/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.13/m.0/m/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.13/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.13/m.0/m/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.13/m.0/m/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.13/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.0/cv2/act/Mul)), PWN(/model.13/m.0/m/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.13/m.0/m/m.1/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.13/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.13/m.0/m/m.1/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.13/m.0/m/m.1/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.13/m.0/cv2/act/Sigmoid), PWN(/model.13/m.0/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.13/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.1/cv2/act/Mul)), PWN(/model.13/m.0/m/m.1/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.13/m.0/cv3/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.13/m.0/cv3/act/Sigmoid), PWN(/model.13/m.0/cv3/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.13/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.13/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.13/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.13/cv2/act/Sigmoid), PWN(/model.13/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.14/Resize",
+              "type": "Resize",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.14/Resize_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.16/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.16/cv1/act/Sigmoid), PWN(/model.16/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.16/cv1/act/Sigmoid), PWN(/model.16/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.16/cv1/act/Sigmoid), PWN(/model.16/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.16/m.0/cv2/conv/Conv || /model.16/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.16/m.0/cv1/act/Sigmoid), PWN(/model.16/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.16/m.0/m/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.16/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.16/m.0/m/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.16/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv2/act/Mul)), PWN(/model.16/m.0/m/m.0/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.16/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv2/act/Mul)), PWN(/model.16/m.0/m/m.0/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.16/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv2/act/Mul)), PWN(/model.16/m.0/m/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.16/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv2/act/Mul)), PWN(/model.16/m.0/m/m.0/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.16/m.0/m/m.1/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.16/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.16/m.0/m/m.1/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.16/m.0/cv2/act/Sigmoid), PWN(/model.16/m.0/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.16/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv2/act/Mul)), PWN(/model.16/m.0/m/m.1/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.16/m.0/m/m.1/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.16/m.0/cv3/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.16/m.0/cv3/act/Sigmoid), PWN(/model.16/m.0/cv3/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.16/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.16/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.16/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.16/cv2/act/Sigmoid), PWN(/model.16/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.16/cv2/act/Sigmoid), PWN(/model.16/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.16/cv2/act/Sigmoid), PWN(/model.16/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.17/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.17/act/Sigmoid), PWN(/model.17/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.17/act/Sigmoid), PWN(/model.17/act/Mul))",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.13/cv2/act/Mul_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.19/cv1/conv/Conv",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.19/cv1/act/Sigmoid), PWN(/model.19/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.19/cv1/act/Sigmoid), PWN(/model.19/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.19/m.0/cv2/conv/Conv || /model.19/m.0/cv1/conv/Conv",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.19/m.0/cv2/conv/Conv || /model.19/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.19/m.0/cv1/act/Sigmoid), PWN(/model.19/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.19/m.0/m/m.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.19/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.19/m.0/m/m.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.19/m.0/m/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.19/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.19/m.0/m/m.0/cv2/act/Mul)), PWN(/model.19/m.0/m/m.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.19/m.0/m/m.1/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.19/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.19/m.0/m/m.1/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.19/m.0/m/m.1/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.19/m.0/cv2/act/Sigmoid), PWN(/model.19/m.0/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.19/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.19/m.0/m/m.1/cv2/act/Mul)), PWN(/model.19/m.0/m/m.1/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.19/m.0/cv3/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.19/m.0/cv3/act/Sigmoid), PWN(/model.19/m.0/cv3/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.19/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.19/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.19/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.19/cv2/act/Sigmoid), PWN(/model.19/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.20/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.20/act/Sigmoid), PWN(/model.20/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.10/cv2/act/Mul_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.22/cv1/act/Sigmoid), PWN(/model.22/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.22/cv1/act/Sigmoid), PWN(/model.22/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.22/m.0/m.0.0/cv1/conv/Conv",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/m.0/m.0.0/cv1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.22/m.0/m.0.0/cv1/act/Sigmoid), PWN(/model.22/m.0/m.0.0/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.22/m.0/m.0.0/cv1/act/Sigmoid), PWN(/model.22/m.0/m.0.0/cv1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.22/m.0/m.0.0/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/m.0/m.0.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.22/m.0/m.0.0/cv2/act/Sigmoid), PWN(/model.22/m.0/m.0.0/cv2/act/Mul)), PWN(/model.22/m.0/m.0.0/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(PWN(/model.22/m.0/m.0.0/cv2/act/Sigmoid), PWN(/model.22/m.0/m.0.0/cv2/act/Mul)), PWN(/model.22/m.0/m.0.0/Add))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(PWN(/model.22/m.0/m.0.0/cv2/act/Sigmoid), PWN(/model.22/m.0/m.0.0/cv2/act/Mul)), PWN(/model.22/m.0/m.0.0/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/qkv/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/Reshape",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/Split_656",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/Reshape_2",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/pe/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_MoveSlicSlicTran_myl225_0",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model_22/m_0/m_0_1/attn/MatMul_myl225_1",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_MaxrSubExpSum_myl225_2",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_DivMulTran_myl225_3",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model_22/m_0/m_0_1/attn/MatMul_1_myl225_4",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_Add_myl225_5",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv2.0/one2one_cv2.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv2.0/one2one_cv2.0.0/act/Sigmoid), PWN(/model.23/one2one_cv2.0/one2one_cv2.0.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv2.0/one2one_cv2.0.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv2.0/one2one_cv2.0.1/act/Sigmoid), PWN(/model.23/one2one_cv2.0/one2one_cv2.0.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.0/one2one_cv3.0.2/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv2.1/one2one_cv2.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.0/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv2.1/one2one_cv2.1.0/act/Sigmoid), PWN(/model.23/one2one_cv2.1/one2one_cv2.1.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv2.1/one2one_cv2.1.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv2.1/one2one_cv2.1.1/act/Sigmoid), PWN(/model.23/one2one_cv2.1/one2one_cv2.1.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv2.1/one2one_cv2.1.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.0/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/proj/conv/Conv \u002B /model.22/m.0/m.0.1/Add",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/ffn/ffn.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.22/m.0/m.0.1/ffn/ffn.0/act/Sigmoid), PWN(/model.22/m.0/m.0.1/ffn/ffn.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/ffn/ffn.1/conv/Conv \u002B /model.22/m.0/m.0.1/Add_1",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/Add_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.22/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.22/cv2/act/Sigmoid), PWN(/model.22/cv2/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv2.2/one2one_cv2.2.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.0/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv2.2/one2one_cv2.2.0/act/Sigmoid), PWN(/model.23/one2one_cv2.2/one2one_cv2.2.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv2.2/one2one_cv2.2.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv2.2/one2one_cv2.2.1/act/Sigmoid), PWN(/model.23/one2one_cv2.2/one2one_cv2.2.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv2.2/one2one_cv2.2.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.0/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.0/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/act/Mul))",
+              "type": "PointWiseV2",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_ConcSigmConcSlicSubSlicAddConcMulConcTranSlicMaxrReshSlic_myl285_0",
+              "type": "kgen",
+              "formats": "Float Float Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_Topk_myl285_1",
+              "type": "kgen",
+              "formats": "Float Int32",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_CastReshCastReplGathResh_myl285_2",
+              "type": "kgen",
+              "formats": "Float Int64",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_Topk_myl285_3",
+              "type": "kgen",
+              "formats": "Float Int32",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_CastReshCastDivFlooCastMulSubReshCastDivReshGathCastReplGathConc_myl285_4",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_SlicReshGtrSele_myl285_5",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_Topk_myl285_6",
+              "type": "kgen",
+              "formats": "Float Int32",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_Cast_myl285_7",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            },
+            {
+              "name": "__myl_CastConcReshGathCastConcReshSlicSubDivMulSlicReshMaxMinCastCastGathCastReshCastReplGathGtrEtc_myl285_8",
+              "type": "kgen",
+              "formats": "Int32 Int32 Float",
+              "reason": "FP32 baseline with TF32 disabled"
+            }
+          ],
+          "layerInfoSha256": "9bfea84cb7db8cc210fdb0d5d3a36d2a2be07cbc556fa18cb772fe29898c83c1",
+          "accumulatorPrecisionExposed": false,
+          "otherOutputLayers": [
+            {
+              "name": "__mye2137_0_myl1_0",
+              "type": "shape_call",
+              "formats": ""
+            },
+            {
+              "name": "__myl_CastTranCast_myl1_1",
+              "type": "kgen",
+              "formats": "Int32"
+            }
+          ],
+          "tf32Allowed": false,
+          "nvidiaTf32Override": null,
+          "tf32NamedTacticLayerCount": 0,
+          "tf32NamedTactics": [],
+          "tacticPrecisionDerivedFromNames": true,
+          "zeroNamedTf32TacticsProvesNoTf32Execution": false,
+          "runtimeAccuracyValidated": false
+        },
+        "controls": [],
+        "shapeControls": [],
+        "runtimeDiagnostics": {
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "HasGlobalLogger": false
+        },
+        "selectedFp16Convolutions": [],
+        "runtimeAccuracyValidated": false
+      }
+    },
+    {
+      "name": "input-shape-profile-diagnostic",
+      "stage": "InputValidation",
+      "Code": "InputShapeOutsideProfile",
+      "Message": "Image H/W lies outside the verified engine Profile.",
+      "tensorName": "images",
+      "actualShape": [
+        1,
+        1,
+        1,
+        3
+      ],
+      "expectedMinimumShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "expectedOptimumShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "expectedMaximumShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "rejectedBeforeEnqueue": true,
+      "containsInputPayload": false,
+      "nextAction": "Provide decoded UInt8 image dimensions inside the verified engine Profile; rebuild if a different supported Profile is required."
+    },
+    {
+      "name": "input-shape-profile-offline-diagnostic",
+      "passed": true
+    },
+    {
+      "name": "reference",
+      "result": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "detect.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 0.9999997575282625,
+                "maximumScoreError": 4.857778549194336E-06,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "pytorch": {
+                "minimumBoxIoU": 0.9999979643172574,
+                "maximumScoreError": 1.4662742614746094E-05,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 0.9999995539310054,
+                "maximumScoreError": 6.854534149169922E-07,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "pytorch": {
+                "minimumBoxIoU": 0.9999986617927175,
+                "maximumScoreError": 3.1888484954833984E-06,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.10.landscape-non32.json",
+            "shape": [
+              35,
+              67
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 0.9999998187375524,
+                "maximumScoreError": 5.27501106262207E-06,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "pytorch": {
+                "minimumBoxIoU": 0.9999981873778236,
+                "maximumScoreError": 5.7220458984375E-06,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.11.portrait-non32.json",
+            "shape": [
+              67,
+              35
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 0.9999995421291544,
+                "maximumScoreError": 1.1920928955078125E-07,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "pytorch": {
+                "minimumBoxIoU": 0.9999993131935744,
+                "maximumScoreError": 5.960464477539063E-08,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.12.white-square-non32.json",
+            "shape": [
+              641,
+              641
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.13.noise-non32.json",
+            "shape": [
+              257,
+              513
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0,
+                "maximumKeypointConfidenceError": null,
+                "minimumMaskIoU": null
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      }
+    },
+    {
+      "name": "verified-reload-host-device-reference",
+      "passed": true
+    },
+    {
+      "name": "corrupt-engine-readonly-rejected-without-write-diagnostic",
+      "stage": "EngineCacheValidation",
+      "Code": "EngineCacheCorrupted",
+      "Message": "Read-only cache entry failed integrity checks: /work/official/linux-cache-matrix/engine-cache/7fe9c5da2ba532cef47d7dc5ea31a1cc94d9323a17fcde9dddc61468a853331c",
+      "expectedCode": "EngineCacheCorrupted",
+      "containsInputPayload": false,
+      "nextAction": "Restore the matching intact cache assets or permit an explicit verified rebuild; read-only mode performs no repair."
+    },
+    {
+      "name": "corrupt-engine-readonly-rejected-without-write",
+      "passed": true
+    },
+    {
+      "name": "corrupt-engine-readwrite-rebuilt",
+      "passed": true
+    },
+    {
+      "name": "explicit-rebuild",
+      "passed": true
+    },
+    {
+      "name": "profile-change-invalidates-key-diagnostic",
+      "stage": "EngineCacheValidation",
+      "Code": "EngineCacheIncompatible",
+      "Message": "Read-only key lock is missing.",
+      "expectedCode": "EngineCacheIncompatible",
+      "containsInputPayload": false,
+      "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration."
+    },
+    {
+      "name": "profile-change-invalidates-key",
+      "passed": true
+    },
+    {
+      "name": "workspace-change-invalidates-key-diagnostic",
+      "stage": "EngineCacheValidation",
+      "Code": "EngineCacheIncompatible",
+      "Message": "Read-only key lock is missing.",
+      "expectedCode": "EngineCacheIncompatible",
+      "containsInputPayload": false,
+      "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration."
+    },
+    {
+      "name": "workspace-change-invalidates-key",
+      "passed": true
+    },
+    {
+      "name": "precision-change-invalidates-key-diagnostic",
+      "stage": "EngineCacheValidation",
+      "Code": "EngineCacheIncompatible",
+      "Message": "Read-only key lock is missing.",
+      "expectedCode": "EngineCacheIncompatible",
+      "containsInputPayload": false,
+      "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration."
+    },
+    {
+      "name": "precision-change-invalidates-key",
+      "passed": true
+    },
+    {
+      "name": "tf32-change-invalidates-key-diagnostic",
+      "stage": "EngineCacheValidation",
+      "Code": "EngineCacheIncompatible",
+      "Message": "Read-only key lock is missing.",
+      "expectedCode": "EngineCacheIncompatible",
+      "containsInputPayload": false,
+      "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration."
+    },
+    {
+      "name": "tf32-change-invalidates-key",
+      "passed": true
+    },
+    {
+      "name": "optimization-change-invalidates-key-diagnostic",
+      "stage": "EngineCacheValidation",
+      "Code": "EngineCacheIncompatible",
+      "Message": "Read-only key lock is missing.",
+      "expectedCode": "EngineCacheIncompatible",
+      "containsInputPayload": false,
+      "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration."
+    },
+    {
+      "name": "optimization-change-invalidates-key",
+      "passed": true
+    },
+    {
+      "name": "model-bytes-change-invalidates-key-diagnostic",
+      "stage": "EngineCacheValidation",
+      "Code": "EngineCacheIncompatible",
+      "Message": "Read-only key lock is missing.",
+      "expectedCode": "EngineCacheIncompatible",
+      "containsInputPayload": false,
+      "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration."
+    },
+    {
+      "name": "model-bytes-change-invalidates-key",
+      "passed": true
+    },
+    {
+      "name": "timing-input-hash-mismatch-diagnostic",
+      "stage": "EngineCacheValidation",
+      "Code": "EngineCacheCorrupted",
+      "Message": "Timing cache input SHA256 mismatch.",
+      "expectedCode": "EngineCacheCorrupted",
+      "containsInputPayload": false,
+      "nextAction": "Restore the matching intact cache assets or permit an explicit verified rebuild; read-only mode performs no repair."
+    },
+    {
+      "name": "timing-input-hash-mismatch",
+      "passed": true
+    },
+    {
+      "name": "timing-environment-mismatch-diagnostic",
+      "stage": "EngineCacheValidation",
+      "Code": "EngineCacheIncompatible",
+      "Message": "Timing cache environment/hash mismatch; ignoreMismatch is false.",
+      "expectedCode": "EngineCacheIncompatible",
+      "containsInputPayload": false,
+      "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration."
+    },
+    {
+      "name": "timing-environment-mismatch",
+      "passed": true
+    },
+    {
+      "name": "timing-import-build-evidence",
+      "CacheKey": "93b8947416524b3d5c40126812daa1f2b323f0d8d71e9299ecf37ceb6fd9e45d",
+      "timing": {
+        "InputRequested": true,
+        "InputApplied": true,
+        "InputPath": "/work/official/linux-cache-matrix/engine-cache/.93b8947416524b3d5c40126812daa1f2b323f0d8d71e9299ecf37ceb6fd9e45d.build-9dd0ccefadc847bc9173f3009f5582c0/timing.input",
+        "InputLengthBytes": 466094,
+        "InputSha256": "93803ef9752ee3e83bce343ce3be7ba538cc317a6067063240a42f955880dc4c",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "/work/official/linux-cache-matrix/engine-cache/.93b8947416524b3d5c40126812daa1f2b323f0d8d71e9299ecf37ceb6fd9e45d.build-9dd0ccefadc847bc9173f3009f5582c0/timing.cache",
+        "OutputLengthBytes": 517011,
+        "OutputSha256": "da9ae42f14a9df917c64a3aa464ea3f81ea6ad6de21cd31346e357b413cab641",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "manifest": {
+        "environmentFingerprint": "cd993bbc7dd2d3f49f5ae7e2b0b6050c81d325c80ec07a9d083d7847dcfad31d",
+        "ignoreMismatch": false,
+        "inputSha256": "93803ef9752ee3e83bce343ce3be7ba538cc317a6067063240a42f955880dc4c",
+        "outputSha256": "da9ae42f14a9df917c64a3aa464ea3f81ea6ad6de21cd31346e357b413cab641",
+        "schemaVersion": 2
+      }
+    },
+    {
+      "name": "real-timing-import-export-and-profile-build",
+      "passed": true
+    }
+  ],
+  "failure": null,
+  "canPromoteReleaseGate": false
+}

@@ -1,0 +1,21 @@
+{
+  "libraries": [
+    {
+      "name": "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261208.1",
+      "type": "package"
+    },
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261208.1",
+      "type": "package"
+    },
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.Tools/4.0.1-dev.20261208.1",
+      "type": "package"
+    }
+  ],
+  "sources": [
+    "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-feed"
+  ],
+  "nativeBridgePathOverride": null,
+  "developmentProbing": "0"
+}

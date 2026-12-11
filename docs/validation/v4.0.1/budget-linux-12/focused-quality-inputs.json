@@ -1,0 +1,59 @@
+{
+  "requiredActualNativeAndFaultTests": [
+    "AllocationD2HCompletionAndDetachFailuresPreserveOwnershipUntilRetry",
+    "ReadbackRejectsOldGenerationsShortDestinationsAndReadsAfterDetach"
+  ],
+  "scope": "Same focused tests compiled against exact candidate12 NuGet packages, actual Linux production/test-hook Bridge, readonly original package archives; no product ProjectReference",
+  "schemaVersion": 1,
+  "files": [
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputFaultInjectionRuntimeTests.cs",
+      "sha256": "0c019eaeb1322503b29d6f456f33e8f7b74ae05ff427c46169a1edbcc8f38f66"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputNativeRuntimeTests.cs",
+      "sha256": "dca0d1985eaee8e30036650ce1625121218cd9f0a3522f263619e8e8d38edfb0"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputSessionValidationTests.cs",
+      "sha256": "3a2ab23a4d24ee0c7dd87504ac11e441e077a9feded0f5bf91b3d9a7bd695c0c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TypedTensorIoValidationTests.cs",
+      "sha256": "9d982a92227212831fce46c87f2a6c44fbaf7943f5e220301fcc610f2db2d271"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OutputAllocatorRealRuntimeOwnerTests.cs",
+      "sha256": "80d0b5eba7c1ffab064fcf69b6545ed384c2a339e60741c2920d45699ddc46a3"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedParserRefitterInferenceFeatureLayoutTests.cs",
+      "sha256": "b750f6ac886b80f006e03ba9f5e811278b5813b71c2d9b46a235454ebf18afd5"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PublicApiHandleExposureAuditTests.cs",
+      "sha256": "13d31dd48d27fd8d79e0ee9a84209daafbe5a2a1e0195ebdb5ed9535afd6a05e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RepositoryPaths.cs",
+      "sha256": "6285d39239157b363e051529e191bd85328e16b8e5b05fd933f6a15595a7887a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Yolo26OnnxInspectorTests.cs",
+      "sha256": "3074179420f57359deb3939291d58a901a3dbae4dde5e351877ab1a154f4cced"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Yolo26ResultValidationTests.cs",
+      "sha256": "e9c4070550f4077da36c00e961d1a8ee50eb0069d35440dd95f44e9c26a294e1"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Yolo26CacheFingerprintTests.cs",
+      "sha256": "d480dfe3c7f092cd25538bc2717643c343b83dba6ad92dac4f2f18f4fc187540"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/RuntimeChecks.cs",
+      "sha256": "4cf5b37be987403be39346e15ca6adff201d16fc627a68aff4c73e7db03764d4"
+    }
+  ],
+  "status": "prepared-not-executed"
+}

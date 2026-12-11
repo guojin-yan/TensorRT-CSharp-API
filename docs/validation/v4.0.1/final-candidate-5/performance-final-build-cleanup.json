@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:39:24.6630576+00:00",
+  "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\final-performance-host-source",
+  "ownerVerified": true,
+  "removedFiles": 48,
+  "removedBytes": 9390521.0,
+  "removed": true,
+  "onlyFinalRunnableTestDllsRetained": true
+}

@@ -1,0 +1,79 @@
+{
+  "task": "semantic",
+  "status": "onnx-checked-reference-not-requested",
+  "modelSha256": "bc3e2152329831303de83e1af91d4b57d547e8794de8bb6edb1f2a622d1d5435",
+  "opset": 20,
+  "upstreamAutomaticOpset": 22,
+  "opsetSelectionReason": "TorchScript supported-symbolic ceiling 20",
+  "onnxSha256": "4f52caeac55026bed857bdd51a9ca0ecfe302aef4bcf2914358ae7182980fe4e",
+  "sizeBytes": 24849680,
+  "contractSha256": "61f03ffb728b8ba6f696b6a89d12af2a67973b83d66b0c2eb9b606ee2ab3781e",
+  "graphSignatureSha256": "b0b3e9ecaa82513002215ba1f408a876d8ea39a3c861d6b4f801884fe9ffdef4",
+  "operators": [
+    "ai.onnx::Add",
+    "ai.onnx::ArgMax",
+    "ai.onnx::Cast",
+    "ai.onnx::Concat",
+    "ai.onnx::Constant",
+    "ai.onnx::Conv",
+    "ai.onnx::Div",
+    "ai.onnx::Floor",
+    "ai.onnx::Gather",
+    "ai.onnx::GreaterOrEqual",
+    "ai.onnx::Identity",
+    "ai.onnx::Less",
+    "ai.onnx::MatMul",
+    "ai.onnx::Max",
+    "ai.onnx::MaxPool",
+    "ai.onnx::Min",
+    "ai.onnx::Mul",
+    "ai.onnx::Or",
+    "ai.onnx::Pad",
+    "ai.onnx::Range",
+    "ai.onnx::ReduceMin",
+    "ai.onnx::Reshape",
+    "ai.onnx::Resize",
+    "ai.onnx::Round",
+    "ai.onnx::Shape",
+    "ai.onnx::Sigmoid",
+    "ai.onnx::Slice",
+    "ai.onnx::Softmax",
+    "ai.onnx::Split",
+    "ai.onnx::Sub",
+    "ai.onnx::Transpose",
+    "ai.onnx::Where"
+  ],
+  "nodeCount": 450,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "class_map",
+      "dtype": "INT32",
+      "shape": [
+        1,
+        "source_height",
+        "source_width"
+      ],
+      "maximumElements": 4194304,
+      "maximumBytes": 16777216
+    }
+  ],
+  "onnxChecker": "passed",
+  "references": [],
+  "tensorrt": {
+    "status": "pending"
+  },
+  "operatorConclusion": "pending-parser-preflight",
+  "referenceNotRequiredForScalePreflight": true
+}

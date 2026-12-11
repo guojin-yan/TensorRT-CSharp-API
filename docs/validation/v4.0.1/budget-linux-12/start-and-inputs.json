@@ -1,0 +1,23 @@
+{
+  "formalGatesPromoted": false,
+  "startedAtUtc": "2026-12-10T04:16:30.2617660+00:00",
+  "dependencyVersionHashesReusedFromRecordedBaseline": true,
+  "assetLicenseManualReview": "user-waived",
+  "sourceMatches": true,
+  "modelsDownloaded": false,
+  "otherExistingContainers": [
+    "opencv51-dnn-classification-validation Up 19 minutes",
+    "opencv51-linux-producer-7cba98b Up 19 minutes"
+  ],
+  "schemaVersion": 1,
+  "newArtifactsOnlyOnE": true,
+  "secondPhysicalDevice": "pending-user-confirmed-no-environment",
+  "scope": "Ubuntu22.04 native production Bridge, exact managed packages, actual GPU budget/input/output/lifecycle and fault regressions",
+  "previousGoalTurn": "progress: budget diagnostics fix, real GPU/package regression and cleanup",
+  "candidate": "4.0.1-dev.20261210.12",
+  "freeSpaceBytes": 34956845056,
+  "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-linux-12",
+  "productSourceFiles": 940,
+  "nativeSourceSha256": "e63833dd52d4520d63ad11d28a9af1bcf12f2640d6f98f284888f4e315af2252",
+  "owner": "4205a09685184ca5882b509f44e8ebe1"
+}

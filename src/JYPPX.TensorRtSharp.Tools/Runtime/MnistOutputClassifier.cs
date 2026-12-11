@@ -9,6 +9,7 @@ namespace JYPPX.TensorRtSharp.Tools;
 /// </summary>
 public static class MnistOutputClassifier
 {
+    /// <summary>Selects the predicted MNIST digit from class probabilities.</summary>
     public static MnistClassification Classify(float[] logits)
     {
         if (logits == null)

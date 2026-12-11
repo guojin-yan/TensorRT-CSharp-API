@@ -1,0 +1,10 @@
+{
+  "links": 0,
+  "processes": 0,
+  "bytesReclaimed": 165842.0,
+  "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\after-run",
+  "schemaVersion": 1,
+  "removed": true,
+  "ownerVerified": true,
+  "status": "passed"
+}

@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T03:23:37.3240382+00:00",
+  "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\yolovision-legacy-400",
+  "ownerVerified": true,
+  "removedFiles": 280,
+  "removedBytes": 369223946.0,
+  "removed": true,
+  "evidencePreserved": "legacy-core-400-application-compatibility.json"
+}

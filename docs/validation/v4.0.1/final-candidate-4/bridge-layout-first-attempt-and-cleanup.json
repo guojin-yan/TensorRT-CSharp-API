@@ -1,0 +1,64 @@
+{
+  "schemaVersion": 1,
+  "status": "failed",
+  "recordedAtUtc": "2026-12-09T03:36:02.4806916+00:00",
+  "scope": "local candidate packaging preflight before GPU execution",
+  "failure": "Flat native assets argument packed Bridge at package root; NuGet did not deploy it",
+  "firstPackageSha256": "945c50593a83d630b94e97177736f45a073657750c7bea273f0458b6a8b69414",
+  "entries": [
+    "_rels/.rels",
+    "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge.nuspec",
+    "README.md",
+    "logo.jpg",
+    "jyppxtrtbridge.dll",
+    "[Content_Types].xml",
+    "package/services/metadata/core-properties/nuget.psmdcp"
+  ],
+  "sourceOfFailure": "task invocation passed native directory instead of runtime assets root",
+  "productSourceChanged": false,
+  "recovery": "repack only the local Bridge with correct runtime layout, remove all affected consumers and their isolated caches, then restore again",
+  "cleanup": [
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4\\consumer-core",
+      "ownerScope": "58fd9e4305c64fd49eec094be4c86925",
+      "removedFiles": 40,
+      "removedBytes": 4463730.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4\\consumer-tools",
+      "ownerScope": "58fd9e4305c64fd49eec094be4c86925",
+      "removedFiles": 40,
+      "removedBytes": 5081524.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4\\consumer-packages-core",
+      "ownerScope": "58fd9e4305c64fd49eec094be4c86925",
+      "removedFiles": 103,
+      "removedBytes": 113286912.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4\\consumer-packages-tools",
+      "ownerScope": "58fd9e4305c64fd49eec094be4c86925",
+      "removedFiles": 111,
+      "removedBytes": 114442351.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4\\yolovision-consumer",
+      "ownerScope": "58fd9e4305c64fd49eec094be4c86925",
+      "removedFiles": 35,
+      "removedBytes": 5574294.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4\\yolovision-packages",
+      "ownerScope": "58fd9e4305c64fd49eec094be4c86925",
+      "removedFiles": 117,
+      "removedBytes": 146815292.0,
+      "removed": true
+    }
+  ]
+}

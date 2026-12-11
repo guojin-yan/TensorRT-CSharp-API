@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T01:17:47.8582184+00:00",
+  "scope": "Tools public API XML compilation after 686 summaries added and attribute ordering repaired",
+  "documentedLegacyMembers": 686,
+  "filesChanged": 48,
+  "warnings": 0,
+  "errors": 0,
+  "xmlSha256": "1bf0885a402e49a5c656d3cd1dae72ce8b8cb5b83d5d604788ebca69c574c6c0",
+  "laterInternalResultValidationChangeRequiresFinalCandidateRecheck": true,
+  "releaseGatesPromoted": false
+}

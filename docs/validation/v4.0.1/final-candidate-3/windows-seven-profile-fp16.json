@@ -1,0 +1,818 @@
+{
+  "status": "passed",
+  "tasks": [
+    {
+      "task": "detect",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "2eb24df95608af1220c02c766d3d32b8e07d6acdfda88fdfcdd9efc0ca562b2f",
+      "EngineSha256": "e35ba4ff24a7ae8af4d1e000c5c5c0911893ca174b773247d3dd83e34a2cc095",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "detect.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9998595282104603,
+              "maximumScoreError": 0.0007905066013336182,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9993622256488623,
+              "maximumScoreError": 7.2479248046875E-05,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "classify",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "2d79edc457f880ff163b1ab46cd0c918dade3cf8b99bea0434f86d4f6dd679f6",
+      "EngineSha256": "c04a55693f32d2041ae03498dd13e538ca8c57a484c94a4dff4a8e5a623652ba",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "classify.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "maximumScoreError": 0.0011182204
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "classify.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "maximumScoreError": 0.00094100833
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "classify.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "maximumScoreError": 0.0007812679
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "classify.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "maximumScoreError": 0.0011182204
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "classify.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "maximumScoreError": 5.442649E-05
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "semantic",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "9330802814d2c089abdd0026cacb96d79a5818adbb1b9f7aaea4ce08f7bf2d1e",
+      "EngineSha256": "4d8b8850b064339873f5ee8be04a002134361641a6b3d252d1f2b19db80ef854",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "semantic.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "pixelAgreement": 0.9990234375,
+              "perClassIoU": [
+                {
+                  "classId": 2,
+                  "intersection": 1022,
+                  "union": 1023,
+                  "iou": 0.9990224828934506
+                },
+                {
+                  "classId": 13,
+                  "intersection": 1,
+                  "union": 2,
+                  "iou": 0.5
+                }
+              ],
+              "meanIoU": 0.7495112414467253
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "semantic.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "pixelAgreement": 0.9995263671875,
+              "perClassIoU": [
+                {
+                  "classId": 0,
+                  "intersection": 117682,
+                  "union": 117747,
+                  "iou": 0.9994479689503767
+                },
+                {
+                  "classId": 1,
+                  "intersection": 5286,
+                  "union": 5345,
+                  "iou": 0.9889616463985033
+                },
+                {
+                  "classId": 2,
+                  "intersection": 79928,
+                  "union": 79933,
+                  "iou": 0.9999374476123754
+                },
+                {
+                  "classId": 5,
+                  "intersection": 2133,
+                  "union": 2137,
+                  "iou": 0.9981282171268133
+                },
+                {
+                  "classId": 6,
+                  "intersection": 2,
+                  "union": 2,
+                  "iou": 1
+                },
+                {
+                  "classId": 7,
+                  "intersection": 2641,
+                  "union": 2643,
+                  "iou": 0.9992432841468029
+                },
+                {
+                  "classId": 8,
+                  "intersection": 18188,
+                  "union": 18191,
+                  "iou": 0.9998350832829421
+                },
+                {
+                  "classId": 11,
+                  "intersection": 59683,
+                  "union": 59696,
+                  "iou": 0.9997822299651568
+                },
+                {
+                  "classId": 13,
+                  "intersection": 4043,
+                  "union": 4085,
+                  "iou": 0.989718482252142
+                },
+                {
+                  "classId": 15,
+                  "intersection": 3230,
+                  "union": 3298,
+                  "iou": 0.979381443298969
+                },
+                {
+                  "classId": 16,
+                  "intersection": 116590,
+                  "union": 116717,
+                  "iou": 0.9989118980097158
+                }
+              ],
+              "meanIoU": 0.9957588819130726
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "semantic.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "pixelAgreement": 0.9996881484985352,
+              "perClassIoU": [
+                {
+                  "classId": 0,
+                  "intersection": 1195751,
+                  "union": 1196004,
+                  "iou": 0.9997884622459456
+                },
+                {
+                  "classId": 1,
+                  "intersection": 51689,
+                  "union": 51862,
+                  "iou": 0.9966642242875323
+                },
+                {
+                  "classId": 2,
+                  "intersection": 812021,
+                  "union": 812086,
+                  "iou": 0.9999199592161422
+                },
+                {
+                  "classId": 5,
+                  "intersection": 14846,
+                  "union": 14884,
+                  "iou": 0.9974469228701962
+                },
+                {
+                  "classId": 7,
+                  "intersection": 29883,
+                  "union": 30030,
+                  "iou": 0.9951048951048951
+                },
+                {
+                  "classId": 8,
+                  "intersection": 188956,
+                  "union": 188998,
+                  "iou": 0.999777775426195
+                },
+                {
+                  "classId": 11,
+                  "intersection": 601624,
+                  "union": 601798,
+                  "iou": 0.9997108664369108
+                },
+                {
+                  "classId": 13,
+                  "intersection": 74983,
+                  "union": 75690,
+                  "iou": 0.9906592680671159
+                },
+                {
+                  "classId": 16,
+                  "intersection": 1223243,
+                  "union": 1224260,
+                  "iou": 0.9991692941041935
+                }
+              ],
+              "meanIoU": 0.9975824075287919
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "semantic.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "pixelAgreement": 0.9990234375,
+              "perClassIoU": [
+                {
+                  "classId": 2,
+                  "intersection": 1022,
+                  "union": 1023,
+                  "iou": 0.9990224828934506
+                },
+                {
+                  "classId": 13,
+                  "intersection": 1,
+                  "union": 2,
+                  "iou": 0.5
+                }
+              ],
+              "meanIoU": 0.7495112414467253
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "semantic.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "pixelAgreement": 1,
+              "perClassIoU": [
+                {
+                  "classId": 2,
+                  "intersection": 409600,
+                  "union": 409600,
+                  "iou": 1
+                }
+              ],
+              "meanIoU": 1
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "depth",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "a86ea79618c9e8b1e0fde8e768bb159c365ab7dc86286cd8b7da94f35a64ca05",
+      "EngineSha256": "73e00f8f011e9498b3ba3fb19929b2bd9ea1b507c1f47326912cc39506efdccf",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "depth.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "validPixels": 1024,
+              "maximumAbsoluteMeters": 0.0003269612789154053,
+              "maximumRelativeError": 0.0008097748648444843,
+              "meanAbsoluteMeters": 0.00021532364189624786,
+              "rmseMeters": 0.0002222221589188916,
+              "absRel": 0.0005650706571853103,
+              "p99AbsoluteMeters": 0.0002970695495605469,
+              "p99RelativeError": 0.0007942511225681947
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "depth.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "validPixels": 409600,
+              "maximumAbsoluteMeters": 0.012933731079101562,
+              "maximumRelativeError": 0.0016656182368847505,
+              "meanAbsoluteMeters": 0.0008435714954975992,
+              "rmseMeters": 0.001656279022782442,
+              "absRel": 0.000131966429327258,
+              "p99AbsoluteMeters": 0.007550239562988281,
+              "p99RelativeError": 0.0008532526528330608
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "depth.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "validPixels": 4194304,
+              "maximumAbsoluteMeters": 0.008089065551757812,
+              "maximumRelativeError": 0.000986495594905484,
+              "meanAbsoluteMeters": 0.0007015802406726834,
+              "rmseMeters": 0.001197866488795832,
+              "absRel": 0.00010514352068023568,
+              "p99AbsoluteMeters": 0.0042896270751953125,
+              "p99RelativeError": 0.00041539155947584595
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "depth.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "validPixels": 1024,
+              "maximumAbsoluteMeters": 0.0003269612789154053,
+              "maximumRelativeError": 0.0008097748648444843,
+              "meanAbsoluteMeters": 0.00021532364189624786,
+              "rmseMeters": 0.0002222221589188916,
+              "absRel": 0.0005650706571853103,
+              "p99AbsoluteMeters": 0.0002970695495605469,
+              "p99RelativeError": 0.0007942511225681947
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "depth.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "validPixels": 409600,
+              "maximumAbsoluteMeters": 0.00012129545211791992,
+              "maximumRelativeError": 0.00012566468660657842,
+              "meanAbsoluteMeters": 5.593585665337741E-05,
+              "rmseMeters": 5.9987048498892206E-05,
+              "absRel": 5.437396155359826E-05,
+              "p99AbsoluteMeters": 0.00011426210403442383,
+              "p99RelativeError": 0.00011655644212835171
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "pose",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "2f5d855b3fb67954239facda53b692964075f9462520ad6d80cb5468cbd11ede",
+      "EngineSha256": "5b21530ba551553db0b47b02e104bb127bf21bdfdc14f7849b5bce3880021263",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "pose.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "pose.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.999786800949094,
+              "maximumScoreError": 0.00040793418884277344,
+              "taskError": 0.044255591788809376
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "pose.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.999804499555404,
+              "maximumScoreError": 0.00033980607986450195,
+              "taskError": 0.14018866609606245
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "pose.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "pose.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "obb",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "518f02b69a48862a24607d6da267e4a7ae0ac889573ae228d6ac68b8a57a84d1",
+      "EngineSha256": "6c5f30117f35dc25c2b8828500c7c3d173febad837f9836e6bcc47e7f8ddda15",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "obb.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "maximumCoordinatePixels": 0,
+              "maximumAngleRadians": 0,
+              "maximumScoreError": 0,
+              "minimumRotatedBoxIoU": 1
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "obb.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "maximumCoordinatePixels": 0.01363372802734375,
+              "maximumAngleRadians": 6.973743438720703E-06,
+              "maximumScoreError": 9.953975677490234E-06,
+              "minimumRotatedBoxIoU": 0.9992109832216785
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "obb.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "maximumCoordinatePixels": 0.04640960693359375,
+              "maximumAngleRadians": 9.059906005859375E-06,
+              "maximumScoreError": 5.334615707397461E-05,
+              "minimumRotatedBoxIoU": 0.9990756071180876
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "obb.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "maximumCoordinatePixels": 0,
+              "maximumAngleRadians": 0,
+              "maximumScoreError": 0,
+              "minimumRotatedBoxIoU": 1
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "obb.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "maximumCoordinatePixels": 0,
+              "maximumAngleRadians": 0,
+              "maximumScoreError": 0,
+              "minimumRotatedBoxIoU": 1
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "segment",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "66ae053659890c01c05fe47b4bbefcdd0f38de57b175f1dd6e81dd3602ad574c",
+      "EngineSha256": "b5f10a17a6a6c724135e73e0b7a7fe4c8a6b1308f9c59b2d1566accde1bd4038",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "segment.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "segment.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9999966736652749,
+              "maximumScoreError": 1.7881393432617188E-06,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "segment.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9999971713126599,
+              "maximumScoreError": 2.2649765014648438E-06,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "segment.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "segment.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    }
+  ],
+  "canPromoteReleaseGate": false
+}

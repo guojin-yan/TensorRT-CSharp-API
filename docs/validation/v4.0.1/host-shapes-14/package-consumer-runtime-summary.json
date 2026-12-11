@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T08:38:15.324947+00:00",
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.14",
+  "core": {
+    "hostShapeCases": 16,
+    "profiles": [
+      "legacy-int32",
+      "v2-int64"
+    ],
+    "inputProfileAndLocationRejectionsBeforeEnqueue": true,
+    "combinedInputBudgetBoundary": 32,
+    "smallerBudgetRejected": 31,
+    "namedAddSubBothMixedDirections": true,
+    "originalNonZeroSteadyRuns": 1000,
+    "actualAsynchronousAllocatorCallbacks": 1005,
+    "pinnedFloat32TemporaryAllocationRegression": "passed"
+  },
+  "tools": {
+    "strictBudgetCases": 12,
+    "resultValidationFailures": 128,
+    "resultRecoveries": 128,
+    "blockedGpuConcurrentDisposePassed": true
+  },
+  "focusedQuality": {
+    "passed": 134,
+    "failed": 0,
+    "skipped": 0,
+    "actualGpuAndFaultOptIns": true
+  },
+  "publicApi": {
+    "frameworks": 15,
+    "assemblies": 45,
+    "actual400Baseline": true,
+    "negativeControlPassed": true
+  },
+  "matchingPackageBinaryChecks": 13,
+  "coreOnlyConsumerLibraries": 2,
+  "toolsConsumerLibraries": 3,
+  "productProjectReferences": false,
+  "startupLoaderDirectorySetupExplicit": true,
+  "bareLoaderStartupQualified": false,
+  "linuxCurrentCandidateRun": false,
+  "officialSevenTaskAccuracyRerun": false,
+  "secondPhysicalDevice": "pending-user-confirmed-unavailable",
+  "declaredToolsControls": "not-yet-integrated",
+  "formalGatesPromoted": false
+}

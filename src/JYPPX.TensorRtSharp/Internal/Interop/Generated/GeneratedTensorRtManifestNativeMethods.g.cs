@@ -792,6 +792,9 @@ internal static partial class GeneratedTensorRtManifestNativeMethods
     internal static extern BridgeStatusCode jyppx_trt10_constant_layer_set_dimensions(SafeTensorRtObjectHandle layer, ref NativeTensorRtDims dimensions);
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_convolution_layer_copy_weights(SafeTensorRtObjectHandle layer, int bias, int data_type, IntPtr destination, UIntPtr element_count);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
     internal static extern BridgeStatusCode jyppx_trt10_convolution_layer_get_bias_weights_info(SafeTensorRtObjectHandle layer, out NativeTensorRtWeightsInfo out_info);
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
@@ -844,6 +847,9 @@ internal static partial class GeneratedTensorRtManifestNativeMethods
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
     internal static extern BridgeStatusCode jyppx_trt10_convolution_layer_set_stride_nd(SafeTensorRtObjectHandle layer, ref NativeTensorRtDims stride);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_convolution_layer_set_weights(SafeTensorRtObjectHandle layer, int data_type, IntPtr kernel_values, UIntPtr kernel_count, IntPtr bias_values, UIntPtr bias_count);
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
     internal static extern BridgeStatusCode jyppx_trt10_cuda_engine_get_error_recorder_deferred();
@@ -1344,6 +1350,9 @@ internal static partial class GeneratedTensorRtManifestNativeMethods
     internal static extern BridgeStatusCode jyppx_trt10_execution_context_set_error_recorder_deferred();
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_execution_context_set_host_shape_input(SafeTensorRtObjectHandle context, IntPtr tensor_name, SafeCudaPinnedMemoryHandle memory, UIntPtr value_count);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
     internal static extern BridgeStatusCode jyppx_trt10_execution_context_set_input_consumed_event(SafeTensorRtObjectHandle context, SafeCudaEventHandle eventHandle);
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
@@ -1719,6 +1728,9 @@ internal static partial class GeneratedTensorRtManifestNativeMethods
     internal static extern BridgeStatusCode jyppx_trt10_layer_get_type(SafeTensorRtObjectHandle layer, out int out_type);
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_layer_input_has_tensor(SafeTensorRtObjectHandle layer, int index, out int out_has_tensor);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
     internal static extern BridgeStatusCode jyppx_trt10_layer_output_type_is_set(SafeTensorRtObjectHandle layer, int output_index, out int out_is_set);
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
@@ -1729,6 +1741,9 @@ internal static partial class GeneratedTensorRtManifestNativeMethods
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
     internal static extern BridgeStatusCode jyppx_trt10_layer_reset_precision(SafeTensorRtObjectHandle layer);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_layer_set_input(SafeTensorRtObjectHandle layer, int index, SafeTensorRtObjectHandle tensor);
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
     internal static extern BridgeStatusCode jyppx_trt10_layer_set_metadata(SafeTensorRtObjectHandle layer, IntPtr metadata);
@@ -2292,6 +2307,18 @@ internal static partial class GeneratedTensorRtManifestNativeMethods
     internal static extern BridgeStatusCode jyppx_trt10_output_allocator_owner_attach(SafeTensorRtObjectHandle owner, SafeTensorRtObjectHandle context, IntPtr tensor_name, out int out_attached);
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_output_allocator_owner_begin_readback_run(SafeTensorRtObjectHandle owner, SafeCudaStreamHandle stream);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_output_allocator_owner_complete_readback_run(SafeTensorRtObjectHandle owner);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_output_allocator_owner_configure_readback(SafeTensorRtObjectHandle owner, ulong maximum_live_bytes);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_output_allocator_owner_copy_readback(SafeTensorRtObjectHandle owner, ulong generation, IntPtr destination, UIntPtr size);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
     internal static extern BridgeStatusCode jyppx_trt10_output_allocator_owner_create(TensorRtOutputAllocatorNativeCallback callback, IntPtr user_state, out SafeTensorRtObjectHandle out_owner);
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
@@ -2299,6 +2326,24 @@ internal static partial class GeneratedTensorRtManifestNativeMethods
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
     internal static extern BridgeStatusCode jyppx_trt10_output_allocator_owner_get_info(SafeTensorRtObjectHandle owner, out NativeTensorRtOutputAllocatorOwnerInfo out_info);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_output_allocator_owner_get_readback_callback_counts(SafeTensorRtObjectHandle owner, out ulong out_synchronous, out ulong out_asynchronous, out ulong out_nondefault_streams);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_output_allocator_owner_get_readback_shape(SafeTensorRtObjectHandle owner, out NativeTensorRtDims out_shape, out ulong out_generation);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_output_allocator_owner_pop_readback_context();
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_output_allocator_owner_push_readback_context(SafeTensorRtObjectHandle owner);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_output_allocator_owner_validate_readback_input(SafeTensorRtObjectHandle owner, SafeCudaMemoryHandle memory, ulong required_bytes);
+
+    [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
+    internal static extern BridgeStatusCode jyppx_trt10_output_allocator_owner_validate_readback_stream(SafeTensorRtObjectHandle owner, SafeCudaStreamHandle stream);
 
     [DllImport(BridgeConstants.NativeBridgeLibraryName, CallingConvention = CallingConvention.Cdecl, ExactSpelling = true)]
     internal static extern BridgeStatusCode jyppx_trt10_output_allocator_reallocate_output_deferred();

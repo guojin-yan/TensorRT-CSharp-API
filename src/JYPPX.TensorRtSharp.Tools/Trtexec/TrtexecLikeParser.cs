@@ -9,6 +9,7 @@ namespace JYPPX.TensorRtSharp.Tools;
 
 public static partial class TrtexecLikeParser
 {
+    /// <summary>Parses the supported textual options and rejects invalid values.</summary>
     public static TrtexecLikeOptions Parse(string[] args)
     {
         if (args == null)

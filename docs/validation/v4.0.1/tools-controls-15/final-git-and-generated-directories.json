@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T10:15:47.7642986+00:00",
+  "status": "passed",
+  "head": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "branch": "TensorRtSharp4.0",
+  "gitTrackedModified": 95,
+  "gitUntrackedTopLevelEntries": 74,
+  "temporaryEntries": [],
+  "generatedDirectories": [],
+  "diffCheckPassed": true,
+  "formalPackagesPublished": false
+}

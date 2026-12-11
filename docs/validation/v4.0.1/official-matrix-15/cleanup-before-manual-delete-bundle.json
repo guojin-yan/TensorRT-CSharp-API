@@ -1,0 +1,62 @@
+{
+  "validationProcessesFinished": true,
+  "permissionPromptRepeated": false,
+  "automaticApprovalRejected": true,
+  "ownedContainersRemoved": true,
+  "lastRejectedNativeAction": "Remove-Item -LiteralPath 'E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tools-controls-15' -Recurse -Force",
+  "sourceAndAcceptanceEvidencePreserved": true,
+  "formalPublicationPerformed": false,
+  "alternateDeletionBypassUsed": false,
+  "newLargeDataOnOtherDrives": false,
+  "status": "cleanup-blocked-by-automatic-approval",
+  "remainingRoots": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15",
+      "owner": "48f40ef27f8c48e1be021ade71c59f6b",
+      "fileCount": 64429,
+      "logicalBytes": 13263126473
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tools-controls-15",
+      "owner": "48f40ef27f8c48e1be021ade71c59f6b",
+      "fileCount": 4793,
+      "logicalBytes": 1719159320
+    }
+  ],
+  "allRemainingRootsOnEDrive": true,
+  "recordedAtUtc": "2026-12-11T01:55:42.046233+00:00",
+  "schemaVersion": 1,
+  "userCleanupAuthorizationAlreadyPresent": true,
+  "statedReason": "blocked by policy",
+  "protectedUserCopiesPreserved": 6,
+  "removedRoots": 0,
+  "totalRemainingLogicalBytes": 14982285793,
+  "cleanupAttempts": 3,
+  "automaticApprovalRejections": 3,
+  "sameBlockingConditionObservedInConsecutiveGoalTurns": 3,
+  "blockedAuditThresholdReached": true,
+  "userRequestedPerFileDeletion": true,
+  "perFileDeletionAttempt": {
+    "status": "rejected-by-automatic-approval",
+    "attemptsThisResumedTurn": 2,
+    "individualFileAttempts": 1,
+    "recursivePerFileAttempts": 1,
+    "successfulFileDeletions": 0,
+    "remainingRoots": 2,
+    "sampleFileStillPresent": true,
+    "sampleFileAbsolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tools-controls-15\\candidate15\\source\\src\\JYPPX.CudaSharp\\obj\\Release\\net10.0\\JYPPX.Cu.1AEFB486.Up2Date",
+    "sampleFileLength": 0,
+    "nativePowerShellUsed": true,
+    "alternateShellOrApiUsed": false,
+    "statedReason": "blocked by policy",
+    "priorBlockedAuditObservations": 3,
+    "resumedAuditObservations": 1,
+    "resumedBlockedAuditThresholdReached": false
+  },
+  "resumedAudit": {
+    "status": "active-after-user-resume",
+    "observations": 1,
+    "sameBlockingCondition": true,
+    "thresholdReached": false
+  }
+}

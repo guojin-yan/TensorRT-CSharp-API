@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T08:00:26.2194854+00:00",
+  "status": "passed-with-external-release-prerequisites-pending",
+  "candidateVersion": "4.0.1-dev.20261209.6",
+  "change": "Cache compatibility excludes process-global Logger state; stable TensorRT and Parser version fields remain strict, schema 2",
+  "productSourceMatchesCandidate": true,
+  "productSourceFiles": 940,
+  "managedTests": [
+    {
+      "report": "focused-cache-tests.trx",
+      "total": 59,
+      "passed": 59,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "report": "focused-package-cache-tests.trx",
+      "total": 59,
+      "passed": 59,
+      "failed": 0,
+      "skipped": 0
+    }
+  ],
+  "realCache": {
+    "report": "windows-package-cache-initialization.json",
+    "status": "passed",
+    "checks": 13,
+    "processes": 14,
+    "successfulGpuInferences": 10,
+    "expectedRejections": 4,
+    "syntheticOnnxBytes": 4182,
+    "officialModelAccuracyEvidence": false
+  },
+  "independentCore": {
+    "packages": 2,
+    "dependsOnTools": false,
+    "numericStatus": "passed",
+    "dynamicStatus": "passed",
+    "namedAddSubtractLengths": [
+      1,
+      2,
+      8,
+      1
+    ],
+    "allNumericElementsExact": true,
+    "hostAndDeviceDynamicEquivalent": true,
+    "liveOutputAllocations": 0,
+    "liveOutputBytes": 0,
+    "fullOwnershipGatePassed": false,
+    "queuedH2DOnCallerStream": true,
+    "callerResourcesSurviveSessionDispose": true
+  },
+  "packageContent": {
+    "coreFrameworkCount": 15,
+    "coreScript": "eng/Test-ManagedPackageContent.ps1",
+    "corePassed": true,
+    "toolsPassed": true,
+    "exactCoreDependency": true,
+    "consumerBuildWarnings": 0,
+    "managedPackWarnings": 0,
+    "nativeBuildWarnings": 38
+  },
+  "boundaries": [
+    "Windows x64 real-cache regression only; Linux and official seven-task matrices remain version-scoped to candidate .5",
+    "Nine new fingerprint unit cases; 59 selected tests ran once from source and once from actual candidate packages",
+    "Core 15 target frameworks compiled; GPU consumers ran on .NET 8.0.31",
+    "Old schema-1 development Engine/Timing caches require rebuild; no silent migration or fallback",
+    "Second physical CUDA device remains unavailable on this single-GPU host",
+    "Upstream asset license/redistribution review and Trusted Publishing/official publication require maintainer action"
+  ],
+  "preservedUserCopies": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-004-onnx-build-and-run - 副本.md",
+      "sha256": "39eb1417296e10d1a365d446f64657fb0eef486648e394fc8620ec2f49371915",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-005-refitted-plan - 副本.md",
+      "sha256": "c124c4dbdd66c62695ed896a229e1cb5d65e055a7f48b55a9e02ac97f9d0ce5d",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-006-cuda-runtime-compilation - 副本.md",
+      "sha256": "e4a12a0992370570db00b558dd65a2bde837a0c51db6c98cc695f25d6a0cf877",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-007-cuda-multistream - 副本.md",
+      "sha256": "5e3ed9f93fea3e241eb1c7b364e635efc197983c7ce1e315538a240785899fa3",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-008-callback-lifecycle - 副本.md",
+      "sha256": "927cd3f776ccba00d2840d245da43ec16e537b22fd5aa9effc85f597659ab4ac",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-009-resnet18-classification - 副本.md",
+      "sha256": "4ac7484bcbb5e0bce9eeac25a16c81c1b8cb3c1287569e149e8c6f08ae17da68",
+      "unchanged": true
+    }
+  ],
+  "machineGatesPending": 24,
+  "machineGateSha256": "dffebb9df582714b693e0978d841dfff0d3591dad4dc6d5ce42431857a8abfb3",
+  "canCreateReleaseTag": false,
+  "tagCreated": false,
+  "packagesPublished": false,
+  "cleanupStatus": "passed",
+  "fullProjectQuality": {
+    "status": "passed-with-host-environment-corrections",
+    "total": 2368,
+    "passed": 2366,
+    "failed": 0,
+    "skipped": 2,
+    "singleRunAllPassed": false,
+    "fullAndCorrectionsRecordedSeparately": true,
+    "summary": "project-quality-summary.json"
+  },
+  "cleanup": {
+    "report": "final-cleanup-and-git-recheck.json",
+    "totalBytesRemoved": 4298594610,
+    "obsoleteGeneratedDirectoriesRemoved": 100,
+    "remainingTaskRoots": 0,
+    "remainingTaskJunctions": 0,
+    "remainingProductBuildOutputDirectories": 0,
+    "controlledOutputDrive": "E:"
+  }
+}

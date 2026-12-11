@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-07T15:19:28.7043684+08:00",
+  "status": "passed",
+  "testHooksAbsent": true,
+  "nativeBridge": {
+    "sha256": "cf4310fe8f14f28d347ccb572d8677c8c88e40cbce98d3e2047352b390a704ae",
+    "sizeBytes": 1188864
+  },
+  "nativeCompilerWarningCount": 38,
+  "runtimeStatus": "passed",
+  "packageConsumerStatus": "passed",
+  "fullOwnershipGatePassed": false,
+  "temporaryDirectoryRemoved": true,
+  "actualAsyncAllocationCallbacks": {
+    "Synchronous": 0,
+    "Asynchronous": 1005,
+    "NondefaultAsyncStreams": 1005
+  }
+}

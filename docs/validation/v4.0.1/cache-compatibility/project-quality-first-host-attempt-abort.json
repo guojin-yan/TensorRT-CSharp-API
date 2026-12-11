@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T07:33:37.8437698+00:00",
+  "reason": "Legacy AppContext.BaseDirectory repository lookup fails for this external host path; stop the invalid host before rerunning through a repository-local entry point",
+  "testHostPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-quality-20261209-6\\managed\\bin\\JYPPX.ProjectQuality.Tests\\release\\testhost.exe",
+  "processOwnershipVerifiedBy": "Exact executable path under task-owned temporary root plus OS parent-process ancestry",
+  "ownedProcessIds": [
+    36148,
+    13584,
+    15096
+  ],
+  "testSourceUnchanged": true,
+  "testLog": "project-quality-first-host-attempt.log"
+}

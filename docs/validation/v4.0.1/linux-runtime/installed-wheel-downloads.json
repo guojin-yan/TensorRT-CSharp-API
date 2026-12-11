@@ -1,0 +1,17 @@
+[
+  {
+    "file": "nvidia_cuda_nvcc_cu12-12.9.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+    "sizeBytes": 40546229,
+    "sha256": "5d6a0d32fdc7ea39917c20065614ae93add6f577d840233237ff08e9a38f58f0"
+  },
+  {
+    "file": "nvidia_cuda_runtime_cu12-12.9.79-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+    "sizeBytes": 3469944,
+    "sha256": "715a8ba4e01ebbe85de6435adb520a84c15b962025f1c3dbc3f4d7bb05d15cfa"
+  },
+  {
+    "file": "tensorrt_cu12_bindings-10.11.0.33-cp312-none-manylinux_2_28_x86_64.whl",
+    "sizeBytes": 1174422,
+    "sha256": "a8f374f6d752ce4b0d4a8303d29c3ba9904eb29da0dc95b4db6b75c501997e4a"
+  }
+]

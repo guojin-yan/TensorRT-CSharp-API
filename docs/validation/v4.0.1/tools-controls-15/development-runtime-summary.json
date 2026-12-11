@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "developmentProjectReferenceBuild": true,
+  "officialModelAccuracy": false,
+  "gpuRuns": 81,
+  "preflightRejections": 128,
+  "logSha256": "1499db00de0a762d532e90561737430ffb3316d24ad08d03d76118d2d172bfb7",
+  "firstDevelopmentRootCleaned": {
+    "files": 27,
+    "logicalBytes": 247333
+  },
+  "workRootToClean": "E:/GitSpace/TensorRT-CSharp-API-4.0/.codex-tmp/v401-tools-controls-15/development-controls-2"
+}

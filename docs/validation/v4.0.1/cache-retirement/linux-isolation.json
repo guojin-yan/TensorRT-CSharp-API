@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T17:04:34.7113787+08:00",
+  "name": "jyppx-v401-cache-retirement-tests-7",
+  "id": "78c253ead854516dc156afd9fb2e7d832538ee62bf1c0652fce85e9494457d9c",
+  "image": "sha256:0e0a0fc6d18feda9db1590da249ac93e8d5abfea8f4c3c0c849ce512b5ef8982",
+  "rootReadOnly": true,
+  "network": "none",
+  "logDriver": "none",
+  "writableLayerBytes": 20480,
+  "mounts": [
+    {
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0",
+      "Destination": "/src",
+      "RW": false
+    },
+    {
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\candidate\\feed",
+      "Destination": "/candidate-feed",
+      "RW": false
+    },
+    {
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\cache-retirement",
+      "Destination": "/evidence",
+      "RW": true
+    },
+    {
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\linux",
+      "Destination": "/work",
+      "RW": true
+    }
+  ],
+  "ramTmpfs": {
+    "/root": "rw,size=32m,mode=700",
+    "/tmp": "rw,size=128m,mode=1777"
+  },
+  "status": "passed",
+  "removed": true,
+  "exitCode": 0
+}

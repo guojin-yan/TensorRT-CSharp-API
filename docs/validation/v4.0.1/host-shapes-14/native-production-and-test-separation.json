@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T08:32:07.7364511Z",
+  "status": "passed",
+  "records": [
+    {
+      "variant": "native",
+      "sha256": "8470ee230a87e5cc16fcc608bf2bf0924be5fb2d3b338c29592339679cda2fbb",
+      "hostShapeExportPresent": true,
+      "faultExportPresent": false
+    },
+    {
+      "variant": "native-test",
+      "sha256": "bcf00a71d8a5f30121e6e4fdbad540bf74c296fc8084bda71bf7ef2b71300023",
+      "hostShapeExportPresent": true,
+      "faultExportPresent": true
+    }
+  ],
+  "separateCompilation": true,
+  "productionContainsTestHooks": false
+}

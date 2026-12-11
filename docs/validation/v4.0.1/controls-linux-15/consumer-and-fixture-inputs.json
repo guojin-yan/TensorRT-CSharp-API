@@ -1,0 +1,127 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared",
+  "candidate": "4.0.1-dev.20261210.15",
+  "projectReference": false,
+  "nativeOverrideForProductConsumers": false,
+  "bridgePackageId": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt10.11.cuda12.9.cudnn9.22.Bridge",
+  "actualDistro": "Ubuntu22.04",
+  "privateDevelopmentPackage": true,
+  "fixtureFiles": [
+    {
+      "path": "smoke/TensorIoSmokeRunner/HostShapeChecks.cs",
+      "sha256": "9f1f193cc5666556eee78789d9f6d40c45bc510ab7236d1724e0eaa40fb0724c"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.AllocatorPreflight.cs",
+      "sha256": "14172c1aedfe90542e05a6880f29f281466f058587b4ebadd9932e055a6e8915"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.BorrowedInputs.cs",
+      "sha256": "3e38ea09dbe45c62ae639511fbf455fbad22a88d26cc7f443df759f8c7c6a099"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.cs",
+      "sha256": "595e3a3f4d2f060bec68e7663301a551851e0f69ee3b8250f7c71a40376a1d9b"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.Diagnostics.cs",
+      "sha256": "0dd414f56596b5c16662f4620cb1e13c0ff5e457a15210e093bcd778085c8da8"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.Dynamic.cs",
+      "sha256": "2fde4ac5f0ee78b2e8429837e6ca510e4d9799dd23bd0b52a39410d9bee1bc03"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.DynamicLifecycle.cs",
+      "sha256": "30982839837b517b93598e2739fb805c303bdec57674c84d938bb51b5e642673"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.MixedInputs.cs",
+      "sha256": "ce3f05d02a94beba14da5f69490e5ff02572b2bfde5530d3e08929bcc46c740d"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.Numeric.cs",
+      "sha256": "b923a1d6239c825d04c15a31a374699045ad97bd1a6e04dd2e377673a47d3314"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.Precision.cs",
+      "sha256": "b4934442b2011c06b2df0bc7ddc4fe5d8cf5687eb7715e0d13af31e060e504c8"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/BudgetDiagnosticChecks.cs",
+      "sha256": "34d69cf90c5ea7531b536d8d84d1327d241fe93affeb39210cc5de8d6ed7963e"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/CacheInitializationFixture.cs",
+      "sha256": "e9549fe9ed64b2e3f3be87f7c78e096ab794449640fec20c18b4815a8cfea122"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/CacheInitializationOrderChecks.cs",
+      "sha256": "a00d83741e8ed5185c3eab53a4ccd4cba13e61197fafca527dbc8c9009e86dfa"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/CacheMatrix.cs",
+      "sha256": "4b3af50add7e668b6ef609af9aedf3e86a69a69ff25e1f0033c05d464b5572b4"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/ClassificationPrecisionSweep.cs",
+      "sha256": "fedda1ff98e99de0527d2e06211796d7bcd782aded600acead294ca53191c970"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/ControlInputChecks.cs",
+      "sha256": "fb220815b7d89e998a2e3b3f05df0a33bf849d0612fd7be0f588661ee9c64ab2"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/ControlInputFixture.cs",
+      "sha256": "eb0e84351b563eb07fede38a69109d69499c3a44f8bfc52c217a0ddd7b3d0db1"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/OfflineConsumerChecks.cs",
+      "sha256": "1496152aabf4db3afa9044cc0e97db7cc7fcc741620937b10ca9790283af390e"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/PerformanceMatrix.cs",
+      "sha256": "d1afc1006b49edbbc95d657d087e129c6837993d978ce8aea9317652938906ad"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/PrecisionObservations.cs",
+      "sha256": "f93f0b399760d2c529cd9cdc8963fb8a440262affcd54182ee7ffff29e585d90"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/Program.cs",
+      "sha256": "3410d89a0a907fed06fea4d55c9bea1721fd471278b98eb06cac1df27388309d"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/PublicSessionSoak.cs",
+      "sha256": "0a49f51824a22803cea16b81950fef960757d42704b00ebb5ef140a932819e60"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/ResultValidationRecoveryChecks.cs",
+      "sha256": "42edf202ad5096295c59fd0b2269aefb1ddca051c3e50e291c80a0049368ea9f"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/RuntimeChecks.cs",
+      "sha256": "4cf5b37be987403be39346e15ca6adff201d16fc627a68aff4c73e7db03764d4"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/RuntimeSoak.cs",
+      "sha256": "0c32f3b45a0120aadd3fc45147989355e63df10bb565286271117cdc835c7542"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/SessionLifecycleChecks.cs",
+      "sha256": "04b4516c92bc8899391ade8624a1ddcc88cc5931eb0192c11181d3c9a2c4187a"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/TaskPrecisionSweep.cs",
+      "sha256": "0c48e49f5b4cdcf76963c3d4d74851f62a5c5fbb60180b9d1de8c74197daee97"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/TimingEnvironmentChecks.cs",
+      "sha256": "b70e1a7fc4a2f5d78e631416f8ac9a769b1e7729a62f42f027026ae531ffe3b1"
+    }
+  ],
+  "coreProject": "<Project Sdk=\"Microsoft.NET.Sdk\">\n  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><UseSharedCompilation>false</UseSharedCompilation></PropertyGroup>\n  <ItemGroup>\n    <PackageReference Include=\"JYPPX.TensorRT.CSharp.API\" Version=\"[4.0.1-dev.20261210.15]\" />\n    <PackageReference Include=\"JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt10.11.cuda12.9.cudnn9.22.Bridge\" Version=\"[4.0.1-dev.20261210.15]\" />\n  </ItemGroup>\n</Project>\n",
+  "toolsProject": "<Project Sdk=\"Microsoft.NET.Sdk\">\n  <PropertyGroup><OutputType>Exe</OutputType><TargetFramework>net8.0</TargetFramework><ImplicitUsings>enable</ImplicitUsings><Nullable>enable</Nullable><UseSharedCompilation>false</UseSharedCompilation></PropertyGroup>\n  <ItemGroup>\n    <PackageReference Include=\"JYPPX.TensorRT.CSharp.API\" Version=\"[4.0.1-dev.20261210.15]\" />\n    <PackageReference Include=\"JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt10.11.cuda12.9.cudnn9.22.Bridge\" Version=\"[4.0.1-dev.20261210.15]\" />\n    <PackageReference Include=\"JYPPX.TensorRT.CSharp.API.Tools\" Version=\"[4.0.1-dev.20261210.15]\" />\n  </ItemGroup>\n</Project>\n",
+  "focusedProject": "<Project Sdk=\"Microsoft.NET.Sdk\">\n  <PropertyGroup>\n    <TargetFramework>net8.0</TargetFramework>\n    <AssemblyName>JYPPX.ProjectQuality.Tests</AssemblyName>\n    <IsPackable>false</IsPackable>\n    <Nullable>enable</Nullable>\n    <ImplicitUsings>enable</ImplicitUsings>\n    <UseSharedCompilation>false</UseSharedCompilation>\n    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>\n  </PropertyGroup>\n  <ItemGroup>\n    <PackageReference Include=\"Microsoft.NET.Test.Sdk\" Version=\"17.14.1\" />\n    <PackageReference Include=\"xunit\" Version=\"2.6.2\" />\n    <PackageReference Include=\"xunit.runner.visualstudio\" Version=\"2.5.4\" />\n    <PackageReference Include=\"JYPPX.TensorRT.CSharp.API\" Version=\"[4.0.1-dev.20261210.15]\" />\n    <PackageReference Include=\"JYPPX.TensorRT.CSharp.API.Tools\" Version=\"[4.0.1-dev.20261210.15]\" />\n  </ItemGroup>\n  <ItemGroup>\n    <Compile Include=\"/repo/tests/JYPPX.ProjectQuality.Tests/DynamicOutputFaultInjectionRuntimeTests.cs\" />\n    <Compile Include=\"/repo/tests/JYPPX.ProjectQuality.Tests/DynamicOutputNativeRuntimeTests.cs\" />\n    <Compile Include=\"/repo/tests/JYPPX.ProjectQuality.Tests/DynamicOutputSessionValidationTests.cs\" />\n    <Compile Include=\"/repo/tests/JYPPX.ProjectQuality.Tests/ManagedParserRefitterInferenceFeatureLayoutTests.cs\" />\n    <Compile Include=\"/repo/tests/JYPPX.ProjectQuality.Tests/OutputAllocatorRealRuntimeOwnerTests.cs\" />\n    <Compile Include=\"/repo/tests/JYPPX.ProjectQuality.Tests/PublicApiHandleExposureAuditTests.cs\" />\n    <Compile Include=\"/repo/tests/JYPPX.ProjectQuality.Tests/TypedTensorIoValidationTests.cs\" />\n    <Compile Include=\"/repo/tests/JYPPX.ProjectQuality.Tests/Yolo26CacheFingerprintTests.cs\" />\n    <Compile Include=\"/repo/tests/JYPPX.ProjectQuality.Tests/Yolo26OnnxInspectorTests.cs\" />\n    <Compile Include=\"/repo/tests/JYPPX.ProjectQuality.Tests/Yolo26ResultValidationTests.cs\" />\n    <Compile Include=\"/repo/tests/JYPPX.ProjectQuality.Tests/RepositoryPaths.cs\" />\n    <Compile Include=\"/repo/smoke/Yolo26BuildSmokeRunner/RuntimeChecks.cs\" />\n    <Compile Include=\"/repo/smoke/TensorIoSmokeRunner/HostShapeChecks.cs\" />\n    <Compile Include=\"/work/focused-tests/AssemblyInfo.cs\" />\n    <Compile Include=\"/repo/tests/JYPPX.ProjectQuality.Tests/ManagedOnnxEngineBuildLayoutTests.cs\" />\n    <Compile Include=\"/repo/tests/JYPPX.ProjectQuality.Tests/ManagedOnnxEngineArtifactDiagnosticsLayoutTests.cs\" />\n  </ItemGroup>\n</Project>"
+}

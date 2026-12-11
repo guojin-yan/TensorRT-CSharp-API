@@ -1,0 +1,173 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T05:57:59.6971369+00:00",
+  "ownerVerified": true,
+  "fullQualitySuiteAlreadyCompleted": true,
+  "records": [
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\51coiedp.ku4",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\a2bfyxce.c5l",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\aia0eqkn.mqv",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\bs5w45o5.hqt",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\dwnzau3z.bqy",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\fditjxd0.evj",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\jtsqaiss.fzv",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\jyppx-yolovision-classification-crop-tests",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\jyppx-yolovision-input-tests",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\jyppx-yolovision-output-report",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\jyppx-yolovision-preflight",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\jyppx-yolovision-preprocess-tests",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\jyppx-yolovision-report-tests",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\jyppx-yolovision-segmentation-mask-artifacts",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\jyppx-yolovision-semantic-artifacts",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\jyppx-yolovision-semantic-normalization",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\jyppx-yolox-preprocess-tests",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\k3ymjth0.ryl",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\lz3rfehy.jqs",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\NuGetScratch",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\odbu5l3t.o0m",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\sszpdzpb.nwc",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\xqyo5dgn.zf1",
+      "removedFiles": 0,
+      "removedBytes": 0.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\consumer-core\\obj",
+      "removedFiles": 21,
+      "removedBytes": 349775.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\consumer-tools\\obj",
+      "removedFiles": 21,
+      "removedBytes": 404070.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\yolovision-consumer\\obj",
+      "removedFiles": 20,
+      "removedBytes": 669480.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\quality-final\\obj",
+      "removedFiles": 184,
+      "removedBytes": 22504513.0,
+      "removed": true
+    }
+  ],
+  "activeRunnableOutputsPreserved": true,
+  "noNewTemporaryLocationsCreated": true
+}

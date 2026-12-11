@@ -1,0 +1,854 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T06:42:30.5033091+00:00",
+  "status": "passed",
+  "scope": "Synthetic seven-task graph-declared control I/O, not official YOLO accuracy",
+  "gpuRuns": 81,
+  "preflightRejections": 128,
+  "records": [
+    {
+      "task": "detect",
+      "status": "passed",
+      "CacheKey": "da789d53db64f6de9f708357fec8dc04c482611b374ede08d50ad62339e1b290",
+      "controlIdentity": [
+        {
+          "dtype": "INT32",
+          "maximum": [
+            12,
+            16
+          ],
+          "minimum": [
+            4,
+            6
+          ],
+          "name": "target_size",
+          "optimum": [
+            8,
+            8
+          ]
+        },
+        {
+          "dtype": "FLOAT",
+          "maximum": [
+            1
+          ],
+          "minimum": [
+            0
+          ],
+          "name": "score_threshold",
+          "optimum": [
+            0.25
+          ]
+        },
+        {
+          "dtype": "INT32",
+          "maximum": [
+            3
+          ],
+          "minimum": [
+            1
+          ],
+          "name": "requested_max_detections",
+          "optimum": [
+            3
+          ]
+        }
+      ],
+      "cacheMissAndHit": true,
+      "invalidBeforeEnqueue": 22,
+      "cases": [
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": 6,
+            "TargetHeight": 4,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "options": {
+            "TargetWidth": 16,
+            "TargetHeight": 12,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": 0.75,
+            "RequestedMaxDetections": 3,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": 0.99,
+            "RequestedMaxDetections": 1,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": 1,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        }
+      ],
+      "outputsReleased": true,
+      "callerResourcesAlive": true
+    },
+    {
+      "check": "changed-target-value-profile-cache-identity",
+      "status": "passed",
+      "first": "da789d53db64f6de9f708357fec8dc04c482611b374ede08d50ad62339e1b290",
+      "changed": "0a7248dd9c61d25f1a23d2019d2dac6369e987db5d74ebacb7af1000bce9c3f9"
+    },
+    {
+      "task": "segment",
+      "status": "passed",
+      "CacheKey": "46838e1762ad03eb48eb14599c0b9904257702b4c79c724f8d00ede4d6e23979",
+      "controlIdentity": [
+        {
+          "dtype": "INT32",
+          "maximum": [
+            12,
+            16
+          ],
+          "minimum": [
+            4,
+            6
+          ],
+          "name": "target_size",
+          "optimum": [
+            8,
+            8
+          ]
+        },
+        {
+          "dtype": "FLOAT",
+          "maximum": [
+            1
+          ],
+          "minimum": [
+            0
+          ],
+          "name": "score_threshold",
+          "optimum": [
+            0.25
+          ]
+        },
+        {
+          "dtype": "INT32",
+          "maximum": [
+            3
+          ],
+          "minimum": [
+            1
+          ],
+          "name": "requested_max_detections",
+          "optimum": [
+            3
+          ]
+        },
+        {
+          "dtype": "FLOAT",
+          "maximum": [
+            1
+          ],
+          "minimum": [
+            0
+          ],
+          "name": "mask_threshold",
+          "optimum": [
+            0.5
+          ]
+        }
+      ],
+      "cacheMissAndHit": true,
+      "invalidBeforeEnqueue": 26,
+      "cases": [
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": 6,
+            "TargetHeight": 4,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "options": {
+            "TargetWidth": 16,
+            "TargetHeight": 12,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": 0.75,
+            "RequestedMaxDetections": 3,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": 0.99,
+            "RequestedMaxDetections": 1,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": 1,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": 0.7,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        }
+      ],
+      "outputsReleased": true,
+      "callerResourcesAlive": true
+    },
+    {
+      "check": "combined-image-and-four-control-input-budget",
+      "status": "passed",
+      "exactBytes": 788,
+      "refusedBytes": 787,
+      "recovery": true
+    },
+    {
+      "task": "semantic",
+      "status": "passed",
+      "CacheKey": "82d97c118cfa303eeb7dfb8c02fcaaec55f481128ad18d6170d97aa7a08c1fd6",
+      "controlIdentity": [
+        {
+          "dtype": "INT32",
+          "maximum": [
+            12,
+            16
+          ],
+          "minimum": [
+            4,
+            6
+          ],
+          "name": "target_size",
+          "optimum": [
+            8,
+            8
+          ]
+        }
+      ],
+      "cacheMissAndHit": true,
+      "invalidBeforeEnqueue": 10,
+      "cases": [
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": 6,
+            "TargetHeight": 4,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "options": {
+            "TargetWidth": 16,
+            "TargetHeight": 12,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        }
+      ],
+      "outputsReleased": true,
+      "callerResourcesAlive": true
+    },
+    {
+      "task": "depth",
+      "status": "passed",
+      "CacheKey": "4a2a94e4e42d8a29536ac7128db2207fde35a739eb4e862b17d53c0adadc7789",
+      "controlIdentity": [
+        {
+          "dtype": "INT32",
+          "maximum": [
+            12,
+            16
+          ],
+          "minimum": [
+            4,
+            6
+          ],
+          "name": "target_size",
+          "optimum": [
+            8,
+            8
+          ]
+        }
+      ],
+      "cacheMissAndHit": true,
+      "invalidBeforeEnqueue": 10,
+      "cases": [
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": 6,
+            "TargetHeight": 4,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "options": {
+            "TargetWidth": 16,
+            "TargetHeight": 12,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        }
+      ],
+      "outputsReleased": true,
+      "callerResourcesAlive": true
+    },
+    {
+      "task": "classify",
+      "status": "passed",
+      "CacheKey": "ec155af861f84ea2001cb3d506ec652027e5ed46e57fa0ac6043448389919bef",
+      "controlIdentity": [
+        {
+          "dtype": "INT32",
+          "maximum": [
+            12,
+            16
+          ],
+          "minimum": [
+            4,
+            6
+          ],
+          "name": "target_size",
+          "optimum": [
+            8,
+            8
+          ]
+        },
+        {
+          "dtype": "INT32",
+          "maximum": [
+            3
+          ],
+          "minimum": [
+            1
+          ],
+          "name": "top_k",
+          "optimum": [
+            3
+          ]
+        }
+      ],
+      "cacheMissAndHit": true,
+      "invalidBeforeEnqueue": 14,
+      "cases": [
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": 6,
+            "TargetHeight": 4,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "options": {
+            "TargetWidth": 16,
+            "TargetHeight": 12,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": 1
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": 2
+          },
+          "hostAndDevice": "passed"
+        }
+      ],
+      "outputsReleased": true,
+      "callerResourcesAlive": true
+    },
+    {
+      "task": "pose",
+      "status": "passed",
+      "CacheKey": "46927f2ca72d9db0c9a8961c7ef282ad8408e3357ad4fb707d7110d42a71f767",
+      "controlIdentity": [
+        {
+          "dtype": "INT32",
+          "maximum": [
+            12,
+            16
+          ],
+          "minimum": [
+            4,
+            6
+          ],
+          "name": "target_size",
+          "optimum": [
+            8,
+            8
+          ]
+        },
+        {
+          "dtype": "FLOAT",
+          "maximum": [
+            1
+          ],
+          "minimum": [
+            0
+          ],
+          "name": "score_threshold",
+          "optimum": [
+            0.25
+          ]
+        },
+        {
+          "dtype": "INT32",
+          "maximum": [
+            3
+          ],
+          "minimum": [
+            1
+          ],
+          "name": "requested_max_detections",
+          "optimum": [
+            3
+          ]
+        }
+      ],
+      "cacheMissAndHit": true,
+      "invalidBeforeEnqueue": 22,
+      "cases": [
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": 6,
+            "TargetHeight": 4,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "options": {
+            "TargetWidth": 16,
+            "TargetHeight": 12,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": 0.75,
+            "RequestedMaxDetections": 3,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": 0.99,
+            "RequestedMaxDetections": 1,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": 1,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        }
+      ],
+      "outputsReleased": true,
+      "callerResourcesAlive": true
+    },
+    {
+      "task": "obb",
+      "status": "passed",
+      "CacheKey": "d26ff52e2a14fb71bb5ae6bf5c7e25bdb93d941bc31d0b6884aa4b1dd1426839",
+      "controlIdentity": [
+        {
+          "dtype": "INT32",
+          "maximum": [
+            12,
+            16
+          ],
+          "minimum": [
+            4,
+            6
+          ],
+          "name": "target_size",
+          "optimum": [
+            8,
+            8
+          ]
+        },
+        {
+          "dtype": "FLOAT",
+          "maximum": [
+            1
+          ],
+          "minimum": [
+            0
+          ],
+          "name": "score_threshold",
+          "optimum": [
+            0.25
+          ]
+        },
+        {
+          "dtype": "INT32",
+          "maximum": [
+            3
+          ],
+          "minimum": [
+            1
+          ],
+          "name": "requested_max_detections",
+          "optimum": [
+            3
+          ]
+        }
+      ],
+      "cacheMissAndHit": true,
+      "invalidBeforeEnqueue": 22,
+      "cases": [
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": 6,
+            "TargetHeight": 4,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "options": {
+            "TargetWidth": 16,
+            "TargetHeight": 12,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": 0.75,
+            "RequestedMaxDetections": 3,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": 0.99,
+            "RequestedMaxDetections": 1,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": 1,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        }
+      ],
+      "outputsReleased": true,
+      "callerResourcesAlive": true
+    },
+    {
+      "check": "effective-score-result-violation-and-recovery",
+      "status": "passed",
+      "Code": "OutputContractMismatch",
+      "Message": "An active graph result does not exceed the effective score threshold.",
+      "gpuExecuted": true,
+      "cpuFiltering": false,
+      "recovered": true
+    },
+    {
+      "check": "effective-count-result-violation-and-recovery",
+      "status": "passed",
+      "Code": "OutputContractMismatch",
+      "Message": "Graph result count exceeds requested_max_detections.",
+      "gpuExecuted": true,
+      "cpuFiltering": false,
+      "recovered": true
+    },
+    {
+      "check": "effective-topk-result-violation-and-recovery",
+      "status": "passed",
+      "Code": "OutputContractMismatch",
+      "Message": "Classification Top-K probabilities/IDs are invalid.",
+      "gpuExecuted": true,
+      "cpuFiltering": false,
+      "recovered": true
+    }
+  ],
+  "failure": null,
+  "officialModelAccuracyClaimed": false,
+  "canPromoteReleaseGate": false
+}

@@ -8454,6 +8454,7 @@ JYPPX_StatusCode jyppx_trt10_tensor_clear_dimension_name(JYPPX_TensorRtTensor* t
 }
 
 #include "modules/parser/parser_inspector.inc"
+#include "modules/parser/host_shape_inputs.inc"
 
 #define JYPPX_TRT_EXPECTED_MAJOR 10
 #define JYPPX_TRT_ONNX_PARSER_API(name) jyppx_trt10_onnx_parser_##name
@@ -10655,6 +10656,7 @@ JYPPX_StatusCode jyppx_trt10_resize_layer_set_resize_mode(JYPPX_TensorRtLayer* l
 #undef JYPPX_TRT_DEBUG_LISTENER_OWNER_API
 #define JYPPX_TRT_OUTPUT_ALLOCATOR_OWNER_API(name) jyppx_trt10_##name
 #include "../common/output_allocator_callback_owner.inc"
+#include "../common/output_allocator_readback_api.inc"
 #undef JYPPX_TRT_OUTPUT_ALLOCATOR_OWNER_API
 
 #define JYPPX_TRT_GPU_ALLOCATOR_OWNER_API(name) jyppx_trt10_##name
@@ -10735,6 +10737,7 @@ JYPPX_StatusCode jyppx_trt10_resize_layer_set_resize_mode(JYPPX_TensorRtLayer* l
 #include "../common/global_runtime_plugin_probe.inc"
 #undef JYPPX_TRT_GLOBAL_PLUGIN_PREFIX
 #include "modules/deferred/twenty_third_batch_deferred.inc"
+#include "modules/layers/build_layer_editing.inc"
 #include "modules/deferred/cross_version_plugin_deferred.inc"
 #include "modules/deferred/cross_version_other_deferred.inc"
 #include "modules/deferred/cross_version_onnx_parser_global_deferred.inc"

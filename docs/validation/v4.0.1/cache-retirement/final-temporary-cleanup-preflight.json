@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T09:14:13.3825600+00:00",
+  "status": "verified-before-cleanup",
+  "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7",
+  "owner": "TensorRtSharp401-cache-retirement-20261209-7",
+  "fileCount": 12209,
+  "bytes": 2148316664,
+  "remainingReparsePoints": 0,
+  "diagnosticLeafLinksRemoved": 4,
+  "activeTaskValidationProcesses": 0,
+  "remainingTaskContainers": 0,
+  "productSourceFilesVerified": 940,
+  "protectedUserCopies": 6,
+  "evidenceOutsideRoot": true,
+  "persistentTaskOutputsOnDrive": "E:",
+  "temporaryContainerIpc": "Bounded RAM tmpfs; cleared with the task container",
+  "otherImagesAndContainersPreserved": true
+}

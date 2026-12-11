@@ -1,0 +1,509 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T03:32:59.5865603+00:00",
+  "scope": "restore extracted files in an owned temporary test cache from its existing SHA512-verified archives",
+  "records": [
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\jyppx.opencv.csharp.api\\5.0.0",
+      "archiveSha256": "eb3a9e8a46158adadaf0568bde297058829dbff0baa49db0d1058b061104d484",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\jyppx.opencv.runtime.win-x64\\5.0.0",
+      "archiveSha256": "07de65af0ec14420d84d49caa4663d08393880a1bae402c789177d2dfff2544e",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\jyppx.tensorrt.csharp.api\\4.0.0",
+      "archiveSha256": "92bc106465dd87651118adbdaa8dbcb921cd117d685005ae1ae13f09cb80e038",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.codecoverage\\17.14.1",
+      "archiveSha256": "7fc432b46f06bd1a0fe3baced8a1269c32f1229c9eb1aab6e931630dd5b8d06b",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.net.test.sdk\\17.14.1",
+      "archiveSha256": "9995330c5bc5a7bc759caadc9d17748616cdbb983c11062df122a74607614ff0",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.netcore.platforms\\1.1.0",
+      "archiveSha256": "15e338d24b5c39b4099389cc612841eb51ff13c07bb4829f97d39b27420e7023",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.netcore.targets\\1.1.0",
+      "archiveSha256": "d00a90da0312f22365624ac3f81c6d220edc5cc9ebf71647b4a02e3786e37da4",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.netframework.referenceassemblies\\1.0.3",
+      "archiveSha256": "141a093f90c7645d101ccd312e6f727781c965540eb92a52280f95411a698441",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.netframework.referenceassemblies.net46\\1.0.3",
+      "archiveSha256": "dcbb79bb3868dbfbb64c643116faa63d888ee9eccba0c4e965e9992ed7c4e35d",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.netframework.referenceassemblies.net461\\1.0.3",
+      "archiveSha256": "bd52289e5fb8765090bb189b399a06477a350c0863018a455b5e5d9e45298cc9",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.netframework.referenceassemblies.net462\\1.0.3",
+      "archiveSha256": "ee692a845743500910855d4c330ca6e9ef87c16e16f740e4474d187185d66e21",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.netframework.referenceassemblies.net47\\1.0.3",
+      "archiveSha256": "b1e7f2ea457ee84fdacaa67d0b37445b31606e4f75c8939a57bf4a6836001d45",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.netframework.referenceassemblies.net471\\1.0.3",
+      "archiveSha256": "2d1662724b3794992640c59bfceb2f010e62a3bdb581a626d1b6d7bd5149d575",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.netframework.referenceassemblies.net472\\1.0.3",
+      "archiveSha256": "ffa0a5570a39f911399164d0581ffddef99b5e3dfbaa5f220e5ce22969bcf57c",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.netframework.referenceassemblies.net48\\1.0.3",
+      "archiveSha256": "8a7e348538e7eb91351696911689f49e3d4f63f8bab517432bbe159b8b1104a2",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.netframework.referenceassemblies.net481\\1.0.3",
+      "archiveSha256": "917848bb273021e5ad42d5cd38cf5e637c52d90760ba43d1b2192ebf7bd6cf44",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.testplatform.objectmodel\\17.14.1",
+      "archiveSha256": "40c7fa3bec34213fb5e8caf3a3bc27f8ddb47f72f5fe60e1b3faa3984a35ad8b",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.testplatform.testhost\\17.14.1",
+      "archiveSha256": "d5cc4759cbc7443ee8ad0dc41043cfc55184913a71a26d7fce82020bd4889c9b",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\microsoft.win32.primitives\\4.3.0",
+      "archiveSha256": "98134398f5cd4d6e785cb9cf014c0146f90839114ceff8f40f42364b240f0c48",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\netstandard.library\\1.6.1",
+      "archiveSha256": "88d6a7d62c7b46d9dc1960bd023019dac93bd03a313ac9843a0435d1f5e6e0fc",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\newtonsoft.json\\13.0.3",
+      "archiveSha256": "872fc189e638ab1056555b03aaa38f68bcb54286e221aa646eb1129babf63c77",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.debian.8-x64.runtime.native.system.security.cryptography.openssl\\4.3.0",
+      "archiveSha256": "2d750f2d7dc3271b14d4f7775308ced4f3bd34cd9e94d1035debb632efef369b",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.fedora.23-x64.runtime.native.system.security.cryptography.openssl\\4.3.0",
+      "archiveSha256": "a9e4aa69423cd3e96ac3930ae2f32998ed0265aaab99892dc29e8bfaf4006f42",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.fedora.24-x64.runtime.native.system.security.cryptography.openssl\\4.3.0",
+      "archiveSha256": "4ab1ea4fdc2b081b3120b5ad68980629de8e766c66f3f321eca8740949195730",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.native.system\\4.3.0",
+      "archiveSha256": "64165aa1d9e3bcb5c04d6a575da90581ccba3fe82386c8455e6825acbe710f96",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.native.system.io.compression\\4.3.0",
+      "archiveSha256": "0d69d7b38be52a853a5b1c6f080ad326ea55eac5f78816d987c49ba9f1da71ef",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.native.system.net.http\\4.3.0",
+      "archiveSha256": "739e7a3f285e470a588707818d27c8c04c991e701407c8d68a8c8a11ca7fd9d8",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.native.system.security.cryptography.apple\\4.3.0",
+      "archiveSha256": "d88841bf48baa5370ecabf05148c9f3c469a087526259f036302d4c09fb9c1ac",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.native.system.security.cryptography.openssl\\4.3.0",
+      "archiveSha256": "272d352a1b5c0a5db08cca59587f97ddf8477159fe4b296558563ccd6973ffa2",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.opensuse.13.2-x64.runtime.native.system.security.cryptography.openssl\\4.3.0",
+      "archiveSha256": "c32bf4d20765a9ff1c93111d57b13e425f61248a0f726604bb27966f93b3de63",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.opensuse.42.1-x64.runtime.native.system.security.cryptography.openssl\\4.3.0",
+      "archiveSha256": "ce2f9be2c085ac0f500624860c3ef13d5dbbaf78871a557df60a725548d199ce",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.osx.10.10-x64.runtime.native.system.security.cryptography.apple\\4.3.0",
+      "archiveSha256": "b1eae477803b17a79c88f88f26d532272c73740b6ea4471621943d9e9b44cc83",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.osx.10.10-x64.runtime.native.system.security.cryptography.openssl\\4.3.0",
+      "archiveSha256": "8326d053a98f81a595deb046d9d6c7ead4f7b41abc9a0cdedcf44e76cb969d7d",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.rhel.7-x64.runtime.native.system.security.cryptography.openssl\\4.3.0",
+      "archiveSha256": "56c3fbd8656f7969c652f4bfbe33902efd54f341f62bc9d9e1f0c0988eb51e6e",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.ubuntu.14.04-x64.runtime.native.system.security.cryptography.openssl\\4.3.0",
+      "archiveSha256": "e322866bf22b3422ae437cda0f320b74d3c3df66cd772eb1af981d2628321798",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.ubuntu.16.04-x64.runtime.native.system.security.cryptography.openssl\\4.3.0",
+      "archiveSha256": "1e674986146c895a0e382714bc0c1d8e93118b2b92c1d72012fda3f61c62f997",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\runtime.ubuntu.16.10-x64.runtime.native.system.security.cryptography.openssl\\4.3.0",
+      "archiveSha256": "a551542ae3cf231d1e7502a3cd1a27df32aaf338731c4ce4a3f95cd3557f8ddc",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.appcontext\\4.3.0",
+      "archiveSha256": "ca0f792cd40ec05940d6d5b15dd42457226a4f8027a0373e0029ab36fcc68998",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.buffers\\4.3.0",
+      "archiveSha256": "5ea6566f829dd38f7ad21e14f6c7a2be32ac78603f60422976995f1d81d0f639",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.collections\\4.3.0",
+      "archiveSha256": "69f63b554b43eb0ff9998aab71ef2442bbc321f4b61970c834387bdc88f124a7",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.collections.concurrent\\4.3.0",
+      "archiveSha256": "28c6390df2670de22c6b5dc3a6abf237c36445e644300167966360955a052172",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.collections.immutable\\8.0.0",
+      "archiveSha256": "17b3958ca370a6a6d487c95389d6ea256622e3bea7b2af67fba934f90551a37c",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.console\\4.3.0",
+      "archiveSha256": "5e1dcf3c166bd290db0da2bc0041db746cfb78f2ba622d59c91588d4933a99ba",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.diagnostics.debug\\4.3.0",
+      "archiveSha256": "7e403bf528cf6d27a211cadb6d4b1bef4bbd07bc2a6ec74cf6cd4b9e82a3d203",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.diagnostics.diagnosticsource\\4.3.0",
+      "archiveSha256": "3852516f4ca07a9d19df20c12f002033f4e47ece09083b6c361c031fd71dd57c",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.diagnostics.tools\\4.3.0",
+      "archiveSha256": "8153afd522ba0297b415084256534e77d72f40a06f331457f4ad093d58bcc346",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.diagnostics.tracing\\4.3.0",
+      "archiveSha256": "8421136691c719584f62f6f80b47e1e33b3ef33bf818fa22c5a8242d98e96bd4",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.globalization\\4.3.0",
+      "archiveSha256": "71a2f4a51985484b1aa1e65e58de414d0b46ac0b5a40fc058bc60e64f646e6b2",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.globalization.calendars\\4.3.0",
+      "archiveSha256": "b8d383d043951609d2d9f30abcc884b48f5a3b0d34f8f7f2fc7faab9c01094f7",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.globalization.extensions\\4.3.0",
+      "archiveSha256": "9a6256036ed3d06455b853fdfec8fee13ad1e06256af33489363c3adbafb4509",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.io\\4.3.0",
+      "archiveSha256": "aeeca74077a414fe703eb0e257284d891217799fc8f4da632b9a54f873c38916",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.io.compression\\4.3.0",
+      "archiveSha256": "7f93eb4254208f95e3d999c7c575bc5e23a2bda06f7ea0daa3d49be805629f20",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.io.compression.zipfile\\4.3.0",
+      "archiveSha256": "59097e2605acf8669131e89a8531546eb8655c81daa737294c55db46f02dbefb",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.io.filesystem\\4.3.0",
+      "archiveSha256": "bcd2189ef95acae563d167d17d82a90eb843a6d961a75a4df026269557764d7c",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.io.filesystem.primitives\\4.3.0",
+      "archiveSha256": "2cc9df83c5706afb3d70c9eaf67347f085ad02d49f934fc5cb8b3846df6bd648",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.linq\\4.3.0",
+      "archiveSha256": "479ba248bde5e9add7ad74922fa8f3faafcf732550cc4001ca2b9764d4aa0ff0",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.linq.expressions\\4.3.0",
+      "archiveSha256": "fb7a6f85963bae2a7c1c26df7542f38e50bd14f645a58a10c6191cb859b6c24f",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.net.http\\4.3.0",
+      "archiveSha256": "528041ed63c3a760677bf7f0c4a1749c4f20ac9e85cd3317753fe37eca618fc4",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.net.primitives\\4.3.0",
+      "archiveSha256": "318ed9eaf3ad14c6c429a2d6f6739265e023716a700ad74eeff5b59a41990731",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.net.sockets\\4.3.0",
+      "archiveSha256": "8a5eddaf9553fd058383fd1cba1fb812cdaef0b63fffeaaa898f416666314aeb",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.objectmodel\\4.3.0",
+      "archiveSha256": "82d9919163f62b0af79c7b43874c98b5c7b7f33d70ac6cdbe9f8e6e2ff3037a4",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.reflection\\4.3.0",
+      "archiveSha256": "35049946964bbed3d60e5be6308746c5c56ec949f0f76654468d215ec12c8576",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.reflection.emit\\4.3.0",
+      "archiveSha256": "e4b8640e6872d85912c6e95747e6ec4ed333754dd5cb2b99cecc69eff0f0c885",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.reflection.emit.ilgeneration\\4.3.0",
+      "archiveSha256": "98a4649c41cd96ce20911c2b1208b7f41faf49a033fc6b772002ed4bdf313670",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.reflection.emit.lightweight\\4.3.0",
+      "archiveSha256": "acac786bdc9929c6a39684991ebe02293549e958e1f799e2fb3b333f15a38762",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.reflection.extensions\\4.3.0",
+      "archiveSha256": "98c38263351e9e3778ad621fabbcc85fd3c5624fdd694c85d00f25d616f27409",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.reflection.metadata\\8.0.0",
+      "archiveSha256": "750182df425ab880d63565ccad234e2677156b5ba6475b228dacd8c140dd4881",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.reflection.primitives\\4.3.0",
+      "archiveSha256": "e68830581e2f9504e5de38e4d718e7886da8cdb1488d94cbf6e834bac650b813",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.reflection.typeextensions\\4.3.0",
+      "archiveSha256": "e14e3f5cd4009dd7604081c826adcfd93f3484dd283dd536b827a086c0d35a78",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.resources.resourcemanager\\4.3.0",
+      "archiveSha256": "89d88e0fddf16dbadbc304a70f898e440f51622fc3fd4e3c79152c9ff5a7586a",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.runtime\\4.3.0",
+      "archiveSha256": "e75f35dd65e9048b2e03a7d4b44e57691423716750dbf966128909b7deeed118",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.runtime.extensions\\4.3.0",
+      "archiveSha256": "c0b0c79a8cebf38bf55b6cd8096631c63d0547424360749545a46e0e6d1b77fa",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.runtime.handles\\4.3.0",
+      "archiveSha256": "289e5a5e81a9079e98ebe89ea4191da71fc07da243022b71e2fae42ea47b826b",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.runtime.interopservices\\4.3.0",
+      "archiveSha256": "f2c0c7f965097c247eedee277e97ed8fffa5b2d122662c56501b9e476ce61e02",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.runtime.interopservices.runtimeinformation\\4.3.0",
+      "archiveSha256": "318a65ebf6720ba8639b359121efa20e895d38c5b599f6f05ec76e0275c82860",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.runtime.numerics\\4.3.0",
+      "archiveSha256": "3f98c70a031b80531888e36fce668a15e3aa7002033eefd4f1b395acd3d82aa7",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.security.cryptography.algorithms\\4.3.0",
+      "archiveSha256": "b4026f35295ccd8049dc4776e007b6edae79b6afe7e03ddfb9b35077070a580f",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.security.cryptography.cng\\4.3.0",
+      "archiveSha256": "bb5eefcbac0d86aa24f754ab54b9e8d8cd44ccb1d99ba54c71af39c5b54286cc",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.security.cryptography.csp\\4.3.0",
+      "archiveSha256": "a1e7dd4d4fd9d8f594f6795ab7cba24431aafcf199a123d182430bd75a66bcf4",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.security.cryptography.encoding\\4.3.0",
+      "archiveSha256": "62e81ef3d37a33e35c6e572f5cc7b21d9ea46437f006fdcb3cc0e217c1e126cb",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.security.cryptography.openssl\\4.3.0",
+      "archiveSha256": "0cbf83dac73626b422078a007148204c5c83f30dda2c48c97e877924f7be3b3e",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.security.cryptography.primitives\\4.3.0",
+      "archiveSha256": "7e7162ec1dd29d58f96be05b8179db8e718dbd6ac2114e87a7fc23b235b3df5f",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.security.cryptography.x509certificates\\4.3.0",
+      "archiveSha256": "306dd5fe8c03876ef718250fb061ab68dc1a56973276ea65dc4b4f5e3e93546d",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.text.encoding\\4.3.0",
+      "archiveSha256": "19cb475462d901afebaa404d86c0469ec89674acafe950ee6d8a4692e3a404b8",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.text.encoding.extensions\\4.3.0",
+      "archiveSha256": "bee7c75e0f1000ac4796e8cf1c772bb46c00a859ac083e872a37c30221f20187",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.text.regularexpressions\\4.3.0",
+      "archiveSha256": "54b0a4d43d6470ddb06c07b777461033f3ea0ac3c73aeaa5058d72776628f8ad",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.threading\\4.3.0",
+      "archiveSha256": "643437751e29cd5c266aa060e2169c65a55e9d0ff7c8017fb95ec15d95e38967",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.threading.tasks\\4.3.0",
+      "archiveSha256": "679ad77c9d445e9dc6df620a646899ea4a0c8d1bb49fc0b5346af0a5d21e9f8c",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.threading.tasks.extensions\\4.3.0",
+      "archiveSha256": "5f6850e63f9fc5c9a79bcf0b7bf9126af8e218e9a472e98119364a04bbe8acf7",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.threading.timer\\4.3.0",
+      "archiveSha256": "a6686c96685084fdf64d66c1ce82132d9e01a0e441a98936e4e59baeed38a7db",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.xml.readerwriter\\4.3.0",
+      "archiveSha256": "410f0a814d25bb817952787e4db79c84efffcda00667831f82f5bbd829f58730",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\system.xml.xdocument\\4.3.0",
+      "archiveSha256": "ad6b5d72672e12534e4b309e85f9722b01e40d1a623a1249b3c09e4349750822",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\xunit\\2.6.2",
+      "archiveSha256": "ff617cc3b99e6e50b6fe0de68926e76c5a3eb47a69491652cf9ca59d7907b23c",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\xunit.abstractions\\2.0.3",
+      "archiveSha256": "d03d72fc2df8880448f7a81bddb00e1bcb5c18f323c7e7cc69b4cfa727469403",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\xunit.analyzers\\1.6.0",
+      "archiveSha256": "71ddfe2b4485a611d9cfbb93543916420ec58902f92dc57916138ad92bf899db",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\xunit.assert\\2.6.2",
+      "archiveSha256": "140b4040879a990321e2f19e77453fd976d81652e72a1b698a054088514dafdb",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\xunit.core\\2.6.2",
+      "archiveSha256": "46c21884a454c405863ca4e3a6c43ae4b640b9dd37042ad522b843b09afc1360",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\xunit.extensibility.core\\2.6.2",
+      "archiveSha256": "4c60208cf38c77fcbba52c8d11da52d92c9132789538f7dec892c72bc0b347a8",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\xunit.extensibility.execution\\2.6.2",
+      "archiveSha256": "36dc5e5ac2fcfd280ad308de276fb4741412beecb0a1d383e1a47d6a70a610d2",
+      "archiveSha512Verified": true
+    },
+    {
+      "directory": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-packages\\xunit.runner.visualstudio\\2.5.4",
+      "archiveSha256": "6d3fe9afbe0d4decb68ae3739650a0bf806b9c83828413324d00135a2afae356",
+      "archiveSha512Verified": true
+    }
+  ],
+  "userGlobalCacheModified": false
+}

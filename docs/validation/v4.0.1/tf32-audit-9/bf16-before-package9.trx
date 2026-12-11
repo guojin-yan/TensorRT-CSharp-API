@@ -1,0 +1,57 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="e93304b5-8e08-460c-ba5f-0f9d85fed338" name="guoji@JYPPX 2026-12-09 19:17:00" runUser="JYPPX\guoji" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-09T19:17:00.1382303+08:00" queuing="2026-12-09T19:17:00.1382314+08:00" start="2026-12-09T19:16:58.2392647+08:00" finish="2026-12-09T19:17:00.1516525+08:00" />
+  <TestSettings name="default" id="f7164ef5-831e-4efd-8383-5168ec201543">
+    <Deployment runDeploymentRoot="guoji_JYPPX_2026-12-09_19_17_00" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="7547cdf3-f399-4e16-bb92-e509956cb059" testId="bcbffd9a-e396-6e44-18c0-a2ff921d59a1" testName="JYPPX.ProjectQuality.Tests.Yolo26CacheFingerprintTests.BfloatTensorOutputIsNotReportedAsFullFloat32" computerName="JYPPX" duration="00:00:00.0699541" startTime="2026-12-09T19:16:59.9672936+08:00" endTime="2026-12-09T19:16:59.9673122+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Failed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="7547cdf3-f399-4e16-bb92-e509956cb059">
+      <Output>
+        <ErrorInfo>
+          <Message>Assert.Equal() Failure: Values differ&#xD;
+Expected: 0&#xD;
+Actual:   1</Message>
+          <StackTrace>   at JYPPX.ProjectQuality.Tests.Yolo26CacheFingerprintTests.BfloatTensorOutputIsNotReportedAsFullFloat32() in E:\GitSpace\TensorRT-CSharp-API-4.0\TensorRtSharp4.0\tests\JYPPX.ProjectQuality.Tests\Yolo26CacheFingerprintTests.cs:line 110&#xD;
+   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)</StackTrace>
+        </ErrorInfo>
+      </Output>
+    </UnitTestResult>
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="JYPPX.ProjectQuality.Tests.Yolo26CacheFingerprintTests.BfloatTensorOutputIsNotReportedAsFullFloat32" storage="e:\gitspace\tensorrt-csharp-api-4.0\.codex-tmp\v401-tf32-9\package-static-tests\bin\release\net8.0\jyppx.projectquality.tests.dll" id="bcbffd9a-e396-6e44-18c0-a2ff921d59a1">
+      <Execution id="7547cdf3-f399-4e16-bb92-e509956cb059" />
+      <TestMethod codeBase="E:\GitSpace\TensorRT-CSharp-API-4.0\.codex-tmp\v401-tf32-9\package-static-tests\bin\Release\net8.0\JYPPX.ProjectQuality.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="JYPPX.ProjectQuality.Tests.Yolo26CacheFingerprintTests" name="BfloatTensorOutputIsNotReportedAsFullFloat32" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="bcbffd9a-e396-6e44-18c0-a2ff921d59a1" executionId="7547cdf3-f399-4e16-bb92-e509956cb059" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="列表中未列出的结果" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="所有已加载的结果" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Failed">
+    <Counters total="1" executed="1" passed="0" failed="1" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.01] xUnit.net VSTest Adapter v2.5.4.1+b9eacec401 (64-bit .NET 8.0.31)&#xD;
+[xUnit.net 00:00:00.32]   Discovering: JYPPX.ProjectQuality.Tests&#xD;
+[xUnit.net 00:00:00.39]   Discovered:  JYPPX.ProjectQuality.Tests&#xD;
+[xUnit.net 00:00:00.40]   Starting:    JYPPX.ProjectQuality.Tests&#xD;
+[xUnit.net 00:00:00.55]       Assert.Equal() Failure: Values differ&#xD;
+[xUnit.net 00:00:00.55]       Expected: 0&#xD;
+[xUnit.net 00:00:00.55]       Actual:   1&#xD;
+[xUnit.net 00:00:00.55]       Stack Trace:&#xD;
+[xUnit.net 00:00:00.55]         E:\GitSpace\TensorRT-CSharp-API-4.0\TensorRtSharp4.0\tests\JYPPX.ProjectQuality.Tests\Yolo26CacheFingerprintTests.cs(110,0): at JYPPX.ProjectQuality.Tests.Yolo26CacheFingerprintTests.BfloatTensorOutputIsNotReportedAsFullFloat32()&#xD;
+[xUnit.net 00:00:00.55]            at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)&#xD;
+[xUnit.net 00:00:00.55]            at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)&#xD;
+[xUnit.net 00:00:00.56]   Finished:    JYPPX.ProjectQuality.Tests&#xD;
+</StdOut>
+    </Output>
+    <RunInfos>
+      <RunInfo computerName="JYPPX" outcome="Error" timestamp="2026-12-09T19:16:59.9631820+08:00">
+        <Text>[xUnit.net 00:00:00.55]     JYPPX.ProjectQuality.Tests.Yolo26CacheFingerprintTests.BfloatTensorOutputIsNotReportedAsFullFloat32 [FAIL]</Text>
+      </RunInfo>
+    </RunInfos>
+  </ResultSummary>
+</TestRun>

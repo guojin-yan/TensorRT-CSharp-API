@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "version": "4.0.1-dev.20261209.5",
+  "recordedAtUtc": "2026-12-09T06:14:36.6001870+00:00",
+  "platform": "Linux x64 Ubuntu 24.04 GPU container, network only lo",
+  "tensorRt": "10.11.0.33",
+  "scope": "actual isolated .5 Core/Tools/Bridge PackageReference; Host/Device/padded rows and independent results",
+  "matrices": [
+    {
+      "report": "candidate5-seven-profile-fp32.json",
+      "sha256": "b1dd3191b185a107d5cabf06e9f490f805c2f511a3c13c909ea8bfe3761cd3d9",
+      "tasks": 7,
+      "cases": 35,
+      "status": "passed",
+      "allDirectPtReferences": true
+    },
+    {
+      "report": "candidate5-seven-profile-fp16.json",
+      "sha256": "5763fe085695a673e331991f790e5574627210f16b0aa60891300ef25760c99b",
+      "tasks": 7,
+      "cases": 35,
+      "status": "passed",
+      "allDirectPtReferences": true
+    },
+    {
+      "report": "candidate5-seven-extended-fp32.json",
+      "sha256": "853685a12a49ad816fe2f73e0fcdb07493885dc481a7cc795dada00ed2a7b6aa",
+      "tasks": 7,
+      "cases": 28,
+      "status": "passed",
+      "allDirectPtReferences": true
+    },
+    {
+      "report": "candidate5-seven-extended-fp16.json",
+      "sha256": "1b1417b85fea6a4a45ba3f80fc56233a9f13d000ce87b34ebfad0657f8f16136",
+      "tasks": 7,
+      "cases": 28,
+      "status": "passed",
+      "allDirectPtReferences": true
+    }
+  ],
+  "totalInputCases": 126,
+  "perCaseHostDevicePaddingExecutions": 3,
+  "thresholdsUnchanged": true,
+  "bareMetalLinuxClaimed": false,
+  "fullReleasePassed": false,
+  "releaseGatesPromoted": false
+}

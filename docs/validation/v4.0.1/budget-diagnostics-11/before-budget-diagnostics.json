@@ -1,0 +1,191 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T03:43:31.2994212+00:00",
+  "status": "passed",
+  "strict": false,
+  "scope": "real synthetic UInt8 semantic graph; Tools preflight, Core Host/Device inputs, D2H payload and native alignment/growth allocation budgets",
+  "platform": "Microsoft Windows 10.0.26300",
+  "processId": 29100,
+  "records": [
+    {
+      "check": "real-parser-builder",
+      "status": "passed",
+      "onnxSha256": "f686861e2612f44933dc6daa11a3deeb5bea8c80d0ee5c19f5de22e1ab7fec1d",
+      "CacheKey": "9fd39dd3028db8520763037d5609601bfdf3b75a2c9f4e9629e93c7a6370cd18",
+      "EngineSha256": "3a08939150bddfd95b7e57ddaa7be78c79c0c77419f2c0b2ff9927af49bec05b"
+    },
+    {
+      "check": "exact-input-host-and-estimated-device-boundaries",
+      "status": "passed",
+      "inputBytes": 49152,
+      "hostBytes": 65536,
+      "deviceEstimateBytes": 66560
+    },
+    {
+      "check": "tools-input",
+      "status": "passed",
+      "rejectedBeforeEnqueue": true,
+      "smallerRunRecovered": true,
+      "ownedOutputsReleased": true
+    },
+    {
+      "check": "tools-host-output",
+      "status": "passed",
+      "rejectedBeforeEnqueue": true,
+      "smallerRunRecovered": true,
+      "ownedOutputsReleased": true
+    },
+    {
+      "check": "tools-device-output",
+      "status": "passed",
+      "rejectedBeforeEnqueue": true,
+      "smallerRunRecovered": true,
+      "ownedOutputsReleased": true
+    },
+    {
+      "check": "core-d2h-budget-before-managed-result",
+      "status": "passed",
+      "realGpuCompleted": true,
+      "outputsReleased": true
+    },
+    {
+      "check": "native-growth-includes-old-output",
+      "status": "passed",
+      "liveBefore": 4607,
+      "liveAfterRejectedGrowth": 4607,
+      "outputsReleased": true
+    }
+  ],
+  "observations": [
+    {
+      "Name": "tools-input-host",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Decoded image exceeds MaxInputBytes before upload.",
+      "RequiredMessageParts": [
+        "requiredBytes=49152",
+        "MaxInputBytes=49151"
+      ],
+      "ByteDiagnosticsComplete": false
+    },
+    {
+      "Name": "tools-input-device",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Decoded image exceeds MaxInputBytes before upload.",
+      "RequiredMessageParts": [
+        "requiredBytes=49152",
+        "MaxInputBytes=49151"
+      ],
+      "ByteDiagnosticsComplete": false
+    },
+    {
+      "Name": "tools-host-output-host",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Final graph output exceeds Device/Host budgets before enqueue.",
+      "RequiredMessageParts": [
+        "outputPayloadBytes=65536",
+        "MaxHostResultBytes=65535"
+      ],
+      "ByteDiagnosticsComplete": false
+    },
+    {
+      "Name": "tools-host-output-device",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Final graph output exceeds Device/Host budgets before enqueue.",
+      "RequiredMessageParts": [
+        "outputPayloadBytes=65536",
+        "MaxHostResultBytes=65535"
+      ],
+      "ByteDiagnosticsComplete": false
+    },
+    {
+      "Name": "tools-device-output-host",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Final graph output exceeds Device/Host budgets before enqueue.",
+      "RequiredMessageParts": [
+        "minimumDeviceBytes=66560",
+        "MaxDeviceOutputBytes=66559"
+      ],
+      "ByteDiagnosticsComplete": false
+    },
+    {
+      "Name": "tools-device-output-device",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Final graph output exceeds Device/Host budgets before enqueue.",
+      "RequiredMessageParts": [
+        "minimumDeviceBytes=66560",
+        "MaxDeviceOutputBytes=66559"
+      ],
+      "ByteDiagnosticsComplete": false
+    },
+    {
+      "Name": "core-host-input",
+      "ExceptionType": "System.ArgumentOutOfRangeException",
+      "Code": null,
+      "Message": "Host input payload budget exceeded. (Parameter \u0027inputs\u0027)",
+      "RequiredMessageParts": [
+        "requiredBytes=49152",
+        "MaxInputBytes=49151"
+      ],
+      "ByteDiagnosticsComplete": false
+    },
+    {
+      "Name": "core-device-input",
+      "ExceptionType": "System.ArgumentOutOfRangeException",
+      "Code": null,
+      "Message": "Input payload budget exceeded. (Parameter \u0027inputs\u0027)",
+      "RequiredMessageParts": [
+        "requiredBytes=49152",
+        "MaxInputBytes=49151"
+      ],
+      "ByteDiagnosticsComplete": false
+    },
+    {
+      "Name": "core-host-output",
+      "ExceptionType": "System.InvalidOperationException",
+      "Code": null,
+      "Message": "Synchronous dynamic inference failed; session is faulted. Host output budget exceeded before allocating result arrays. TensorRT invoked IOutputAllocator::notifyShape; copied shape metadata reached the managed callback. ",
+      "RequiredMessageParts": [
+        "requiredAtLeastBytes=65536",
+        "MaxHostOutputBytes=65535"
+      ],
+      "ByteDiagnosticsComplete": false
+    },
+    {
+      "Name": "core-native-alignment",
+      "ExceptionType": "System.InvalidOperationException",
+      "Code": null,
+      "Message": "Synchronous dynamic inference failed; session is faulted. IExecutionContext::enqueueV3 returned false. Native output allocator CUDA allocation failed: Dynamic output device budget exceeded, including alignment and growth peak. ",
+      "RequiredMessageParts": [
+        "requestedBytes=65536",
+        "limitBytes=65536",
+        "allocationBytes=",
+        "liveBytes=0",
+        "peakBytes="
+      ],
+      "ByteDiagnosticsComplete": false
+    },
+    {
+      "Name": "tools-native-growth",
+      "ExceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "Code": "ResourceLimitExceeded",
+      "Message": "Synchronous dynamic inference failed; session is faulted. IExecutionContext::enqueueV3 returned false. Native output allocator CUDA allocation failed: Dynamic output device budget exceeded, including alignment and growth peak. ",
+      "RequiredMessageParts": [
+        "requestedBytes=65536",
+        "limitBytes=66560",
+        "liveBytes=4607",
+        "peakBytes="
+      ],
+      "ByteDiagnosticsComplete": false
+    }
+  ],
+  "missingByteDiagnostics": 11,
+  "failure": null,
+  "officialModelAccuracyClaimed": false,
+  "canPromoteReleaseGate": false
+}

@@ -1,0 +1,25 @@
+{
+  "status": "baseline-failure-reproduced",
+  "baseCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "currentErrors": [
+    "<repo>\\native\\src\\tensorrt\\v8\\api.cpp(7858,14): error C3861: “validate_profile_selector”: 找不到标识符 [<temp>\\native-no-sdk\\jyppxtrtbridge.vcxproj]",
+    "<repo>\\native\\src\\tensorrt\\common\\allocator_owner_dry_run.inc(308,21): error C2065: “get_payload”: 未声明的标识符 [<temp>\\native-no-sdk\\jyppxtrtbridge.vcxproj]",
+    "<repo>\\native\\src\\tensorrt\\common\\allocator_owner_dry_run.inc(308,33): error C2275: “`anonymous-namespace'::AllocatorOwnerDryRunPayload”: 应为表达式而不是类型 [<temp>\\native-no-sdk\\jyppxtrtbridge.vcxproj]",
+    "<repo>\\native\\src\\tensorrt\\common\\allocator_owner_dry_run.inc(309,9): error C3536: “payload”: 初始化之前无法使用 [<temp>\\native-no-sdk\\jyppxtrtbridge.vcxproj]",
+    "<repo>\\native\\src\\tensorrt\\common\\allocator_owner_dry_run.inc(345,18): error C3861: “create_handle_with_payload”: 找不到标识符 [<temp>\\native-no-sdk\\jyppxtrtbridge.vcxproj]"
+  ],
+  "baselineErrors": [
+    "<baseline>\\native\\src\\tensorrt\\v8\\api.cpp(7858,14): error C3861: “validate_profile_selector”: 找不到标识符 [<baseline>\\out\\jyppxtrtbridge.vcxproj]",
+    "<baseline>\\native\\src\\tensorrt\\common\\allocator_owner_dry_run.inc(308,21): error C2065: “get_payload”: 未声明的标识符 [<baseline>\\out\\jyppxtrtbridge.vcxproj]",
+    "<baseline>\\native\\src\\tensorrt\\common\\allocator_owner_dry_run.inc(308,33): error C2275: “`anonymous-namespace'::AllocatorOwnerDryRunPayload”: 应为表达式而不是类型 [<baseline>\\out\\jyppxtrtbridge.vcxproj]",
+    "<baseline>\\native\\src\\tensorrt\\common\\allocator_owner_dry_run.inc(309,9): error C3536: “payload”: 初始化之前无法使用 [<baseline>\\out\\jyppxtrtbridge.vcxproj]",
+    "<baseline>\\native\\src\\tensorrt\\common\\allocator_owner_dry_run.inc(345,18): error C3861: “create_handle_with_payload”: 找不到标识符 [<baseline>\\out\\jyppxtrtbridge.vcxproj]"
+  ],
+  "driverWithoutSdkCompileProbe": "passed",
+  "affectedSymbols": [
+    "validate_profile_selector",
+    "get_payload",
+    "create_handle_with_payload"
+  ],
+  "runtimeProof": false
+}

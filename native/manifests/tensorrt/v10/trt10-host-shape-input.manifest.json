@@ -1,0 +1,21 @@
+{
+  "$schema": "../../bridge-api.schema.json",
+  "module": "tensorrt",
+  "versionLine": "10",
+  "apis": [
+    {
+      "id": "trt10-execution-context-set-host-shape-input",
+      "entryPoint": "jyppx_trt10_execution_context_set_host_shape_input",
+      "returnType": "BridgeStatusCode",
+      "ownership": "caller-retains-pinned-allocation-through-completion",
+      "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10 && JYPPX_HAS_CUDA_TOOLKIT",
+      "parameters": [
+        { "name": "context", "type": "JYPPX_TensorRtExecutionContext*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" },
+        { "name": "tensor_name", "type": "const char*", "direction": "in" },
+        { "name": "memory", "type": "const JYPPX_CudaPinnedMemory*", "direction": "in", "managedType": "SafeCudaPinnedMemoryHandle", "moduleManagedType": "SafeCudaPinnedMemoryHandle" },
+        { "name": "value_count", "type": "size_t", "direction": "in" }
+      ]
+    }
+  ]
+}

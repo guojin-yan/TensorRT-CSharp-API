@@ -1,0 +1,118 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T03:50:58.5193376+00:00",
+  "ownerVerified": true,
+  "records": [
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\consumer-core",
+      "removedFiles": 41,
+      "removedBytes": 5656453.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\consumer-tools",
+      "removedFiles": 40,
+      "removedBytes": 6240744.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\consumer-tools-direct",
+      "removedFiles": 41,
+      "removedBytes": 6274118.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\consumer-packages-core",
+      "removedFiles": 103,
+      "removedBytes": 113287020.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\consumer-packages-tools",
+      "removedFiles": 111,
+      "removedBytes": 114441595.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\consumer-packages-tools-direct",
+      "removedFiles": 111,
+      "removedBytes": 114441595.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\engines-fp32",
+      "removedFiles": 70,
+      "removedBytes": 151798726.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\engines-fp16",
+      "removedFiles": 90,
+      "removedBytes": 200371588.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\docs-assemblies",
+      "removedFiles": 8,
+      "removedBytes": 7141558.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\feed",
+      "removedFiles": 5,
+      "removedBytes": 17265677.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\source",
+      "removedFiles": 1052,
+      "removedBytes": 314226121.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\packages",
+      "removedFiles": 123,
+      "removedBytes": 274315165.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\opencv-feed",
+      "removedFiles": 2,
+      "removedBytes": 32372291.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\yolovision-consumer",
+      "removedFiles": 36,
+      "removedBytes": 6766536.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\yolovision-packages",
+      "removedFiles": 117,
+      "removedBytes": 146814536.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-fixed",
+      "removedFiles": 284,
+      "removedBytes": 64936938.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\quality-tests",
+      "removedFiles": 284,
+      "removedBytes": 64934487.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\layout-hash-audit",
+      "removedFiles": 33,
+      "removedBytes": 313055.0,
+      "removed": true
+    }
+  ],
+  "qualityPackageCacheRetainedForActiveCandidate4Suite": true,
+  "candidate4AndUserFilesPreserved": true
+}

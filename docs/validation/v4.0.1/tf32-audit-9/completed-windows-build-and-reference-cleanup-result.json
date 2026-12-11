@@ -1,0 +1,68 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T11:05:33.5691501+00:00",
+  "paths": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\native",
+      "logicalBytes": 23349543.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate\\source",
+      "logicalBytes": 319080107.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate\\sdk-feed",
+      "logicalBytes": 194183819.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate\\packages",
+      "logicalBytes": 1189213039.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\uv-cache",
+      "logicalBytes": 1812165726.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\venv",
+      "logicalBytes": 1791542774.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\models",
+      "logicalBytes": 48322361.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\upstream",
+      "logicalBytes": 4308864.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\cases",
+      "logicalBytes": 145512624.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\cases.raw",
+      "logicalBytes": 145506225.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\extended",
+      "logicalBytes": 157183004.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\ultralytics-8.4.120-py3-none-any.whl",
+      "logicalBytes": 1424205.0,
+      "removed": true
+    }
+  ],
+  "allRemoved": true,
+  "rootGeneratedUltralyticsPresent": false
+}

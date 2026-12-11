@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "latestScriptSha256": "f811469fcf3b885346a414ace68e81e1e9c34bdb378df76041a7566858bc462c",
+  "mainFullValidation": "public-api-compatibility.json",
+  "postRunScriptChange": "Only serialize ResolveReferences with -m:1 and disable rebuilding project references; ApiCompat rules unchanged",
+  "serialNoBuildReferenceQueryPassed": true,
+  "resolvedFrameworkAssemblies": 163,
+  "scriptParserErrors": 0,
+  "newArtifactsOnlyOnE": true
+}

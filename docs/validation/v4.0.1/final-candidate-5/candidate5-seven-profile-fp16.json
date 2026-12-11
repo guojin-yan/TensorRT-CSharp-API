@@ -1,0 +1,1275 @@
+{
+  "status": "passed",
+  "expectedTaskCount": 7,
+  "completedTaskCount": 7,
+  "tasks": [
+    {
+      "task": "detect",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "7854e8427eb9e5347d9e6b3d6fa8d8e799c1bc9c9b704e91ebb16fa12a8f452d",
+      "EngineSha256": "078e6e5c1d0aeba83487cc77ba01327ddf57caca597cd629bad3bc05df53e7a1",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "detect.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 0.9998596179687923,
+                "maximumScoreError": 0.0007907450199127197,
+                "taskError": 0
+              },
+              "pytorch": {
+                "minimumBoxIoU": 0.999860515426913,
+                "maximumScoreError": 0.0007914304733276367,
+                "taskError": 0
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 0.9993622256488623,
+                "maximumScoreError": 7.224082946777344E-05,
+                "taskError": 0
+              },
+              "pytorch": {
+                "minimumBoxIoU": 0.99936400884812,
+                "maximumScoreError": 7.474422454833984E-05,
+                "taskError": 0
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "detect.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "classify",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "b3e456189ea454143ced234c03ed844a4d2eaffbb56296b553e68ea3f6a79c4c",
+      "EngineSha256": "10843646a61e34dc9c3211858658f9fb53a6c3e1f851b793c57cf7a36b09c34b",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "classify.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "maximumScoreError": 0.00041368604
+              },
+              "pytorch": {
+                "maximumScoreError": 0.00041651726
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "classify.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "maximumScoreError": 0.0006247759
+              },
+              "pytorch": {
+                "maximumScoreError": 0.000624001
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "classify.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "maximumScoreError": 5.5640936E-05
+              },
+              "pytorch": {
+                "maximumScoreError": 5.811453E-05
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "classify.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "maximumScoreError": 0.00041368604
+              },
+              "pytorch": {
+                "maximumScoreError": 0.00041651726
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "classify.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "maximumScoreError": 0.00015038997
+              },
+              "pytorch": {
+                "maximumScoreError": 0.00014997274
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "semantic",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "c8196849600db8f57cd21f0b13502b7c986b3f34092f4fc39a13adbe1b86fe92",
+      "EngineSha256": "02017199cf73d4a4cd0c8f17bd1779c5822333d38ff49dcd8a29924d0e8d0618",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "semantic.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "pixelAgreement": 0.9990234375,
+                "perClassIoU": [
+                  {
+                    "classId": 2,
+                    "intersection": 1022,
+                    "union": 1023,
+                    "iou": 0.9990224828934506
+                  },
+                  {
+                    "classId": 13,
+                    "intersection": 1,
+                    "union": 2,
+                    "iou": 0.5
+                  }
+                ],
+                "meanIoU": 0.7495112414467253
+              },
+              "pytorch": {
+                "pixelAgreement": 0.9990234375,
+                "perClassIoU": [
+                  {
+                    "classId": 2,
+                    "intersection": 1022,
+                    "union": 1023,
+                    "iou": 0.9990224828934506
+                  },
+                  {
+                    "classId": 13,
+                    "intersection": 1,
+                    "union": 2,
+                    "iou": 0.5
+                  }
+                ],
+                "meanIoU": 0.7495112414467253
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "semantic.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "pixelAgreement": 0.999619140625,
+                "perClassIoU": [
+                  {
+                    "classId": 0,
+                    "intersection": 117681,
+                    "union": 117745,
+                    "iou": 0.999456452503291
+                  },
+                  {
+                    "classId": 1,
+                    "intersection": 5287,
+                    "union": 5346,
+                    "iou": 0.9889637111859334
+                  },
+                  {
+                    "classId": 2,
+                    "intersection": 79928,
+                    "union": 79933,
+                    "iou": 0.9999374476123754
+                  },
+                  {
+                    "classId": 5,
+                    "intersection": 2134,
+                    "union": 2137,
+                    "iou": 0.99859616284511
+                  },
+                  {
+                    "classId": 6,
+                    "intersection": 2,
+                    "union": 2,
+                    "iou": 1
+                  },
+                  {
+                    "classId": 7,
+                    "intersection": 2639,
+                    "union": 2644,
+                    "iou": 0.9981089258698941
+                  },
+                  {
+                    "classId": 8,
+                    "intersection": 18187,
+                    "union": 18192,
+                    "iou": 0.9997251539138082
+                  },
+                  {
+                    "classId": 11,
+                    "intersection": 59686,
+                    "union": 59696,
+                    "iou": 0.9998324845885822
+                  },
+                  {
+                    "classId": 13,
+                    "intersection": 4051,
+                    "union": 4098,
+                    "iou": 0.988530990727184
+                  },
+                  {
+                    "classId": 15,
+                    "intersection": 3270,
+                    "union": 3298,
+                    "iou": 0.9915100060642814
+                  },
+                  {
+                    "classId": 16,
+                    "intersection": 116579,
+                    "union": 116665,
+                    "iou": 0.9992628466120944
+                  }
+                ],
+                "meanIoU": 0.9967203801747776
+              },
+              "pytorch": {
+                "pixelAgreement": 0.999619140625,
+                "perClassIoU": [
+                  {
+                    "classId": 0,
+                    "intersection": 117681,
+                    "union": 117745,
+                    "iou": 0.999456452503291
+                  },
+                  {
+                    "classId": 1,
+                    "intersection": 5287,
+                    "union": 5346,
+                    "iou": 0.9889637111859334
+                  },
+                  {
+                    "classId": 2,
+                    "intersection": 79928,
+                    "union": 79933,
+                    "iou": 0.9999374476123754
+                  },
+                  {
+                    "classId": 5,
+                    "intersection": 2134,
+                    "union": 2137,
+                    "iou": 0.99859616284511
+                  },
+                  {
+                    "classId": 6,
+                    "intersection": 2,
+                    "union": 2,
+                    "iou": 1
+                  },
+                  {
+                    "classId": 7,
+                    "intersection": 2639,
+                    "union": 2644,
+                    "iou": 0.9981089258698941
+                  },
+                  {
+                    "classId": 8,
+                    "intersection": 18187,
+                    "union": 18192,
+                    "iou": 0.9997251539138082
+                  },
+                  {
+                    "classId": 11,
+                    "intersection": 59686,
+                    "union": 59696,
+                    "iou": 0.9998324845885822
+                  },
+                  {
+                    "classId": 13,
+                    "intersection": 4051,
+                    "union": 4098,
+                    "iou": 0.988530990727184
+                  },
+                  {
+                    "classId": 15,
+                    "intersection": 3270,
+                    "union": 3298,
+                    "iou": 0.9915100060642814
+                  },
+                  {
+                    "classId": 16,
+                    "intersection": 116579,
+                    "union": 116665,
+                    "iou": 0.9992628466120944
+                  }
+                ],
+                "meanIoU": 0.9967203801747776
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "semantic.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "pixelAgreement": 0.9996640682220459,
+                "perClassIoU": [
+                  {
+                    "classId": 0,
+                    "intersection": 1195759,
+                    "union": 1196016,
+                    "iou": 0.999785119931506
+                  },
+                  {
+                    "classId": 1,
+                    "intersection": 51683,
+                    "union": 51855,
+                    "iou": 0.9966830585285893
+                  },
+                  {
+                    "classId": 2,
+                    "intersection": 812015,
+                    "union": 812084,
+                    "iou": 0.9999150334201881
+                  },
+                  {
+                    "classId": 5,
+                    "intersection": 14822,
+                    "union": 14884,
+                    "iou": 0.9958344531040043
+                  },
+                  {
+                    "classId": 7,
+                    "intersection": 29865,
+                    "union": 30030,
+                    "iou": 0.9945054945054945
+                  },
+                  {
+                    "classId": 8,
+                    "intersection": 188955,
+                    "union": 188999,
+                    "iou": 0.9997671945354208
+                  },
+                  {
+                    "classId": 11,
+                    "intersection": 601654,
+                    "union": 601830,
+                    "iou": 0.9997075586128973
+                  },
+                  {
+                    "classId": 13,
+                    "intersection": 74934,
+                    "union": 75712,
+                    "iou": 0.9897242180896028
+                  },
+                  {
+                    "classId": 16,
+                    "intersection": 1223208,
+                    "union": 1224303,
+                    "iou": 0.9991056135613487
+                  }
+                ],
+                "meanIoU": 0.9972253049210058
+              },
+              "pytorch": {
+                "pixelAgreement": 0.9996640682220459,
+                "perClassIoU": [
+                  {
+                    "classId": 0,
+                    "intersection": 1195759,
+                    "union": 1196016,
+                    "iou": 0.999785119931506
+                  },
+                  {
+                    "classId": 1,
+                    "intersection": 51683,
+                    "union": 51855,
+                    "iou": 0.9966830585285893
+                  },
+                  {
+                    "classId": 2,
+                    "intersection": 812015,
+                    "union": 812084,
+                    "iou": 0.9999150334201881
+                  },
+                  {
+                    "classId": 5,
+                    "intersection": 14822,
+                    "union": 14884,
+                    "iou": 0.9958344531040043
+                  },
+                  {
+                    "classId": 7,
+                    "intersection": 29865,
+                    "union": 30030,
+                    "iou": 0.9945054945054945
+                  },
+                  {
+                    "classId": 8,
+                    "intersection": 188955,
+                    "union": 188999,
+                    "iou": 0.9997671945354208
+                  },
+                  {
+                    "classId": 11,
+                    "intersection": 601654,
+                    "union": 601830,
+                    "iou": 0.9997075586128973
+                  },
+                  {
+                    "classId": 13,
+                    "intersection": 74934,
+                    "union": 75712,
+                    "iou": 0.9897242180896028
+                  },
+                  {
+                    "classId": 16,
+                    "intersection": 1223208,
+                    "union": 1224303,
+                    "iou": 0.9991056135613487
+                  }
+                ],
+                "meanIoU": 0.9972253049210058
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "semantic.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "pixelAgreement": 0.9990234375,
+                "perClassIoU": [
+                  {
+                    "classId": 2,
+                    "intersection": 1022,
+                    "union": 1023,
+                    "iou": 0.9990224828934506
+                  },
+                  {
+                    "classId": 13,
+                    "intersection": 1,
+                    "union": 2,
+                    "iou": 0.5
+                  }
+                ],
+                "meanIoU": 0.7495112414467253
+              },
+              "pytorch": {
+                "pixelAgreement": 0.9990234375,
+                "perClassIoU": [
+                  {
+                    "classId": 2,
+                    "intersection": 1022,
+                    "union": 1023,
+                    "iou": 0.9990224828934506
+                  },
+                  {
+                    "classId": 13,
+                    "intersection": 1,
+                    "union": 2,
+                    "iou": 0.5
+                  }
+                ],
+                "meanIoU": 0.7495112414467253
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "semantic.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "pixelAgreement": 1,
+                "perClassIoU": [
+                  {
+                    "classId": 2,
+                    "intersection": 409600,
+                    "union": 409600,
+                    "iou": 1
+                  }
+                ],
+                "meanIoU": 1
+              },
+              "pytorch": {
+                "pixelAgreement": 1,
+                "perClassIoU": [
+                  {
+                    "classId": 2,
+                    "intersection": 409600,
+                    "union": 409600,
+                    "iou": 1
+                  }
+                ],
+                "meanIoU": 1
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "depth",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "95ea20293d6eeda5061ed329260200a6b09dbbbec732ab6afc2573e7cb3dfe1d",
+      "EngineSha256": "eb7f9fb17719413ee4c0c04b2cf364befd8cba91cd0be188b2c2d54d3b3acfa3",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "depth.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "validPixels": 1024,
+                "maximumAbsoluteMeters": 0.0003269612789154053,
+                "maximumRelativeError": 0.0008097748648444843,
+                "meanAbsoluteMeters": 0.00021531464881263673,
+                "rmseMeters": 0.00022221189931351246,
+                "absRel": 0.0005650447918196528,
+                "p99AbsoluteMeters": 0.0002970695495605469,
+                "p99RelativeError": 0.0007939318256344989
+              },
+              "pytorch": {
+                "validPixels": 1024,
+                "maximumAbsoluteMeters": 0.0003269314765930176,
+                "maximumRelativeError": 0.0008094465550877914,
+                "meanAbsoluteMeters": 0.00021534398547373712,
+                "rmseMeters": 0.00022223885399017101,
+                "absRel": 0.0005651236730041232,
+                "p99AbsoluteMeters": 0.0002968311309814453,
+                "p99RelativeError": 0.0007934443267366505
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "depth.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "validPixels": 409600,
+                "maximumAbsoluteMeters": 0.012933731079101562,
+                "maximumRelativeError": 0.0016656182368847505,
+                "meanAbsoluteMeters": 0.0008436155307572336,
+                "rmseMeters": 0.0016563425190436847,
+                "absRel": 0.00013198453201782937,
+                "p99AbsoluteMeters": 0.0075511932373046875,
+                "p99RelativeError": 0.0008533841333257067
+              },
+              "pytorch": {
+                "validPixels": 409600,
+                "maximumAbsoluteMeters": 0.012939453125,
+                "maximumRelativeError": 0.0016658708047271036,
+                "meanAbsoluteMeters": 0.0008432196505600586,
+                "rmseMeters": 0.0016558382906734963,
+                "absRel": 0.00013192344890923744,
+                "p99AbsoluteMeters": 0.0075473785400390625,
+                "p99RelativeError": 0.0008535080451795452
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "depth.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "validPixels": 4194304,
+                "maximumAbsoluteMeters": 0.008089065551757812,
+                "maximumRelativeError": 0.0009863705558542251,
+                "meanAbsoluteMeters": 0.0007015074427272339,
+                "rmseMeters": 0.0011976874490643155,
+                "absRel": 0.00010512617957708245,
+                "p99AbsoluteMeters": 0.004288673400878906,
+                "p99RelativeError": 0.0004152136207950307
+              },
+              "pytorch": {
+                "validPixels": 4194304,
+                "maximumAbsoluteMeters": 0.008089065551757812,
+                "maximumRelativeError": 0.000986557929393712,
+                "meanAbsoluteMeters": 0.0007016673737325618,
+                "rmseMeters": 0.0011983188874940258,
+                "absRel": 0.00010511730628207853,
+                "p99AbsoluteMeters": 0.004291534423828125,
+                "p99RelativeError": 0.00041559511706804254
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "depth.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "validPixels": 1024,
+                "maximumAbsoluteMeters": 0.0003269612789154053,
+                "maximumRelativeError": 0.0008097748648444843,
+                "meanAbsoluteMeters": 0.00021531464881263673,
+                "rmseMeters": 0.00022221189931351246,
+                "absRel": 0.0005650447918196528,
+                "p99AbsoluteMeters": 0.0002970695495605469,
+                "p99RelativeError": 0.0007939318256344989
+              },
+              "pytorch": {
+                "validPixels": 1024,
+                "maximumAbsoluteMeters": 0.0003269314765930176,
+                "maximumRelativeError": 0.0008094465550877914,
+                "meanAbsoluteMeters": 0.00021534398547373712,
+                "rmseMeters": 0.00022223885399017101,
+                "absRel": 0.0005651236730041232,
+                "p99AbsoluteMeters": 0.0002968311309814453,
+                "p99RelativeError": 0.0007934443267366505
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "depth.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "validPixels": 409600,
+                "maximumAbsoluteMeters": 0.0001214146614074707,
+                "maximumRelativeError": 0.00012569759997579065,
+                "meanAbsoluteMeters": 5.601260592811741E-05,
+                "rmseMeters": 6.0062703329906294E-05,
+                "absRel": 5.444883224767584E-05,
+                "p99AbsoluteMeters": 0.00011438131332397461,
+                "p99RelativeError": 0.00011669545274127248
+              },
+              "pytorch": {
+                "validPixels": 409600,
+                "maximumAbsoluteMeters": 0.0001227855682373047,
+                "maximumRelativeError": 0.00012768222591481618,
+                "meanAbsoluteMeters": 5.613130706478841E-05,
+                "rmseMeters": 6.0230545313966404E-05,
+                "absRel": 5.456232004261854E-05,
+                "p99AbsoluteMeters": 0.00011479854583740234,
+                "p99RelativeError": 0.00011711280868647264
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "pose",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "28bbc825aee78c8fa77f4a7dcd2cea2a2088fec8b2ec90a521529caf21e23564",
+      "EngineSha256": "c2c9e5f2e5dcb95005bb7a2534419ddd219ed02047641300da519ed7341c267e",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "pose.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "pose.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 0.9999968467593683,
+                "maximumScoreError": 6.079673767089844E-06,
+                "taskError": 0.000280114131937955
+              },
+              "pytorch": {
+                "minimumBoxIoU": 0.9999972177288543,
+                "maximumScoreError": 6.139278411865234E-06,
+                "taskError": 0.00030517578125
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "pose.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 0.9999971578215027,
+                "maximumScoreError": 8.165836334228516E-06,
+                "taskError": 0.0010231356576074348
+              },
+              "pytorch": {
+                "minimumBoxIoU": 0.9999973939049034,
+                "maximumScoreError": 8.225440979003906E-06,
+                "taskError": 0.0010231356576074348
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "pose.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "pose.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "obb",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "ae24ed34109e639bc79b231448eeef21946fcee6926b615187a1d052641995a0",
+      "EngineSha256": "344bf64d27aa551263a3364654542f0b4a130cc3ab8f19dd7e561840c3caeeab",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "obb.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "maximumCoordinatePixels": 0,
+                "maximumAngleRadians": 0,
+                "maximumScoreError": 0,
+                "minimumRotatedBoxIoU": 1
+              },
+              "pytorch": {
+                "maximumCoordinatePixels": 0,
+                "maximumAngleRadians": 0,
+                "maximumScoreError": 0,
+                "minimumRotatedBoxIoU": 1
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "obb.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "maximumCoordinatePixels": 0.02414703369140625,
+                "maximumAngleRadians": 6.973743438720703E-06,
+                "maximumScoreError": 1.0073184967041016E-05,
+                "minimumRotatedBoxIoU": 0.998757977051591
+              },
+              "pytorch": {
+                "maximumCoordinatePixels": 0.024150848388671875,
+                "maximumAngleRadians": 6.794929504394531E-06,
+                "maximumScoreError": 9.894371032714844E-06,
+                "minimumRotatedBoxIoU": 0.9987582321713203
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "obb.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "maximumCoordinatePixels": 0.0691986083984375,
+                "maximumAngleRadians": 9.059906005859375E-06,
+                "maximumScoreError": 5.3942203521728516E-05,
+                "minimumRotatedBoxIoU": 0.9990365304354226
+              },
+              "pytorch": {
+                "maximumCoordinatePixels": 0.0692138671875,
+                "maximumAngleRadians": 9.059906005859375E-06,
+                "maximumScoreError": 5.46574592590332E-05,
+                "minimumRotatedBoxIoU": 0.9990364116823146
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "obb.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "maximumCoordinatePixels": 0,
+                "maximumAngleRadians": 0,
+                "maximumScoreError": 0,
+                "minimumRotatedBoxIoU": 1
+              },
+              "pytorch": {
+                "maximumCoordinatePixels": 0,
+                "maximumAngleRadians": 0,
+                "maximumScoreError": 0,
+                "minimumRotatedBoxIoU": 1
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "obb.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "maximumCoordinatePixels": 0,
+                "maximumAngleRadians": 0,
+                "maximumScoreError": 0,
+                "minimumRotatedBoxIoU": 1
+              },
+              "pytorch": {
+                "maximumCoordinatePixels": 0,
+                "maximumAngleRadians": 0,
+                "maximumScoreError": 0,
+                "minimumRotatedBoxIoU": 1
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "segment",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "e170471087ad2d906b68e2cd66ddec0afc9922240b85c3f46f94e13780d490f5",
+      "EngineSha256": "005550066e366fe7de01e85a938b7f6a6aef2ee31decb46aec80ec3531540ba6",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "fixture": "segment.00.min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "segment.01.opt.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 0.9999966736652749,
+                "maximumScoreError": 1.6093254089355469E-06,
+                "taskError": 0
+              },
+              "pytorch": {
+                "minimumBoxIoU": 0.99999655270744,
+                "maximumScoreError": 1.5497207641601562E-06,
+                "taskError": 0
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "segment.02.max.json",
+            "shape": [
+              2048,
+              2048
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 0.9999973591953427,
+                "maximumScoreError": 2.384185791015625E-06,
+                "taskError": 0
+              },
+              "pytorch": {
+                "minimumBoxIoU": 0.9999966948493713,
+                "maximumScoreError": 2.3245811462402344E-06,
+                "taskError": 0
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "segment.03.return-min.json",
+            "shape": [
+              32,
+              32
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "fixture": "segment.04.zero.json",
+            "shape": [
+              640,
+              640
+            ],
+            "validation": {
+              "onnxRuntime": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "pytorch": {
+                "minimumBoxIoU": 1,
+                "maximumScoreError": 0,
+                "taskError": 0
+              },
+              "directPytorchComparison": true
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    }
+  ],
+  "canPromoteReleaseGate": false
+}

@@ -1,0 +1,311 @@
+{
+  "task": "semantic",
+  "status": "ort-reference-passed",
+  "modelSha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+  "opset": 20,
+  "upstreamAutomaticOpset": 22,
+  "opsetSelectionReason": "TorchScript supported-symbolic ceiling 20",
+  "onnxSha256": "edeaf686a9040be8bc9cb52ab45bda6020ae154c7e9c17fdad0a74a2f3464f04",
+  "sizeBytes": 6278802,
+  "contractSha256": "2c325fc83fe00058292be2291beaec20bea75606f5793b41ce73b8513eeb2a2e",
+  "graphSignatureSha256": "b0b3e9ecaa82513002215ba1f408a876d8ea39a3c861d6b4f801884fe9ffdef4",
+  "operators": [
+    "ai.onnx::Add",
+    "ai.onnx::ArgMax",
+    "ai.onnx::Cast",
+    "ai.onnx::Concat",
+    "ai.onnx::Constant",
+    "ai.onnx::Conv",
+    "ai.onnx::Div",
+    "ai.onnx::Floor",
+    "ai.onnx::Gather",
+    "ai.onnx::GreaterOrEqual",
+    "ai.onnx::Identity",
+    "ai.onnx::Less",
+    "ai.onnx::MatMul",
+    "ai.onnx::Max",
+    "ai.onnx::MaxPool",
+    "ai.onnx::Min",
+    "ai.onnx::Mul",
+    "ai.onnx::Or",
+    "ai.onnx::Pad",
+    "ai.onnx::Range",
+    "ai.onnx::ReduceMin",
+    "ai.onnx::Reshape",
+    "ai.onnx::Resize",
+    "ai.onnx::Round",
+    "ai.onnx::Shape",
+    "ai.onnx::Sigmoid",
+    "ai.onnx::Slice",
+    "ai.onnx::Softmax",
+    "ai.onnx::Split",
+    "ai.onnx::Sub",
+    "ai.onnx::Transpose",
+    "ai.onnx::Where"
+  ],
+  "nodeCount": 450,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "class_map",
+      "dtype": "INT32",
+      "shape": [
+        1,
+        "source_height",
+        "source_width"
+      ],
+      "maximumElements": 4194304,
+      "maximumBytes": 16777216
+    }
+  ],
+  "onnxChecker": "passed",
+  "references": [
+    {
+      "case": "semantic.00.min",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "decodedRgbSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 2,
+              "iou": 1.0
+            },
+            {
+              "classId": 13,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": false,
+      "kind": "min",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "semantic.01.opt",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "decodedRgbSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 1.0
+            },
+            {
+              "classId": 1,
+              "iou": 1.0
+            },
+            {
+              "classId": 2,
+              "iou": 1.0
+            },
+            {
+              "classId": 5,
+              "iou": 1.0
+            },
+            {
+              "classId": 6,
+              "iou": 1.0
+            },
+            {
+              "classId": 7,
+              "iou": 1.0
+            },
+            {
+              "classId": 8,
+              "iou": 1.0
+            },
+            {
+              "classId": 11,
+              "iou": 1.0
+            },
+            {
+              "classId": 13,
+              "iou": 1.0
+            },
+            {
+              "classId": 15,
+              "iou": 1.0
+            },
+            {
+              "classId": 16,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": false,
+      "kind": "opt",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "semantic.02.max",
+      "inputShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "decodedRgbSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 1.0
+            },
+            {
+              "classId": 1,
+              "iou": 1.0
+            },
+            {
+              "classId": 2,
+              "iou": 1.0
+            },
+            {
+              "classId": 5,
+              "iou": 1.0
+            },
+            {
+              "classId": 7,
+              "iou": 1.0
+            },
+            {
+              "classId": 8,
+              "iou": 1.0
+            },
+            {
+              "classId": 11,
+              "iou": 1.0
+            },
+            {
+              "classId": 13,
+              "iou": 1.0
+            },
+            {
+              "classId": 16,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": false,
+      "kind": "max",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "semantic.03.return-min",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "decodedRgbSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 2,
+              "iou": 1.0
+            },
+            {
+              "classId": 13,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": false,
+      "kind": "return-min",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "semantic.04.zero",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "decodedRgbSha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 2,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": true,
+      "kind": "zero",
+      "randomSeed": null,
+      "sourceFileSha256": null
+    }
+  ],
+  "tensorrt": {
+    "status": "pending"
+  },
+  "operatorConclusion": "profile-reference-pending",
+  "inputMatrix": "min-opt-max-min-zero-opt",
+  "baselineReportSha256": "2eea7137355655208337a59f74f64307701939dcf5ed337997014b88f1921887"
+}

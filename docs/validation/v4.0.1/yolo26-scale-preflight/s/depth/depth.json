@@ -1,0 +1,83 @@
+{
+  "task": "depth",
+  "status": "onnx-checked-reference-not-requested",
+  "modelSha256": "0ab8fa24504a5efa8dd8dd46870c25146ebd22508c64f5e29656e17c59bc24dd",
+  "opset": 20,
+  "upstreamAutomaticOpset": 22,
+  "opsetSelectionReason": "TorchScript supported-symbolic ceiling 20",
+  "onnxSha256": "a9c103bc275bc6a6e0580364e9a41894daf9fc166d13d2d9306ae3dee058ea55",
+  "sizeBytes": 48199454,
+  "contractSha256": "16e219318a2d308142db15b9f27b40e6ab38160a310f80de4846d81280574d0b",
+  "graphSignatureSha256": "ae7b8ff01b1b9e4aa789d4752e41111d70d8088eb3346d4b49d8df083586b196",
+  "operators": [
+    "ai.onnx::Add",
+    "ai.onnx::Cast",
+    "ai.onnx::Clip",
+    "ai.onnx::Concat",
+    "ai.onnx::Constant",
+    "ai.onnx::Conv",
+    "ai.onnx::ConvTranspose",
+    "ai.onnx::Div",
+    "ai.onnx::Exp",
+    "ai.onnx::Floor",
+    "ai.onnx::Gather",
+    "ai.onnx::GreaterOrEqual",
+    "ai.onnx::Identity",
+    "ai.onnx::Less",
+    "ai.onnx::MatMul",
+    "ai.onnx::Max",
+    "ai.onnx::MaxPool",
+    "ai.onnx::Min",
+    "ai.onnx::Mul",
+    "ai.onnx::Or",
+    "ai.onnx::Pad",
+    "ai.onnx::Pow",
+    "ai.onnx::Range",
+    "ai.onnx::ReduceMin",
+    "ai.onnx::Reshape",
+    "ai.onnx::Resize",
+    "ai.onnx::Round",
+    "ai.onnx::Shape",
+    "ai.onnx::Sigmoid",
+    "ai.onnx::Slice",
+    "ai.onnx::Softmax",
+    "ai.onnx::Split",
+    "ai.onnx::Squeeze",
+    "ai.onnx::Sub",
+    "ai.onnx::Transpose",
+    "ai.onnx::Where"
+  ],
+  "nodeCount": 592,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "depth_map",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        "source_height",
+        "source_width"
+      ],
+      "maximumElements": 4194304,
+      "maximumBytes": 16777216
+    }
+  ],
+  "onnxChecker": "passed",
+  "references": [],
+  "tensorrt": {
+    "status": "pending"
+  },
+  "operatorConclusion": "pending-parser-preflight",
+  "referenceNotRequiredForScalePreflight": true
+}

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T09:09:13.7173862+00:00",
+  "status": "passed",
+  "scope": "Completed build source snapshot, framework reference restore copies, native objects and Windows static-test output",
+  "paths": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\candidate\\source",
+      "files": 1897,
+      "bytes": 319106511
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\candidate\\packages",
+      "files": 2883,
+      "bytes": 1189211874
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\candidate\\sdk-feed",
+      "files": 17,
+      "bytes": 194183819
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\native",
+      "files": 89,
+      "bytes": 23362921
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\windows-package-managed",
+      "files": 111,
+      "bytes": 9387031
+    }
+  ],
+  "bytesRemoved": 1735252156,
+  "forceUsed": false,
+  "corePackageContent": "passed; pure PowerShell verifier success checked from its completion record, not stale LASTEXITCODE"
+}

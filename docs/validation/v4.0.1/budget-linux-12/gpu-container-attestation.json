@@ -1,0 +1,53 @@
+{
+  "tmpfs": {
+    "/root": "rw,size=32m,mode=700",
+    "/tmp": "rw,size=128m,mode=1777"
+  },
+  "scope": "Actual network-disabled/read-only-root GPU consumer environment; control metadata and tmpfs are distinct from downloaded/build artifacts",
+  "schemaVersion": 1,
+  "owner": "4205a09685184ca5882b509f44e8ebe1",
+  "containerName": "/jyppx-v40112-gpu",
+  "network": "none",
+  "rootLargeDataOnEDriveBind": true,
+  "logDriver": "none",
+  "sourceRepoAndExistingPackageCacheReadonly": true,
+  "readOnlyRoot": true,
+  "formalGatesPromoted": false,
+  "deviceRequests": [
+    {
+      "Driver": "",
+      "Count": -1,
+      "DeviceIDs": null,
+      "Capabilities": [
+        [
+          "gpu"
+        ]
+      ],
+      "Options": {}
+    }
+  ],
+  "imageId": "sha256:0e0a0fc6d18feda9db1590da249ac93e8d5abfea8f4c3c0c849ce512b5ef8982",
+  "metadataWritableLayerBytes": 98304,
+  "bindMounts": [
+    {
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-linux-12",
+      "Destination": "/work",
+      "RW": true
+    },
+    {
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\budget-linux-12",
+      "Destination": "/evidence",
+      "RW": true
+    },
+    {
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0",
+      "Destination": "/repo",
+      "RW": false
+    },
+    {
+      "Source": "C:\\Users\\guoji\\.nuget\\packages",
+      "Destination": "/existing-packages",
+      "RW": false
+    }
+  ]
+}

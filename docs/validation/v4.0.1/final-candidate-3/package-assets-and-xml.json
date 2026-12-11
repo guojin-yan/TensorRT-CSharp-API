@@ -1,0 +1,351 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261209.3",
+  "sourceSnapshotMatchesProductFiles": true,
+  "coreFrameworks": [
+    "net46",
+    "net461",
+    "net462",
+    "net47",
+    "net471",
+    "net472",
+    "net48",
+    "net481",
+    "netcoreapp3.1",
+    "net5.0",
+    "net6.0",
+    "net7.0",
+    "net8.0",
+    "net9.0",
+    "net10.0"
+  ],
+  "assets": [
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net46",
+      "members": 95,
+      "dllSha256": "2e9bf4db61779a562cd3eaa8ece78a1477756fa8b04d1fb43a8ab5f5e1e98e5d",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net46",
+      "members": 1589,
+      "dllSha256": "cee07f85abaddd40ba12fe7c820ca39f3a9741f8b4d2218062aeb50787192950",
+      "xmlSha256": "c5cc1b7753831a98633e11ecce3f0bce8633ca8a27bd6e86b13cb7c1b66bc8b0"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net46",
+      "members": 5177,
+      "dllSha256": "96a90fc19c07bd015c8dc1af70753576ecd90d1f6326f11c6bacd194a4cfb838",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net461",
+      "members": 95,
+      "dllSha256": "a642991f88b2a16e9916209ea0edf46abd6612f6fd443d0892f7643a3ab03971",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net461",
+      "members": 1589,
+      "dllSha256": "d9af69832efc89691be949e30528c5b280bb6287dc5fad7a86fac1ab2d2f41e2",
+      "xmlSha256": "c5cc1b7753831a98633e11ecce3f0bce8633ca8a27bd6e86b13cb7c1b66bc8b0"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net461",
+      "members": 5177,
+      "dllSha256": "c822aa0d9c042baf8811074ad71cdd8ba696150114ec1f5eae90890e583e957d",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net462",
+      "members": 95,
+      "dllSha256": "379f95b3c468fbfa7cbb22645282ba09764f3242b7e87d22b5ed8232f664aec7",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net462",
+      "members": 1589,
+      "dllSha256": "db5243d0aed1e565da1798a0e3e7f402f51e06a9f0903a00d2d7d74c6e3c311d",
+      "xmlSha256": "c5cc1b7753831a98633e11ecce3f0bce8633ca8a27bd6e86b13cb7c1b66bc8b0"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net462",
+      "members": 5177,
+      "dllSha256": "53f8780ccdffeadc600fac824f4c3138dfbdd2f2337162c8b0b47afc6e21fe7e",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net47",
+      "members": 95,
+      "dllSha256": "1f678d5de8d13f36d945243b13f036f2049b9820cf9ee8fbc012ad27fb2fcde4",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net47",
+      "members": 1589,
+      "dllSha256": "cbd7c0deddff4921c9c9dac8c9dd8e6ff90923cc8d6b57a32d2fb1433c784506",
+      "xmlSha256": "c5cc1b7753831a98633e11ecce3f0bce8633ca8a27bd6e86b13cb7c1b66bc8b0"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net47",
+      "members": 5177,
+      "dllSha256": "987ac78d99235c37cf81456af639dea0d432d177dd3cbe986aa4fd9e5ab9310e",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net471",
+      "members": 95,
+      "dllSha256": "4d032fcdda7e9518f46fbad52d18ea71820b1a3b6c7d280075b74988c28c8378",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net471",
+      "members": 1589,
+      "dllSha256": "ffce81e60a24f15364fa0a649e3cf099aded3c514a8a684c370c48879fa10d80",
+      "xmlSha256": "c5cc1b7753831a98633e11ecce3f0bce8633ca8a27bd6e86b13cb7c1b66bc8b0"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net471",
+      "members": 5177,
+      "dllSha256": "331e4a22529a4ce8dd40d30a27e08f0abb10846d1877d09fb2bbc6dc7087f7c8",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net472",
+      "members": 95,
+      "dllSha256": "657975a073f4f61812dbbfc8b5835593ca60c145a6c8a750f2cefd8dbb45c6ed",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net472",
+      "members": 1589,
+      "dllSha256": "3aa0a739014d925bced57a8a85746717af6f5d4a1d15a54d74db17daa4cbde80",
+      "xmlSha256": "c5cc1b7753831a98633e11ecce3f0bce8633ca8a27bd6e86b13cb7c1b66bc8b0"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net472",
+      "members": 5177,
+      "dllSha256": "6745458abd1dd4117393a552af57b69a19a561351463df2e0d266dd88337b25a",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net48",
+      "members": 95,
+      "dllSha256": "fa41c955851525734db652cc04c7a3d209f84a9885bd7990e8799b224d1dde39",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net48",
+      "members": 1589,
+      "dllSha256": "7068e2ecfdf7922446d91696974ca4d310719ee14fc89721220f3511d20e91ca",
+      "xmlSha256": "c5cc1b7753831a98633e11ecce3f0bce8633ca8a27bd6e86b13cb7c1b66bc8b0"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net48",
+      "members": 5177,
+      "dllSha256": "2758a51a3fa65dad05274d954b2622a78dfea9e473af48f2cb9c55807647fb50",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net481",
+      "members": 95,
+      "dllSha256": "717354336fd2de09bf1c736a710594881c1913bf426d5143c6234ca8d94a1384",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net481",
+      "members": 1589,
+      "dllSha256": "cc63892ccb79b727c6db1a899e37c9edc9b49a0e14a57c5b07daf766ec1fd592",
+      "xmlSha256": "c5cc1b7753831a98633e11ecce3f0bce8633ca8a27bd6e86b13cb7c1b66bc8b0"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net481",
+      "members": 5177,
+      "dllSha256": "2261e70de3999ecf11cf6afbed37c22a9fa75dd9fab66d6100a43312f9c41f56",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "netcoreapp3.1",
+      "members": 95,
+      "dllSha256": "6a1df8c9e98375df650e25810b68840819972b6434fdbfd1eefe0a1f84df8edf",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "netcoreapp3.1",
+      "members": 1591,
+      "dllSha256": "271b52caf9f38dd1671660943fe78a6d658285ad0f60279cf9f66e3c07e5ce3a",
+      "xmlSha256": "b652b9665f4384ded891dc9ed54bfcbd7ed691122d778fa958392d7a045b683f"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "netcoreapp3.1",
+      "members": 5187,
+      "dllSha256": "e40020385c13ecddd33be68bdb786e29dc122bdb0760e18931274339d653e1b2",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net5.0",
+      "members": 95,
+      "dllSha256": "4d675cbb049205f93ee818f6ec705bde9de3ee195e2e8f23f63d998ecf2320fd",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net5.0",
+      "members": 1591,
+      "dllSha256": "eaf265c21425157b6fba1732ec36a262495c995fe40dfd3003727097cc6d65d1",
+      "xmlSha256": "b652b9665f4384ded891dc9ed54bfcbd7ed691122d778fa958392d7a045b683f"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net5.0",
+      "members": 5187,
+      "dllSha256": "a919835eb45cfb745ba91358ff2bb7c978b11210b207a6b210de05c774f9f80e",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net6.0",
+      "members": 95,
+      "dllSha256": "16239df4b979984911a6f4d764dc37628c3cec69f0c0ec8549b4b7c9bc9358ca",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net6.0",
+      "members": 1591,
+      "dllSha256": "b85f6bb73eeb2974d2cdf9f634cb622bd21c130094fb3e8f41ca65d997ac310e",
+      "xmlSha256": "b652b9665f4384ded891dc9ed54bfcbd7ed691122d778fa958392d7a045b683f"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net6.0",
+      "members": 5187,
+      "dllSha256": "c81991f2f5cb037d455e635a750ef732eaa72bdcc82077f9a53d306f789e7b35",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net7.0",
+      "members": 95,
+      "dllSha256": "e4015ec5456d7e8a245af842e6fcbffacbf44592d25d5fe4c4d39aa931a372d1",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net7.0",
+      "members": 1591,
+      "dllSha256": "367e44de716e6b7c12ff2999ee1b37d333376725d1b88a8b5bbb9f5a4cab3df6",
+      "xmlSha256": "b652b9665f4384ded891dc9ed54bfcbd7ed691122d778fa958392d7a045b683f"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net7.0",
+      "members": 5187,
+      "dllSha256": "0ac134befedf4109e411c4ea1caa6e5062bace65b9bb24da559bdeed5ca9e8a0",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net8.0",
+      "members": 95,
+      "dllSha256": "4dabf8845f67b94aeef54d94c3865cc50637e7ee353646faf6a832dc474fdde8",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net8.0",
+      "members": 1591,
+      "dllSha256": "a9251173243e63dd336062beab9c2de68b12c07bfe7dc80a16b440b1748286ed",
+      "xmlSha256": "b652b9665f4384ded891dc9ed54bfcbd7ed691122d778fa958392d7a045b683f"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net8.0",
+      "members": 5187,
+      "dllSha256": "796316b2332fb1f23d932e05d2a0ebd0394f567e0db743afbe5d7cf151aa8843",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net9.0",
+      "members": 95,
+      "dllSha256": "bcbf3ddca5a3da12e1c072ccd89eefb417e33240940ad84253a46736a3ecb9f2",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net9.0",
+      "members": 1591,
+      "dllSha256": "1e4858ec918c7f782743a2183d4d418466943c6ea348637d97e598165f49f362",
+      "xmlSha256": "b652b9665f4384ded891dc9ed54bfcbd7ed691122d778fa958392d7a045b683f"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net9.0",
+      "members": 5187,
+      "dllSha256": "a0da56755efacf188960dd5591be710df42e3f6fcb487c252332c62483bf421f",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    },
+    {
+      "assembly": "JYPPX.Shared",
+      "framework": "net10.0",
+      "members": 95,
+      "dllSha256": "be8af82b9cff82220cbef6747e808dd97770599163fcc4827913c49bdd1f35ec",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4"
+    },
+    {
+      "assembly": "JYPPX.CudaSharp",
+      "framework": "net10.0",
+      "members": 1591,
+      "dllSha256": "eb2836240a3c2a1237366f752f69ccf362c7e33d9d4f9be4c2e352fe3680d489",
+      "xmlSha256": "b652b9665f4384ded891dc9ed54bfcbd7ed691122d778fa958392d7a045b683f"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp",
+      "framework": "net10.0",
+      "members": 5187,
+      "dllSha256": "150080b810ce2e4f532da76d083b956fbc8af2816b095ac0b5c16db7917b6b31",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    },
+    {
+      "assembly": "JYPPX.TensorRtSharp.Tools",
+      "framework": "net8.0",
+      "members": 913,
+      "dllSha256": "7a27d5e079aaee8e9d6da151365dea3ca7abd0b4578c34c286565322c3be7c9e",
+      "xmlSha256": "df7d1a140a6bc7b342f4bbb0dfe1e1bb5654c05c95cd22c0be130d3bb7c29593"
+    }
+  ],
+  "coreXmlBilingual": true,
+  "toolsXmlNonemptySummaries": true,
+  "documentationStagedFromActualPackages": true,
+  "releaseGatesPromoted": false
+}

@@ -1,0 +1,1103 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T10:24:59.6094757+00:00",
+  "taskRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8",
+  "network": "none",
+  "readOnlyRootAndMount": true,
+  "linuxSymlinks": [
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\cuda\\lib\\libcudart.so",
+      "linuxPath": "/work/linux/cuda/lib/libcudart.so",
+      "linkTarget": "libcudart.so.12",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\tensorrt\\lib\\libnvinfer.so",
+      "linuxPath": "/work/linux/tensorrt/lib/libnvinfer.so",
+      "linkTarget": "/work/linux/vendor/tensorrt_libs/libnvinfer.so.10",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\tensorrt\\lib\\libnvinfer_plugin.so",
+      "linuxPath": "/work/linux/tensorrt/lib/libnvinfer_plugin.so",
+      "linkTarget": "/work/linux/vendor/tensorrt_libs/libnvinfer_plugin.so.10",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\tensorrt\\lib\\libnvonnxparser.so",
+      "linuxPath": "/work/linux/tensorrt/lib/libnvonnxparser.so",
+      "linkTarget": "/work/linux/vendor/tensorrt_libs/libnvonnxparser.so.10",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\TensorRT-10.11.0",
+      "linuxPath": "/work/linux/TensorRT-10.11.0",
+      "linkTarget": "tensorrt",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\lib64\\ld-linux-x86-64.so.2",
+      "linuxPath": "/work/linux/toolchain/lib64/ld-linux-x86-64.so.2",
+      "linkTarget": "/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\addr2line",
+      "linuxPath": "/work/linux/toolchain/usr/bin/addr2line",
+      "linkTarget": "x86_64-linux-gnu-addr2line",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\ar",
+      "linuxPath": "/work/linux/toolchain/usr/bin/ar",
+      "linkTarget": "x86_64-linux-gnu-ar",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\as",
+      "linuxPath": "/work/linux/toolchain/usr/bin/as",
+      "linkTarget": "x86_64-linux-gnu-as",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\c++filt",
+      "linuxPath": "/work/linux/toolchain/usr/bin/c++filt",
+      "linkTarget": "x86_64-linux-gnu-c++filt",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\cpp",
+      "linuxPath": "/work/linux/toolchain/usr/bin/cpp",
+      "linkTarget": "cpp-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\cpp-11",
+      "linuxPath": "/work/linux/toolchain/usr/bin/cpp-11",
+      "linkTarget": "x86_64-linux-gnu-cpp-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\dwp",
+      "linuxPath": "/work/linux/toolchain/usr/bin/dwp",
+      "linkTarget": "x86_64-linux-gnu-dwp",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\elfedit",
+      "linuxPath": "/work/linux/toolchain/usr/bin/elfedit",
+      "linkTarget": "x86_64-linux-gnu-elfedit",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\g++",
+      "linuxPath": "/work/linux/toolchain/usr/bin/g++",
+      "linkTarget": "g++-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\g++-11",
+      "linuxPath": "/work/linux/toolchain/usr/bin/g++-11",
+      "linkTarget": "x86_64-linux-gnu-g++-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcc",
+      "linkTarget": "gcc-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-11",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcc-11",
+      "linkTarget": "x86_64-linux-gnu-gcc-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-ar",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcc-ar",
+      "linkTarget": "gcc-ar-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-ar-11",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcc-ar-11",
+      "linkTarget": "x86_64-linux-gnu-gcc-ar-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-nm",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcc-nm",
+      "linkTarget": "gcc-nm-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-nm-11",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcc-nm-11",
+      "linkTarget": "x86_64-linux-gnu-gcc-nm-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-ranlib",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcc-ranlib",
+      "linkTarget": "gcc-ranlib-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcc-ranlib-11",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcc-ranlib-11",
+      "linkTarget": "x86_64-linux-gnu-gcc-ranlib-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcov",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcov",
+      "linkTarget": "gcov-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcov-11",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcov-11",
+      "linkTarget": "x86_64-linux-gnu-gcov-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcov-dump",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcov-dump",
+      "linkTarget": "gcov-dump-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcov-dump-11",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcov-dump-11",
+      "linkTarget": "x86_64-linux-gnu-gcov-dump-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcov-tool",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcov-tool",
+      "linkTarget": "gcov-tool-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gcov-tool-11",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gcov-tool-11",
+      "linkTarget": "x86_64-linux-gnu-gcov-tool-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gmake",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gmake",
+      "linkTarget": "make",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gold",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gold",
+      "linkTarget": "x86_64-linux-gnu-gold",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\gprof",
+      "linuxPath": "/work/linux/toolchain/usr/bin/gprof",
+      "linkTarget": "x86_64-linux-gnu-gprof",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\ld",
+      "linuxPath": "/work/linux/toolchain/usr/bin/ld",
+      "linkTarget": "x86_64-linux-gnu-ld",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\ld.bfd",
+      "linuxPath": "/work/linux/toolchain/usr/bin/ld.bfd",
+      "linkTarget": "x86_64-linux-gnu-ld.bfd",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\ld.gold",
+      "linuxPath": "/work/linux/toolchain/usr/bin/ld.gold",
+      "linkTarget": "x86_64-linux-gnu-ld.gold",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\lto-dump-11",
+      "linuxPath": "/work/linux/toolchain/usr/bin/lto-dump-11",
+      "linkTarget": "x86_64-linux-gnu-lto-dump-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\nm",
+      "linuxPath": "/work/linux/toolchain/usr/bin/nm",
+      "linkTarget": "x86_64-linux-gnu-nm",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\objcopy",
+      "linuxPath": "/work/linux/toolchain/usr/bin/objcopy",
+      "linkTarget": "x86_64-linux-gnu-objcopy",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\objdump",
+      "linuxPath": "/work/linux/toolchain/usr/bin/objdump",
+      "linkTarget": "x86_64-linux-gnu-objdump",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\ranlib",
+      "linuxPath": "/work/linux/toolchain/usr/bin/ranlib",
+      "linkTarget": "x86_64-linux-gnu-ranlib",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\readelf",
+      "linuxPath": "/work/linux/toolchain/usr/bin/readelf",
+      "linkTarget": "x86_64-linux-gnu-readelf",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\size",
+      "linuxPath": "/work/linux/toolchain/usr/bin/size",
+      "linkTarget": "x86_64-linux-gnu-size",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\strings",
+      "linuxPath": "/work/linux/toolchain/usr/bin/strings",
+      "linkTarget": "x86_64-linux-gnu-strings",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\strip",
+      "linuxPath": "/work/linux/toolchain/usr/bin/strip",
+      "linkTarget": "x86_64-linux-gnu-strip",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-cpp",
+      "linuxPath": "/work/linux/toolchain/usr/bin/x86_64-linux-gnu-cpp",
+      "linkTarget": "cpp-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-g++",
+      "linuxPath": "/work/linux/toolchain/usr/bin/x86_64-linux-gnu-g++",
+      "linkTarget": "g++-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcc",
+      "linuxPath": "/work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcc",
+      "linkTarget": "gcc-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcc-ar",
+      "linuxPath": "/work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcc-ar",
+      "linkTarget": "gcc-ar-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcc-nm",
+      "linuxPath": "/work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcc-nm",
+      "linkTarget": "gcc-nm-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcc-ranlib",
+      "linuxPath": "/work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcc-ranlib",
+      "linkTarget": "gcc-ranlib-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcov",
+      "linuxPath": "/work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcov",
+      "linkTarget": "gcov-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcov-dump",
+      "linuxPath": "/work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcov-dump",
+      "linkTarget": "gcov-dump-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcov-tool",
+      "linuxPath": "/work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcov-tool",
+      "linkTarget": "gcov-tool-11",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gold",
+      "linuxPath": "/work/linux/toolchain/usr/bin/x86_64-linux-gnu-gold",
+      "linkTarget": "x86_64-linux-gnu-ld.gold",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-ld",
+      "linuxPath": "/work/linux/toolchain/usr/bin/x86_64-linux-gnu-ld",
+      "linkTarget": "x86_64-linux-gnu-ld.bfd",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\bfd-plugins\\liblto_plugin.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/bfd-plugins/liblto_plugin.so",
+      "linkTarget": "../gcc/x86_64-linux-gnu/11/liblto_plugin.so",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\compat-ld\\ld",
+      "linuxPath": "/work/linux/toolchain/usr/lib/compat-ld/ld",
+      "linkTarget": "../../bin/ld.bfd",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libasan.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/libasan.so",
+      "linkTarget": "../../../x86_64-linux-gnu/libasan.so.6",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libatomic.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/libatomic.so",
+      "linkTarget": "../../../x86_64-linux-gnu/libatomic.so.1",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libcc1.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/libcc1.so",
+      "linkTarget": "../../../x86_64-linux-gnu/libcc1.so.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libgomp.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/libgomp.so",
+      "linkTarget": "../../../x86_64-linux-gnu/libgomp.so.1",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libitm.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/libitm.so",
+      "linkTarget": "../../../x86_64-linux-gnu/libitm.so.1",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\liblsan.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/liblsan.so",
+      "linkTarget": "../../../x86_64-linux-gnu/liblsan.so.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libquadmath.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/libquadmath.so",
+      "linkTarget": "../../../x86_64-linux-gnu/libquadmath.so.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libstdc++.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/libstdc++.so",
+      "linkTarget": "../../../x86_64-linux-gnu/libstdc++.so.6",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libtsan.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/libtsan.so",
+      "linkTarget": "../../../x86_64-linux-gnu/libtsan.so.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libubsan.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/libubsan.so",
+      "linkTarget": "../../../x86_64-linux-gnu/libubsan.so.1",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcc1plugin.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/plugin/libcc1plugin.so",
+      "linkTarget": "libcc1plugin.so.0.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcc1plugin.so.0",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/plugin/libcc1plugin.so.0",
+      "linkTarget": "libcc1plugin.so.0.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcp1plugin.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/plugin/libcp1plugin.so",
+      "linkTarget": "libcp1plugin.so.0.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcp1plugin.so.0",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/plugin/libcp1plugin.so.0",
+      "linkTarget": "libcp1plugin.so.0.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\gold-ld\\ld",
+      "linuxPath": "/work/linux/toolchain/usr/lib/gold-ld/ld",
+      "linkTarget": "../../bin/ld.gold",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libanl.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libanl.so",
+      "linkTarget": "/lib/x86_64-linux-gnu/libanl.so.1",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libasan.so.6",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libasan.so.6",
+      "linkTarget": "libasan.so.6.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libatomic.so.1",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libatomic.so.1",
+      "linkTarget": "libatomic.so.1.2.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libBrokenLocale.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libBrokenLocale.so",
+      "linkTarget": "/lib/x86_64-linux-gnu/libBrokenLocale.so.1",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libcc1.so.0",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libcc1.so.0",
+      "linkTarget": "libcc1.so.0.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libcrypt.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libcrypt.so",
+      "linkTarget": "/lib/x86_64-linux-gnu/libcrypt.so.1",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libctf-nobfd.so.0",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libctf-nobfd.so.0",
+      "linkTarget": "libctf-nobfd.so.0.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libctf.so.0",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libctf.so.0",
+      "linkTarget": "libctf.so.0.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libc_malloc_debug.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libc_malloc_debug.so",
+      "linkTarget": "/lib/x86_64-linux-gnu/libc_malloc_debug.so.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libgomp.so.1",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libgomp.so.1",
+      "linkTarget": "libgomp.so.1.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libisl.so.23",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libisl.so.23",
+      "linkTarget": "libisl.so.23.1.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libitm.so.1",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libitm.so.1",
+      "linkTarget": "libitm.so.1.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\liblsan.so.0",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/liblsan.so.0",
+      "linkTarget": "liblsan.so.0.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libmpc.so.3",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libmpc.so.3",
+      "linkTarget": "libmpc.so.3.2.1",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libmpfr.so.6",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libmpfr.so.6",
+      "linkTarget": "libmpfr.so.6.1.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libmvec.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libmvec.so",
+      "linkTarget": "/lib/x86_64-linux-gnu/libmvec.so.1",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libnsl.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libnsl.so",
+      "linkTarget": "libnsl.so.2.0.1",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libnss_compat.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libnss_compat.so",
+      "linkTarget": "/lib/x86_64-linux-gnu/libnss_compat.so.2",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libnss_hesiod.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libnss_hesiod.so",
+      "linkTarget": "/lib/x86_64-linux-gnu/libnss_hesiod.so.2",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libquadmath.so.0",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libquadmath.so.0",
+      "linkTarget": "libquadmath.so.0.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libresolv.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libresolv.so",
+      "linkTarget": "/lib/x86_64-linux-gnu/libresolv.so.2",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libthread_db.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libthread_db.so",
+      "linkTarget": "/lib/x86_64-linux-gnu/libthread_db.so.1",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libtirpc.so",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libtirpc.so",
+      "linkTarget": "/lib/x86_64-linux-gnu/libtirpc.so.3.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libtsan.so.0",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libtsan.so.0",
+      "linkTarget": "libtsan.so.0.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libubsan.so.1",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/libubsan.so.1",
+      "linkTarget": "libubsan.so.1.0.0",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\pkgconfig\\libcrypt.pc",
+      "linuxPath": "/work/linux/toolchain/usr/lib/x86_64-linux-gnu/pkgconfig/libcrypt.pc",
+      "linkTarget": "libxcrypt.pc",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\binutils\\changelog.Debian.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/binutils/changelog.Debian.gz",
+      "linkTarget": "../binutils-common/changelog.Debian.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\binutils-x86-64-linux-gnu",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/binutils-x86-64-linux-gnu",
+      "linkTarget": "libbinutils",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\cpp\\README.Bugs",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/cpp/README.Bugs",
+      "linkTarget": "../gcc-11/README.Bugs",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\cpp-11",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/cpp-11",
+      "linkTarget": "gcc-11-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\g++",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/g++",
+      "linkTarget": "cpp",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\g++-11",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/g++-11",
+      "linkTarget": "gcc-11-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\gcc",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/gcc",
+      "linkTarget": "cpp",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\gcc-11",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/gcc-11",
+      "linkTarget": "gcc-11-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libasan6",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libasan6",
+      "linkTarget": "gcc-11-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libatomic1",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libatomic1",
+      "linkTarget": "gcc-12-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libbinutils",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libbinutils",
+      "linkTarget": "binutils-common",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libc-dev-bin\\changelog.Debian.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libc-dev-bin/changelog.Debian.gz",
+      "linkTarget": "../libc6/changelog.Debian.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libc6-dev\\changelog.Debian.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libc6-dev/changelog.Debian.gz",
+      "linkTarget": "../libc6/changelog.Debian.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libcc1-0",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libcc1-0",
+      "linkTarget": "gcc-12-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libcrypt-dev",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libcrypt-dev",
+      "linkTarget": "libcrypt1",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libctf0",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libctf0",
+      "linkTarget": "libbinutils",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libgcc-11-dev",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libgcc-11-dev",
+      "linkTarget": "gcc-11-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libgomp1",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libgomp1",
+      "linkTarget": "gcc-12-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libitm1",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libitm1",
+      "linkTarget": "gcc-12-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\liblsan0",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/liblsan0",
+      "linkTarget": "gcc-12-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libnsl-dev\\changelog.Debian.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libnsl-dev/changelog.Debian.gz",
+      "linkTarget": "../libnsl2/changelog.Debian.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libquadmath0",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libquadmath0",
+      "linkTarget": "gcc-12-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libstdc++-11-dev",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libstdc++-11-dev",
+      "linkTarget": "gcc-11-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libtirpc-dev\\changelog.Debian.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libtirpc-dev/changelog.Debian.gz",
+      "linkTarget": "../libtirpc3/changelog.Debian.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libtirpc-dev\\NEWS.Debian.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libtirpc-dev/NEWS.Debian.gz",
+      "linkTarget": "../libtirpc3/NEWS.Debian.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libtsan0",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libtsan0",
+      "linkTarget": "gcc-11-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\doc\\libubsan1",
+      "linuxPath": "/work/linux/toolchain/usr/share/doc/libubsan1",
+      "linkTarget": "gcc-12-base",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\cpp-11.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/cpp-11.1.gz",
+      "linkTarget": "x86_64-linux-gnu-cpp-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\cpp.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/cpp.1.gz",
+      "linkTarget": "cpp-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\g++-11.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/g++-11.1.gz",
+      "linkTarget": "x86_64-linux-gnu-g++-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\g++.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/g++.1.gz",
+      "linkTarget": "g++-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-11.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcc-11.1.gz",
+      "linkTarget": "x86_64-linux-gnu-gcc-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-ar-11.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcc-ar-11.1.gz",
+      "linkTarget": "x86_64-linux-gnu-gcc-ar-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-ar.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcc-ar.1.gz",
+      "linkTarget": "gcc-ar-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-nm-11.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcc-nm-11.1.gz",
+      "linkTarget": "x86_64-linux-gnu-gcc-nm-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-nm.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcc-nm.1.gz",
+      "linkTarget": "gcc-nm-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-ranlib-11.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcc-ranlib-11.1.gz",
+      "linkTarget": "x86_64-linux-gnu-gcc-ranlib-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-ranlib.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcc-ranlib.1.gz",
+      "linkTarget": "gcc-ranlib-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcc.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcc.1.gz",
+      "linkTarget": "gcc-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-11.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcov-11.1.gz",
+      "linkTarget": "x86_64-linux-gnu-gcov-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-dump-11.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcov-dump-11.1.gz",
+      "linkTarget": "x86_64-linux-gnu-gcov-dump-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-dump.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcov-dump.1.gz",
+      "linkTarget": "gcov-dump-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-tool-11.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcov-tool-11.1.gz",
+      "linkTarget": "x86_64-linux-gnu-gcov-tool-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-tool.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcov-tool.1.gz",
+      "linkTarget": "gcov-tool-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gcov.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gcov.1.gz",
+      "linkTarget": "gcov-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gmake.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gmake.1.gz",
+      "linkTarget": "make.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\gold.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/gold.1.gz",
+      "linkTarget": "ld.gold.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\ld.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/ld.1.gz",
+      "linkTarget": "ld.bfd.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\lto-dump-11.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/lto-dump-11.1.gz",
+      "linkTarget": "x86_64-linux-gnu-lto-dump-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-addr2line.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-addr2line.1.gz",
+      "linkTarget": "addr2line.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ar.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-ar.1.gz",
+      "linkTarget": "ar.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-as.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-as.1.gz",
+      "linkTarget": "as.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-c++filt.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-c++filt.1.gz",
+      "linkTarget": "c++filt.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-cpp.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-cpp.1.gz",
+      "linkTarget": "cpp-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-dwp.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-dwp.1.gz",
+      "linkTarget": "dwp.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-elfedit.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-elfedit.1.gz",
+      "linkTarget": "elfedit.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-g++.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-g++.1.gz",
+      "linkTarget": "g++-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcc-ar.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-gcc-ar.1.gz",
+      "linkTarget": "gcc-ar-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcc-nm.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-gcc-nm.1.gz",
+      "linkTarget": "gcc-nm-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcc-ranlib.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-gcc-ranlib.1.gz",
+      "linkTarget": "gcc-ranlib-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcc.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-gcc.1.gz",
+      "linkTarget": "gcc-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcov-dump.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-gcov-dump.1.gz",
+      "linkTarget": "gcov-dump-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcov-tool.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-gcov-tool.1.gz",
+      "linkTarget": "gcov-tool-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcov.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-gcov.1.gz",
+      "linkTarget": "gcov-11.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gold.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-gold.1.gz",
+      "linkTarget": "gold.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gprof.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-gprof.1.gz",
+      "linkTarget": "gprof.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ld.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-ld.1.gz",
+      "linkTarget": "ld.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ld.bfd.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-ld.bfd.1.gz",
+      "linkTarget": "ld.bfd.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ld.gold.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-ld.gold.1.gz",
+      "linkTarget": "ld.gold.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-nm.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-nm.1.gz",
+      "linkTarget": "nm.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-objcopy.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-objcopy.1.gz",
+      "linkTarget": "objcopy.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-objdump.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-objdump.1.gz",
+      "linkTarget": "objdump.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ranlib.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-ranlib.1.gz",
+      "linkTarget": "ranlib.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-readelf.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-readelf.1.gz",
+      "linkTarget": "readelf.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-size.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-size.1.gz",
+      "linkTarget": "size.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-strings.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-strings.1.gz",
+      "linkTarget": "strings.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-strip.1.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man1/x86_64-linux-gnu-strip.1.gz",
+      "linkTarget": "strip.1.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_gensalt_ra.3.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man3/crypt_gensalt_ra.3.gz",
+      "linkTarget": "crypt_gensalt.3.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_gensalt_rn.3.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man3/crypt_gensalt_rn.3.gz",
+      "linkTarget": "crypt_gensalt.3.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_r.3.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man3/crypt_r.3.gz",
+      "linkTarget": "crypt.3.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_ra.3.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man3/crypt_ra.3.gz",
+      "linkTarget": "crypt.3.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_rn.3.gz",
+      "linuxPath": "/work/linux/toolchain/usr/share/man/man3/crypt_rn.3.gz",
+      "linkTarget": "crypt.3.gz",
+      "removeExactEntryOnly": true
+    },
+    {
+      "absoluteOwnedWindowsPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\uv-python\\cpython-3.12-windows-x86_64-none",
+      "linuxPath": "/work/uv-python/cpython-3.12-windows-x86_64-none",
+      "linkTarget": "/mnt/host/e/GitSpace/TensorRT-CSharp-API-4.0/.codex-tmp/v401-offline-8/uv-python/cpython-3.12.13-windows-x86_64-none",
+      "removeExactEntryOnly": true
+    }
+  ],
+  "windowsJunction": "The uv shorthand Junction points to the Python interpreter under the same E task root",
+  "noTargetsWillBeFollowedDuringDeletion": true
+}

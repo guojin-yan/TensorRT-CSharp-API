@@ -115,8 +115,8 @@ artifacts/interface-coverage/interface-coverage-summary.md
 
 当前清单与最近一次完整扫描必须分开阅读：
 
-- 当前 tracked manifest API count：4046；
-- 当前 tracked manifest file count：214；
+- 当前 tracked manifest API count：4061；
+- 当前 tracked manifest file count：217；
 - 最近一次完整 vendor-header scan 的逐版本行需要在正式候选冻结前由完整 SDK 矩阵重建；
 - 当前 manifest 数量不能替代 vendor-header scan、runtime 和 package-consumer 证明；
 - TensorRT 8.6：880 scanned / 880 matched / 880 source present / 760 implemented / 120 deferred-only；

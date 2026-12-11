@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T05:32:45.6541846+00:00",
+  "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\quality-packages",
+  "ownerVerified": true,
+  "removedFiles": 6212,
+  "removedBytes": 1720623374.0,
+  "removed": true,
+  "fullQualitySuiteCompletedBeforeCleanup": true,
+  "compiledTestOutputRetainedForNativeReadback": true,
+  "coreToolsPackageConsumerCachesPreserved": true
+}

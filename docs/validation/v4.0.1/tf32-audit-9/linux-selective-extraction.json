@@ -1,0 +1,10 @@
+{
+  "skipped": [
+    {
+      "file": "tensorrt_libs/libnvinfer_builder_resource_win.so.10.11.0",
+      "bytes": 1791133216,
+      "reason": "Windows cross-build resource unused by this Linux run"
+    }
+  ],
+  "allOutputsInOwnedERoot": true
+}

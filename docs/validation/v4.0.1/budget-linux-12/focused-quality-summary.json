@@ -1,0 +1,19 @@
+{
+  "productProjectReferences": false,
+  "testBridgeSha256": "d20f2901c5563658293ae234dd075e4d4269a88878e8970a5c1ae402d344a6f0",
+  "formalGatesPromoted": false,
+  "skipped": 0,
+  "status": "passed",
+  "hardwareFaultsInjected": false,
+  "productionBridgeSha256": "1d9318db8d3d11b7e0142f5f250bef7e81ff9d5a802fd9f7b6ba3138251fe182",
+  "nativeGpuOptInEnabled": true,
+  "failed": 0,
+  "scope": "Same focused 130 repository tests; actual Linux CUDA call-boundary tests enabled; not a new full ProjectQuality run",
+  "trxSha256": "23bd8c321fe0b66c6893d5627a36db576e93c10e238fb4cf3cf0bdb26cb12420",
+  "compiledAgainstCandidatePackages": true,
+  "passed": 130,
+  "nativeFaultOptInEnabled": true,
+  "schemaVersion": 1,
+  "logSha256": "9295b33d573ddc430534b873b06599a614d3ebae8de7ffe91df27da7ddcc7283",
+  "version": "4.0.1-dev.20261210.12"
+}

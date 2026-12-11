@@ -1,0 +1,11 @@
+{
+  "hostFileCleanupPolicyStillBlocked": true,
+  "status": "removed",
+  "ownedContainersRemaining": 0,
+  "containerId": "5a8a4c5db49bb0a25763b91ae0c86587527c57591c9f51d1e8887c49adece110",
+  "recordedAtUtc": "2026-12-10T12:32:56.5190758+00:00",
+  "bindMountedEDriveFilesRemoved": false,
+  "otherTaskContainersUntouched": true,
+  "schemaVersion": 1,
+  "owner": "48f40ef27f8c48e1be021ade71c59f6b"
+}

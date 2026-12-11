@@ -1,0 +1,27 @@
+{
+  "bindMounts": [
+    {
+      "Type": "bind",
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-linux-12",
+      "Destination": "/work",
+      "Mode": "",
+      "RW": true,
+      "Propagation": "rprivate"
+    }
+  ],
+  "archiveShaListExists": true,
+  "exitCode": 1,
+  "dependenciesExtracted": true,
+  "cause": "Only final cat argument retained a CR from Set-Content terminal newline; complete signed downloads/extraction ran first",
+  "status": "dependencies-prepared-wrapper-tail-failed",
+  "container": "jyppx-v40112-prepare",
+  "schemaVersion": 1,
+  "shellScriptsNormalizedToLfBeforeBuild": true,
+  "readonlyRoot": true,
+  "containerLabels": {
+    "jyppx.owner": "4205a09685184ca5882b509f44e8ebe1",
+    "org.opencontainers.image.version": "22.04"
+  },
+  "packagesListExists": true,
+  "logDriver": "none"
+}

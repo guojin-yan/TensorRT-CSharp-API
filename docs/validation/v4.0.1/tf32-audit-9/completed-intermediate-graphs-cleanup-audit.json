@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "approvedPaths": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\profile\\cases",
+      "files": 35,
+      "logicalBytes": 74955905.0,
+      "directory": true,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\profile\\onnx",
+      "files": 7,
+      "logicalBytes": 81729359.0,
+      "directory": true,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\onnx\\classify.native.onnx",
+      "files": 1,
+      "logicalBytes": 11261417.0,
+      "directory": false,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\onnx\\depth.native.onnx",
+      "files": 1,
+      "logicalBytes": 20740767.0,
+      "directory": false,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\onnx\\detect.native.onnx",
+      "files": 1,
+      "logicalBytes": 9903054.0,
+      "directory": false,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\onnx\\obb.native.onnx",
+      "files": 1,
+      "logicalBytes": 10163458.0,
+      "directory": false,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\onnx\\pose.native.onnx",
+      "files": 1,
+      "logicalBytes": 12085100.0,
+      "directory": false,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\onnx\\segment.native.onnx",
+      "files": 1,
+      "logicalBytes": 11173638.0,
+      "directory": false,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\onnx\\semantic.native.onnx",
+      "files": 1,
+      "logicalBytes": 6263259.0,
+      "directory": false,
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    }
+  ],
+  "preserved": "Complete e2e ONNX and merged raw ORT/direct PT fixtures for both platforms"
+}

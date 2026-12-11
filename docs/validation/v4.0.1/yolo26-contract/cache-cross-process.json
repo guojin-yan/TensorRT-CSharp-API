@@ -1,0 +1,36 @@
+{
+  "status": "passed",
+  "syntheticCachePayload": true,
+  "realTensorRtEngineEvidence": false,
+  "workerCount": 4,
+  "buildCount": 1,
+  "workers": [
+    {
+      "ExitCode": 0,
+      "output": "built",
+      "error": ""
+    },
+    {
+      "ExitCode": 0,
+      "output": "hit",
+      "error": ""
+    },
+    {
+      "ExitCode": 0,
+      "output": "hit",
+      "error": ""
+    },
+    {
+      "ExitCode": 0,
+      "output": "hit",
+      "error": ""
+    }
+  ],
+  "interruptedBuild": {
+    "crashExit": 19,
+    "recoveredExit": 0,
+    "recoveredComplete": true,
+    "residualStaging": false
+  },
+  "canPromoteReleaseGate": false
+}

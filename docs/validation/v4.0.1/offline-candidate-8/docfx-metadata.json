@@ -1,0 +1,9 @@
+{"severity":"info","message":"Loading assembly E:/GitSpace/TensorRT-CSharp-API-4.0/.codex-tmp/v401-offline-8/documentation-site/assemblies/JYPPX.CudaSharp.dll","date_time":"2026-12-09T09:49:25.5067749Z"}
+{"severity":"info","message":"Loading assembly E:/GitSpace/TensorRT-CSharp-API-4.0/.codex-tmp/v401-offline-8/documentation-site/assemblies/JYPPX.Shared.dll","date_time":"2026-12-09T09:49:26.8707296Z"}
+{"severity":"info","message":"Loading assembly E:/GitSpace/TensorRT-CSharp-API-4.0/.codex-tmp/v401-offline-8/documentation-site/assemblies/JYPPX.TensorRtSharp.dll","date_time":"2026-12-09T09:49:27.0220107Z"}
+{"severity":"info","message":"Loading assembly E:/GitSpace/TensorRT-CSharp-API-4.0/.codex-tmp/v401-offline-8/documentation-site/assemblies/JYPPX.TensorRtSharp.Tools.dll","date_time":"2026-12-09T09:49:27.187864Z"}
+{"severity":"info","message":"Processing JYPPX.CudaSharp","date_time":"2026-12-09T09:49:27.5678941Z"}
+{"severity":"info","message":"Processing JYPPX.Shared","date_time":"2026-12-09T09:49:29.7289146Z"}
+{"severity":"info","message":"Processing JYPPX.TensorRtSharp","date_time":"2026-12-09T09:49:29.8384974Z"}
+{"severity":"info","message":"Processing JYPPX.TensorRtSharp.Tools","date_time":"2026-12-09T09:49:35.7473726Z"}
+{"severity":"info","message":"Creating output...","date_time":"2026-12-09T09:49:36.3374976Z"}

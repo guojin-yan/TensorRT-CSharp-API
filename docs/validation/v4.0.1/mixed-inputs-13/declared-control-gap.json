@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T07:38:57.982096+00:00",
+  "status": "incomplete-local-implementation",
+  "planRequirements": [
+    {
+      "file": "ReleasePlan/V4.0.1Plan/03-YOLO26端到端ONNX合同.md",
+      "section": "5.2",
+      "requirement": "Contract-declared target_size, score_threshold, requested_max_detections, mask_threshold, top_k inputs with task/type/bounds checks"
+    },
+    {
+      "file": "ReleasePlan/V4.0.1Plan/02-Tools模块架构与公开API.md",
+      "section": "5.5",
+      "requirement": "RunOptions may set only graph-declared controls; no host equivalent filtering"
+    }
+  ],
+  "currentRejections": [
+    {
+      "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Build/Yolo26EngineBuilder.cs",
+      "sha256": "8a5792bce8f8056d668c1bb4417834842d4bb3230bbae400afc4a20b851b9f73",
+      "observation": "Inputs.Count != 1 throws NotSupportedException before native build"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Session/Yolo26Session.cs",
+      "sha256": "b4a514d4331eea82aa33c4af775cb920e7504e8c1e2624781e971641071fac16",
+      "observation": "Every nonempty RunOptions is rejected regardless of declared inputs"
+    }
+  ],
+  "prerequisiteCompleted": "Generic RunMixed combines caller Device images/data with Host controls/data under one validation/budget/completion boundary; candidate13 Windows independent package GPU proof",
+  "remainingLocal": [
+    "Builder bounded control/shape-value profiles and cache fingerprint",
+    "Inspector validation of control value bounds/defaults",
+    "Host and Device image paths upload declared controls; no CPU filtering",
+    "Effective control-aware result validation and positive/negative real GPU regressions",
+    "Cross-platform current implementation regression"
+  ],
+  "historicalFixedControlAccuracyDoesNotProveThisRequirement": true,
+  "secondDevice": "pending-user-confirmed-unavailable",
+  "newUserDecisionRequired": false,
+  "formalGatesPromoted": false
+}

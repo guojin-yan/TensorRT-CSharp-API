@@ -4,8 +4,10 @@ using System.Linq;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Associates a tensor name with concrete dimension extents.</summary>
 public sealed class EngineBuildShape
 {
+    /// <summary>Creates engine build shape from the supplied values.</summary>
     public EngineBuildShape(string tensorName, int[] dimensions)
     {
         if (string.IsNullOrWhiteSpace(tensorName))
@@ -27,10 +29,13 @@ public sealed class EngineBuildShape
         Dimensions = dimensions;
     }
 
+    /// <summary>Gets the exact engine tensor name.</summary>
     public string TensorName { get; }
 
+    /// <summary>Gets the concrete tensor dimension extents.</summary>
     public int[] Dimensions { get; }
 
+    /// <summary>Parses the supported textual options and rejects invalid values.</summary>
     public static EngineBuildShape Parse(string text, string argumentName)
     {
         if (string.IsNullOrWhiteSpace(text))
@@ -59,6 +64,7 @@ public sealed class EngineBuildShape
         return new EngineBuildShape(parts[0].Trim(), dimensions);
     }
 
+    /// <summary>Formats the named shape for command-line diagnostics.</summary>
     public override string ToString()
     {
         return $"{TensorName}:{string.Join("x", Dimensions)}";

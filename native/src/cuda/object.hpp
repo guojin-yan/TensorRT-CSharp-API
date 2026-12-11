@@ -288,4 +288,10 @@ JYPPX_StatusCode map_cuda_status(int32_t error_code, const char* operation);
 #endif
 
 JYPPX_StatusCode report_cuda_dependency_missing(const char* feature_name);
+// Internal context scopes; no driver pointers escape the managed public API.
+JYPPX_StatusCode get_current_driver_context(void** context);
+JYPPX_StatusCode push_driver_context(void* context);
+JYPPX_StatusCode pop_driver_context();
+JYPPX_StatusCode get_driver_stream_context(void* stream, void** context);
+JYPPX_StatusCode get_driver_memory_context(const void* pointer, void** context, int32_t* device);
 }

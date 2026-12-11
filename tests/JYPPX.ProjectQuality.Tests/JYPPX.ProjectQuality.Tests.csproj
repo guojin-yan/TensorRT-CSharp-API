@@ -34,6 +34,10 @@
   <ItemGroup>
     <Compile Include="..\\..\\applications\\YoloVision\\*.cs"
              Link="YoloVision\\%(Filename)%(Extension)" />
+    <Compile Include="..\\..\\smoke\\Yolo26BuildSmokeRunner\\RuntimeChecks.cs"
+             Link="Yolo26Smoke\\RuntimeChecks.cs" />
+    <Compile Include="..\\..\\smoke\\TensorIoSmokeRunner\\HostShapeChecks.cs"
+             Link="TensorIoSmoke\\HostShapeChecks.cs" />
   </ItemGroup>
 
   <Import Project="..\\..\\build\\JYPPX.SampleSupport.props" />

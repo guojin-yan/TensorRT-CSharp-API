@@ -52,24 +52,6 @@ public sealed class Trt11VersionCompatibleRefitEvidenceTests
 
     private static string ReadSource(params string[] parts)
     {
-        string current = AppContext.BaseDirectory;
-        while (!string.IsNullOrWhiteSpace(current))
-        {
-            string candidate = Path.Combine(new[] { current }.Concat(parts).ToArray());
-            if (File.Exists(candidate))
-            {
-                return File.ReadAllText(candidate);
-            }
-
-            DirectoryInfo? parent = Directory.GetParent(current);
-            if (parent == null)
-            {
-                break;
-            }
-
-            current = parent.FullName;
-        }
-
-        throw new FileNotFoundException($"Could not locate source file: {Path.Combine(parts)}");
+        return File.ReadAllText(Path.Combine(new[] { RepositoryPaths.Root }.Concat(parts).ToArray()));
     }
 }

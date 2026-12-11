@@ -13,6 +13,7 @@ namespace JYPPX.TensorRtSharp.Tools;
 /// </summary>
 public sealed partial class MnistOnnxRuntimeService
 {
+    /// <summary>Executes the configured build, reload or sample runtime operation.</summary>
     public MnistOnnxRuntimeResult Execute(MnistOnnxRuntimeOptions options)
     {
         if (options == null)

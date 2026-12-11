@@ -1,0 +1,37 @@
+{
+  "schemaVersion": 1,
+  "status": "passed-compiled-xml-input-checks",
+  "candidate": "4.0.1-dev.20261210.15",
+  "assemblies": [
+    {
+      "name": "JYPPX.Shared",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "dllSha256": "6617e7a7ac40a940d9194ac9b408ceb189ff59c7ba70f7c2f9caa53e3505c1bc",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4",
+      "documentedMembers": 95
+    },
+    {
+      "name": "JYPPX.CudaSharp",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "dllSha256": "7c9022f14b680d1c8af3cf9171531867f75881837e502f33f821abce399e2179",
+      "xmlSha256": "b652b9665f4384ded891dc9ed54bfcbd7ed691122d778fa958392d7a045b683f",
+      "documentedMembers": 1591
+    },
+    {
+      "name": "JYPPX.TensorRtSharp",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "dllSha256": "dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a",
+      "xmlSha256": "f07e3d13788dcc9c7e9d475a10aabeb1650828275ca8b372a397cc95d09e6f5b",
+      "documentedMembers": 5188
+    },
+    {
+      "name": "JYPPX.TensorRtSharp.Tools",
+      "package": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261210.15.nupkg",
+      "dllSha256": "bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551",
+      "xmlSha256": "a9d549a630ed40b6818e9a23c22fdc5249a93fa548e5a430aa92ed3e6d68ef12",
+      "documentedMembers": 913
+    }
+  ],
+  "source": "Exact consumed net8.0 package DLL/XML entries; DocFX metadata/site result recorded separately",
+  "newTemporaryDataOnEDrive": true
+}

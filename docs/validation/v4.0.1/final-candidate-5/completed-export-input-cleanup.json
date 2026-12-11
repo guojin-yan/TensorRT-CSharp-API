@@ -1,0 +1,83 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T05:20:48.8256807+00:00",
+  "ownerVerified": true,
+  "reason": "Export repeatability, direct .pt fixture capture and scale preflight completed; runtime continues from frozen ONNX and already captured raw references",
+  "records": [
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\models",
+      "removedFiles": 7,
+      "removedBytes": 48322361.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\cases",
+      "removedFiles": 13,
+      "removedBytes": 145512624.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\upstream",
+      "removedFiles": 378,
+      "removedBytes": 4308864.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\boats.jpg",
+      "removedFiles": 1,
+      "removedBytes": 194872.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\ultralytics-8.4.120-py3-none-any.whl",
+      "removedFiles": 1,
+      "removedBytes": 1424205.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\classify-preprocess.npz",
+      "removedFiles": 1,
+      "removedBytes": 602626.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\detect-preprocess.npz",
+      "removedFiles": 1,
+      "removedBytes": 7078402.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\linux-managed-current.tar",
+      "removedFiles": 1,
+      "removedBytes": 10992640.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\linux-smoke-support.tar",
+      "removedFiles": 1,
+      "removedBytes": 3072.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\linux-source-update.tar",
+      "removedFiles": 1,
+      "removedBytes": 81408.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\linux-source.tar",
+      "removedFiles": 1,
+      "removedBytes": 10077184.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\linux-tools-final.tar",
+      "removedFiles": 1,
+      "removedBytes": 60416.0,
+      "removed": true
+    }
+  ],
+  "onnxAndRawOrtPtReferencesPreserved": true,
+  "userFilesAndSixCopiesPreserved": true
+}

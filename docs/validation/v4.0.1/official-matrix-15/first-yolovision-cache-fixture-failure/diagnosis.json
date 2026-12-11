@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "status": "private-validation-fixture-corrected",
+  "reason": "Validator passed the precision cache parent instead of its per-task directory. The actual application cold build succeeded and reported CacheHit=false; the validator expected a hit.",
+  "initialGpuRunsCompleted": 1,
+  "initialFixedAccuracyComparisonReached": false,
+  "productCodeChanged": false,
+  "originalFailure": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/first-yolovision-cache-fixture-failure/runtime.json",
+    "sha256": "2796800362eb1fba4b38a7fccb351508a8412bae8e45e9236022d40a612d2dca"
+  },
+  "originalValidator": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/first-yolovision-cache-fixture-failure/validator.py",
+    "sha256": "103415ebedbde4573d1ebb31774a03d0061cdff33d4710a87fb3ce4c12a54e41"
+  },
+  "correctedValidatorSha256": "3eace699af7e120610e0f0aed50c242be788c22cbc2c8e486e7e70996dc7f217",
+  "rerun": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/yolovision-seven-runtime.json",
+    "sha256": "8a5bcd76211cee58181d8b8f2d44ee580c41dbc90193682e9811e89f5824c3f6"
+  }
+}

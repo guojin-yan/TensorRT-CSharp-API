@@ -1,0 +1,153 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T11:02:04.1506546+00:00",
+  "productSourceMatchesCandidate": true,
+  "coreSourceFiles": 940,
+  "approvedPaths": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\native",
+      "relativePath": "native",
+      "files": 89,
+      "logicalBytes": 23349543.0,
+      "reparsePoints": 0,
+      "ownedBy": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate\\source",
+      "relativePath": "candidate\\source",
+      "files": 1897,
+      "logicalBytes": 319080107.0,
+      "reparsePoints": 0,
+      "ownedBy": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate\\sdk-feed",
+      "relativePath": "candidate\\sdk-feed",
+      "files": 17,
+      "logicalBytes": 194183819.0,
+      "reparsePoints": 0,
+      "ownedBy": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate\\packages",
+      "relativePath": "candidate\\packages",
+      "files": 2883,
+      "logicalBytes": 1189213039.0,
+      "reparsePoints": 0,
+      "ownedBy": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\uv-cache",
+      "relativePath": "uv-cache",
+      "files": 27259,
+      "logicalBytes": 1812165726.0,
+      "reparsePoints": 0,
+      "ownedBy": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\venv",
+      "relativePath": "venv",
+      "files": 27146,
+      "logicalBytes": 1791542774.0,
+      "reparsePoints": 0,
+      "ownedBy": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\models",
+      "relativePath": "models",
+      "files": 7,
+      "logicalBytes": 48322361.0,
+      "reparsePoints": 0,
+      "ownedBy": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\upstream",
+      "relativePath": "upstream",
+      "files": 378,
+      "logicalBytes": 4308864.0,
+      "reparsePoints": 0,
+      "ownedBy": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\cases",
+      "relativePath": "cases",
+      "files": 13,
+      "logicalBytes": 145512624.0,
+      "reparsePoints": 0,
+      "ownedBy": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\cases.raw",
+      "relativePath": "cases.raw",
+      "files": 68,
+      "logicalBytes": 145506225.0,
+      "reparsePoints": 0,
+      "ownedBy": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\extended",
+      "relativePath": "extended",
+      "files": 186,
+      "logicalBytes": 157183004.0,
+      "reparsePoints": 0,
+      "ownedBy": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\ultralytics-8.4.120-py3-none-any.whl",
+      "relativePath": "ultralytics-8.4.120-py3-none-any.whl",
+      "files": 1,
+      "logicalBytes": 1424205.0,
+      "reparsePoints": 0,
+      "ownedBy": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    }
+  ],
+  "retained": "Compiled documentation DLL/XML, local feed, consumers, ONNX and merged ORT/direct PT raw fixtures, in-use Linux prep assets",
+  "nativeBridgeSha256": "a8836fc3c8dbfc1ff7f94c549489c89ba75ac9b624f3b87eec6228014ad05cb2",
+  "nativeWarningFamilies": [
+    {
+      "code": "C4100",
+      "lines": 5
+    },
+    {
+      "code": "C4244",
+      "lines": 9
+    },
+    {
+      "code": "C4702",
+      "lines": 18
+    },
+    {
+      "code": "C4996",
+      "lines": 6
+    }
+  ],
+  "packLogs": [
+    {
+      "name": "core-pack.log",
+      "sha256": "f7b78d6df586821fff56e4d260cf9fac59ae9b491d0bbe527fafc81e88c3c5be",
+      "warningLines": 0
+    },
+    {
+      "name": "tools-pack.log",
+      "sha256": "e194fc537727c13fb4ceaf8d6240a94df1a5e4ebe18a52669c74070376d305f8",
+      "warningLines": 0
+    },
+    {
+      "name": "windows-bridge-pack.log",
+      "sha256": "93052b6c52e524faf08d1b17f3084b38c3dec8055750de902c1caa663cc20c2d",
+      "warningLines": 0
+    }
+  ]
+}

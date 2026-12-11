@@ -1,0 +1,8 @@
+{
+  "allMissingBytes": true,
+  "schemaVersion": 1,
+  "baselineObservationCount": 11,
+  "beforeBridgeSha256": "189fa2d3063b357f6e7f2e9201bddd811e38633dd7d88eb39c381baa8d71098c",
+  "beforeManagedBuildLogSha256": "fb20be436823bcadbd3b8de8fdc4ad9aa40ef3f2e2ae6570b4d99fdd853f37cb",
+  "beforeNativeBuildLogSha256": "9ca72ff78e445ae393090d46cfd48ec8a37c96c6f8367f65afdd39206f8ea217"
+}

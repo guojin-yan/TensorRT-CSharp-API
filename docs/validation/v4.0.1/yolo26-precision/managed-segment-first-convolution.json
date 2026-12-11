@@ -1,0 +1,11 @@
+{
+  "status": "failed",
+  "tasks": [
+    {
+      "task": "segment",
+      "passed": false,
+      "error": "System.InvalidOperationException: Detection numeric thresholds failed: minimumIoU=0.999842947519102; maximumScoreError=0.007140040397644043; fp16=True\r\n   at RuntimeChecks.Require(Boolean value, String message) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\RuntimeChecks.cs:line 190\r\n   at RuntimeChecks.Validate(Yolo26Result result, JsonElement data, String root, Boolean fp16) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\RuntimeChecks.cs:line 124\r\n   at RuntimeChecks.Run(Yolo26EngineBuildResult built, String root, String task) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\RuntimeChecks.cs:line 24\r\n   at Program.\u003CMain\u003E$(String[] args) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\Program.cs:line 29"
+    }
+  ],
+  "canPromoteReleaseGate": false
+}

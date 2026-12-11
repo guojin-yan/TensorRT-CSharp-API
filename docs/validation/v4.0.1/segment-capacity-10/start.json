@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T14:02:51.4989913+00:00",
+  "taskRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-segment-capacity-10",
+  "owner": "6eb76cc01e13409c877068581e7e7e54",
+  "scope": "R-005 official Segment capacity50/100/300 output memory, CUDA Event D2H P99 and default-budget rejection",
+  "baselineCandidate": "4.0.1-dev.20261209.10",
+  "noProductSourceChangesPlanned": true,
+  "onlyNewArtifactsOnE": true,
+  "priorGoalTurn": "progress: candidate10 full runtime/static/doc/cleanup",
+  "currentGoalTurnProgress": "Public API45assemblies and bilingual docs verified; R005 capacity coverage gap found",
+  "secondDevice": "pending-user-confirmed-no-environment",
+  "upstreamAssetReview": "waived-by-user",
+  "formalGatesPromoted": false
+}

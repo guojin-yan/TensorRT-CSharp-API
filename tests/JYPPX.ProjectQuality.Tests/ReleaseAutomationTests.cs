@@ -59,8 +59,11 @@ public sealed class ReleaseAutomationTests
         string index = File.ReadAllText(Path.Combine(RepositoryPaths.Root, "docs", "releases", "README.md"));
         string details = File.ReadAllText(Path.Combine(RepositoryPaths.Root, "docs", "releases", "4.0.0.md"));
 
-        Assert.Contains("Latest Update: 4.0.0", english, StringComparison.Ordinal);
-        Assert.Contains("本次更新：4.0.0", chinese, StringComparison.Ordinal);
+        Assert.Contains("Latest Update: 4.0.1", english, StringComparison.Ordinal);
+        Assert.Contains("本次更新：4.0.1", chinese, StringComparison.Ordinal);
+        Assert.Contains("docs/releases/4.0.1.md", english, StringComparison.Ordinal);
+        Assert.Contains("docs/releases/4.0.1.md", chinese, StringComparison.Ordinal);
+        Assert.Contains("[4.0.1](4.0.1.md)", index, StringComparison.Ordinal);
         Assert.Contains("docs/releases/4.0.0.md", english, StringComparison.Ordinal);
         Assert.Contains("docs/releases/4.0.0.md", chinese, StringComparison.Ordinal);
         Assert.Contains("[4.0.0](4.0.0.md)", index, StringComparison.Ordinal);

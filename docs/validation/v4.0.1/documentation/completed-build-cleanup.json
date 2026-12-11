@@ -1,0 +1,79 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T01:17:48.9386763+00:00",
+  "status": "passed",
+  "removed": [
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-api-docs-current",
+      "bytes": 33135588.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\managed-result-validation",
+      "bytes": 256618469.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-api-docs-current.log",
+      "bytes": 511731,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-api-docs-final.log",
+      "bytes": 2895,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-api-docs-recheck.log",
+      "bytes": 758,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\docfx-validation-run.log",
+      "bytes": 2391,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\docfx-validation-run-2.log",
+      "bytes": 1575,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\docfx-validation-run-3.log",
+      "bytes": 0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\add-tools-docs.py",
+      "bytes": 17626,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\summarize-tools-docs.py",
+      "bytes": 700,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-doc-backlog.json",
+      "bytes": 165333,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-docs-edit-summary.json",
+      "bytes": 2615,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\result-validation-tests.log",
+      "bytes": 3446,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\scale-inspector-build.log",
+      "bytes": 1699,
+      "removed": true
+    }
+  ],
+  "protectedSixCopiesUnchanged": true,
+  "activeGpuAndExportAssetsPreserved": true
+}

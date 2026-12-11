@@ -1,0 +1,42 @@
+[
+  {
+    "type": "ManagedMnistRuntimeParserLayoutTests",
+    "method": "MnistFilesRecomposeTheOriginalSource",
+    "sha256": "2c92fa2f1466360b01b47cbd74f0e688191e1707c83a3349fb43b8e3ed1b4ef7"
+  },
+  {
+    "type": "ManagedMnistRuntimeParserLayoutTests",
+    "method": "ParserPartialsRecomposeTheOriginalSource",
+    "sha256": "39293eaea2e40b0318e6f69eaa797020b56042b33d822871a0cbe34d3e6d2e01"
+  },
+  {
+    "type": "ManagedOnnxEngineArtifactDiagnosticsLayoutTests",
+    "method": "ArtifactWriterFilesRecomposeTheOriginalSource",
+    "sha256": "15d8afd33ceb88f89beb452caab27a8f83046940d066ccc532b70b2817e8f52e"
+  },
+  {
+    "type": "ManagedOnnxEngineArtifactDiagnosticsLayoutTests",
+    "method": "BuildDiagnosticsFilesRecomposeTheOriginalSource",
+    "sha256": "dde7988785b6a06a3029f8eadf7408b5ed76423600089e52c0666a3f700487b7"
+  },
+  {
+    "type": "ManagedOnnxEngineBuildLayoutTests",
+    "method": "BuildServiceFilesRecomposeTheOriginalSource",
+    "sha256": "44b7a7810073ce80a7b4179df384f0f10f675bdd27646c5daf35606d2cd45927"
+  },
+  {
+    "type": "ManagedOnnxEngineBuildLayoutTests",
+    "method": "BuildResultFilesRecomposeTheOriginalSource",
+    "sha256": "c8b6422609bdd70e439d86d7af734f3a184638b8e8cd63aa179d6a8d7d5208cb"
+  },
+  {
+    "type": "ManagedTrtexecDeploymentBuildPolicyLayoutTests",
+    "method": "DeploymentFilesRecomposeTheOriginalSource",
+    "sha256": "2b8ff770e54ff103e43621939ebc4aeab717cb9f3ef74374fc1a2564095eafd7"
+  },
+  {
+    "type": "ManagedTrtexecDeploymentBuildPolicyLayoutTests",
+    "method": "BuildPolicyFilesRecomposeTheOriginalSource",
+    "sha256": "043a44f417ce162464aa9d9266690034df473d373157cde2cc58a644fef77d47"
+  }
+]

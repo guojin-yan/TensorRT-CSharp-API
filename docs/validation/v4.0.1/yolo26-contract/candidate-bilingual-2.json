@@ -1,0 +1,7 @@
+{
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261208.2",
+  "scope": "net8 XML summaries remarks returns params typeparams from actual Core package",
+  "issues": [],
+  "releaseGatesPromoted": false
+}

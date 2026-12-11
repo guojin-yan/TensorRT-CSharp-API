@@ -1,0 +1,2360 @@
+{
+  "schemaVersion": 1,
+  "status": "observations-recorded",
+  "recordedAtUtc": "2026-12-09T03:20:56.914592+00:00",
+  "scope": "Classification mixed FP16 policy qualification; fixed .005 threshold",
+  "packageVersion": "4.0.1-dev.20261209.3",
+  "variants": [
+    {
+      "requestedLayer": "existing-default",
+      "CacheKey": "b633b4d4a40e939bdfe30ec39488cadde7ef1506394e249c76c8ba988266fce3",
+      "EngineSha256": "b2bc1664c75f7030e96abdcf5e252a16f3e4f30a316945d96c62757e9eb9f759",
+      "CacheHit": true,
+      "identity": {
+        "contractSha256": "087f49b533caddb892763c0f3447cb21659963c6ec517bb8f4241ab9063daaac",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "796316b2332fb1f23d932e05d2a0ebd0394f567e0db743afbe5d7cf151aa8843",
+          "coreVersion": "4.0.1-dev.20261209.3",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.3",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "first-model-convolution",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "2fb56511a193c9dfb9f167b9882ad67cdfe3a47ce3bea05c19372229fb24aea1",
+          "os": "Ubuntu 24.04.5 LTS",
+          "plugins": [],
+          "precision": "mixed-fp16-explicit-convolution-casts-v1",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "tf32": false,
+          "toolsAssemblySha256": "7a27d5e079aaee8e9d6da151365dea3ca7abd0b4578c34c286565322c3be7c9e",
+          "toolsVersion": "4.0.1-dev.20261209.3",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "2856526c0cfd97094caf2f1fdf75a42324fea20ae03739a0d7bafc7458ac917c",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 1,
+        "timingCacheInputSha256": ""
+      },
+      "cases": [
+        {
+          "fixture": "classify.00.min.json",
+          "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+          "shape": [
+            32,
+            32
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.0025916398,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.4766031,
+                0.11017407,
+                0.083200715,
+                0.024199054,
+                0.023050526
+              ],
+              "expectedScores": [
+                0.47401145,
+                0.109813906,
+                0.08400435,
+                0.024224166,
+                0.023283936
+              ],
+              "actualIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ],
+              "expectedIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.0025888085,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.4766031,
+                0.11017407,
+                0.083200715,
+                0.024199054,
+                0.023050526
+              ],
+              "expectedScores": [
+                0.47401428,
+                0.1098133,
+                0.08400413,
+                0.024224194,
+                0.023283632
+              ],
+              "actualIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ],
+              "expectedIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.01.opt.json",
+          "inputSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+          "shape": [
+            640,
+            640
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00042149425,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.5061928,
+                0.44044608,
+                0.015077044,
+                0.01213872,
+                0.007232479
+              ],
+              "expectedScores": [
+                0.5063691,
+                0.44002458,
+                0.015182781,
+                0.012209112,
+                0.0072011505
+              ],
+              "actualIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ],
+              "expectedIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.0004208982,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.5061928,
+                0.44044608,
+                0.015077044,
+                0.01213872,
+                0.007232479
+              ],
+              "expectedScores": [
+                0.50636834,
+                0.44002518,
+                0.015182773,
+                0.0122091975,
+                0.007201181
+              ],
+              "actualIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ],
+              "expectedIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.02.max.json",
+          "inputSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1",
+          "shape": [
+            2048,
+            2048
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.0009894371,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.50446177,
+                0.4416836,
+                0.0145122055,
+                0.012283365,
+                0.007693267
+              ],
+              "expectedScores": [
+                0.5051755,
+                0.44069415,
+                0.014641189,
+                0.012326578,
+                0.007654316
+              ],
+              "actualIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ],
+              "expectedIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.0009919107,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.50446177,
+                0.4416836,
+                0.0145122055,
+                0.012283365,
+                0.007693267
+              ],
+              "expectedScores": [
+                0.5051779,
+                0.44069168,
+                0.01464126,
+                0.012326578,
+                0.007654345
+              ],
+              "actualIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ],
+              "expectedIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.03.return-min.json",
+          "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+          "shape": [
+            32,
+            32
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.0025916398,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.4766031,
+                0.11017407,
+                0.083200715,
+                0.024199054,
+                0.023050526
+              ],
+              "expectedScores": [
+                0.47401145,
+                0.109813906,
+                0.08400435,
+                0.024224166,
+                0.023283936
+              ],
+              "actualIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ],
+              "expectedIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.0025888085,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.4766031,
+                0.11017407,
+                0.083200715,
+                0.024199054,
+                0.023050526
+              ],
+              "expectedScores": [
+                0.47401428,
+                0.1098133,
+                0.08400413,
+                0.024224194,
+                0.023283632
+              ],
+              "actualIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ],
+              "expectedIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.04.zero.json",
+          "inputSha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c",
+          "shape": [
+            640,
+            640
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 5.4486096E-05,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.10097739,
+                0.08075218,
+                0.05466126,
+                0.052907914,
+                0.041609485
+              ],
+              "expectedScores": [
+                0.10093409,
+                0.08069769,
+                0.054669276,
+                0.052892312,
+                0.041633688
+              ],
+              "actualIds": [
+                530,
+                111,
+                827,
+                644,
+                677
+              ],
+              "expectedIds": [
+                530,
+                111,
+                827,
+                644,
+                677
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 5.490333E-05,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.10097739,
+                0.08075218,
+                0.05466126,
+                0.052907914,
+                0.041609485
+              ],
+              "expectedScores": [
+                0.100933805,
+                0.080697276,
+                0.054669514,
+                0.052892465,
+                0.041633587
+              ],
+              "actualIds": [
+                530,
+                111,
+                827,
+                644,
+                677
+              ],
+              "expectedIds": [
+                530,
+                111,
+                827,
+                644,
+                677
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.10.landscape-non32.json",
+          "inputSha256": "bcfef150bcbce824480eaaa0b60b6673627c8bdd92ade6a1a13002137bb40b06",
+          "shape": [
+            35,
+            67
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.004351765,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.33769324,
+                0.106068745,
+                0.07916139,
+                0.055917278,
+                0.041699525
+              ],
+              "expectedScores": [
+                0.33334148,
+                0.10661155,
+                0.07967022,
+                0.057148706,
+                0.041821018
+              ],
+              "actualIds": [
+                510,
+                491,
+                653,
+                675,
+                488
+              ],
+              "expectedIds": [
+                510,
+                491,
+                653,
+                675,
+                488
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.004350662,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.33769324,
+                0.106068745,
+                0.07916139,
+                0.055917278,
+                0.041699525
+              ],
+              "expectedScores": [
+                0.33334258,
+                0.1066113,
+                0.0796695,
+                0.057149112,
+                0.041821074
+              ],
+              "actualIds": [
+                510,
+                491,
+                653,
+                675,
+                488
+              ],
+              "expectedIds": [
+                510,
+                491,
+                653,
+                675,
+                488
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.11.portrait-non32.json",
+          "inputSha256": "f1c2d699b0bf766158e32272a9309bda5bc3729f63fc72029968434ba12503d4",
+          "shape": [
+            67,
+            35
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00021374226,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.92234737,
+                0.06477909,
+                0.001356062,
+                0.00069539115,
+                0.0006867216
+              ],
+              "expectedScores": [
+                0.9221336,
+                0.06492572,
+                0.0013817638,
+                0.00068800896,
+                0.00068561756
+              ],
+              "actualIds": [
+                675,
+                569,
+                856,
+                734,
+                491
+              ],
+              "expectedIds": [
+                675,
+                569,
+                856,
+                734,
+                491
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00021356344,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.92234737,
+                0.06477909,
+                0.001356062,
+                0.00069539115,
+                0.0006867216
+              ],
+              "expectedScores": [
+                0.9221338,
+                0.06492555,
+                0.0013817431,
+                0.0006879953,
+                0.0006856079
+              ],
+              "actualIds": [
+                675,
+                569,
+                856,
+                734,
+                491
+              ],
+              "expectedIds": [
+                675,
+                569,
+                856,
+                734,
+                491
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.12.white-square-non32.json",
+          "inputSha256": "792c8ccfb16f63a3b6f5d6aecad728bc6a0c1fbbe78ff56824f2836f71bb4215",
+          "shape": [
+            641,
+            641
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.0003203377,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.056724254,
+                0.04485307,
+                0.04353613,
+                0.030228006,
+                0.023702383
+              ],
+              "expectedScores": [
+                0.056403916,
+                0.04488108,
+                0.043444864,
+                0.030487029,
+                0.023694204
+              ],
+              "actualIds": [
+                534,
+                844,
+                769,
+                731,
+                499
+              ],
+              "expectedIds": [
+                534,
+                844,
+                769,
+                731,
+                499
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00031990558,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.056724254,
+                0.04485307,
+                0.04353613,
+                0.030228006,
+                0.023702383
+              ],
+              "expectedScores": [
+                0.05640435,
+                0.04488093,
+                0.04344499,
+                0.030487003,
+                0.023694271
+              ],
+              "actualIds": [
+                534,
+                844,
+                769,
+                731,
+                499
+              ],
+              "expectedIds": [
+                534,
+                844,
+                769,
+                731,
+                499
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.13.noise-non32.json",
+          "inputSha256": "0935a86f57e63277efb9812b3af92acc4d04843debd576fc65a3a97126b76e3e",
+          "shape": [
+            257,
+            513
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00033112988,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.058686,
+                0.042968795,
+                0.037832648,
+                0.037790112,
+                0.035927616
+              ],
+              "expectedScores": [
+                0.05901713,
+                0.043065667,
+                0.03793936,
+                0.03769286,
+                0.03585
+              ],
+              "actualIds": [
+                78,
+                21,
+                854,
+                4,
+                852
+              ],
+              "expectedIds": [
+                78,
+                21,
+                854,
+                4,
+                852
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.0003686212,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.058686,
+                0.042968795,
+                0.037832648,
+                0.037790112,
+                0.035927616
+              ],
+              "expectedScores": [
+                0.05905462,
+                0.043082878,
+                0.037935484,
+                0.037699576,
+                0.03584183
+              ],
+              "actualIds": [
+                78,
+                21,
+                854,
+                4,
+                852
+              ],
+              "expectedIds": [
+                78,
+                21,
+                854,
+                4,
+                852
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requestedLayer": "/model.10/conv/conv/Conv",
+      "CacheKey": "a93776d4e6689973e7c91af402879daf64b69b752d70448bc9c820dcc71d3cdf",
+      "EngineSha256": "d3a8089660f2f3393880bf8185e80b56c1add4f136c72d9ef0cd7c6ef30c4f74",
+      "CacheHit": false,
+      "identity": {
+        "contractSha256": "087f49b533caddb892763c0f3447cb21659963c6ec517bb8f4241ab9063daaac",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "796316b2332fb1f23d932e05d2a0ebd0394f567e0db743afbe5d7cf151aa8843",
+          "coreVersion": "4.0.1-dev.20261209.3",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.3",
+          "fp16ConvolutionLayers": [
+            "/model.10/conv/conv/Conv"
+          ],
+          "fp16LayerSelection": "exact-layer-names",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "2fb56511a193c9dfb9f167b9882ad67cdfe3a47ce3bea05c19372229fb24aea1",
+          "os": "Ubuntu 24.04.5 LTS",
+          "plugins": [],
+          "precision": "mixed-fp16-explicit-convolution-casts-v1",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "tf32": false,
+          "toolsAssemblySha256": "7a27d5e079aaee8e9d6da151365dea3ca7abd0b4578c34c286565322c3be7c9e",
+          "toolsVersion": "4.0.1-dev.20261209.3",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "2856526c0cfd97094caf2f1fdf75a42324fea20ae03739a0d7bafc7458ac917c",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 1,
+        "timingCacheInputSha256": ""
+      },
+      "cases": [
+        {
+          "fixture": "classify.00.min.json",
+          "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+          "shape": [
+            32,
+            32
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00044602156,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.47356543,
+                0.10988168,
+                0.08425852,
+                0.024255786,
+                0.023318445
+              ],
+              "expectedScores": [
+                0.47401145,
+                0.109813906,
+                0.08400435,
+                0.024224166,
+                0.023283936
+              ],
+              "actualIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ],
+              "expectedIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00044885278,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.47356543,
+                0.10988168,
+                0.08425852,
+                0.024255786,
+                0.023318445
+              ],
+              "expectedScores": [
+                0.47401428,
+                0.1098133,
+                0.08400413,
+                0.024224194,
+                0.023283632
+              ],
+              "actualIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ],
+              "expectedIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.01.opt.json",
+          "inputSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+          "shape": [
+            640,
+            640
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.0006543398,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.5057148,
+                0.4405878,
+                0.015230931,
+                0.012220798,
+                0.0072120656
+              ],
+              "expectedScores": [
+                0.5063691,
+                0.44002458,
+                0.015182781,
+                0.012209112,
+                0.0072011505
+              ],
+              "actualIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ],
+              "expectedIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00065356493,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.5057148,
+                0.4405878,
+                0.015230931,
+                0.012220798,
+                0.0072120656
+              ],
+              "expectedScores": [
+                0.50636834,
+                0.44002518,
+                0.015182773,
+                0.0122091975,
+                0.007201181
+              ],
+              "actualIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ],
+              "expectedIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.02.max.json",
+          "inputSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1",
+          "shape": [
+            2048,
+            2048
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 4.9233437E-05,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.5051471,
+                0.4407434,
+                0.014645799,
+                0.012300357,
+                0.0076664435
+              ],
+              "expectedScores": [
+                0.5051755,
+                0.44069415,
+                0.014641189,
+                0.012326578,
+                0.007654316
+              ],
+              "actualIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ],
+              "expectedIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 5.170703E-05,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.5051471,
+                0.4407434,
+                0.014645799,
+                0.012300357,
+                0.0076664435
+              ],
+              "expectedScores": [
+                0.5051779,
+                0.44069168,
+                0.01464126,
+                0.012326578,
+                0.007654345
+              ],
+              "actualIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ],
+              "expectedIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.03.return-min.json",
+          "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+          "shape": [
+            32,
+            32
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00044602156,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.47356543,
+                0.10988168,
+                0.08425852,
+                0.024255786,
+                0.023318445
+              ],
+              "expectedScores": [
+                0.47401145,
+                0.109813906,
+                0.08400435,
+                0.024224166,
+                0.023283936
+              ],
+              "actualIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ],
+              "expectedIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00044885278,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.47356543,
+                0.10988168,
+                0.08425852,
+                0.024255786,
+                0.023318445
+              ],
+              "expectedScores": [
+                0.47401428,
+                0.1098133,
+                0.08400413,
+                0.024224194,
+                0.023283632
+              ],
+              "actualIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ],
+              "expectedIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.04.zero.json",
+          "inputSha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c",
+          "shape": [
+            640,
+            640
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00014991313,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.10100701,
+                0.08054778,
+                0.05474528,
+                0.053004425,
+                0.04162663
+              ],
+              "expectedScores": [
+                0.10093409,
+                0.08069769,
+                0.054669276,
+                0.052892312,
+                0.041633688
+              ],
+              "actualIds": [
+                530,
+                111,
+                827,
+                644,
+                677
+              ],
+              "expectedIds": [
+                530,
+                111,
+                827,
+                644,
+                677
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.0001494959,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.10100701,
+                0.08054778,
+                0.05474528,
+                0.053004425,
+                0.04162663
+              ],
+              "expectedScores": [
+                0.100933805,
+                0.080697276,
+                0.054669514,
+                0.052892465,
+                0.041633587
+              ],
+              "actualIds": [
+                530,
+                111,
+                827,
+                644,
+                677
+              ],
+              "expectedIds": [
+                530,
+                111,
+                827,
+                644,
+                677
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.10.landscape-non32.json",
+          "inputSha256": "bcfef150bcbce824480eaaa0b60b6673627c8bdd92ade6a1a13002137bb40b06",
+          "shape": [
+            35,
+            67
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00026211143,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.3336036,
+                0.10667707,
+                0.07972519,
+                0.057137977,
+                0.04181201
+              ],
+              "expectedScores": [
+                0.33334148,
+                0.10661155,
+                0.07967022,
+                0.057148706,
+                0.041821018
+              ],
+              "actualIds": [
+                510,
+                491,
+                653,
+                675,
+                488
+              ],
+              "expectedIds": [
+                510,
+                491,
+                653,
+                675,
+                488
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00026100874,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.3336036,
+                0.10667707,
+                0.07972519,
+                0.057137977,
+                0.04181201
+              ],
+              "expectedScores": [
+                0.33334258,
+                0.1066113,
+                0.0796695,
+                0.057149112,
+                0.041821074
+              ],
+              "actualIds": [
+                510,
+                491,
+                653,
+                675,
+                488
+              ],
+              "expectedIds": [
+                510,
+                491,
+                653,
+                675,
+                488
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.11.portrait-non32.json",
+          "inputSha256": "f1c2d699b0bf766158e32272a9309bda5bc3729f63fc72029968434ba12503d4",
+          "shape": [
+            67,
+            35
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.0001719594,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.9223056,
+                0.064814836,
+                0.0013757477,
+                0.0006859659,
+                0.0006849729
+              ],
+              "expectedScores": [
+                0.9221336,
+                0.06492572,
+                0.0013817638,
+                0.00068800896,
+                0.00068561756
+              ],
+              "actualIds": [
+                675,
+                569,
+                856,
+                734,
+                491
+              ],
+              "expectedIds": [
+                675,
+                569,
+                856,
+                734,
+                491
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00017178059,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.9223056,
+                0.064814836,
+                0.0013757477,
+                0.0006859659,
+                0.0006849729
+              ],
+              "expectedScores": [
+                0.9221338,
+                0.06492555,
+                0.0013817431,
+                0.0006879953,
+                0.0006856079
+              ],
+              "actualIds": [
+                675,
+                569,
+                856,
+                734,
+                491
+              ],
+              "expectedIds": [
+                675,
+                569,
+                856,
+                734,
+                491
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.12.white-square-non32.json",
+          "inputSha256": "792c8ccfb16f63a3b6f5d6aecad728bc6a0c1fbbe78ff56824f2836f71bb4215",
+          "shape": [
+            641,
+            641
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00012503564,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.056528952,
+                0.04480636,
+                0.04337587,
+                0.030475415,
+                0.023722453
+              ],
+              "expectedScores": [
+                0.056403916,
+                0.04488108,
+                0.043444864,
+                0.030487029,
+                0.023694204
+              ],
+              "actualIds": [
+                534,
+                844,
+                769,
+                731,
+                499
+              ],
+              "expectedIds": [
+                534,
+                844,
+                769,
+                731,
+                499
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00012460351,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.056528952,
+                0.04480636,
+                0.04337587,
+                0.030475415,
+                0.023722453
+              ],
+              "expectedScores": [
+                0.05640435,
+                0.04488093,
+                0.04344499,
+                0.030487003,
+                0.023694271
+              ],
+              "actualIds": [
+                534,
+                844,
+                769,
+                731,
+                499
+              ],
+              "expectedIds": [
+                534,
+                844,
+                769,
+                731,
+                499
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.13.noise-non32.json",
+          "inputSha256": "0935a86f57e63277efb9812b3af92acc4d04843debd576fc65a3a97126b76e3e",
+          "shape": [
+            257,
+            513
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00014520437,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.058871925,
+                0.043090828,
+                0.037898924,
+                0.03770695,
+                0.03587057
+              ],
+              "expectedScores": [
+                0.05901713,
+                0.043065667,
+                0.03793936,
+                0.03769286,
+                0.03585
+              ],
+              "actualIds": [
+                78,
+                21,
+                854,
+                4,
+                852
+              ],
+              "expectedIds": [
+                78,
+                21,
+                854,
+                4,
+                852
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00018269569,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.058871925,
+                0.043090828,
+                0.037898924,
+                0.03770695,
+                0.03587057
+              ],
+              "expectedScores": [
+                0.05905462,
+                0.043082878,
+                0.037935484,
+                0.037699576,
+                0.03584183
+              ],
+              "actualIds": [
+                78,
+                21,
+                854,
+                4,
+                852
+              ],
+              "expectedIds": [
+                78,
+                21,
+                854,
+                4,
+                852
+              ]
+            }
+          ]
+        }
+      ]
+    },
+    {
+      "requestedLayer": "/model.9/cv2/conv/Conv",
+      "CacheKey": "48e8e26326e19542a4513430595eff0cf84859b3fd8d715fea3d9cbe962c8e49",
+      "EngineSha256": "18749d26b82568f4b4682b408e10ec08c90fd0b28b192221d0f9a3125fc045b6",
+      "CacheHit": false,
+      "identity": {
+        "contractSha256": "087f49b533caddb892763c0f3447cb21659963c6ec517bb8f4241ab9063daaac",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "796316b2332fb1f23d932e05d2a0ebd0394f567e0db743afbe5d7cf151aa8843",
+          "coreVersion": "4.0.1-dev.20261209.3",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.3",
+          "fp16ConvolutionLayers": [
+            "/model.9/cv2/conv/Conv"
+          ],
+          "fp16LayerSelection": "exact-layer-names",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "2fb56511a193c9dfb9f167b9882ad67cdfe3a47ce3bea05c19372229fb24aea1",
+          "os": "Ubuntu 24.04.5 LTS",
+          "plugins": [],
+          "precision": "mixed-fp16-explicit-convolution-casts-v1",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "tf32": false,
+          "toolsAssemblySha256": "7a27d5e079aaee8e9d6da151365dea3ca7abd0b4578c34c286565322c3be7c9e",
+          "toolsVersion": "4.0.1-dev.20261209.3",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "2856526c0cfd97094caf2f1fdf75a42324fea20ae03739a0d7bafc7458ac917c",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 1,
+        "timingCacheInputSha256": ""
+      },
+      "cases": [
+        {
+          "fixture": "classify.00.min.json",
+          "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+          "shape": [
+            32,
+            32
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00030487776,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.47370657,
+                0.110029265,
+                0.084164515,
+                0.02423686,
+                0.023281436
+              ],
+              "expectedScores": [
+                0.47401145,
+                0.109813906,
+                0.08400435,
+                0.024224166,
+                0.023283936
+              ],
+              "actualIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ],
+              "expectedIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00030770898,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.47370657,
+                0.110029265,
+                0.084164515,
+                0.02423686,
+                0.023281436
+              ],
+              "expectedScores": [
+                0.47401428,
+                0.1098133,
+                0.08400413,
+                0.024224194,
+                0.023283632
+              ],
+              "actualIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ],
+              "expectedIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.01.opt.json",
+          "inputSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+          "shape": [
+            640,
+            640
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00035992265,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.50624466,
+                0.4403845,
+                0.015082946,
+                0.012150676,
+                0.0071610482
+              ],
+              "expectedScores": [
+                0.5063691,
+                0.44002458,
+                0.015182781,
+                0.012209112,
+                0.0072011505
+              ],
+              "actualIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ],
+              "expectedIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.0003593266,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.50624466,
+                0.4403845,
+                0.015082946,
+                0.012150676,
+                0.0071610482
+              ],
+              "expectedScores": [
+                0.50636834,
+                0.44002518,
+                0.015182773,
+                0.0122091975,
+                0.007201181
+              ],
+              "actualIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ],
+              "expectedIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.02.max.json",
+          "inputSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1",
+          "shape": [
+            2048,
+            2048
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00050902367,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.5056826,
+                0.44018513,
+                0.014634461,
+                0.012316474,
+                0.007630454
+              ],
+              "expectedScores": [
+                0.5051755,
+                0.44069415,
+                0.014641189,
+                0.012326578,
+                0.007654316
+              ],
+              "actualIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ],
+              "expectedIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.0005065501,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.5056826,
+                0.44018513,
+                0.014634461,
+                0.012316474,
+                0.007630454
+              ],
+              "expectedScores": [
+                0.5051779,
+                0.44069168,
+                0.01464126,
+                0.012326578,
+                0.007654345
+              ],
+              "actualIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ],
+              "expectedIds": [
+                654,
+                734,
+                874,
+                627,
+                656
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.03.return-min.json",
+          "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+          "shape": [
+            32,
+            32
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00030487776,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.47370657,
+                0.110029265,
+                0.084164515,
+                0.02423686,
+                0.023281436
+              ],
+              "expectedScores": [
+                0.47401145,
+                0.109813906,
+                0.08400435,
+                0.024224166,
+                0.023283936
+              ],
+              "actualIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ],
+              "expectedIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00030770898,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.47370657,
+                0.110029265,
+                0.084164515,
+                0.02423686,
+                0.023281436
+              ],
+              "expectedScores": [
+                0.47401428,
+                0.1098133,
+                0.08400413,
+                0.024224194,
+                0.023283632
+              ],
+              "actualIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ],
+              "expectedIds": [
+                675,
+                510,
+                653,
+                660,
+                585
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.04.zero.json",
+          "inputSha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c",
+          "shape": [
+            640,
+            640
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00013831258,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.10090008,
+                0.080836006,
+                0.05461811,
+                0.052826636,
+                0.041657817
+              ],
+              "expectedScores": [
+                0.10093409,
+                0.08069769,
+                0.054669276,
+                0.052892312,
+                0.041633688
+              ],
+              "actualIds": [
+                530,
+                111,
+                827,
+                644,
+                677
+              ],
+              "expectedIds": [
+                530,
+                111,
+                827,
+                644,
+                677
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00013872981,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.10090008,
+                0.080836006,
+                0.05461811,
+                0.052826636,
+                0.041657817
+              ],
+              "expectedScores": [
+                0.100933805,
+                0.080697276,
+                0.054669514,
+                0.052892465,
+                0.041633587
+              ],
+              "actualIds": [
+                530,
+                111,
+                827,
+                644,
+                677
+              ],
+              "expectedIds": [
+                530,
+                111,
+                827,
+                644,
+                677
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.10.landscape-non32.json",
+          "inputSha256": "bcfef150bcbce824480eaaa0b60b6673627c8bdd92ade6a1a13002137bb40b06",
+          "shape": [
+            35,
+            67
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.0010381341,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.3343796,
+                0.10631696,
+                0.07976568,
+                0.0569621,
+                0.041879706
+              ],
+              "expectedScores": [
+                0.33334148,
+                0.10661155,
+                0.07967022,
+                0.057148706,
+                0.041821018
+              ],
+              "actualIds": [
+                510,
+                491,
+                653,
+                675,
+                488
+              ],
+              "expectedIds": [
+                510,
+                491,
+                653,
+                675,
+                488
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.0010370314,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.3343796,
+                0.10631696,
+                0.07976568,
+                0.0569621,
+                0.041879706
+              ],
+              "expectedScores": [
+                0.33334258,
+                0.1066113,
+                0.0796695,
+                0.057149112,
+                0.041821074
+              ],
+              "actualIds": [
+                510,
+                491,
+                653,
+                675,
+                488
+              ],
+              "expectedIds": [
+                510,
+                491,
+                653,
+                675,
+                488
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.11.portrait-non32.json",
+          "inputSha256": "f1c2d699b0bf766158e32272a9309bda5bc3729f63fc72029968434ba12503d4",
+          "shape": [
+            67,
+            35
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.00014679134,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.9222748,
+                0.06477893,
+                0.0013847341,
+                0.00068861194,
+                0.00068722834
+              ],
+              "expectedScores": [
+                0.9221336,
+                0.06492572,
+                0.0013817638,
+                0.00068800896,
+                0.00068561756
+              ],
+              "actualIds": [
+                675,
+                569,
+                856,
+                734,
+                491
+              ],
+              "expectedIds": [
+                675,
+                569,
+                856,
+                734,
+                491
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00014661998,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.9222748,
+                0.06477893,
+                0.0013847341,
+                0.00068861194,
+                0.00068722834
+              ],
+              "expectedScores": [
+                0.9221338,
+                0.06492555,
+                0.0013817431,
+                0.0006879953,
+                0.0006856079
+              ],
+              "actualIds": [
+                675,
+                569,
+                856,
+                734,
+                491
+              ],
+              "expectedIds": [
+                675,
+                569,
+                856,
+                734,
+                491
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.12.white-square-non32.json",
+          "inputSha256": "792c8ccfb16f63a3b6f5d6aecad728bc6a0c1fbbe78ff56824f2836f71bb4215",
+          "shape": [
+            641,
+            641
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 9.446591E-05,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.05630945,
+                0.044951733,
+                0.043402497,
+                0.03044349,
+                0.023707278
+              ],
+              "expectedScores": [
+                0.056403916,
+                0.04488108,
+                0.043444864,
+                0.030487029,
+                0.023694204
+              ],
+              "actualIds": [
+                534,
+                844,
+                769,
+                731,
+                499
+              ],
+              "expectedIds": [
+                534,
+                844,
+                769,
+                731,
+                499
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 9.4898045E-05,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.05630945,
+                0.044951733,
+                0.043402497,
+                0.03044349,
+                0.023707278
+              ],
+              "expectedScores": [
+                0.05640435,
+                0.04488093,
+                0.04344499,
+                0.030487003,
+                0.023694271
+              ],
+              "actualIds": [
+                534,
+                844,
+                769,
+                731,
+                499
+              ],
+              "expectedIds": [
+                534,
+                844,
+                769,
+                731,
+                499
+              ]
+            }
+          ]
+        },
+        {
+          "fixture": "classify.13.noise-non32.json",
+          "inputSha256": "0935a86f57e63277efb9812b3af92acc4d04843debd576fc65a3a97126b76e3e",
+          "shape": [
+            257,
+            513
+          ],
+          "comparisons": [
+            {
+              "reference": "onnxruntime",
+              "idsEqual": true,
+              "maximumScoreError": 0.0001097098,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.05890742,
+                0.04310809,
+                0.037893537,
+                0.03770981,
+                0.035934597
+              ],
+              "expectedScores": [
+                0.05901713,
+                0.043065667,
+                0.03793936,
+                0.03769286,
+                0.03585
+              ],
+              "actualIds": [
+                78,
+                21,
+                854,
+                4,
+                852
+              ],
+              "expectedIds": [
+                78,
+                21,
+                854,
+                4,
+                852
+              ]
+            },
+            {
+              "reference": "pytorch",
+              "idsEqual": true,
+              "maximumScoreError": 0.00014720112,
+              "limit": 0.005,
+              "passed": true,
+              "actualScores": [
+                0.05890742,
+                0.04310809,
+                0.037893537,
+                0.03770981,
+                0.035934597
+              ],
+              "expectedScores": [
+                0.05905462,
+                0.043082878,
+                0.037935484,
+                0.037699576,
+                0.03584183
+              ],
+              "actualIds": [
+                78,
+                21,
+                854,
+                4,
+                852
+              ],
+              "expectedIds": [
+                78,
+                21,
+                854,
+                4,
+                852
+              ]
+            }
+          ]
+        }
+      ]
+    }
+  ],
+  "releaseGatesPromoted": false
+}

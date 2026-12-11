@@ -1,0 +1,10 @@
+{
+  "status": "passed-with-recorded-user-waiver",
+  "version": "4.0.1-dev.20261210.15",
+  "sourceCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "preReleaseGates": 22,
+  "passedPreReleaseGates": 21,
+  "waivedPreReleaseGates": 1,
+  "verifiedEvidenceReferences": 361,
+  "authorizesPublication": false
+}

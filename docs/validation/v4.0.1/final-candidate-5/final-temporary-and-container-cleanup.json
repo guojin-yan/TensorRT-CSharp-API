@@ -1,0 +1,38 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T14:47:40.8140979+08:00",
+  "container": {
+    "id": "191f55140f716f7956384364e2b7e64f91b3bf583b56e8d23f8773600c889871",
+    "name": "jyppx-trt401-linux-20261208",
+    "labelVerified": true,
+    "stopped": true,
+    "removed": true,
+    "existingUbuntuImagePreserved": true,
+    "otherContainersUnchanged": true
+  },
+  "temporaryRoots": [
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208",
+      "owner": "3e39aabdcc1d4309b5f82a400eefa6c8",
+      "ownerVerified": true,
+      "removedFiles": 16930,
+      "removedBytes": 2450478338.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5",
+      "owner": "fb07ab2f622349a4b6d0f4ac29beb524",
+      "ownerVerified": true,
+      "removedFiles": 249,
+      "removedBytes": 328162936.0,
+      "removed": true
+    }
+  ],
+  "allTaskRuntimeAssetsRemoved": true,
+  "scope": "Task-only models, ONNX, raw references, temporary Engine/Timing caches, packages, builds, dependency downloads, logs, and task container",
+  "codeAndAcceptanceEvidenceAndUserFilesPreserved": true,
+  "noCrossDriveTemporaryFoldersIntroduced": true,
+  "sharedDockerDiskCompacted": false,
+  "dockerReclamationScope": "Task writable container layer removed; existing shared Docker Desktop virtual-disk file not compacted while other tasks are active"
+}

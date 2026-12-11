@@ -1,0 +1,10 @@
+{
+  "status": "passed-expected-rejection",
+  "schemaVersion": 1,
+  "version": "4.0.1-dev.20261210.12",
+  "readinessAccepted": false,
+  "allGateStates": "24 pending",
+  "exactArtifact": "artifacts/v4.0.1/yolo26-release-gate-summary.json",
+  "message": "Required gate is pending, failed or lacks evidence: GATE-UPSTREAM-PIN",
+  "publicationAttempted": false
+}

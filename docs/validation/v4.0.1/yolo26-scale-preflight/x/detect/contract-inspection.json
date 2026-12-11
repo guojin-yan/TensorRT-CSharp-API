@@ -1,0 +1,21 @@
+{
+  "status": "passed",
+  "tasks": [
+    {
+      "task": "detect",
+      "IsCompatible": true,
+      "exactTask": true,
+      "OnnxSha256": "262eae23021ad7eb1d1e2d97fec1cd435f30456d728dc4e4af720d4c69aea375",
+      "contractSha256": "8b6bec5c6ec47ce9f8e58fee25360abf40d5286c3b2e4be0cfb83d506c3673d6",
+      "Diagnostics": [],
+      "Opsets": {
+        "": 20
+      },
+      "operatorCount": 42,
+      "maximumOutputBytes": 2404
+    }
+  ],
+  "nativeParserExecuted": false,
+  "pythonRequiredByInspector": false,
+  "canPromoteReleaseGate": false
+}

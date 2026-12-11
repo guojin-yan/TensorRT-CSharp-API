@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T07:48:45.832268+00:00",
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.13",
+  "scope": "Current completion indices, candidate13 source continuity, local documentation links, six user copies and E temporary paths; no new runtime or DocFX claim",
+  "sha256ReferencesChecked": 367,
+  "uniqueReferencedPaths": 125,
+  "productSourceFilesChecked": 940,
+  "protectedUserCopiesChecked": 6,
+  "localMarkdownLinksChecked": 50,
+  "formalPending": 24,
+  "artifactAndDocsSnapshotByteIdentical": true,
+  "releaseReadiness": "expected-rejection",
+  "remainingTemporaryEntries": 0,
+  "sourceGeneratedDirectories": [],
+  "gitDiffCheckExitCode": 0,
+  "gitTrackedChanged": 94,
+  "gitUntrackedEntries": 71,
+  "newBuildsOrDownloadsPerformed": false,
+  "errors": [],
+  "correctedStaleCurrentSourceReference": "R006 now records candidate13 hash and retains previous candidate12/10 hashes"
+}

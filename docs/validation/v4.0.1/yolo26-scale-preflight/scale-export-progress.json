@@ -1,0 +1,290 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T00:25:33.1738148+00:00",
+  "status": "onnx-checker-passed-parser-build-pending",
+  "temporary": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\scale-exports",
+  "owner": "21a236cc43824b52b9dc9ad616455239",
+  "records": [
+    {
+      "scale": "s",
+      "task": "detect",
+      "model": "yolo26s.pt",
+      "modelSha256": "646f8bc3fe0a656803d95c294f7852321748cb29d13466a1af8862e2db384a1b",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "s",
+      "task": "segment",
+      "model": "yolo26s-seg.pt",
+      "modelSha256": "3da1d83e31caec96f9300eb4064f4f62882c133c7c264d63dfe61a7c197837a4",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "s",
+      "task": "semantic",
+      "model": "yolo26s-sem.pt",
+      "modelSha256": "bc3e2152329831303de83e1af91d4b57d547e8794de8bb6edb1f2a622d1d5435",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "s",
+      "task": "depth",
+      "model": "yolo26s-depth.pt",
+      "modelSha256": "0ab8fa24504a5efa8dd8dd46870c25146ebd22508c64f5e29656e17c59bc24dd",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "s",
+      "task": "classify",
+      "model": "yolo26s-cls.pt",
+      "modelSha256": "816790029d5df3fef358f03c8144b96339d8824ee25577aeda8be0963e5c5f09",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "s",
+      "task": "pose",
+      "model": "yolo26s-pose.pt",
+      "modelSha256": "a083adb42303728ae14c4bd6bd56d80da46f82fb2564dbd6f31dcc92ea321646",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "s",
+      "task": "obb",
+      "model": "yolo26s-obb.pt",
+      "modelSha256": "38dbd72ef6804f9bbbea7ad20f486e6ca6e093c8cd9bc857207a846565bd6e0b",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "m",
+      "task": "detect",
+      "model": "yolo26m.pt",
+      "modelSha256": "401cea9ab23ad19246ff7744859816bc599f350e93c9dd30367b6f0a0745d0b7",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "m",
+      "task": "segment",
+      "model": "yolo26m-seg.pt",
+      "modelSha256": "16b636f04e8fb6a325b3370f22dc5e5535ff473e384f4d041fd28d788f6ee9f5",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "m",
+      "task": "semantic",
+      "model": "yolo26m-sem.pt",
+      "modelSha256": "3de52574cf1b18e38d32d9e51fc57135abc4f8dda37ff13ccbf44dcf99986233",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "m",
+      "task": "depth",
+      "model": "yolo26m-depth.pt",
+      "modelSha256": "c0ff310571f0f159436e95a2a4fa3f8c40e1fbf36fac66a211347bd189990165",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "m",
+      "task": "classify",
+      "model": "yolo26m-cls.pt",
+      "modelSha256": "9f6546f33a70d910e2cd6dcca5265c4617b5670b19a1f287c39e99258bade01a",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "m",
+      "task": "pose",
+      "model": "yolo26m-pose.pt",
+      "modelSha256": "2fbf16367022256a226035695c5c389384c6706e8bb8ab8fcd0e7976f05443c4",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "m",
+      "task": "obb",
+      "model": "yolo26m-obb.pt",
+      "modelSha256": "23e0630f66857cf4b87535f6e705b065f1e8a33603640b8e61ace85b75312903",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "l",
+      "task": "detect",
+      "model": "yolo26l.pt",
+      "modelSha256": "9fe3c544f2b19bebad7ea41e76d7ad3d88b7c2f10d11d24430c5311f6b32db26",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "l",
+      "task": "segment",
+      "model": "yolo26l-seg.pt",
+      "modelSha256": "636024306410afa1732692322fba57d22ea2b1c2f07613fcee131a93d7dd380c",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "l",
+      "task": "semantic",
+      "model": "yolo26l-sem.pt",
+      "modelSha256": "e4dfbd78b4bd54cbcb984aef035248af7e2559d227dc8fbf41b4f1864bc2cd21",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "l",
+      "task": "depth",
+      "model": "yolo26l-depth.pt",
+      "modelSha256": "8d6210f3d17c7633cd3fbf02436265d9006cd72a67f4b43c08e762397aa3ad7e",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "l",
+      "task": "classify",
+      "model": "yolo26l-cls.pt",
+      "modelSha256": "7a3aebb7de6f5d79f0153da627a5f68bd3d7df30e648c0fdb7f9217986ee129e",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "l",
+      "task": "pose",
+      "model": "yolo26l-pose.pt",
+      "modelSha256": "ad33da8a29ea5772318c4c980844e47b56792d2b63815ad4e8e09c078c7d1abf",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "l",
+      "task": "obb",
+      "model": "yolo26l-obb.pt",
+      "modelSha256": "8674b0c24bf68aab5eb45009e0ac3808ce432237edf8cb5c50ae2191cb263a2b",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "x",
+      "task": "detect",
+      "model": "yolo26x.pt",
+      "modelSha256": "9fdd44a31c504547ffb81d2c6d9e6dac3493c8eaa8b0398d3f43bae6c7003e92",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "x",
+      "task": "segment",
+      "model": "yolo26x-seg.pt",
+      "modelSha256": "92b3de0065766a17180d6219858717dc9d03cdce8a3ca9576c97fd75aabb64f3",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "x",
+      "task": "semantic",
+      "model": "yolo26x-sem.pt",
+      "modelSha256": "eae8ff0d95bf96863c59c40bade61037870c7a39f2c53a8c49fd1b5022ed331d",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "x",
+      "task": "depth",
+      "model": "yolo26x-depth.pt",
+      "modelSha256": "a01d5e38f66db8617720d7765ef6228343e75c49b2790fbeb10316c5b8db817c",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "x",
+      "task": "classify",
+      "model": "yolo26x-cls.pt",
+      "modelSha256": "ee88a0c71e9596cdfdbb71892725929cb4489b874d24fb581d20bffe79724386",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "x",
+      "task": "pose",
+      "model": "yolo26x-pose.pt",
+      "modelSha256": "08ed9e01d22a6f248b04f2f9992016aca9a32250b9ab57057d886a09d026700d",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    },
+    {
+      "scale": "x",
+      "task": "obb",
+      "model": "yolo26x-obb.pt",
+      "modelSha256": "d7b1d805b0ec149890efde89119ef9d60481566ec83166052c04b5d89d9e3cb7",
+      "status": "onnx-checker-passed",
+      "failure": null,
+      "modelDownloadRemoved": true,
+      "onnxRetainedForParserBuild": true
+    }
+  ],
+  "releaseGatesPromoted": false
+}

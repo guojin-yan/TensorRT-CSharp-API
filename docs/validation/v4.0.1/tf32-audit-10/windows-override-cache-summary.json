@@ -1,0 +1,22 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "defaultTf32Key": "49a8162a5027761ff7703259fd7c9e74fac2cdf2af8de13d654898072daa60b6",
+  "override0Key": "9d9d248c64390507cb9cf1279e08f8bc6a433e6048bb727c90a6dc1e28fdc0ea",
+  "override0FirstProcessHit": false,
+  "override0SecondProcessHit": true,
+  "normalTf32NamedTactics": 68,
+  "override0NamedTactics": 0,
+  "override0ReferenceStatus": "passed",
+  "timingPolicyMismatchRejected": true,
+  "defaultFp32StillHits": true,
+  "scope": "Fresh-process engine/timing compatibility and override0 observations; not TF32-enabled accuracy qualification",
+  "releaseGatesPromoted": false,
+  "precisionPolicy": {
+    "nvidiaTf32Override": "0",
+    "schemaVersion": 1,
+    "tf32Allowed": true
+  },
+  "firstProcessReport": "windows-override0-first.json",
+  "secondProcessReport": "windows-override0-second.json"
+}

@@ -8,6 +8,15 @@ internal static class RepositoryPaths
     {
         get
         {
+            string? configuredRoot = Environment.GetEnvironmentVariable("JYPPX_TEST_REPOSITORY_ROOT");
+            if (!string.IsNullOrWhiteSpace(configuredRoot))
+            {
+                string root = Path.GetFullPath(configuredRoot);
+                if (!File.Exists(Path.Combine(root, "TensorRtSharp.sln")))
+                    throw new DirectoryNotFoundException("JYPPX_TEST_REPOSITORY_ROOT does not contain TensorRtSharp.sln.");
+                return root;
+            }
+
             string directory = Directory.GetCurrentDirectory();
             while (!File.Exists(Path.Combine(directory, "TensorRtSharp.sln")))
             {

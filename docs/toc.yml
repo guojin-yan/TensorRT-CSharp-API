@@ -84,6 +84,8 @@
       href: articles/zh-cn/04-api/diagnostics/api-005-callbacks-logger-profiler-progress-debug-listener.md
     - name: 序列化、Engine Inspector 与错误边界
       href: articles/zh-cn/04-api/engine/api-006-serialization-engine-inspector-error-boundary.md
+    - name: 4.0.1：通用张量与可选 YOLO26
+      href: articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md
   - name: 安装与运行环境
     href: articles/zh-cn/05-installation/README.md
     items:

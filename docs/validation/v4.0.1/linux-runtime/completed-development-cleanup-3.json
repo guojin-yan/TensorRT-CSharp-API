@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T01:47:24.924019+00:00",
+  "ownershipScope": "Task-only container; Docker label checked by the caller; work-root GUID verified here",
+  "records": [
+    {
+      "absolutePath": "/opt/jyppx-offline-mixed-engines-2",
+      "files": 70,
+      "bytes": 175645347,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-offline-fp32-engines-2",
+      "files": 70,
+      "bytes": 158670465,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-linux-mixed-engines",
+      "files": 70,
+      "bytes": 170670308,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-linux-consumer-2",
+      "files": 38,
+      "bytes": 6758541,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-linux-core-consumer-2",
+      "files": 41,
+      "bytes": 6286185,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-offline-packages-2",
+      "files": 109,
+      "bytes": 115057570,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-offline-core-packages-2",
+      "files": 101,
+      "bytes": 114058095,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-managed-current",
+      "files": 146,
+      "bytes": 38490362,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-managed-net8",
+      "files": 184,
+      "bytes": 45730435,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-managed",
+      "files": 40,
+      "bytes": 5391332,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-source",
+      "files": 2674,
+      "bytes": 373638099,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-source-clean",
+      "files": 1018,
+      "bytes": 10221373,
+      "removed": true
+    }
+  ],
+  "currentCandidate3AndVendorRuntimePreserved": true
+}

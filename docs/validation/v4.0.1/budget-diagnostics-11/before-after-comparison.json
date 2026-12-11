@@ -1,0 +1,101 @@
+{
+  "allocationDecisionsAndErrorTypesUnchangedForAllSharedCases": true,
+  "sharedPathsCompared": 11,
+  "status": "passed",
+  "additionalConstructorPath": {
+    "Name": "tools-constructor-reservation",
+    "ExceptionType": "System.ArgumentOutOfRangeException",
+    "Code": null,
+    "Message": "Output budgets leave no space for the largest tensor 'boxes': reservedBytes=26184, MaxDeviceOutputBytes=26184. (Parameter 'options')",
+    "RequiredMessageParts": [
+      "reservedBytes=26184",
+      "MaxDeviceOutputBytes=26184",
+      "'boxes'"
+    ],
+    "ByteDiagnosticsComplete": true
+  },
+  "beforeReportSha256": "3d87eed760baadd07269d7fe0cbe2bb63787cfb9a33b4d758948e35e27a8b836",
+  "invariantAsciiNumbers": true,
+  "afterReportSha256": "7091e039c2a4e9c66df9223f00bb74e6dc0b42d1fd5500f8daf024f1b0f7815e",
+  "culture": "ar-SA",
+  "sharedPaths": [
+    {
+      "name": "tools-input-host",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "beforeComplete": false,
+      "afterComplete": true
+    },
+    {
+      "name": "tools-input-device",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "beforeComplete": false,
+      "afterComplete": true
+    },
+    {
+      "name": "tools-host-output-host",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "beforeComplete": false,
+      "afterComplete": true
+    },
+    {
+      "name": "tools-host-output-device",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "beforeComplete": false,
+      "afterComplete": true
+    },
+    {
+      "name": "tools-device-output-host",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "beforeComplete": false,
+      "afterComplete": true
+    },
+    {
+      "name": "tools-device-output-device",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "beforeComplete": false,
+      "afterComplete": true
+    },
+    {
+      "name": "core-host-input",
+      "exceptionType": "System.ArgumentOutOfRangeException",
+      "code": null,
+      "beforeComplete": false,
+      "afterComplete": true
+    },
+    {
+      "name": "core-device-input",
+      "exceptionType": "System.ArgumentOutOfRangeException",
+      "code": null,
+      "beforeComplete": false,
+      "afterComplete": true
+    },
+    {
+      "name": "core-host-output",
+      "exceptionType": "System.InvalidOperationException",
+      "code": null,
+      "beforeComplete": false,
+      "afterComplete": true
+    },
+    {
+      "name": "core-native-alignment",
+      "exceptionType": "System.InvalidOperationException",
+      "code": null,
+      "beforeComplete": false,
+      "afterComplete": true
+    },
+    {
+      "name": "tools-native-growth",
+      "exceptionType": "JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Exception",
+      "code": "ResourceLimitExceeded",
+      "beforeComplete": false,
+      "afterComplete": true
+    }
+  ],
+  "schemaVersion": 1
+}

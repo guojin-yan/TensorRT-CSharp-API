@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared",
+  "source": "D:\\Program Files\\TensorRT-10.11.0.33-cu12\\include",
+  "sourceReadOnly": true,
+  "files": [
+    {
+      "path": "NvInfer.h",
+      "sha256": "6dc36bf40cdc84a0459f4d542814622bb3ff828580b7ed770c238efba45650b5",
+      "bytes": 373305
+    },
+    {
+      "path": "NvInferImpl.h",
+      "sha256": "8997156c8a64719f2ed6daf9c8f4f241bf23b73e56d153834263958186434e69",
+      "bytes": 58544
+    },
+    {
+      "path": "NvInferLegacyDims.h",
+      "sha256": "538db6ed3dfce5fe0121e942e6a20deae21c98d8dc0832e2594acff4fc8a08ec",
+      "bytes": 4190
+    },
+    {
+      "path": "NvInferPlugin.h",
+      "sha256": "3ab7107afc15e4317a17a57b31d7d42d677091380918bfc2dc45eb4ab38570ad",
+      "bytes": 1582
+    },
+    {
+      "path": "NvInferPluginBase.h",
+      "sha256": "2e26616f0a3b9c2a9d5da43832c3cc8a856c972965491d1e3b9dbc37211f5b78",
+      "bytes": 9224
+    },
+    {
+      "path": "NvInferPluginUtils.h",
+      "sha256": "367f961bbb3126e59cfd415650d077023f4d7d697d21f3ee92fef8b1b4ec7d28",
+      "bytes": 10356
+    },
+    {
+      "path": "NvInferRuntime.h",
+      "sha256": "b0ab6bac12cc8bf9bfd6059c9eb5cd73dfa37dbc1aad1b36ecfadacd25e265ca",
+      "bytes": 232858
+    },
+    {
+      "path": "NvInferRuntimeBase.h",
+      "sha256": "39e155498ad2fd3b0d33cfe106fcc0322e077a3a2692536d8bf87c79f063374d",
+      "bytes": 27109
+    },
+    {
+      "path": "NvInferRuntimeCommon.h",
+      "sha256": "c2f97d350090f106e995bf4522a89dd19ab0c15441023408ac6bf19fe7506688",
+      "bytes": 13551
+    },
+    {
+      "path": "NvInferRuntimePlugin.h",
+      "sha256": "4759e3d5e017a93d01436e2b09b124416349e3d4dfc91d4aa9079239571f6697",
+      "bytes": 45781
+    },
+    {
+      "path": "NvInferVersion.h",
+      "sha256": "2b11cd2013891f5416ae6bd6b657f8404d6c0109eabc2da55fb5fbac387bfae1",
+      "bytes": 1885
+    },
+    {
+      "path": "NvOnnxConfig.h",
+      "sha256": "a64a532c86d5ab9e12b009541541ad54531ce39eeecdc53d7b46cb3b7954d746",
+      "bytes": 5964
+    },
+    {
+      "path": "NvOnnxParser.h",
+      "sha256": "6f43f457d2d3f97bb001605607abb72de9060a301c7d0f5212c8496b14eed1b3",
+      "bytes": 20028
+    }
+  ]
+}

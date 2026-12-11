@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T08:38:18.6003467Z",
+  "status": "passed",
+  "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-host-shapes-14",
+  "owner": "80213e0815bf4116a4a4d3df42f8dc0e",
+  "verifiedAbsolutePath": true,
+  "drive": "E",
+  "links": 0,
+  "activeTaskProcesses": 0,
+  "files": 9211,
+  "logicalBytes": 2562709358.0,
+  "retainedInputsRequired": false,
+  "sharedSdkOrNugetCacheIncluded": false
+}

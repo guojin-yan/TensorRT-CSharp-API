@@ -1,0 +1,169 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T10:15:43.6247483+00:00",
+  "owner": "02f9a59994774d2d840b266850c87472",
+  "paths": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\candidate\\consumer-core",
+      "owner": "02f9a59994774d2d840b266850c87472",
+      "files": 41,
+      "logicalBytes": 5656411.0,
+      "reparsePoints": 0,
+      "completed": "Windows package/GPU/documentation checks; corresponding feeds/evidence preserved"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\candidate\\consumer-tools",
+      "owner": "02f9a59994774d2d840b266850c87472",
+      "files": 46,
+      "logicalBytes": 6488675.0,
+      "reparsePoints": 0,
+      "completed": "Windows package/GPU/documentation checks; corresponding feeds/evidence preserved"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\candidate\\consumer-packages-core",
+      "owner": "02f9a59994774d2d840b266850c87472",
+      "files": 103,
+      "logicalBytes": 113290919.0,
+      "reparsePoints": 0,
+      "completed": "Windows package/GPU/documentation checks; corresponding feeds/evidence preserved"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\candidate\\consumer-packages-tools",
+      "owner": "02f9a59994774d2d840b266850c87472",
+      "files": 111,
+      "logicalBytes": 114455123.0,
+      "reparsePoints": 0,
+      "completed": "Windows package/GPU/documentation checks; corresponding feeds/evidence preserved"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\windows-assets",
+      "owner": "02f9a59994774d2d840b266850c87472",
+      "files": 1,
+      "logicalBytes": 1190912.0,
+      "reparsePoints": 0,
+      "completed": "Windows package/GPU/documentation checks; corresponding feeds/evidence preserved"
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\windows-official-cache",
+      "owner": "02f9a59994774d2d840b266850c87472",
+      "files": 22,
+      "logicalBytes": 38104217.0,
+      "reparsePoints": 0,
+      "completed": "Windows package/GPU/documentation checks; corresponding feeds/evidence preserved"
+    }
+  ],
+  "managedOutputSha256": [
+    {
+      "name": "JYPPX.CudaSharp.dll",
+      "sha256": "e05a4376d828f6c61e65d8dc0aa380a6e2cfe1824ce8571ef6b2466600f471ab"
+    },
+    {
+      "name": "JYPPX.Shared.dll",
+      "sha256": "a903614e5cccd9560ec0225c9097b48b76dd7fedd0298f2d1f6c1bc003bc922d"
+    },
+    {
+      "name": "JYPPX.TensorRtSharp.dll",
+      "sha256": "736299d89cb452f866283ed424d7ddb600528e930c06f954d5eccbbbdcccb0c6"
+    },
+    {
+      "name": "JYPPX.TensorRtSharp.Tools.dll",
+      "sha256": "1bd69064d2cacd553f1a33e76f71a12c622ff8d41885db006e9ed617908e0a5a"
+    },
+    {
+      "name": "V401.PackageConsumer.dll",
+      "sha256": "832e5462957b738b8f34d062d215bb74e01bbd5b9f7e0e12c6c781c66ee5fbd7"
+    }
+  ],
+  "hostSourceHashes": [
+    {
+      "name": "CacheInitializationFixture.cs",
+      "sha256": "4a48b3c1d5831bc067209718fab9a1acf085ee447795d0bf70fee970187099aa"
+    },
+    {
+      "name": "CacheInitializationOrderChecks.cs",
+      "sha256": "a00d83741e8ed5185c3eab53a4ccd4cba13e61197fafca527dbc8c9009e86dfa"
+    },
+    {
+      "name": "CacheMatrix.cs",
+      "sha256": "4b3af50add7e668b6ef609af9aedf3e86a69a69ff25e1f0033c05d464b5572b4"
+    },
+    {
+      "name": "ClassificationPrecisionSweep.cs",
+      "sha256": "fedda1ff98e99de0527d2e06211796d7bcd782aded600acead294ca53191c970"
+    },
+    {
+      "name": "OfflineConsumerChecks.cs",
+      "sha256": "1496152aabf4db3afa9044cc0e97db7cc7fcc741620937b10ca9790283af390e"
+    },
+    {
+      "name": "PerformanceMatrix.cs",
+      "sha256": "d1afc1006b49edbbc95d657d087e129c6837993d978ce8aea9317652938906ad"
+    },
+    {
+      "name": "Program.cs",
+      "sha256": "a9b947e6e92bf566f0312ee549015095c2d61d9b8a74e752319978f1d068ac9d"
+    },
+    {
+      "name": "PublicSessionSoak.cs",
+      "sha256": "0a49f51824a22803cea16b81950fef960757d42704b00ebb5ef140a932819e60"
+    },
+    {
+      "name": "RuntimeChecks.cs",
+      "sha256": "1f8eda544c7f798984c773a96e334b23ca3b3dd9dc4107ca38617ca7f8bc1eca"
+    },
+    {
+      "name": "RuntimeSoak.cs",
+      "sha256": "0c32f3b45a0120aadd3fc45147989355e63df10bb565286271117cdc835c7542"
+    },
+    {
+      "name": "SessionLifecycleChecks.cs",
+      "sha256": "04b4516c92bc8899391ade8624a1ddcc88cc5931eb0192c11181d3c9a2c4187a"
+    },
+    {
+      "name": "TaskPrecisionSweep.cs",
+      "sha256": "0c48e49f5b4cdcf76963c3d4d74851f62a5c5fbb60180b9d1de8c74197daee97"
+    }
+  ],
+  "windowsRuntimeReports": [
+    {
+      "file": "windows-consumer-isolation.json",
+      "sha256": "abb9819233f9a409b4a1a0ab3c7d3a12e909cf9a383d4757ed1fa1ffd6a3d092"
+    },
+    {
+      "file": "windows-core-diagnostic-probe.json",
+      "sha256": "d4275c48dd0f3e4a46120c2279af07c2457f11505c283ebe13479e5aa1c1ff22"
+    },
+    {
+      "file": "windows-core-numeric.json",
+      "sha256": "4263836b9b2a6e6e56427f418a8c25386d1aa9049f2c885b36bd2474f3574fea"
+    },
+    {
+      "file": "windows-corrupt-readonly.json",
+      "sha256": "1828d2308ce8c9366bc5b26ed30dc190244b5e48a5bec050f1344e2666ae3c6a"
+    },
+    {
+      "file": "windows-corruption-fixture.json",
+      "sha256": "a5206e011b7023dc16d91fd011becaf9c98da49833e401efe22194fdcfe6ba8c"
+    },
+    {
+      "file": "windows-detect-fp32-cold.json",
+      "sha256": "047d62b0bb43e00cb1b60fa86533d3dabd23becbf443af5ca1393c3034951e09"
+    },
+    {
+      "file": "windows-detect-fp32-hit.json",
+      "sha256": "4d240985f8d6e83e618a5142ee5bf0e7ee1f9ac0ae883fb5f89ac1d7f908861b"
+    },
+    {
+      "file": "windows-detect-tf32-cold.json",
+      "sha256": "5d9c3da10056a1dfdf96a9064b7f924d02a7c69dfd2f99d9895edb3c1b2f3e59"
+    },
+    {
+      "file": "windows-fingerprint-readonly.json",
+      "sha256": "b17d43d05e447172c25af5e6ddbf38e96c439d7b4632497e0d46282e568a788b"
+    },
+    {
+      "file": "windows-repair.json",
+      "sha256": "f7da552f2cfc461e5c2a559b069b2ecd98852b702d4be9dfbc0be35cd1a4a051"
+    }
+  ]
+}

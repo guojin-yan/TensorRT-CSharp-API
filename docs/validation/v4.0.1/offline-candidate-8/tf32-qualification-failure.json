@@ -1,0 +1,448 @@
+{
+  "schemaVersion": 1,
+  "candidateVersion": "4.0.1-dev.20261209.8",
+  "task": "detect",
+  "precision": "TF32 allowed",
+  "status": "failed-accuracy",
+  "onnxSha256": "1a5f6d642d9fa53c2d526e59a4ddf073236385e0148a46ce752ff974c3986189",
+  "tf32CacheKey": "af16f563a62b95146cefd5080c0934893adb7f6a9cdca3938d49fc915848a9c3",
+  "fp32CacheKey": "50d15a929782c724a2f16563e66fe324d3ed4c483387ff55b90c79566ee021cf",
+  "inspectorSha256": "c38cdd4c43506175b08a7ff77832d6c45c6b8c0e9dfe0c3ef4d43a0549ebdefd",
+  "tf32TacticLayers": [
+    {
+      "index": 5,
+      "name": "/model.0/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x32_stage1_warpsize4x1x1_g1_tensor16x8x8_aligna4_alignc4"
+    },
+    {
+      "index": 8,
+      "name": "/model.1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 12,
+      "name": "/model.2/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc4"
+    },
+    {
+      "index": 16,
+      "name": "/model.2/m.0/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 18,
+      "name": "/model.2/m.0/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x32_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc4"
+    },
+    {
+      "index": 22,
+      "name": "/model.2/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x32x64_stage1_warpsize4x1x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 26,
+      "name": "/model.3/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x32x16_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 28,
+      "name": "/model.4/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x32x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 30,
+      "name": "/model.4/m.0/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x32_stage1_warpsize4x1x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 32,
+      "name": "/model.4/m.0/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x32x16_stage1_warpsize4x1x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 36,
+      "name": "/model.4/cv2/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm80_xmma_gemm_f32f32_tf32f32_f32_tn_n_tilesize64x128x16_stage4_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 42,
+      "name": "/model.6/cv1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm80_xmma_gemm_f32f32_tf32f32_f32_tn_n_tilesize128x64x16_stage6_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 44,
+      "name": "/model.6/m.0/cv2/conv/Conv || /model.6/m.0/cv1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x32x64_stage4_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 46,
+      "name": "/model.6/m.0/m/m.0/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 48,
+      "name": "/model.6/m.0/m/m.0/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 50,
+      "name": "/model.6/m.0/m/m.1/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 52,
+      "name": "/model.6/m.0/m/m.1/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 55,
+      "name": "/model.6/m.0/cv3/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x32_stage1_warpsize4x1x1_g1_tensor16x8x8_aligna8_alignc8"
+    },
+    {
+      "index": 61,
+      "name": "/model.6/cv2/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm80_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize128x64x16_stage6_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 67,
+      "name": "/model.8/cv1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_tn_n_tilesize64x64x64_stage3_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 71,
+      "name": "/model.8/m.0/cv2/conv/Conv || /model.8/m.0/cv1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x32x64_stage4_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 75,
+      "name": "/model.8/m.0/m/m.0/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc4"
+    },
+    {
+      "index": 77,
+      "name": "/model.8/m.0/m/m.0/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc4"
+    },
+    {
+      "index": 79,
+      "name": "/model.8/m.0/m/m.1/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc4"
+    },
+    {
+      "index": 81,
+      "name": "/model.8/m.0/m/m.1/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc4"
+    },
+    {
+      "index": 87,
+      "name": "/model.8/m.0/cv3/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm80_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x32x64_stage4_warpsize2x1x2_tensor16x8x8"
+    },
+    {
+      "index": 93,
+      "name": "/model.8/cv2/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x64x64_stage3_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 97,
+      "name": "/model.9/cv1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm80_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize32x32x64_stage3_warpsize2x1x2_tensor16x8x8"
+    },
+    {
+      "index": 106,
+      "name": "/model.9/cv2/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x64x64_stage3_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 110,
+      "name": "/model.10/cv1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_tn_n_tilesize64x64x64_stage3_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 120,
+      "name": "/model_10/m/m_0/attn/MatMul_myl117_1",
+      "type": "gemm",
+      "tactic": "sm80_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x128x16_stage4_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 123,
+      "name": "/model_10/m/m_0/attn/MatMul_1_myl117_4",
+      "type": "gemm",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x32x64_stage4_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 140,
+      "name": "/model.13/cv1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize128x64x32_stage4_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 142,
+      "name": "/model.13/m.0/cv2/conv/Conv || /model.13/m.0/cv1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x32x64_stage4_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 144,
+      "name": "/model.13/m.0/m/m.0/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 146,
+      "name": "/model.13/m.0/m/m.0/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 148,
+      "name": "/model.13/m.0/m/m.1/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 150,
+      "name": "/model.13/m.0/m/m.1/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 153,
+      "name": "/model.13/m.0/cv3/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x32_stage1_warpsize4x1x1_g1_tensor16x8x8_aligna8_alignc8"
+    },
+    {
+      "index": 159,
+      "name": "/model.13/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_f32f32_tf32f32_f32_nhwckrsc_nchw_tilesize128x128x16_stage4_warpsize2x2x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 166,
+      "name": "/model.16/cv1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize128x64x32_stage4_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 172,
+      "name": "/model.16/m.0/m/m.0/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 174,
+      "name": "/model.16/m.0/m/m.0/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 176,
+      "name": "/model.16/m.0/m/m.1/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 178,
+      "name": "/model.16/m.0/m/m.1/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 183,
+      "name": "/model.16/m.0/cv3/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x32x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc4"
+    },
+    {
+      "index": 189,
+      "name": "/model.16/cv2/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize256x64x32_stage2_warpsize4x1x1_tensor16x8x8"
+    },
+    {
+      "index": 191,
+      "name": "/model.17/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 196,
+      "name": "/model.19/cv1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm80_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize128x64x16_stage6_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 198,
+      "name": "/model.19/m.0/cv2/conv/Conv || /model.19/m.0/cv1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x32x64_stage4_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 200,
+      "name": "/model.19/m.0/m/m.0/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 202,
+      "name": "/model.19/m.0/m/m.0/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 204,
+      "name": "/model.19/m.0/m/m.1/cv1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 206,
+      "name": "/model.19/m.0/m/m.1/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 209,
+      "name": "/model.19/m.0/cv3/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x32_stage1_warpsize4x1x1_g1_tensor16x8x8_aligna8_alignc8"
+    },
+    {
+      "index": 215,
+      "name": "/model.19/cv2/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_f32f32_tf32f32_f32_nhwckrsc_nchw_tilesize128x128x16_stage4_warpsize2x2x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 240,
+      "name": "/model_22/m_0/m_0_1/attn/MatMul_myl232_1",
+      "type": "gemm",
+      "tactic": "sm80_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x128x16_stage4_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 243,
+      "name": "/model_22/m_0/m_0_1/attn/MatMul_1_myl232_4",
+      "type": "gemm",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x32x64_stage4_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 246,
+      "name": "/model.23/one2one_cv2.0/one2one_cv2.0.0/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 249,
+      "name": "/model.23/one2one_cv2.0/one2one_cv2.0.1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x16x64_stage1_warpsize4x1x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 250,
+      "name": "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_wo_smem_f32f32_tf32f32_f32_nhwckrsc_nhwc_tilesize128x32x64_stage1_warpsize4x1x1_g1_tensor16x8x8_alignc8"
+    },
+    {
+      "index": 256,
+      "name": "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_f32f32_tf32f32_f32_nhwckrsc_nchw_tilesize128x128x16_stage4_warpsize2x2x1_g1_tensor16x8x8"
+    },
+    {
+      "index": 260,
+      "name": "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_tn_n_tilesize128x128x16_stage3_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 264,
+      "name": "/model.23/one2one_cv3.0/one2one_cv3.0.2/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_f32f32_tf32f32_f32_nhwckrsc_nchw_tilesize128x128x16_stage4_warpsize2x2x1_g1_tensor16x8x8_simple_t1r1s1"
+    },
+    {
+      "index": 272,
+      "name": "/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/conv/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_f32f32_tf32f32_f32_nchwkrsc_nchw_tilesize128x64x16_stage2_warpsize2x2x1_g1_tensor16x8x8_simple_t1r1s1_aligna4_alignc4"
+    },
+    {
+      "index": 284,
+      "name": "/model.22/m.0/m.0.1/ffn/ffn.0/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x64x64_stage3_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 289,
+      "name": "/model.22/m.0/m.0.1/ffn/ffn.1/conv/Conv + /model.22/m.0/m.0.1/Add_1",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_tn_n_tilesize64x32x64_stage4_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 293,
+      "name": "/model.22/cv2/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_nn_n_tilesize64x64x64_stage3_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 307,
+      "name": "/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_tn_n_tilesize64x32x64_stage4_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 319,
+      "name": "/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/conv/Conv",
+      "type": "CaskGemmConvolution",
+      "tactic": "sm86_xmma_gemm_f32f32_tf32f32_f32_tn_n_tilesize64x64x64_stage3_warpsize2x2x1_tensor16x8x8"
+    },
+    {
+      "index": 323,
+      "name": "/model.23/one2one_cv3.2/one2one_cv3.2.2/Conv",
+      "type": "CaskConvolution",
+      "tactic": "sm80_xmma_fprop_implicit_gemm_indexed_f32f32_tf32f32_f32_nhwckrsc_nchw_tilesize128x128x16_stage4_warpsize2x2x1_g1_tensor16x8x8"
+    }
+  ],
+  "scoreAbsoluteErrorLimit": 0.001,
+  "observedMaximumScoreAbsoluteError": 0.002459287643432617,
+  "minimumBoxIoU": 0.9990982986748247,
+  "failingFixture": "detect.01.opt.json",
+  "comparison": "ORT first; direct .pt comparison for this failing fixture was not reached",
+  "allNineTf32FixturesCompleted": false,
+  "thresholdsUnchanged": true,
+  "defaultFp32DisablesTf32": true,
+  "releaseGatesPromoted": false
+}

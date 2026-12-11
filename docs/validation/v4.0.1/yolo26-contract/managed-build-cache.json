@@ -1,0 +1,16 @@
+{
+  "status": "passed",
+  "tasks": [
+    {
+      "task": "detect",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "9626a7146f167c453701280a83f514afb59eea7bf5d318683dd1f2ae9671a88f",
+      "EngineSha256": "5b41a75e0a6a0ff158b3f2f4ad88a948945442fe10d1db79c55e4294d3b0634a",
+      "RuntimeEligible": true,
+      "accuracyValidated": false
+    }
+  ],
+  "canPromoteReleaseGate": false
+}

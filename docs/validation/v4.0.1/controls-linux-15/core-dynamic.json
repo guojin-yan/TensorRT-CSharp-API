@@ -1,0 +1,272 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-10T10:41:02.4317844+00:00",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "tensorRt": "10.11.0",
+  "model": "data-dependent-nonzero",
+  "engineSha256": "470c8c142e231ad8095bdd49374a35afb0a45d1ca0c5835da1280f6cbd5be27c",
+  "cases": [
+    {
+      "inputLength": 8,
+      "actualShape": [
+        1,
+        3
+      ],
+      "count": 3,
+      "AllocationCount": 1,
+      "ReuseCount": 0,
+      "LiveAllocationBytes": 1023,
+      "PeakLiveAllocationBytes": 1023,
+      "exact": true
+    },
+    {
+      "inputLength": 32,
+      "actualShape": [
+        1,
+        11
+      ],
+      "count": 11,
+      "AllocationCount": 1,
+      "ReuseCount": 1,
+      "LiveAllocationBytes": 1023,
+      "PeakLiveAllocationBytes": 1023,
+      "exact": true
+    },
+    {
+      "inputLength": 1024,
+      "actualShape": [
+        1,
+        341
+      ],
+      "count": 341,
+      "AllocationCount": 2,
+      "ReuseCount": 1,
+      "LiveAllocationBytes": 4607,
+      "PeakLiveAllocationBytes": 5630,
+      "exact": true
+    },
+    {
+      "inputLength": 8,
+      "actualShape": [
+        1,
+        3
+      ],
+      "count": 3,
+      "AllocationCount": 2,
+      "ReuseCount": 2,
+      "LiveAllocationBytes": 4607,
+      "PeakLiveAllocationBytes": 5630,
+      "exact": true
+    },
+    {
+      "inputLength": 8,
+      "actualShape": [
+        1,
+        0
+      ],
+      "count": 0,
+      "AllocationCount": 2,
+      "ReuseCount": 3,
+      "LiveAllocationBytes": 4607,
+      "PeakLiveAllocationBytes": 5630,
+      "exact": true
+    }
+  ],
+  "nativeOwnedReadbackPassed": true,
+  "priorResultsSurviveDispose": true,
+  "steadyIterations": 1000,
+  "steadyLiveBytes": 4607,
+  "steadyAllocationCount": 2,
+  "validationFailures": {
+    "missingDuplicateUnknownInputs": "passed",
+    "dtype": "passed",
+    "profile": "passed",
+    "inputBudget": "passed",
+    "hostBudgetBeforeResultAllocation": "passed",
+    "deviceBudgetIncludingPadding": "passed",
+    "faultedSessionRejection": "passed"
+  },
+  "affinity": {
+    "status": "passed",
+    "sameDeviceDifferentContextRejected": true,
+    "validRunAfterRejection": true,
+    "disposeRestoresCallerContext": true,
+    "secondPhysicalDeviceTestExecuted": false,
+    "availablePhysicalDevices": 1
+  },
+  "concurrency": {
+    "status": "passed",
+    "actualGpuWorkBlocked": true,
+    "concurrentRunRejected": true,
+    "disposeWaitedForRun": true,
+    "completedOutputExact": true,
+    "postDisposeLiveBytes": 0
+  },
+  "borrowed": {
+    "status": "passed",
+    "runs": [
+      {
+        "length": 8,
+        "exact": true,
+        "producerStreamNotManuallySynchronized": true
+      },
+      {
+        "length": 32,
+        "exact": true,
+        "producerStreamNotManuallySynchronized": true
+      },
+      {
+        "length": 1024,
+        "exact": true,
+        "producerStreamNotManuallySynchronized": true
+      },
+      {
+        "length": 8,
+        "exact": true,
+        "producerStreamNotManuallySynchronized": true
+      }
+    ],
+    "missingAndDuplicateRejected": true,
+    "dtypeAndCapacityRejected": true,
+    "disposedInputsAndStreamsRejected": true,
+    "capturingStreamRejected": true,
+    "unifiedMemoryRejected": true,
+    "foreignContexts": {
+      "status": "passed",
+      "sameDeviceForeignMemoryRejected": true,
+      "sameDeviceForeignStreamRejected": true,
+      "sessionUsableAfterRejection": true,
+      "secondPhysicalDeviceTestExecuted": false,
+      "availablePhysicalDevices": 1
+    },
+    "callerMemoryAndStreamRemainUsable": true
+  },
+  "borrowedLifetime": {
+    "status": "passed",
+    "disposedCallerMemoryAndStreamWhileRunActive": true,
+    "actualGpuWorkBlocked": true,
+    "independentResultExact": true,
+    "postDisposeLiveOutputBytes": 0
+  },
+  "typedControls": {
+    "uint8": "passed",
+    "int32": "passed",
+    "float32Scalar": "passed",
+    "repeatedRuns": 2,
+    "dynamicReadback": true,
+    "borrowedDeviceEquivalent": true
+  },
+  "namedNumeric": {
+    "status": "passed",
+    "lengths": [
+      1,
+      2,
+      8,
+      1
+    ],
+    "inputOrder": [
+      "right",
+      "left"
+    ],
+    "exact": true,
+    "outputCount": 2,
+    "mixed": {
+      "status": "passed",
+      "runs": [
+        {
+          "length": 1,
+          "host": "left",
+          "device": "right",
+          "exact": true,
+          "queuedProducerNotManuallySynchronized": true
+        },
+        {
+          "length": 1,
+          "host": "right",
+          "device": "left",
+          "exact": true,
+          "queuedProducerNotManuallySynchronized": true
+        },
+        {
+          "length": 2,
+          "host": "left",
+          "device": "right",
+          "exact": true,
+          "queuedProducerNotManuallySynchronized": true
+        },
+        {
+          "length": 2,
+          "host": "right",
+          "device": "left",
+          "exact": true,
+          "queuedProducerNotManuallySynchronized": true
+        },
+        {
+          "length": 8,
+          "host": "left",
+          "device": "right",
+          "exact": true,
+          "queuedProducerNotManuallySynchronized": true
+        },
+        {
+          "length": 8,
+          "host": "right",
+          "device": "left",
+          "exact": true,
+          "queuedProducerNotManuallySynchronized": true
+        },
+        {
+          "length": 1,
+          "host": "left",
+          "device": "right",
+          "exact": true,
+          "queuedProducerNotManuallySynchronized": true
+        },
+        {
+          "length": 1,
+          "host": "right",
+          "device": "left",
+          "exact": true,
+          "queuedProducerNotManuallySynchronized": true
+        }
+      ],
+      "negativeCases": 10,
+      "combinedBudgetBoundaryBytes": 32,
+      "budgetRejectionBeforeEnqueue": true,
+      "recoveryAfterRejection": true,
+      "emptyListsEquivalent": true,
+      "callerResourcesPreserved": true,
+      "postDisposeLiveBytes": 0,
+      "affinity": {
+        "status": "passed",
+        "sessionMemoryStreamMismatchBeforeUpload": true,
+        "secondPhysicalDeviceTestExecuted": false,
+        "availablePhysicalDevices": 1
+      },
+      "lifetime": {
+        "status": "passed",
+        "actualGpuWorkBlocked": true,
+        "wrappersDisposedDuringRun": true,
+        "concurrentRunRejected": true,
+        "concurrentDisposeWaited": true,
+        "independentResultsExactAfterDispose": true,
+        "liveOutputBytes": 0
+      }
+    },
+    "hostAndDeviceEquivalent": true,
+    "queuedH2DOnCallerStream": true,
+    "callerResourcesSurviveSessionDispose": true
+  },
+  "engineLeasePassed": true,
+  "AllocationCount": 2,
+  "ReleaseCount": 2,
+  "LiveAllocationCount": 0,
+  "LiveAllocationBytes": 0,
+  "callbackCounts": {
+    "Synchronous": 0,
+    "Asynchronous": 1005,
+    "NondefaultAsyncStreams": 1005
+  },
+  "fullOwnershipGatePassed": false
+}

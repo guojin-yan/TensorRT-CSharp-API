@@ -1,0 +1,181 @@
+{
+  "schemaVersion": 1,
+  "logs": [
+    {
+      "path": "api-wrapper.log",
+      "sizeBytes": 129,
+      "sha256": "25c45a6f26372df6b6dafbaa88de77410b4e159c301d2bcd057dafbe4e969a6a"
+    },
+    {
+      "path": "candidate13-pack.log",
+      "sizeBytes": 79,
+      "sha256": "84c86e7c72f3c948b5acb9e2bba9f031c517716bbe3ecd191c733311e6afb935"
+    },
+    {
+      "path": "consumers-build.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "launcher-build.log",
+      "sizeBytes": 408,
+      "sha256": "1f5f8812d8a1ccb9785a81e5ac7f9038205ce38aa934ac850542ce6eeb3af4a4"
+    },
+    {
+      "path": "loader-diagnostics.log",
+      "sizeBytes": 4781,
+      "sha256": "84293e24d20aedc332fffa99216e0086c6cebcd5986d9bb042af262b6161f51c"
+    },
+    {
+      "path": "loader-hook-build.log",
+      "sizeBytes": 385,
+      "sha256": "b4ba372898e54f55a67ab17d62a8597eb9b7a612d8a5ae0b82d85fb96973e497"
+    },
+    {
+      "path": "managed-build.log",
+      "sizeBytes": 1945,
+      "sha256": "ab90b9655ccf709af807a074bf4968e18e0796c6e9b20299f01517822bc5978b"
+    },
+    {
+      "path": "Microsoft.NET.Workload_12396_20261210_153511_577.log",
+      "sizeBytes": 1208,
+      "sha256": "4d7f5ecd45249a11675846f5f879bbeb4d9d65907ae304a74dd706ba7a5a3fd6"
+    },
+    {
+      "path": "Microsoft.NET.Workload_18168_20261210_153156_706.log",
+      "sizeBytes": 1076,
+      "sha256": "4637aae19f077ee64bf846c43d6d3337747820ddc013e6a840ee9e6068a7ae99"
+    },
+    {
+      "path": "Microsoft.NET.Workload_25400_20261210_152711_894.log",
+      "sizeBytes": 1067,
+      "sha256": "ba61d86a973f235f7cbe718c57261789274b5096732385fbe2155387fb5126f7"
+    },
+    {
+      "path": "Microsoft.NET.Workload_25996_20261210_153148_146.log",
+      "sizeBytes": 1075,
+      "sha256": "d077775c7e7f12e8203705d21d8bee689e87bb2b0daf5b64e519f85c314a1c83"
+    },
+    {
+      "path": "Microsoft.NET.Workload_26040_20261210_153239_498.log",
+      "sizeBytes": 1058,
+      "sha256": "a66a7a6661069b0c2d1fefb070be84508c5576d099128021a9f2729c4202f8e0"
+    },
+    {
+      "path": "Microsoft.NET.Workload_29440_20261210_153347_764.log",
+      "sizeBytes": 1028,
+      "sha256": "14866396d6ffc8849ca6f6de834315541514815b5abed92a456f4cb1d2e46e12"
+    },
+    {
+      "path": "Microsoft.NET.Workload_7316_20261210_143411_626.log",
+      "sizeBytes": 1183,
+      "sha256": "fb910a50d0799da7e910fa4e8d277aed47d9dae027c9e68a2f43977188f94529"
+    },
+    {
+      "path": "Microsoft.NET.Workload_7316_20261210_143411_732.log",
+      "sizeBytes": 2113,
+      "sha256": "52ee3f131e1066cf3dd168a55b6c881263dbfb45b431f18edb611c2a5db7e7de"
+    },
+    {
+      "path": "Microsoft.NET.Workload_7316_20261210_143411_732_94d7365c9a10c514fc1f7ce99b2928cf-x64_AdminInstall.log",
+      "sizeBytes": 83062,
+      "sha256": "3b6c26f28c3b153c73626e5618f3a78a6b6eeb71260bf56d4944611a37f3ff70"
+    },
+    {
+      "path": "native-build.log",
+      "sizeBytes": 123417,
+      "sha256": "a7b67bdb87f82b1ab52bd83416bc82ab30a27e655fdf8ca9cce2f0f84a17e5f5"
+    },
+    {
+      "path": "native-configure.log",
+      "sizeBytes": 1515,
+      "sha256": "45e1034fff3e7fc954a2d0290a2b52f1941d1743a1ffb7238bd0b588c3e37ee8"
+    },
+    {
+      "path": "native-faults-build.log",
+      "sizeBytes": 125314,
+      "sha256": "b9f6907bd81c06268d753de0845dde3612bd60f5812228867c72c528e672952a"
+    },
+    {
+      "path": "native-faults-configure.log",
+      "sizeBytes": 1449,
+      "sha256": "a1f92402826650ab624315f0ba477d31a1cdae60ea7a0fdbcd3dd9cb367c78bc"
+    },
+    {
+      "path": "native-label-correction.log",
+      "sizeBytes": 723,
+      "sha256": "cdb966ebd1a9c98cc107db069ee17717f522664ca6ca323052baffff252719e4"
+    },
+    {
+      "path": "native-label-rebuild.log",
+      "sizeBytes": 1006,
+      "sha256": "01ff72066d6a3005d80d83b88ce4cf6ff111252ad654a2225a1c24d7a11ebbc1"
+    },
+    {
+      "path": "package-core-dynamic.log",
+      "sizeBytes": 7008,
+      "sha256": "c33496b93036c9e01833490c508eabad39cd9f059f6c349c7567afee7368ad09"
+    },
+    {
+      "path": "package-core-mixed.log",
+      "sizeBytes": 2462,
+      "sha256": "75fedc1c9adbf3e0ef4516d4e9e97de175d57c131e3bdad5d33a8b9a42ef6c7e"
+    },
+    {
+      "path": "package-core-numeric.log",
+      "sizeBytes": 4570,
+      "sha256": "6ee77db03ea7b1f7085616ed0f8d5ed906065209d158848cd09daf435a640523"
+    },
+    {
+      "path": "package-tools-budget.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "package-tools-recovery.log",
+      "sizeBytes": 0,
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "path": "quality-build.log",
+      "sizeBytes": 386,
+      "sha256": "e1fb3ba222e0b749448ebdd9035fc756b2b141dc416a6dd6509d9df843b118a8"
+    },
+    {
+      "path": "quality-runtime.log",
+      "sizeBytes": 493,
+      "sha256": "c3552c615030d97907cd51ffa674373f585a1bf06b1206ecc46565174832affc"
+    },
+    {
+      "path": "runtime-dll-directory.log",
+      "sizeBytes": 1120,
+      "sha256": "8532b34c4cf2af0acb0efcac09b74d76c43bd6534030293ccf0ed94452c7079b"
+    },
+    {
+      "path": "runtime-libcwd.log",
+      "sizeBytes": 1120,
+      "sha256": "8532b34c4cf2af0acb0efcac09b74d76c43bd6534030293ccf0ed94452c7079b"
+    },
+    {
+      "path": "source-dynamic-runtime.log",
+      "sizeBytes": 7008,
+      "sha256": "543d53d29ae775ebc229e45122f98c5baf15a74e893385982db1a29dffe7b817"
+    },
+    {
+      "path": "source-mixed-configured-loader.log",
+      "sizeBytes": 2462,
+      "sha256": "75fedc1c9adbf3e0ef4516d4e9e97de175d57c131e3bdad5d33a8b9a42ef6c7e"
+    },
+    {
+      "path": "source-mixed-runtime-retry.log",
+      "sizeBytes": 1120,
+      "sha256": "8532b34c4cf2af0acb0efcac09b74d76c43bd6534030293ccf0ed94452c7079b"
+    },
+    {
+      "path": "source-mixed-runtime.log",
+      "sizeBytes": 1120,
+      "sha256": "8532b34c4cf2af0acb0efcac09b74d76c43bd6534030293ccf0ed94452c7079b"
+    }
+  ],
+  "purpose": "Completed raw build/test/loader logs are removed after preserving outcomes and hashes; failures remain in structured loader evidence"
+}

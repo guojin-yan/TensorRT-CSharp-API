@@ -1,0 +1,328 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T14:00:34.980419+00:00",
+  "checkedLinks": 57,
+  "files": [
+    {
+      "path": "applications/YoloVision/README.md",
+      "sha256": "4df77c95468faeb0b9bf22805b28ae59dd866c6d3ba6734d0d00bc89f0e4b6f0"
+    },
+    {
+      "path": "applications/YoloVision/README.zh-CN.md",
+      "sha256": "5ad78b59badf97bf4e81810b5ab64329fabe4c4708528b3675092638c289a494"
+    },
+    {
+      "path": "docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "sha256": "0b4d743da4c611aa10e8eb7df9ec812aac66c670d9908580b4121744f046c3a6"
+    },
+    {
+      "path": "docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "sha256": "f6b60a4e0d80333242a892fb9286b98a1c11effb8d8b9fdaccb88079a1a90ff5"
+    },
+    {
+      "path": "docs/validation/v4.0.1/api-baseline-10/README.md",
+      "sha256": "a6ab6b10ff2790c7cf5a412bc6350f9333ea6f5845868b3fb4d4d6f27a376747"
+    },
+    {
+      "path": "docs/validation/v4.0.1/README.md",
+      "sha256": "679875ee34cf600dd8aa6e2326be1fc08c2710f5a3d006f742a0b37a20904aa5"
+    },
+    {
+      "path": "docs/releases/4.0.1-unreleased.md",
+      "sha256": "12536960921bd2ca7b6d3e4796743bf4058c4c39d6ea50065fd072e4ee6bcaf4"
+    },
+    {
+      "path": "eng/README.md",
+      "sha256": "d838a1436068f60d6fc321f3741b0dff69e07d72b5e08688fae993a0d328bf77"
+    }
+  ],
+  "links": [
+    {
+      "source": "applications/YoloVision/README.md",
+      "target": "README.zh-CN.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.md",
+      "target": "../../docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.md",
+      "target": "../../docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.md",
+      "target": "../../docs/validation/v4.0.1/final-candidate-5/yolovision-seven-image-decoding.json",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.zh-CN.md",
+      "target": "README.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.zh-CN.md",
+      "target": "../../docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.zh-CN.md",
+      "target": "../../docs/validation/v4.0.1/tf32-audit-10/README.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.zh-CN.md",
+      "target": "../../docs/validation/v4.0.1/final-candidate-5/yolovision-seven-image-decoding.json",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.zh-CN.md",
+      "target": "../../docs/articles/zh-cn/yolovision-model-assets.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.zh-CN.md",
+      "target": "../../docs/articles/zh-cn/demo-model-acquisition-and-onnx-conversion.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.zh-CN.md",
+      "target": "../../docs/articles/zh-cn/yolovision-all-task-overview.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.zh-CN.md",
+      "target": "../../docs/articles/zh-cn/yolovision-detection-real-model-tutorial.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.zh-CN.md",
+      "target": "../../docs/articles/zh-cn/yolovision-classification-real-model-tutorial.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.zh-CN.md",
+      "target": "../../docs/articles/zh-cn/yolovision-segmentation-real-model-tutorial.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.zh-CN.md",
+      "target": "../../docs/articles/zh-cn/yolovision-obb-tutorial.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.zh-CN.md",
+      "target": "../../docs/articles/zh-cn/yolovision-pose-tutorial.md",
+      "exists": true
+    },
+    {
+      "source": "applications/YoloVision/README.zh-CN.md",
+      "target": "../../docs/articles/zh-cn/yolovision-semantic-segmentation-map-guide.md",
+      "exists": true
+    },
+    {
+      "source": "docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "exists": true
+    },
+    {
+      "source": "docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../../validation/v4.0.1/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../../releases/4.0.1-unreleased.md",
+      "exists": true
+    },
+    {
+      "source": "docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../../validation/v4.0.1/tf32-audit-10/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "exists": true
+    },
+    {
+      "source": "docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../../validation/v4.0.1/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../../releases/4.0.1-unreleased.md",
+      "exists": true
+    },
+    {
+      "source": "docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../../validation/v4.0.1/tf32-audit-10/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/api-baseline-10/README.md",
+      "target": "attempt1-initial-task-configuration.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/api-baseline-10/README.md",
+      "target": "public-api-compatibility.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/api-baseline-10/README.md",
+      "target": "seven-task-documentation-examples.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/api-baseline-10/README.md",
+      "target": "documentation-and-cleanup.json",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/api-baseline-10/README.md",
+      "target": "../../../../eng/Test-V401PublicApiCompatibility.ps1",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "dynamic-output/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "borrowed-inputs/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "output-faults/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-export/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-contract/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "linux-runtime/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-precision/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-scale-preflight/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-input-matrix/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "tf32-audit-10/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "api-baseline-10/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "final-candidate-5/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "cache-compatibility/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "cache-retirement/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "offline-candidate-8/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "offline-consumer-diagnostics.json",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/final-candidate-5/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/cache-compatibility/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/cache-retirement/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/offline-candidate-8/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/tf32-audit-10/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/api-baseline-10/README.md",
+      "exists": true
+    },
+    {
+      "source": "eng/README.md",
+      "target": "../docs/releases/known-issues.md",
+      "exists": true
+    },
+    {
+      "source": "eng/README.md",
+      "target": "../docs/validation/v4.0.1/api-baseline-10/README.md",
+      "exists": true
+    }
+  ],
+  "published": false
+}

@@ -269,19 +269,5 @@ public sealed class DebugListenerRealRuntimeOwnerTests
             typeof(SafeHandle).IsAssignableFrom(candidate);
     }
 
-    private static string FindRepositoryRoot()
-    {
-        DirectoryInfo? directory = new DirectoryInfo(AppContext.BaseDirectory);
-        while (directory != null)
-        {
-            if (File.Exists(Path.Combine(directory.FullName, "TensorRtSharp.sln")))
-            {
-                return directory.FullName;
-            }
-
-            directory = directory.Parent;
-        }
-
-        throw new InvalidOperationException("Repository root was not found.");
-    }
+    private static string FindRepositoryRoot() => RepositoryPaths.Root;
 }

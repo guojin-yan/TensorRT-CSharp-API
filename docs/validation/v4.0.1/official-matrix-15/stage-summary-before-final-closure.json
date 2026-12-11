@@ -1,0 +1,132 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T12:46:47.461289+00:00",
+  "status": "passed-official-matrix-and-application-cleanup-policy-blocked",
+  "candidate": "4.0.1-dev.20261210.15",
+  "scope": "Current exact-package official n-model correctness, repeat export, YoloVision migration and Windows real cache matrix; later final runtime measurements are separately identified",
+  "platforms": [
+    "Windows x64",
+    "Ubuntu 22.04.5 x64 WSL GPU"
+  ],
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU 6 GiB",
+  "driver": "576.02",
+  "requiredMatrixCases": 252,
+  "passedMatrixCases": 252,
+  "hostDevicePaddedGpuInferences": 756,
+  "repeatExportsPerTask": 2,
+  "byteIdenticalRepeatedGraphs": 7,
+  "newlyExecutedRepeatOrtOptReferences": 7,
+  "currentGraphBytesDifferentFromHistoricalCandidate10": true,
+  "referenceCases": 63,
+  "uniqueTensorPayloadsChecked": 477,
+  "uniqueReferenceFilesIncludingGraphsAndManifestsChecked": 610,
+  "rawEngineInspectorArtifactsRetained": 28,
+  "fp16IsExplicitMixedPrecision": true,
+  "allFp16Claimed": false,
+  "yolovisionGpuRuns": 28,
+  "actualOpenCvPngDecodeRuns": 14,
+  "rawRgbRuns": 14,
+  "exactRawPngPairs": 14,
+  "yolovisionExactPackageBinaryChecks": 24,
+  "windowsCacheChecksPassed": 15,
+  "windowsContendingCacheWorkers": 4,
+  "windowsRealBuildsUnderContention": 1,
+  "productFilesUnchanged": 942,
+  "nativeBuildInputFilesUnchanged": 425,
+  "firstApplicationValidationFailureRetained": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/first-yolovision-cache-fixture-failure/diagnosis.json",
+    "sha256": "9402c2502c72a427bff4518f45ea550df35dc1ebaacddb6b44ccfcf8778ddf88"
+  },
+  "linuxConsumerReusedAfterSeparateInitialEmptyCacheIsolationValidation": true,
+  "windowsExplicitInstalledVendorDllDirectories": true,
+  "bareWindowsStartupQualified": false,
+  "optionalTf32Requalified": false,
+  "secondPhysicalDeviceDisposition": "user-waived-not-executed-not-passed-nonblocking",
+  "cleanup": {
+    "status": "host-file-deletion-rejected-by-execution-policy",
+    "statedReason": "blocked by policy",
+    "linuxOfficialContainerRemoved": true,
+    "otherTaskContainersUntouched": true,
+    "allNewLargeDataOnEDrive": true,
+    "alternateDeletionBypassUsed": false,
+    "finalRetentionInventory": "recorded separately after final runtime work"
+  },
+  "remainingLocal": [
+    "Current-candidate final runtime performance and soak audit",
+    "Final evidence-index and documentation refresh"
+  ],
+  "evidence": [
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/precision-matrix-summary.json",
+      "sha256": "56196e501c8440e211778c6fe755c9d43a7dbb88c9e2edec60cb1eb14ac94e1f"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/reference-provenance-audit.json",
+      "sha256": "fbb974444b13ced772007040ad534b14d9ef0f5d8714ed8e0e07d6c428c185c5"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/two-fresh-exports.json",
+      "sha256": "2ca7fcb0544780cd2f20f4b375c55f698c0c31fe2e811ae11312e4dc65c45843"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/direct-pytorch-reference.json",
+      "sha256": "fdc3390e5ac676ace2d9ee807833e524b5467cff135cb044a69aade4d8fa172b"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/windows-bridge-build.json",
+      "sha256": "38f486a2b0c1140af204c3a996a68b7e99fe661ea4c92d10839964b49b1a5b6e"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/windows-consumer-isolation.json",
+      "sha256": "ba4ecf5d596948e1ee6176cdc2e4349f5888e1947abd7b14b621a220685f31af"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/windows-package-binary-provenance.json",
+      "sha256": "611bd322cd451e56a515451ce5092d3a983b6f6d593330443e90050f8f5e4c13"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/linux-gpu-container-attestation.json",
+      "sha256": "0f14a4803fed1658e6f1c59e2537678247d81763dfd8f1e2eb63de76095159e6"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/linux-container-cleanup.json",
+      "sha256": "9ff36d4e795868583d29812cf1eb0476d1eacec23102767f5519b1ea41e16d7b"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/yolovision-package-isolation.json",
+      "sha256": "6c4ebdc3620c2971fe7f518294571d2316cb62b766534e9fc026c08d3da15708"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/yolovision-package-binary-provenance.json",
+      "sha256": "60a995ae56e7ae16a3bfa40fb8622b4f71c75530a038efdcda8ec8faef1918f3"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/yolovision-cli-preflight.json",
+      "sha256": "7d4bcfee98941b71974ae1bd5df806fac2e4eea6529d8082385d96ac4d160336"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/yolovision-inputs.json",
+      "sha256": "87b951894e54d01fe3bdc1d954966a6ba85365b935411d42c6ab7f65b76f4417"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/yolovision-seven-runtime.json",
+      "sha256": "8a5bcd76211cee58181d8b8f2d44ee580c41dbc90193682e9811e89f5824c3f6"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/windows-real-cache-matrix.json",
+      "sha256": "c2c025cd2bf3bd60610cd10aa935997133dfb47590b68ea9b381a370fd7de298"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/initial-consumer-script-sources.json",
+      "sha256": "3d79f42da779cc1bb6e52232efa8b5bea2708cdb5c5a7259ad58f7daff6de9ba"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/reproduction-script-sources.json",
+      "sha256": "75ecb608ac5c3c5b01c44ca99ae2ba6d39718263436ba199025864183ee7e064"
+    }
+  ],
+  "formalGateSkeletonModified": false,
+  "tagCreated": false,
+  "formalPackagesUploaded": false,
+  "publicReleasePerformed": false
+}

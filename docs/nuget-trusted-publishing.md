@@ -23,6 +23,7 @@
 | 用途 | Policy Name（建议） | Workflow File | Glob Patterns and Packages |
 | --- | --- | --- | --- |
 | C# 核心包单独迭代，优先创建 | `tensorrt-managed` | `package-managed.yml` | `JYPPX.TensorRT.CSharp.API` |
+| 4.0.1 可选 Tools 独立发布 | `tensorrt-tools` | `package-tools.yml` | `JYPPX.TensorRT.CSharp.API.Tools` |
 | 正式完整版本，建议创建 | `tensorrt-release-bundle` | `release-bundle.yml` | `JYPPX.TensorRT.CSharp.API` 与 `JYPPX.TensorRT.CSharp.API.Runtime.*.Bridge`，分两行 |
 | 独立发布 Windows Bridge，按需创建 | `tensorrt-runtime-windows` | `runtime-windows.yml` | `JYPPX.TensorRT.CSharp.API.Runtime.win-x64.*.Bridge` |
 | 独立发布 Linux Bridge，按需创建 | `tensorrt-runtime-linux` | `runtime-linux.yml` | `JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.*.Bridge` |
@@ -30,6 +31,8 @@
 Workflow File **只填文件名**，例如 `package-managed.yml`，不要填写 `.github/workflows/` 路径、显示名称或分支。Environment 虽是 NuGet 页面上的可选项，本项目应填写 `production-release`，与发布 job 一致。策略名可自行调整，不影响工作流匹配。
 
 如果页面提供 Select Scopes，选 Push 下的“发布已有包的新版本”（Push only new package versions），满足当前已经存在的核心包和 Bridge ID 的后续迭代。将来新增 Bridge 包 ID 时，再明确启用“发布新包及新版本”权限。无需授予 Unlist 或其他操作权限。
+
+首次发布 Tools 新 ID 时，`package-tools.yml` 的策略需针对精确的 `JYPPX.TensorRT.CSharp.API.Tools` 启用“发布新包及新版本”；该 ID 建立后可收窄为仅发布已有包的新版本。此项是 NuGet 账户侧配置，新增 workflow 文件不表示该信任已创建或验证成功。
 
 完整版本策略的包范围可直接粘贴：
 
@@ -65,6 +68,7 @@ gh variable set NUGET_USER --repo guojin-yan/TensorRT-CSharp-API --body GuojinYa
 - C# 核心小版本使用 `package-managed.yml`，填写待发布的新 `version`，设置 `owner_publish_approved=true`、`publish_to_nuget=true`。此入口只发布核心包，Bridge 无需跟随升级。已存在的 `4.0.0.1` 不能覆盖上传。
 - 完整版本使用 `release-bundle.yml`，同时开启 `publish_managed_to_nuget` 和 `publish_runtime_to_nuget`，按现有要求提供完整 18 个 Bridge 构建结果。不要用此入口代替核心包的单独迭代。
 - 构建验证、GitHub Packages 或 Release 附件上传未启用 NuGet 发布时，不执行 NuGet 登录。
+- Tools 使用 `package-tools.yml` 独立入口，默认只构建候选 artifact。正式发布须显式设置 `publish_to_nuget=true`、`owner_publish_approved=true`，并提供 `release_evidence_run_id`。该 run 必须具有经评审的 `v4.0.1-release-readiness` artifact：根文件 `release-readiness.json` 记录精确包版本、被测源提交及全部 22 项发布前门禁，每项引用 bundle 内的相对路径和 SHA256。发布 job 在 OIDC 登录前核对当前提交、所有必需状态及证据文件哈希，缺少证据或 pending 时拒绝继续。两个发布后门禁另行验证。此入口只推送 Tools，不创建 Tag 或 GitHub Release；历史整套入口仍为 Core 与 18 个 Bridge 的集合。
 
 NuGet 登录放在包下载和内容校验之后、NuGet 上传之前，以减少 1 小时有效期被构建占用。临时凭据为空时，上传脚本会立即失败，不回退到机器上的旧 NuGet.Config key。日志中的 `NUGET_API_KEY` 是登录 action 的临时输出变量，不再指仓库 secret。
 

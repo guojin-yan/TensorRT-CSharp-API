@@ -1,0 +1,14 @@
+{
+  "error": "CS0400",
+  "schemaVersion": 1,
+  "status": "focused-host-build-failed-before-tests",
+  "lastLines": [
+    "  JYPPX.TensorRtSharp.Tools -> E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\quality-managed\\bin\\JYPPX.TensorRtSharp.Tools\\release_net8.0\\JYPPX.TensorRtSharp.Tools.dll",
+    "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\focused-quality\\Yolo26CacheFingerprintTests.cs(168,39): error CS0400: 未能在全局命名空间中找到类型或命名空间名“RuntimeChecks”(是否缺少程序集引用?) [E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\focused-quality\\Focused.Quality.csproj::TargetFramework=net8.0]",
+    "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\focused-quality\\Yolo26CacheFingerprintTests.cs(174,68): error CS0400: 未能在全局命名空间中找到类型或命名空间名“RuntimeChecks”(是否缺少程序集引用?) [E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\focused-quality\\Focused.Quality.csproj::TargetFramework=net8.0]"
+  ],
+  "cause": "The isolated focused project omitted RuntimeChecks.cs, which the repository test project explicitly includes",
+  "correction": "Copy unchanged RuntimeChecks.cs into the focused host, then rebuild and run",
+  "productCodeFailure": false,
+  "logSha256": "c8878f09cf1ad30ba95f012ced9a459b71133e65dcbd4b6d81600250b63df16c"
+}

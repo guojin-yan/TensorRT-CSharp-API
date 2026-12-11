@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T02:22:49.115319+00:00",
+  "status": "moved-to-single-directory-awaiting-user-deletion",
+  "humanInstruction": "都那些目录文件要删除，你把他移动到一个目录，我来删除",
+  "deleteDirectory": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15",
+  "owner": "48f40ef27f8c48e1be021ade71c59f6b",
+  "roots": [
+    {
+      "originalAbsolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15",
+      "currentAbsolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-controls-linux-15",
+      "owner": "48f40ef27f8c48e1be021ade71c59f6b",
+      "regularFiles": 64429,
+      "directories": 11501,
+      "logicalBytes": 13263126473,
+      "linkEntriesNotFollowed": 150,
+      "matchesPreMoveInventory": true,
+      "oldPathAbsent": true
+    },
+    {
+      "originalAbsolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tools-controls-15",
+      "currentAbsolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-tools-controls-15",
+      "owner": "48f40ef27f8c48e1be021ade71c59f6b",
+      "regularFiles": 4793,
+      "directories": 379,
+      "logicalBytes": 1719159320,
+      "linkEntriesNotFollowed": 0,
+      "matchesPreMoveInventory": true,
+      "oldPathAbsent": true
+    }
+  ],
+  "regularFiles": 69222,
+  "temporaryLogicalBytes": 14982285793,
+  "linksNotFollowed": 150,
+  "sameVolumeMove": true,
+  "oldTemporaryRootsAbsent": true,
+  "regularFileCountsAndLogicalBytesMatchPreMoveInventory": true,
+  "productSourceFilesVerified": 942,
+  "nativeBuildInputFilesVerified": 425,
+  "protectedUserCopiesVerified": 6,
+  "authoritativeAcceptanceEvidenceOutsideBundle": true,
+  "ownedContainersRemaining": 0,
+  "userWillDelete": true,
+  "deletedByAssistant": false,
+  "productionPublicationPerformed": false
+}

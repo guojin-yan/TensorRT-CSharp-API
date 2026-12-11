@@ -1,0 +1,131 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T07:46:44.643083+00:00",
+  "candidate": "4.0.1-dev.20261210.13",
+  "status": "mixed-prerequisite-passed-optional-controls-incomplete",
+  "sourceCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "sourceManifest": "docs/validation/v4.0.1/mixed-inputs-13/candidate13/candidate-build.json",
+  "productFiles": 940,
+  "platform": "Windows x64",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "driver": "576.02",
+  "tensorRt": "10.11.0.33",
+  "cuda": "12.9.41",
+  "publicCompatibleAddition": "TensorRtDynamicOutputSession.RunMixed(hostInputs, deviceInputs, stream)",
+  "verified": {
+    "namedAddSubMixedShapeCases": 8,
+    "shapes": [
+      1,
+      2,
+      8,
+      1
+    ],
+    "bothHostDeviceDirections": true,
+    "combinedInputBudgetBoundaryAndRecovery": true,
+    "callerOwnershipAndBlockedCompletion": true,
+    "originalNonZeroSteadyRuns": 1000,
+    "actualAsyncAllocatorCallbacks": 1005,
+    "toolsBudgetCases": 12,
+    "resultValidationFailures": 128,
+    "resultRecoveries": 128,
+    "focusedPassed": 131,
+    "focusedFailed": 0,
+    "focusedSkipped": 0,
+    "apiFrameworks": 15,
+    "apiAssemblies": 45,
+    "apiNegativeControlPassed": true,
+    "consumerPackageBytesChecks": 9,
+    "productionAndTestNativeSeparated": true
+  },
+  "loader": {
+    "initialBareRuntimeStartFailed": true,
+    "successfulRunUsedTaskPrivateStartupLoaderDirectorySetup": true,
+    "vendorLibrariesBundled": false,
+    "productLoaderChanged": false,
+    "fixtureCodeAndHashes": "docs/validation/v4.0.1/mixed-inputs-13/package-binary-provenance.json"
+  },
+  "linuxCurrentCandidateExecuted": false,
+  "officialSevenTaskAccuracyMatrixExecuted": false,
+  "latestCompleteAccuracyMatrixCandidate": "4.0.1-dev.20261209.10",
+  "latestLinuxTargetedCandidate": "4.0.1-dev.20261210.12",
+  "openLocalWork": [
+    "Implement graph-declared optional control Builder/Session path, including bounded target-size and runtime controls; fixed-only rejection does not satisfy plan",
+    "Run current control/mixed implementation regressions on Linux and assess remaining Windows-only Core lifecycle fixtures"
+  ],
+  "externalPending": [
+    "Second physical CUDA device; user confirms no environment and pending"
+  ],
+  "additionalManualAssetReview": "waived-by-direct-user-instruction",
+  "formalGatesPromoted": false,
+  "publicationAuthorized": false,
+  "cleanup": {
+    "removedFiles": 9291,
+    "removedLogicalBytes": 2564687415,
+    "temporaryRootRemoved": true,
+    "remainingTemporaryEntries": [],
+    "sharedCachesAndSdkDeleted": false,
+    "sixUserCopiesPreserved": true
+  },
+  "evidence": [
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/candidate13/candidate-build.json",
+      "sha256": "4a430e6003ffc05aee7ef44db60ccc2740cc7bb241c2c0e25ba0dd7880b45ea2"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/package-core-mixed.json",
+      "sha256": "5189ee9f1bd102e2b6357511ba5e55e293cce209ece57330c4d89d3b0cfe3cc3"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/package-core-dynamic.json",
+      "sha256": "fc2a867a8322cadf12b1401b5ca9783a7a79fac979d1e080df408a163aa49e97"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/package-core-numeric.json",
+      "sha256": "1ccfa939224b0f8622d9b0083d2b99b8ed4a74750bbf71afdd0af15353d8bbd9"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/package-budget-diagnostics.json",
+      "sha256": "50242939b1282f8fe0baaeb454b768f7293ab64828f1737a80ed717adb67616d"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/package-result-validation-recovery.json",
+      "sha256": "7188f83c2982096a5261da2c9c1b802729418fb5a23c288e5b1032fb5cf6c6b5"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/package-consumer-runtime-summary.json",
+      "sha256": "7cb46968bd2f586b70cf5984cca9106ffd106f7549ae97fb37326a36bbc84b35"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/package-binary-provenance.json",
+      "sha256": "1e99d3db68ca6c66fc3f67f51b697cff579cba51056a93c9132c533b3a65f608"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/focused-quality-summary.json",
+      "sha256": "b5df9d2c538ecbba0a6e5b0e86aab73903a0c53cc2bb5e20dfbc07199ea9141f"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/api/public-api-compatibility.json",
+      "sha256": "efaf55786e2fedc4a862f85f9c02b9a88bf5858af02bd099e3628018bb3d268f"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/native-production-and-test-separation.json",
+      "sha256": "a7a96b27bbec63418352923ed2915808bc65e9c2937df2613d2f0d5bd5594321"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/declared-control-gap.json",
+      "sha256": "89a20ef1de5876797c6bbf3f7c12a3f47344053c18acdc31b4e1f88032053845"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/initial-runtime-loader-failure.json",
+      "sha256": "6d7d3a03e37b3010bf478c4ae7c23f83807d5614d2a32f09a94a92c55105be1d"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/final-preservation-audit.json",
+      "sha256": "e04fc6ea8830a8f046643255a85ff8bbb98f1bc4282bdd56f988e7af13663d98"
+    },
+    {
+      "path": "docs/validation/v4.0.1/mixed-inputs-13/final-cleanup.json",
+      "sha256": "9f99ebdd0bc16edf136d9e3a6df0daa57d0d4fe17eadde95ce633413708b03fb"
+    }
+  ]
+}

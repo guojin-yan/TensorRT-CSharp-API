@@ -10,8 +10,10 @@ using System.Text.Json.Serialization;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Contains one copied output tensor and its runtime shape.</summary>
 public sealed class OnnxEngineRuntimeOutputArtifact
 {
+    /// <summary>Creates onnx engine runtime output artifact from the supplied values.</summary>
     public OnnxEngineRuntimeOutputArtifact(
         string tensorName,
         IReadOnlyList<int> shape,
@@ -41,16 +43,22 @@ public sealed class OnnxEngineRuntimeOutputArtifact
         Sha256 = ComputeSha256(RawBytes);
     }
 
+    /// <summary>Gets the exact engine tensor name.</summary>
     public string TensorName { get; }
 
+    /// <summary>Gets tensor dimension extents in tensor order.</summary>
     public IReadOnlyList<int> Shape { get; }
 
+    /// <summary>Gets element count.</summary>
     public int ElementCount { get; }
 
+    /// <summary>Gets preview.</summary>
     public IReadOnlyList<float> Preview { get; }
 
+    /// <summary>Gets byte length.</summary>
     public long ByteLength { get; }
 
+    /// <summary>Gets sha256.</summary>
     public string Sha256 { get; }
 
     internal byte[] RawBytes { get; }

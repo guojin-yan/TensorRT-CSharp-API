@@ -5,8 +5,10 @@ using JYPPX.TensorRtSharp;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Resolves TensorRT API lines and selects available runtime adapters.</summary>
 public static class TensorRtToolSupport
 {
+    /// <summary>Resolves a supported TensorRT API-line identifier.</summary>
     public static TensorRtApiLine ResolveLine(string value)
     {
         if (string.Equals(value, "8", StringComparison.OrdinalIgnoreCase) ||
@@ -30,6 +32,7 @@ public static class TensorRtToolSupport
         throw new ArgumentException("TensorRT line must be 8, 10, or 11.", nameof(value));
     }
 
+    /// <summary>Selects the requested available TensorRT adapter from an environment snapshot.</summary>
     public static TensorRtAdapterInfo SelectAdapter(TensorRtEnvironmentSnapshot snapshot, TensorRtApiLine line)
     {
         return line switch
@@ -41,6 +44,7 @@ public static class TensorRtToolSupport
         };
     }
 
+    /// <summary>Identifies exceptions that represent unavailable or incompatible deployment dependencies.</summary>
     public static bool IsDeploymentException(Exception exception)
     {
         return exception is TensorRtException ||

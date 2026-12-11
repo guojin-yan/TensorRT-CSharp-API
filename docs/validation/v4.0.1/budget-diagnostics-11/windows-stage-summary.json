@@ -1,0 +1,13 @@
+{
+  "officialAccuracyMatrixRetainedAtCandidate10": true,
+  "missingByteDiagnostics": 0,
+  "budgetDiagnosticChecks": 12,
+  "version": "4.0.1-dev.20261210.12",
+  "status": "passed",
+  "schemaVersion": 1,
+  "productSourceFiles": 940,
+  "scope": "Windows targeted qualification complete; Linux build/runtime qualification for new native diagnostic source still to execute",
+  "packageResultFailureReport": "candidate12/package-result-validation-recovery.json",
+  "formalGatesPromoted": false,
+  "allFrozenProductSourcesMatch": true
+}

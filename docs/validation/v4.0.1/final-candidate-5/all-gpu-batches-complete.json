@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "version": "4.0.1-dev.20261209.5",
+  "recordedAtUtc": "2026-12-09T06:36:35.5608907+00:00",
+  "scope": "Platform matrices/soaks, cache faults, decoded images and native readback before final performance matrices",
+  "releaseGatesPromoted": false
+}

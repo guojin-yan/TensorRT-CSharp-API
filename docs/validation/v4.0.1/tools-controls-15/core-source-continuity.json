@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "comparedWith": "4.0.1-dev.20261210.14",
+  "identicalCoreSourceFiles": 833,
+  "corePublicSourceChanged": false,
+  "publicApiRebuiltThisRound": false,
+  "previousActualPublicApiEvidence": {
+    "path": "docs/validation/v4.0.1/host-shapes-14/api/public-api-compatibility.json",
+    "sha256": "ecc8be6bf6ac44c41248214733406882b4396fa73e2bc6ac5988b94b0f5f2ccf"
+  },
+  "previousPublicApiScope": "15 target frameworks / 45 assemblies against actual4.0.0, including negative control; retained at candidate14",
+  "reason": "Only Tools implementation and package README changed; avoid repeating unchanged Core API compilation"
+}

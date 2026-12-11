@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T05:22:45.264103+00:00",
+  "ownershipScope": "Task-only container label verified by caller, work-root GUID verified here",
+  "records": [
+    {
+      "absolutePath": "/opt/jyppx-linux-tools-consumer-4",
+      "removedFiles": 42,
+      "removedBytes": 6935494,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-linux-core-consumer-4",
+      "removedFiles": 41,
+      "removedBytes": 6286212,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-offline-tools-packages-4",
+      "removedFiles": 109,
+      "removedBytes": 115213417,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-offline-core-packages-4",
+      "removedFiles": 101,
+      "removedBytes": 114058038,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-candidate-feed-4",
+      "removedFiles": 5,
+      "removedBytes": 17265737,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-candidate4-pose-precision",
+      "removedFiles": 20,
+      "removedBytes": 52873667,
+      "removed": true
+    },
+    {
+      "absolutePath": "/opt/jyppx-linux-quality-4",
+      "removedFiles": 132,
+      "removedBytes": 77210841,
+      "removed": true
+    }
+  ],
+  "candidate5AndVendorRuntimePreserved": true
+}

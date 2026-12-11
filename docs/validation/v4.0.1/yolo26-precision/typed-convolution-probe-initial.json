@@ -1,0 +1,63 @@
+{
+  "scope": "synthetic real GPU typed-convolution precision probe",
+  "status": "failed",
+  "cases": [
+    {
+      "half": false,
+      "maximumAbsoluteError": 1.1920928955078125e-07,
+      "firstActual": [
+        -1.980136513710022,
+        -1.979676365852356,
+        -1.97921621799469,
+        -1.978756070137024,
+        -1.978295922279358,
+        -1.977835774421692,
+        -1.9773755073547363,
+        -1.9769153594970703
+      ],
+      "firstExpected": [
+        -1.980136513710022,
+        -1.979676365852356,
+        -1.97921621799469,
+        -1.978756070137024,
+        -1.978295922279358,
+        -1.977835774421692,
+        -1.9773755073547363,
+        -1.9769153594970703
+      ],
+      "kernelType": "float32",
+      "inputType": "DataType.FLOAT",
+      "retainedConvertedWeights": 0,
+      "passed": true
+    },
+    {
+      "half": true,
+      "maximumAbsoluteError": 3.6652350425720215,
+      "firstActual": [
+        -2.0,
+        -2.0,
+        -2.0,
+        -2.0,
+        -2.0,
+        -2.0,
+        -2.0,
+        -2.0
+      ],
+      "firstExpected": [
+        -1.980136513710022,
+        -1.979676365852356,
+        -1.97921621799469,
+        -1.978756070137024,
+        -1.978295922279358,
+        -1.977835774421692,
+        -1.9773755073547363,
+        -1.9769153594970703
+      ],
+      "kernelType": "float16",
+      "inputType": "DataType.HALF",
+      "retainedConvertedWeights": 2,
+      "passed": false
+    }
+  ],
+  "releaseGatesPromoted": false
+}

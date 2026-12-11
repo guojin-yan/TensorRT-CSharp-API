@@ -1,0 +1,97 @@
+{
+  "schemaVersion": 1,
+  "status": "callbacks-passed-readback-pending",
+  "recordedAtUtc": "2026-12-07T03:41:07.9477113+00:00",
+  "model": "data-dependent-nonzero-int32",
+  "runs": [
+    {
+      "nonzeroCount": 2,
+      "actualShape": [
+        1,
+        2
+      ],
+      "contextShape": [
+        1,
+        -1
+      ],
+      "AllocationCount": 1,
+      "ReuseCount": 0,
+      "LiveAllocationCount": 1,
+      "LiveAllocationBytes": 1023,
+      "NotifyShapeCount": 1,
+      "ReallocateOutputCount": 1,
+      "LastHadStream": false,
+      "readbackValidated": false
+    },
+    {
+      "nonzeroCount": 8,
+      "actualShape": [
+        1,
+        8
+      ],
+      "contextShape": [
+        1,
+        -1
+      ],
+      "AllocationCount": 1,
+      "ReuseCount": 1,
+      "LiveAllocationCount": 1,
+      "LiveAllocationBytes": 1023,
+      "NotifyShapeCount": 2,
+      "ReallocateOutputCount": 2,
+      "LastHadStream": false,
+      "readbackValidated": false
+    },
+    {
+      "nonzeroCount": 1,
+      "actualShape": [
+        1,
+        1
+      ],
+      "contextShape": [
+        1,
+        -1
+      ],
+      "AllocationCount": 1,
+      "ReuseCount": 2,
+      "LiveAllocationCount": 1,
+      "LiveAllocationBytes": 1023,
+      "NotifyShapeCount": 3,
+      "ReallocateOutputCount": 3,
+      "LastHadStream": false,
+      "readbackValidated": false
+    },
+    {
+      "nonzeroCount": 0,
+      "actualShape": [
+        1,
+        0
+      ],
+      "contextShape": [
+        1,
+        -1
+      ],
+      "AllocationCount": 1,
+      "ReuseCount": 3,
+      "LiveAllocationCount": 1,
+      "LiveAllocationBytes": 1023,
+      "NotifyShapeCount": 4,
+      "ReallocateOutputCount": 4,
+      "LastHadStream": false,
+      "readbackValidated": false
+    }
+  ],
+  "AllocationCount": 1,
+  "ReleaseCount": 1,
+  "LiveAllocationCount": 0,
+  "LiveAllocationBytes": 0,
+  "readbackValidated": false,
+  "ownershipGatePassed": false,
+  "pending": [
+    "safe-native-owned-output-readback-or-lease",
+    "device-context-affinity",
+    "device-and-host-hard-budgets",
+    "stream-lifetime-and-dispose-races",
+    "numeric-content-validation"
+  ]
+}

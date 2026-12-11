@@ -1,0 +1,228 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T08:38:15.324947+00:00",
+  "status": "passed",
+  "rawLogsScheduledForDeletion": [
+    {
+      "path": "api-check.log",
+      "sha256": "25c45a6f26372df6b6dafbaa88de77410b4e159c301d2bcd057dafbe4e969a6a",
+      "bytes": 129
+    },
+    {
+      "path": "candidate-pack.log",
+      "sha256": "84c86e7c72f3c948b5acb9e2bba9f031c517716bbe3ecd191c733311e6afb935",
+      "bytes": 79
+    },
+    {
+      "path": "consumer-build.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "focused-build.log",
+      "sha256": "1373247d4f47b11d0684004be084452b1017345b116598dbbc61280efccb9257",
+      "bytes": 399
+    },
+    {
+      "path": "focused-test.log",
+      "sha256": "afd9a223a6e6117f486cb2c1237de471fdb03d17a56562093b6a449eeb3dcbe4",
+      "bytes": 394
+    },
+    {
+      "path": "generator.log",
+      "sha256": "b413969588b0b15dff69fb5718e6c4b12fbd0765a576828c721c13d2ea5916ef",
+      "bytes": 3118
+    },
+    {
+      "path": "hook-build.log",
+      "sha256": "87741f6bd065fc828aa2d479b3e9bc7a04da81ac521f407fd87c8c57f8393cd6",
+      "bytes": 390
+    },
+    {
+      "path": "managed-build.log",
+      "sha256": "9ea875fd4eba97cb520d2fd7d25acf1e20118448b99233d8652444b6af8793e6",
+      "bytes": 786
+    },
+    {
+      "path": "managed-rebuild.log",
+      "sha256": "e341da2b78eff4e2a52e849db3af95378d01869298480d26583fe859af245413",
+      "bytes": 786
+    },
+    {
+      "path": "native-build.log",
+      "sha256": "e3bfe76e457627134e085ec80d88f84497067a2e348cc50f3fbc4fc39a836f34",
+      "bytes": 122458
+    },
+    {
+      "path": "native-configure.log",
+      "sha256": "53e892475517d524d90aa75e8bad6c042464f1927083cbd7e86f7ca8f3e3722f",
+      "bytes": 1441
+    },
+    {
+      "path": "native-final-build.log",
+      "sha256": "c2e60c95b8d5b41584b3f5002f6659721d5853ba4125777f2288b9b4b37c241f",
+      "bytes": 57374
+    },
+    {
+      "path": "native-rebuild.log",
+      "sha256": "c2e60c95b8d5b41584b3f5002f6659721d5853ba4125777f2288b9b4b37c241f",
+      "bytes": 57374
+    },
+    {
+      "path": "native-test-build.log",
+      "sha256": "48b34b85003722073bce14839f758f38fa8ce1a6d09e8e3cadb0198f7bc3cb8d",
+      "bytes": 123803
+    },
+    {
+      "path": "native-test-configure.log",
+      "sha256": "6d71ba6ec80b7e006381ce17293ed88673bf5fe98e85bc09b24612771f322055",
+      "bytes": 1484
+    },
+    {
+      "path": "package-budget-diagnostics.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "package-core-dynamic.log",
+      "sha256": "f362245e9ea3132403b251d23d0dab8a48694ffbb0bc77dd00d11a7e3b2794af",
+      "bytes": 7008
+    },
+    {
+      "path": "package-core-host-shapes.log",
+      "sha256": "6a157d0608ed1dc46ef9765ee614bcafd1c1e033d83bfc85244e8eef479193e7",
+      "bytes": 3863
+    },
+    {
+      "path": "package-core-mixed.log",
+      "sha256": "75fedc1c9adbf3e0ef4516d4e9e97de175d57c131e3bdad5d33a8b9a42ef6c7e",
+      "bytes": 2462
+    },
+    {
+      "path": "package-core-numeric.log",
+      "sha256": "ff13e49f9f32fb802586baa4f96027afa01f05dde9012eb013276968a24428c0",
+      "bytes": 4574
+    },
+    {
+      "path": "package-result-validation-recovery.log",
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    {
+      "path": "source-host-shapes.log",
+      "sha256": "10c8220dd942b1931fcc97e160cbf8803d1a2d48cf5ec6c923339f48f8e148bc",
+      "bytes": 1670
+    },
+    {
+      "path": "candidate14/build-core.log",
+      "sha256": "97ffad0d5b38adca1cfc1826f6f1016f9ea8d22c7b1917ff6ecd4cf44367fb37",
+      "bytes": 248
+    },
+    {
+      "path": "candidate14/build-tools.log",
+      "sha256": "f3c34127b9ab22f72e50db52cc9e25d8eab71a8959a16d4d1e85cb133f7b2fe8",
+      "bytes": 249
+    },
+    {
+      "path": "candidate14/core-pack.log",
+      "sha256": "9e1eb9e2cc13ccff866fcf1aa518f861d2548088283596b7e40051d8a750747a",
+      "bytes": 8655
+    },
+    {
+      "path": "candidate14/Microsoft.NET.Workload_17644_20261210_162546_972.log",
+      "sha256": "2301e54f44503a4103f674de2fcf5ee399d8237df77c22a64c2e4abda80eb74e",
+      "bytes": 1531
+    },
+    {
+      "path": "candidate14/Microsoft.NET.Workload_27900_20261210_162534_456.log",
+      "sha256": "7d1411ee1e48d2378d514f27ded4a5423d496c3eaa1b655606a23838b739595d",
+      "bytes": 1422
+    },
+    {
+      "path": "candidate14/Microsoft.NET.Workload_4140_20261210_162359_696.log",
+      "sha256": "f68aeb6764887578af83f5ec28462cdcb381eaaf407429121249112432330def",
+      "bytes": 1342
+    },
+    {
+      "path": "candidate14/restore-core.log",
+      "sha256": "dfe05b89fd74f2b5e5fe6135c2f561e3f87dd972c875ace66814fb6b8284d98a",
+      "bytes": 192
+    },
+    {
+      "path": "candidate14/restore-tools.log",
+      "sha256": "5d8611eb3c0650dff91c7fc900229e33bc1177400524e0b5ca310f79faf21f80",
+      "bytes": 193
+    },
+    {
+      "path": "candidate14/tools-pack.log",
+      "sha256": "e4502d04c29ffb352fb842f93b2bdaf16cf5bd7d86bad1038800bc415c630c09",
+      "bytes": 2181
+    },
+    {
+      "path": "candidate14/windows-bridge-pack.log",
+      "sha256": "2a76715d7934e53b496a91365d8c1c45dcb8b24924261c3094084a75bc2a191a",
+      "bytes": 854
+    },
+    {
+      "path": "temp/Microsoft.NET.Workload_11828_20261210_161919_639.log",
+      "sha256": "2adbc4855f39ec931219578e188fa5a83386bb62b34462ccfbc3fbeb846f8df7",
+      "bytes": 1195
+    },
+    {
+      "path": "temp/Microsoft.NET.Workload_12568_20261210_160203_661.log",
+      "sha256": "704455fc6d45ba5cd31ce189bf8cae7d9f3350dd8e11929da063dbb233251d81",
+      "bytes": 1196
+    },
+    {
+      "path": "temp/Microsoft.NET.Workload_13120_20261210_162721_935.log",
+      "sha256": "e577bdc6761cfa9f7760725b3e987438374a11378f3b199ae94b754bf5f0c9a7",
+      "bytes": 1076
+    },
+    {
+      "path": "temp/Microsoft.NET.Workload_15580_20261210_160301_934.log",
+      "sha256": "4ee3daf2ac7c44693456532c9fd85cf0dc6709519ac4b9f89679dcf41fc0acff",
+      "bytes": 1208
+    },
+    {
+      "path": "temp/Microsoft.NET.Workload_26956_20261210_162714_586.log",
+      "sha256": "2956d78936bdbf2b07d96cb4d45b4f54d6524bb0f6dd9b430d08c647f0c468d7",
+      "bytes": 1075
+    },
+    {
+      "path": "temp/Microsoft.NET.Workload_27472_20261210_160517_332.log",
+      "sha256": "0eda8907d44ec60dbd64cd68ca65a9e626847b913cc19643deaf310e0be02ac2",
+      "bytes": 1195
+    },
+    {
+      "path": "temp/Microsoft.NET.Workload_27712_20261210_162705_610.log",
+      "sha256": "516f59dcef30e691bea20cef353e4986d5a090e9ffb0a0b729317daa7bed7bbe",
+      "bytes": 1221
+    },
+    {
+      "path": "temp/Microsoft.NET.Workload_28204_20261210_155848_232.log",
+      "sha256": "6e7d422f5e00e0c7b956585c044b8462da773df24c50f676b48cdc82a76aa764",
+      "bytes": 1229
+    },
+    {
+      "path": "temp/Microsoft.NET.Workload_28204_20261210_155848_827.log",
+      "sha256": "a63829529b2789082988a801f35e339d14e34c7bc794e8d1bc5af206a91e9834",
+      "bytes": 2175
+    },
+    {
+      "path": "temp/Microsoft.NET.Workload_28204_20261210_155848_827_94d7365c9a10c514fc1f7ce99b2928cf-x64_AdminInstall.log",
+      "sha256": "fcd90c0185c245d7750d40d218cee8f260708700e32b6ce398453445e11bad17",
+      "bytes": 83392
+    },
+    {
+      "path": "temp/Microsoft.NET.Workload_28836_20261210_155925_283.log",
+      "sha256": "016f401eb7f57ee7fda1932de1bfa38a581f583d61b3fb46fe230789bda5ce2b",
+      "bytes": 1196
+    },
+    {
+      "path": "temp/Microsoft.NET.Workload_31220_20261210_160303_822.log",
+      "sha256": "4e4642d702820ea18c33eba02eac2fa1edaff7f6498eaac27bbd03dc92181779",
+      "bytes": 1196
+    }
+  ],
+  "acceptanceJsonAndTrxPreserved": true
+}

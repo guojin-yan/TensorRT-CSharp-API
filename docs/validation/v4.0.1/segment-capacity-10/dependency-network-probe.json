@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T14:24:48.389983+00:00",
+  "scope": "Read-only network metadata/HEAD probe while original uv install stays active",
+  "downloadPayload": false,
+  "originalInstallSession": 16438,
+  "status": "metadata-head-passed",
+  "filename": "torch-2.8.0-cp312-cp312-win_amd64.whl",
+  "expectedSha256": "2f4ac52f0130275d7517b03a33d2493bab3693c83dcfadf4f81688ea82147d2e",
+  "expectedBytes": 241326087,
+  "httpStatus": 200,
+  "contentLength": "241326087",
+  "elapsedSeconds": 3.25,
+  "boundedRangeProbe": {
+    "status": "failed",
+    "error": "The read operation timed out",
+    "elapsedSeconds": 16.17200000002049
+  }
+}

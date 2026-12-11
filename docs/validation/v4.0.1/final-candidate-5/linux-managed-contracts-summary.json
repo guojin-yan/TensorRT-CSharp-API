@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T05:36:59.0165925+00:00",
+  "passed": 98,
+  "failed": 0,
+  "skipped": 0,
+  "trx": "candidate5-linux-managed-contracts.trx",
+  "trxSha256": "877ed2917f967513b8c520e2bf3b8ce3267a235a90086d0a11072715acc96a0d",
+  "scope": "Linux source assemblies, canonicalization and contract/cache validation; not PackageReference runtime proof",
+  "releaseGatesPromoted": false
+}

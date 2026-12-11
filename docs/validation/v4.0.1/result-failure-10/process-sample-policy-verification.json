@@ -1,0 +1,45 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "Independently re-evaluate retained real process samples with strengthened all-three-samples and deadline controls; does not replace original failed immediate matrix",
+  "driverSourceSha256": "b101a38a03d1ae06204732087ebeddc52886ada022dbf884bf290ccf277d4e77",
+  "recordedMatrixSha256": "f12f4d737da3620f2b1d9d8e7dbd5c974d3515a694e535cdf12f85ed71c87ad7",
+  "checks": [
+    {
+      "processId": 7664,
+      "workerReportShaMatches": true,
+      "allThreeFinalSamplesWithinLimitAndDeadline": true,
+      "samplingGroups": 1,
+      "samplingElapsedSeconds": 1.0469999999986612
+    },
+    {
+      "processId": 15916,
+      "workerReportShaMatches": true,
+      "allThreeFinalSamplesWithinLimitAndDeadline": true,
+      "samplingGroups": 1,
+      "samplingElapsedSeconds": 0.9059999999990396
+    },
+    {
+      "processId": 27508,
+      "workerReportShaMatches": true,
+      "allThreeFinalSamplesWithinLimitAndDeadline": true,
+      "samplingGroups": 1,
+      "samplingElapsedSeconds": 0.8909999999996217
+    },
+    {
+      "processId": 4568,
+      "workerReportShaMatches": true,
+      "allThreeFinalSamplesWithinLimitAndDeadline": true,
+      "samplingGroups": 1,
+      "samplingElapsedSeconds": 0.9060000000026776
+    },
+    {
+      "processId": 7188,
+      "workerReportShaMatches": true,
+      "allThreeFinalSamplesWithinLimitAndDeadline": true,
+      "samplingGroups": 1,
+      "samplingElapsedSeconds": 0.9059999999990396
+    }
+  ],
+  "newGpuWorkExecuted": false
+}

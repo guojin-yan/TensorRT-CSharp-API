@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T14:38:23.4106981+00:00",
+  "processId": 23900,
+  "processOwnedAndExactCommandVerified": true,
+  "reason": "Repeated network retries from pypi source plus independent read timeout; exact SHA256-identical mirror range succeeded",
+  "replacementChangesVersions": false,
+  "replacementChangesRequiredHashes": false,
+  "existingTaskCacheRetained": true,
+  "originalSession": 16438,
+  "stopRequested": true
+}

@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "stage": "pinned-float32-before",
+  "status": "passed",
+  "recordedAtUtc": "2026-12-07T03:05:03.4855065+00:00",
+  "runtime": ".NET 8.0.31",
+  "os": "Microsoft Windows 10.0.26300",
+  "warmup": 32,
+  "checks": [
+    "invalid-allocation",
+    "exact-float32-bits",
+    "non-aligned-capacity-tail",
+    "empty-arrays",
+    "null-arrays",
+    "capacity-rejection-without-mutation",
+    "negative-count",
+    "checked-overflow",
+    "materialization",
+    "dispose-and-double-dispose"
+  ],
+  "measurements": [
+    {
+      "elementCount": 1,
+      "payloadBytes": 4,
+      "iterations": 256,
+      "allocatedBytes": 16384,
+      "bytesPerRoundTrip": 64,
+      "exact": true
+    },
+    {
+      "elementCount": 256,
+      "payloadBytes": 1024,
+      "iterations": 256,
+      "allocatedBytes": 536576,
+      "bytesPerRoundTrip": 2096,
+      "exact": true
+    },
+    {
+      "elementCount": 16384,
+      "payloadBytes": 65536,
+      "iterations": 256,
+      "allocatedBytes": 33566720,
+      "bytesPerRoundTrip": 131120,
+      "exact": true
+    },
+    {
+      "elementCount": 262144,
+      "payloadBytes": 1048576,
+      "iterations": 256,
+      "allocatedBytes": 536883200,
+      "bytesPerRoundTrip": 2097200,
+      "exact": true
+    }
+  ]
+}

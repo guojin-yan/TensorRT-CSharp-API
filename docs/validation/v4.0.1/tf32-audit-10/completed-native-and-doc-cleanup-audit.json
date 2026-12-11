@@ -1,0 +1,950 @@
+{
+  "schemaVersion": 1,
+  "approvedPaths": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain",
+      "relativePath": "linux\\toolchain",
+      "logicalBytes": 220421308.0,
+      "files": 3123,
+      "links": [
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\lib64\\ld-linux-x86-64.so.2",
+          "directory": false,
+          "target": "/lib/x86_64-linux-gnu/ld-linux-x86-64.so.2"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\addr2line",
+          "directory": false,
+          "target": "x86_64-linux-gnu-addr2line"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\ar",
+          "directory": false,
+          "target": "x86_64-linux-gnu-ar"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\as",
+          "directory": false,
+          "target": "x86_64-linux-gnu-as"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\c++filt",
+          "directory": false,
+          "target": "x86_64-linux-gnu-c++filt"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\cpp",
+          "directory": false,
+          "target": "cpp-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\cpp-11",
+          "directory": false,
+          "target": "x86_64-linux-gnu-cpp-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\dwp",
+          "directory": false,
+          "target": "x86_64-linux-gnu-dwp"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\elfedit",
+          "directory": false,
+          "target": "x86_64-linux-gnu-elfedit"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\g++",
+          "directory": false,
+          "target": "g++-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\g++-11",
+          "directory": false,
+          "target": "x86_64-linux-gnu-g++-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcc",
+          "directory": false,
+          "target": "gcc-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcc-11",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcc-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcc-ar",
+          "directory": false,
+          "target": "gcc-ar-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcc-ar-11",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcc-ar-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcc-nm",
+          "directory": false,
+          "target": "gcc-nm-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcc-nm-11",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcc-nm-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcc-ranlib",
+          "directory": false,
+          "target": "gcc-ranlib-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcc-ranlib-11",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcc-ranlib-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcov",
+          "directory": false,
+          "target": "gcov-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcov-11",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcov-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcov-dump",
+          "directory": false,
+          "target": "gcov-dump-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcov-dump-11",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcov-dump-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcov-tool",
+          "directory": false,
+          "target": "gcov-tool-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gcov-tool-11",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcov-tool-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gmake",
+          "directory": false,
+          "target": "make"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gold",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gold"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\gprof",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gprof"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\ld",
+          "directory": false,
+          "target": "x86_64-linux-gnu-ld"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\ld.bfd",
+          "directory": false,
+          "target": "x86_64-linux-gnu-ld.bfd"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\ld.gold",
+          "directory": false,
+          "target": "x86_64-linux-gnu-ld.gold"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\lto-dump-11",
+          "directory": false,
+          "target": "x86_64-linux-gnu-lto-dump-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\nm",
+          "directory": false,
+          "target": "x86_64-linux-gnu-nm"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\objcopy",
+          "directory": false,
+          "target": "x86_64-linux-gnu-objcopy"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\objdump",
+          "directory": false,
+          "target": "x86_64-linux-gnu-objdump"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\ranlib",
+          "directory": false,
+          "target": "x86_64-linux-gnu-ranlib"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\readelf",
+          "directory": false,
+          "target": "x86_64-linux-gnu-readelf"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\size",
+          "directory": false,
+          "target": "x86_64-linux-gnu-size"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\strings",
+          "directory": false,
+          "target": "x86_64-linux-gnu-strings"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\strip",
+          "directory": false,
+          "target": "x86_64-linux-gnu-strip"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-cpp",
+          "directory": false,
+          "target": "cpp-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-g++",
+          "directory": false,
+          "target": "g++-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcc",
+          "directory": false,
+          "target": "gcc-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcc-ar",
+          "directory": false,
+          "target": "gcc-ar-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcc-nm",
+          "directory": false,
+          "target": "gcc-nm-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcc-ranlib",
+          "directory": false,
+          "target": "gcc-ranlib-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcov",
+          "directory": false,
+          "target": "gcov-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcov-dump",
+          "directory": false,
+          "target": "gcov-dump-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gcov-tool",
+          "directory": false,
+          "target": "gcov-tool-11"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-gold",
+          "directory": false,
+          "target": "x86_64-linux-gnu-ld.gold"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\bin\\x86_64-linux-gnu-ld",
+          "directory": false,
+          "target": "x86_64-linux-gnu-ld.bfd"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\bfd-plugins\\liblto_plugin.so",
+          "directory": false,
+          "target": "../gcc/x86_64-linux-gnu/11/liblto_plugin.so"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\compat-ld\\ld",
+          "directory": false,
+          "target": "../../bin/ld.bfd"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libasan.so",
+          "directory": false,
+          "target": "../../../x86_64-linux-gnu/libasan.so.6"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libatomic.so",
+          "directory": false,
+          "target": "../../../x86_64-linux-gnu/libatomic.so.1"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libcc1.so",
+          "directory": false,
+          "target": "../../../x86_64-linux-gnu/libcc1.so.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libgomp.so",
+          "directory": false,
+          "target": "../../../x86_64-linux-gnu/libgomp.so.1"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libitm.so",
+          "directory": false,
+          "target": "../../../x86_64-linux-gnu/libitm.so.1"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\liblsan.so",
+          "directory": false,
+          "target": "../../../x86_64-linux-gnu/liblsan.so.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libquadmath.so",
+          "directory": false,
+          "target": "../../../x86_64-linux-gnu/libquadmath.so.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libstdc++.so",
+          "directory": false,
+          "target": "../../../x86_64-linux-gnu/libstdc++.so.6"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libtsan.so",
+          "directory": false,
+          "target": "../../../x86_64-linux-gnu/libtsan.so.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libubsan.so",
+          "directory": false,
+          "target": "../../../x86_64-linux-gnu/libubsan.so.1"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcc1plugin.so",
+          "directory": false,
+          "target": "libcc1plugin.so.0.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcc1plugin.so.0",
+          "directory": false,
+          "target": "libcc1plugin.so.0.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcp1plugin.so",
+          "directory": false,
+          "target": "libcp1plugin.so.0.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcp1plugin.so.0",
+          "directory": false,
+          "target": "libcp1plugin.so.0.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\gold-ld\\ld",
+          "directory": false,
+          "target": "../../bin/ld.gold"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libanl.so",
+          "directory": false,
+          "target": "/lib/x86_64-linux-gnu/libanl.so.1"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libasan.so.6",
+          "directory": false,
+          "target": "libasan.so.6.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libatomic.so.1",
+          "directory": false,
+          "target": "libatomic.so.1.2.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libBrokenLocale.so",
+          "directory": false,
+          "target": "/lib/x86_64-linux-gnu/libBrokenLocale.so.1"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libc_malloc_debug.so",
+          "directory": false,
+          "target": "/lib/x86_64-linux-gnu/libc_malloc_debug.so.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libcc1.so.0",
+          "directory": false,
+          "target": "libcc1.so.0.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libcrypt.so",
+          "directory": false,
+          "target": "/lib/x86_64-linux-gnu/libcrypt.so.1"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libctf-nobfd.so.0",
+          "directory": false,
+          "target": "libctf-nobfd.so.0.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libctf.so.0",
+          "directory": false,
+          "target": "libctf.so.0.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libgomp.so.1",
+          "directory": false,
+          "target": "libgomp.so.1.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libisl.so.23",
+          "directory": false,
+          "target": "libisl.so.23.1.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libitm.so.1",
+          "directory": false,
+          "target": "libitm.so.1.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\liblsan.so.0",
+          "directory": false,
+          "target": "liblsan.so.0.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libmpc.so.3",
+          "directory": false,
+          "target": "libmpc.so.3.2.1"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libmpfr.so.6",
+          "directory": false,
+          "target": "libmpfr.so.6.1.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libmvec.so",
+          "directory": false,
+          "target": "/lib/x86_64-linux-gnu/libmvec.so.1"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libnsl.so",
+          "directory": false,
+          "target": "libnsl.so.2.0.1"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libnss_compat.so",
+          "directory": false,
+          "target": "/lib/x86_64-linux-gnu/libnss_compat.so.2"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libnss_hesiod.so",
+          "directory": false,
+          "target": "/lib/x86_64-linux-gnu/libnss_hesiod.so.2"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libquadmath.so.0",
+          "directory": false,
+          "target": "libquadmath.so.0.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libresolv.so",
+          "directory": false,
+          "target": "/lib/x86_64-linux-gnu/libresolv.so.2"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libthread_db.so",
+          "directory": false,
+          "target": "/lib/x86_64-linux-gnu/libthread_db.so.1"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libtirpc.so",
+          "directory": false,
+          "target": "/lib/x86_64-linux-gnu/libtirpc.so.3.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libtsan.so.0",
+          "directory": false,
+          "target": "libtsan.so.0.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\libubsan.so.1",
+          "directory": false,
+          "target": "libubsan.so.1.0.0"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\lib\\x86_64-linux-gnu\\pkgconfig\\libcrypt.pc",
+          "directory": false,
+          "target": "libxcrypt.pc"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\g++",
+          "directory": true,
+          "target": "cpp"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\g++-11",
+          "directory": true,
+          "target": "gcc-11-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\gcc",
+          "directory": true,
+          "target": "cpp"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\gcc-11",
+          "directory": true,
+          "target": "gcc-11-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libasan6",
+          "directory": true,
+          "target": "gcc-11-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libbinutils",
+          "directory": true,
+          "target": "binutils-common"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libcrypt-dev",
+          "directory": true,
+          "target": "libcrypt1"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libgcc-11-dev",
+          "directory": true,
+          "target": "gcc-11-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libstdc++-11-dev",
+          "directory": true,
+          "target": "gcc-11-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libtsan0",
+          "directory": true,
+          "target": "gcc-11-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\binutils-x86-64-linux-gnu",
+          "directory": false,
+          "target": "libbinutils"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\cpp-11",
+          "directory": false,
+          "target": "gcc-11-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libatomic1",
+          "directory": false,
+          "target": "gcc-12-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libcc1-0",
+          "directory": false,
+          "target": "gcc-12-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libctf0",
+          "directory": false,
+          "target": "libbinutils"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libgomp1",
+          "directory": false,
+          "target": "gcc-12-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libitm1",
+          "directory": false,
+          "target": "gcc-12-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\liblsan0",
+          "directory": false,
+          "target": "gcc-12-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libquadmath0",
+          "directory": false,
+          "target": "gcc-12-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libubsan1",
+          "directory": false,
+          "target": "gcc-12-base"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\binutils\\changelog.Debian.gz",
+          "directory": false,
+          "target": "../binutils-common/changelog.Debian.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\cpp\\README.Bugs",
+          "directory": false,
+          "target": "../gcc-11/README.Bugs"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libc-dev-bin\\changelog.Debian.gz",
+          "directory": false,
+          "target": "../libc6/changelog.Debian.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libc6-dev\\changelog.Debian.gz",
+          "directory": false,
+          "target": "../libc6/changelog.Debian.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libnsl-dev\\changelog.Debian.gz",
+          "directory": false,
+          "target": "../libnsl2/changelog.Debian.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libtirpc-dev\\changelog.Debian.gz",
+          "directory": false,
+          "target": "../libtirpc3/changelog.Debian.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\doc\\libtirpc-dev\\NEWS.Debian.gz",
+          "directory": false,
+          "target": "../libtirpc3/NEWS.Debian.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\cpp-11.1.gz",
+          "directory": false,
+          "target": "x86_64-linux-gnu-cpp-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\cpp.1.gz",
+          "directory": false,
+          "target": "cpp-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\g++-11.1.gz",
+          "directory": false,
+          "target": "x86_64-linux-gnu-g++-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\g++.1.gz",
+          "directory": false,
+          "target": "g++-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-11.1.gz",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcc-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-ar-11.1.gz",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcc-ar-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-ar.1.gz",
+          "directory": false,
+          "target": "gcc-ar-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-nm-11.1.gz",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcc-nm-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-nm.1.gz",
+          "directory": false,
+          "target": "gcc-nm-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-ranlib-11.1.gz",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcc-ranlib-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcc-ranlib.1.gz",
+          "directory": false,
+          "target": "gcc-ranlib-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcc.1.gz",
+          "directory": false,
+          "target": "gcc-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-11.1.gz",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcov-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-dump-11.1.gz",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcov-dump-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-dump.1.gz",
+          "directory": false,
+          "target": "gcov-dump-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-tool-11.1.gz",
+          "directory": false,
+          "target": "x86_64-linux-gnu-gcov-tool-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcov-tool.1.gz",
+          "directory": false,
+          "target": "gcov-tool-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gcov.1.gz",
+          "directory": false,
+          "target": "gcov-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gmake.1.gz",
+          "directory": false,
+          "target": "make.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\gold.1.gz",
+          "directory": false,
+          "target": "ld.gold.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\ld.1.gz",
+          "directory": false,
+          "target": "ld.bfd.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\lto-dump-11.1.gz",
+          "directory": false,
+          "target": "x86_64-linux-gnu-lto-dump-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-addr2line.1.gz",
+          "directory": false,
+          "target": "addr2line.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ar.1.gz",
+          "directory": false,
+          "target": "ar.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-as.1.gz",
+          "directory": false,
+          "target": "as.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-c++filt.1.gz",
+          "directory": false,
+          "target": "c++filt.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-cpp.1.gz",
+          "directory": false,
+          "target": "cpp-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-dwp.1.gz",
+          "directory": false,
+          "target": "dwp.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-elfedit.1.gz",
+          "directory": false,
+          "target": "elfedit.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-g++.1.gz",
+          "directory": false,
+          "target": "g++-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcc-ar.1.gz",
+          "directory": false,
+          "target": "gcc-ar-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcc-nm.1.gz",
+          "directory": false,
+          "target": "gcc-nm-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcc-ranlib.1.gz",
+          "directory": false,
+          "target": "gcc-ranlib-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcc.1.gz",
+          "directory": false,
+          "target": "gcc-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcov-dump.1.gz",
+          "directory": false,
+          "target": "gcov-dump-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcov-tool.1.gz",
+          "directory": false,
+          "target": "gcov-tool-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gcov.1.gz",
+          "directory": false,
+          "target": "gcov-11.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gold.1.gz",
+          "directory": false,
+          "target": "gold.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gprof.1.gz",
+          "directory": false,
+          "target": "gprof.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ld.1.gz",
+          "directory": false,
+          "target": "ld.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ld.bfd.1.gz",
+          "directory": false,
+          "target": "ld.bfd.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ld.gold.1.gz",
+          "directory": false,
+          "target": "ld.gold.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-nm.1.gz",
+          "directory": false,
+          "target": "nm.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-objcopy.1.gz",
+          "directory": false,
+          "target": "objcopy.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-objdump.1.gz",
+          "directory": false,
+          "target": "objdump.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ranlib.1.gz",
+          "directory": false,
+          "target": "ranlib.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-readelf.1.gz",
+          "directory": false,
+          "target": "readelf.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-size.1.gz",
+          "directory": false,
+          "target": "size.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-strings.1.gz",
+          "directory": false,
+          "target": "strings.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-strip.1.gz",
+          "directory": false,
+          "target": "strip.1.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_gensalt_ra.3.gz",
+          "directory": false,
+          "target": "crypt_gensalt.3.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_gensalt_rn.3.gz",
+          "directory": false,
+          "target": "crypt_gensalt.3.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_r.3.gz",
+          "directory": false,
+          "target": "crypt.3.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_ra.3.gz",
+          "directory": false,
+          "target": "crypt.3.gz"
+        },
+        {
+          "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\toolchain\\usr\\share\\man\\man3\\crypt_rn.3.gz",
+          "directory": false,
+          "target": "crypt.3.gz"
+        }
+      ],
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\compiler-libs",
+      "relativePath": "linux\\compiler-libs",
+      "logicalBytes": 13126896.0,
+      "files": 10,
+      "links": [],
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\cmake",
+      "relativePath": "linux\\cmake",
+      "logicalBytes": 67367015.0,
+      "files": 3799,
+      "links": [],
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\native",
+      "relativePath": "linux\\native",
+      "logicalBytes": 7121228.0,
+      "files": 59,
+      "links": [],
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\tensorrt\\include",
+      "relativePath": "linux\\tensorrt\\include",
+      "logicalBytes": 804377.0,
+      "files": 13,
+      "links": [],
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\documentation-assemblies10",
+      "relativePath": "documentation-assemblies10",
+      "logicalBytes": 7153783.0,
+      "files": 8,
+      "links": [],
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\negative10",
+      "relativePath": "linux\\negative10",
+      "logicalBytes": 15393076.0,
+      "files": 25,
+      "links": [],
+      "owner": "9d3c2175d7994731b3e78f246f26df04",
+      "workCompleted": true
+    }
+  ],
+  "retained": "Linux runtime libraries/SDK and packaged native Bridge, active GPU consumers/cache, raw references; full QA artifacts in a separate root"
+}

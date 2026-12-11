@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T08:26:04.805890+00:00",
+  "developmentFindings": [
+    "TensorRT10.11 getProfileTensorValuesV2 returns no values for legacy SetShapeValues; matching legacy getter fallback added and retained as explicit compatibility behavior",
+    "Host shape tensor reports zero optional component count; scalar fallback matches existing managed metadata convention",
+    "Native manifest generation is separate from export header declarations; explicit safe Host-shape export added",
+    "Source legacy Reshape Host/Device eight cases passed after fixes; V2 path and native/fault tests to follow"
+  ],
+  "nativeSourcePath": "native/src/tensorrt/v10/modules/parser/host_shape_inputs.inc",
+  "nativeSourceSha256": "e4e8225b07bcfa226eaf85ab907c0220ffc399ab6c42e446d17062dc87105505",
+  "scope": "Development findings, not final acceptance",
+  "newUserDecisionRequired": false
+}

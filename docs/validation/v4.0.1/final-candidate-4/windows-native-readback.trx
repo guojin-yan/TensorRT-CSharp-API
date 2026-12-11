@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="3e0c3eea-a7e0-42c5-85bd-f039f640b873" name="guoji@JYPPX 2026-12-09 13:14:09" runUser="JYPPX\guoji" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-09T13:14:09.1243263+08:00" queuing="2026-12-09T13:14:09.1243267+08:00" start="2026-12-09T13:13:51.0578604+08:00" finish="2026-12-09T13:14:09.1331191+08:00" />
+  <TestSettings name="default" id="5f73dc67-2fdd-4e55-85fb-59f4d764dcbd">
+    <Deployment runDeploymentRoot="guoji_JYPPX_2026-12-09_13_14_09" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="f495a5b5-a08f-40d0-86ec-c317524fe3d6" testId="c8fe4e30-fcb2-b37d-da90-ade0b1b1b12a" testName="JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.ReadbackRejectsOldGenerationsShortDestinationsAndReadsAfterDetach" computerName="JYPPX" duration="00:00:16.8569061" startTime="2026-12-09T13:14:08.9528688+08:00" endTime="2026-12-09T13:14:08.9528840+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="f495a5b5-a08f-40d0-86ec-c317524fe3d6" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.ReadbackRejectsOldGenerationsShortDestinationsAndReadsAfterDetach" storage="c:\users\guoji\appdata\local\temp\tensorrtsharp401-candidate-20261209-4\quality-final\bin\jyppx.projectquality.tests\release\jyppx.projectquality.tests.dll" id="c8fe4e30-fcb2-b37d-da90-ade0b1b1b12a">
+      <Execution id="f495a5b5-a08f-40d0-86ec-c317524fe3d6" />
+      <TestMethod codeBase="C:\Users\guoji\AppData\Local\Temp\TensorRtSharp401-candidate-20261209-4\quality-final\bin\JYPPX.ProjectQuality.Tests\release\JYPPX.ProjectQuality.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests" name="ReadbackRejectsOldGenerationsShortDestinationsAndReadsAfterDetach" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="c8fe4e30-fcb2-b37d-da90-ade0b1b1b12a" executionId="f495a5b5-a08f-40d0-86ec-c317524fe3d6" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="列表中未列出的结果" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="所有已加载的结果" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="1" executed="1" passed="1" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.4.1+b9eacec401 (64-bit .NET 8.0.31)&#xD;
+[xUnit.net 00:00:00.16]   Discovering: JYPPX.ProjectQuality.Tests&#xD;
+[xUnit.net 00:00:00.46]   Discovered:  JYPPX.ProjectQuality.Tests&#xD;
+[xUnit.net 00:00:00.47]   Starting:    JYPPX.ProjectQuality.Tests&#xD;
+[xUnit.net 00:00:17.36]   Finished:    JYPPX.ProjectQuality.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

@@ -1,0 +1,23 @@
+{
+  "nativeDiagnosticSource": {
+    "path": "native/src/tensorrt/common/output_allocator_callback_owner.inc",
+    "sha256": "e63833dd52d4520d63ad11d28a9af1bcf12f2640d6f98f284888f4e315af2252"
+  },
+  "status": "passed",
+  "schemaVersion": 1,
+  "changedPackagedProductSources": [
+    {
+      "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Session/Yolo26Session.cs",
+      "beforeSha256": "eae68f50b8b3a365e8f9a79c607b6da746e5858b86012eafe9b698bdb2739a82",
+      "afterSha256": "b4a514d4331eea82aa33c4af775cb920e7504e8c1e2624781e971641071fac16"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDynamicOutputSession.cs",
+      "beforeSha256": "4880c5af8c0c933222be31a2a58c354b88a43f02ff268da1be812011f3197884",
+      "afterSha256": "3c8b595950566c966bd6234fae85d23b13e6abf4bb554b7816cea190ba646140"
+    }
+  ],
+  "baseline": "4.0.1-dev.20261209.10",
+  "runtimeMatrixScope": "Original candidate10 official accuracy/soak/scale evidence retains original version. New candidate only claims separately executed regression.",
+  "intent": "Add byte diagnostics on existing failure branches only; preserve allocation predicates, API and budgets"
+}

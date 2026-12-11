@@ -1,0 +1,592 @@
+{
+  "task": "pose",
+  "status": "ort-reference-passed",
+  "modelSha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+  "opset": 20,
+  "upstreamAutomaticOpset": 22,
+  "opsetSelectionReason": "TorchScript supported-symbolic ceiling 20",
+  "onnxSha256": "e9669a14199a5014854d86e90da65da96522ad625ba7458331d4b55f30872a12",
+  "sizeBytes": 12104307,
+  "contractSha256": "711b616f66ae052ab287d7738a436277dbb18d1b1c7f5d00a3d527117ee97aff",
+  "graphSignatureSha256": "6d1639e49b8d965ba1185bc3f10bd41885202aaffbfd8c834401490d54025757",
+  "operators": [
+    "ai.onnx::Add",
+    "ai.onnx::Cast",
+    "ai.onnx::Concat",
+    "ai.onnx::Constant",
+    "ai.onnx::ConstantOfShape",
+    "ai.onnx::Conv",
+    "ai.onnx::Div",
+    "ai.onnx::Equal",
+    "ai.onnx::Expand",
+    "ai.onnx::Flatten",
+    "ai.onnx::Floor",
+    "ai.onnx::Gather",
+    "ai.onnx::GatherElements",
+    "ai.onnx::Greater",
+    "ai.onnx::GreaterOrEqual",
+    "ai.onnx::Identity",
+    "ai.onnx::Less",
+    "ai.onnx::MatMul",
+    "ai.onnx::Max",
+    "ai.onnx::MaxPool",
+    "ai.onnx::Min",
+    "ai.onnx::Mod",
+    "ai.onnx::Mul",
+    "ai.onnx::Or",
+    "ai.onnx::Pad",
+    "ai.onnx::Range",
+    "ai.onnx::ReduceMax",
+    "ai.onnx::ReduceMin",
+    "ai.onnx::ReduceSum",
+    "ai.onnx::Reshape",
+    "ai.onnx::Resize",
+    "ai.onnx::Round",
+    "ai.onnx::Shape",
+    "ai.onnx::Sigmoid",
+    "ai.onnx::Slice",
+    "ai.onnx::Softmax",
+    "ai.onnx::Split",
+    "ai.onnx::Sub",
+    "ai.onnx::TopK",
+    "ai.onnx::Transpose",
+    "ai.onnx::Unsqueeze",
+    "ai.onnx::Where"
+  ],
+  "nodeCount": 777,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "num_detections",
+      "dtype": "INT32",
+      "shape": [
+        1
+      ],
+      "maximumElements": 1,
+      "maximumBytes": 4
+    },
+    {
+      "name": "boxes",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        100,
+        4
+      ],
+      "maximumElements": 400,
+      "maximumBytes": 1600
+    },
+    {
+      "name": "scores",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        100
+      ],
+      "maximumElements": 100,
+      "maximumBytes": 400
+    },
+    {
+      "name": "class_ids",
+      "dtype": "INT32",
+      "shape": [
+        1,
+        100
+      ],
+      "maximumElements": 100,
+      "maximumBytes": 400
+    },
+    {
+      "name": "keypoints",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        100,
+        17,
+        3
+      ],
+      "maximumElements": 5100,
+      "maximumBytes": 20400
+    }
+  ],
+  "onnxChecker": "passed",
+  "references": [
+    {
+      "image": {
+        "source": "bus.jpg",
+        "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+        "decodedRgbSha256": "8739ae2c34b8713bcc185201414014011b601159d5ec717275e4a2625f9fbded",
+        "shape": [
+          1080,
+          810,
+          3
+        ]
+      },
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 2.384185791015625e-07,
+          "minimumBoxIoU": 0.9999989867210388,
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 0.0004283346061129123,
+          "maximumKeypointConfidenceError": 3.4123659133911133e-06
+        },
+        "passed": true
+      }
+    },
+    {
+      "image": {
+        "source": "zidane.jpg",
+        "sourceFileSha256": "16d73869e3267a7d4ed00de8e860833bd1657c1b252e94c0c348277adc7b6edb",
+        "decodedRgbSha256": "cbaa029b5b230a25a9367a7c162116b40b507110fd70603760342741fe08a87c",
+        "shape": [
+          359,
+          641,
+          3
+        ]
+      },
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "countMatches": true,
+          "classIdsAndOrderMatch": true,
+          "maxScoreAbsoluteError": 2.384185791015625e-07,
+          "minimumBoxIoU": 0.9999993443489075,
+          "paddingIsCanonical": true,
+          "maximumVisibleKeypointPixelError": 9.650505671743304e-05,
+          "maximumKeypointConfidenceError": 4.4405460357666016e-06
+        },
+        "passed": true
+      }
+    }
+  ],
+  "tensorrt": {
+    "version": "10.11.0.33",
+    "parser": "passed",
+    "parserErrors": [],
+    "precision": "fp32",
+    "tf32": "disabled",
+    "build": "passed",
+    "reload": "passed",
+    "cases": [
+      {
+        "case": "pose.0",
+        "inputShape": [
+          1,
+          1080,
+          810,
+          3
+        ],
+        "onnxRuntimeFp32": {
+          "shapesAndDtypesMatch": true,
+          "allFinite": true,
+          "metrics": {
+            "countMatches": true,
+            "classIdsAndOrderMatch": true,
+            "maxScoreAbsoluteError": 5.364418029785156e-07,
+            "minimumBoxIoU": 0.9999992847442627,
+            "paddingIsCanonical": true,
+            "maximumVisibleKeypointPixelError": 0.0001258271950064227,
+            "maximumKeypointConfidenceError": 2.0265579223632812e-06
+          },
+          "passed": true
+        }
+      },
+      {
+        "case": "pose.1",
+        "inputShape": [
+          1,
+          359,
+          641,
+          3
+        ],
+        "onnxRuntimeFp32": {
+          "shapesAndDtypesMatch": true,
+          "allFinite": true,
+          "metrics": {
+            "countMatches": true,
+            "classIdsAndOrderMatch": true,
+            "maxScoreAbsoluteError": 1.7881393432617188e-07,
+            "minimumBoxIoU": 0.9999995231628418,
+            "paddingIsCanonical": true,
+            "maximumVisibleKeypointPixelError": 8.897326188161969e-05,
+            "maximumKeypointConfidenceError": 1.1920928955078125e-06
+          },
+          "passed": true
+        }
+      }
+    ],
+    "engineSha256": "1bce5d6903c0b96d05bc6df89bd43afa39008ccfeca28b35ddf0f3b94fd2b87f",
+    "engineBytes": 21626796,
+    "engineIo": [
+      {
+        "name": "images",
+        "dtype": "DataType.UINT8",
+        "shape": [
+          1,
+          -1,
+          -1,
+          3
+        ]
+      },
+      {
+        "name": "num_detections",
+        "dtype": "DataType.INT32",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "name": "boxes",
+        "dtype": "DataType.FLOAT",
+        "shape": [
+          1,
+          100,
+          4
+        ]
+      },
+      {
+        "name": "scores",
+        "dtype": "DataType.FLOAT",
+        "shape": [
+          1,
+          100
+        ]
+      },
+      {
+        "name": "class_ids",
+        "dtype": "DataType.INT32",
+        "shape": [
+          1,
+          100
+        ]
+      },
+      {
+        "name": "keypoints",
+        "dtype": "DataType.FLOAT",
+        "shape": [
+          1,
+          100,
+          17,
+          3
+        ]
+      }
+    ],
+    "layerInfoSha256": "dad0ccfbef5da208be711f944504b2d2f87d6a6bb44d85383b8cfe21b18b0b07",
+    "layerCount": 361,
+    "status": "passed"
+  },
+  "operatorConclusion": "standard-op-build-reload-gpu-verified",
+  "tensorrtFp16": {
+    "version": "10.11.0.33",
+    "platform": "Windows-11-10.0.26300-SP0",
+    "status": "passed",
+    "parser": "passed",
+    "parserErrors": [],
+    "precision": "fp16",
+    "tf32": "disabled",
+    "build": "passed",
+    "reload": "passed",
+    "cases": [
+      {
+        "case": "pose.0",
+        "inputShape": [
+          1,
+          1080,
+          810,
+          3
+        ],
+        "onnxRuntimeComparison": {
+          "shapesAndDtypesMatch": true,
+          "allFinite": true,
+          "metrics": {
+            "countMatches": true,
+            "classIdsAndOrderMatch": true,
+            "maxScoreAbsoluteError": 0.0015123486518859863,
+            "minimumBoxIoU": 0.9973088502883911,
+            "paddingIsCanonical": true,
+            "maximumVisibleKeypointPixelError": 0.973289430141449,
+            "maximumKeypointConfidenceError": 0.004329264163970947
+          },
+          "passed": true
+        }
+      },
+      {
+        "case": "pose.1",
+        "inputShape": [
+          1,
+          359,
+          641,
+          3
+        ],
+        "onnxRuntimeComparison": {
+          "shapesAndDtypesMatch": true,
+          "allFinite": true,
+          "metrics": {
+            "countMatches": true,
+            "classIdsAndOrderMatch": true,
+            "maxScoreAbsoluteError": 0.0004780888557434082,
+            "minimumBoxIoU": 0.9973028302192688,
+            "paddingIsCanonical": true,
+            "maximumVisibleKeypointPixelError": 0.3468092083930969,
+            "maximumKeypointConfidenceError": 0.004346281290054321
+          },
+          "passed": true
+        }
+      }
+    ],
+    "contractFp32PrecisionConstraints": [
+      "jyppx/Cast_10",
+      "jyppx/Cast_11",
+      "jyppx/constant_12",
+      "jyppx/Div_13",
+      "jyppx/ReduceMin_15",
+      "jyppx/Mul_16",
+      "jyppx/Round_17",
+      "jyppx/constant_19",
+      "jyppx/Sub_20",
+      "jyppx/constant_21",
+      "jyppx/Div_22",
+      "jyppx/constant_23",
+      "jyppx/Sub_24",
+      "jyppx/Round_25",
+      "jyppx/constant_27",
+      "jyppx/Add_28",
+      "jyppx/Round_29",
+      "jyppx/Cast_31",
+      "jyppx/Transpose_32",
+      "jyppx/Cast_51",
+      "jyppx/Cast_52",
+      "jyppx/Cast_53",
+      "jyppx/Div_54",
+      "jyppx/Add_55",
+      "jyppx/Floor_56",
+      "jyppx/Sub_57",
+      "jyppx/Cast_58",
+      "jyppx/constant_59",
+      "jyppx/Sub_60",
+      "jyppx/constant_61",
+      "jyppx/constant_65",
+      "jyppx/Where_66",
+      "jyppx/constant_67",
+      "jyppx/Max_68",
+      "jyppx/Min_69",
+      "jyppx/constant_71",
+      "jyppx/Add_72",
+      "jyppx/constant_73",
+      "jyppx/Max_74",
+      "jyppx/Min_75",
+      "jyppx/constant_77",
+      "jyppx/Sub_78",
+      "jyppx/constant_79",
+      "jyppx/Mul_80",
+      "jyppx/Round_81",
+      "jyppx/constant_83",
+      "jyppx/Mul_84",
+      "jyppx/Round_85",
+      "jyppx/Cast_109",
+      "jyppx/Cast_110",
+      "jyppx/Cast_111",
+      "jyppx/Div_112",
+      "jyppx/Add_113",
+      "jyppx/Floor_114",
+      "jyppx/Sub_115",
+      "jyppx/Cast_116",
+      "jyppx/constant_117",
+      "jyppx/Sub_118",
+      "jyppx/constant_119",
+      "jyppx/constant_123",
+      "jyppx/Max_124",
+      "jyppx/Min_125",
+      "jyppx/constant_127",
+      "jyppx/Add_128",
+      "jyppx/constant_129",
+      "jyppx/Max_130",
+      "jyppx/Min_131",
+      "jyppx/constant_133",
+      "jyppx/Sub_134",
+      "jyppx/constant_135",
+      "jyppx/Mul_136",
+      "jyppx/Round_137",
+      "jyppx/constant_139",
+      "jyppx/Mul_140",
+      "jyppx/Round_141",
+      "jyppx/Cast_170",
+      "jyppx/Pad_175_105",
+      "jyppx/constant_176",
+      "jyppx/Div_177",
+      "jyppx/Reshape_179",
+      "jyppx/core_input",
+      "jyppx/Slice_183",
+      "jyppx/Slice_187",
+      "jyppx/Gather_189",
+      "jyppx/Gather_191",
+      "jyppx/constant_192",
+      "jyppx/Cast_196",
+      "jyppx/Concat_197",
+      "jyppx/Sub_198",
+      "jyppx/Div_199",
+      "jyppx/constant_200",
+      "jyppx/Max_201",
+      "jyppx/Concat_202",
+      "jyppx/Min_203",
+      "jyppx/constant_204",
+      "jyppx/Where_205",
+      "jyppx/TopK_207",
+      "jyppx/constant_209",
+      "jyppx/GatherElements_215",
+      "jyppx/GatherElements_218",
+      "jyppx/constant_224",
+      "jyppx/Where_225",
+      "jyppx/output/scores",
+      "jyppx/Slice_232",
+      "jyppx/Reshape_234",
+      "jyppx/Slice_238",
+      "jyppx/Cast_241",
+      "jyppx/Sub_242",
+      "jyppx/Div_243",
+      "jyppx/constant_244",
+      "jyppx/Max_245",
+      "jyppx/Min_246",
+      "jyppx/Slice_250",
+      "jyppx/Concat_251",
+      "jyppx/GatherElements_256",
+      "jyppx/constant_259",
+      "jyppx/Where_260"
+    ],
+    "engineSha256": "5f11b1db321622ecef8105201d6a0f4881b0492c3b756a2454e833d1641f8927",
+    "engineBytes": 12426492,
+    "engineIo": [
+      {
+        "name": "images",
+        "dtype": "DataType.UINT8",
+        "shape": [
+          1,
+          -1,
+          -1,
+          3
+        ]
+      },
+      {
+        "name": "num_detections",
+        "dtype": "DataType.INT32",
+        "shape": [
+          1
+        ]
+      },
+      {
+        "name": "boxes",
+        "dtype": "DataType.FLOAT",
+        "shape": [
+          1,
+          100,
+          4
+        ]
+      },
+      {
+        "name": "scores",
+        "dtype": "DataType.FLOAT",
+        "shape": [
+          1,
+          100
+        ]
+      },
+      {
+        "name": "class_ids",
+        "dtype": "DataType.INT32",
+        "shape": [
+          1,
+          100
+        ]
+      },
+      {
+        "name": "keypoints",
+        "dtype": "DataType.FLOAT",
+        "shape": [
+          1,
+          100,
+          17,
+          3
+        ]
+      }
+    ],
+    "layerInfoSha256": "e4eeaab80ba16ac69c09e5ace59adac9c6269458d5c26b40d543e131c8e1dc29",
+    "layerCount": 265,
+    "actualLayerPrecision": {
+      "fp16OutputLayers": 253,
+      "fp32OutputLayers": 9,
+      "integerOrOtherLayers": 3,
+      "fp32Layers": [
+        {
+          "name": "[ShapeHostToDeviceCopy 0]",
+          "type": "ShapeHostToDevice",
+          "format": "Int64 Int64 Int64 Int64 Int64 Float Int64",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Input Tensor 0 to /model.11/Resize",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "/model.11/Resize",
+          "type": "Resize",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_CastReshCastDivFlooCastSubReshCastDivReshGathCastReplReplGathGathConcCast_myl240_5",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_SlicReshCastGtrSele_myl240_6",
+          "type": "kgen",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "__myl_Topk_myl240_7",
+          "type": "kgen",
+          "format": "Float Int32",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 1 to {ForeignNode[jyppx/Cast_11...jyppx/Where_225]}",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 2 to {ForeignNode[jyppx/Cast_11...jyppx/Where_225]}",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        },
+        {
+          "name": "Reformatting CopyNode for Output Tensor 4 to {ForeignNode[jyppx/Cast_11...jyppx/Where_225]}",
+          "type": "Reformat",
+          "format": "Float",
+          "reason": "actual Inspector FP32 output; builder tactic/kernel choice, reason not exposed"
+        }
+      ]
+    }
+  }
+}

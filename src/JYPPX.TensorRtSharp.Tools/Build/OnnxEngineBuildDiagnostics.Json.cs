@@ -9,6 +9,7 @@ namespace JYPPX.TensorRtSharp.Tools;
 
 public static partial class OnnxEngineBuildDiagnostics
 {
+    /// <summary>Serializes the observed build result as JSON.</summary>
     public static string ToJson(OnnxEngineBuildResult result)
     {
         return JsonSerializer.Serialize(new

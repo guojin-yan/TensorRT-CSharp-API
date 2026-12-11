@@ -18,7 +18,10 @@ public sealed class YoloVisionLocalPackageConsumerTests
         Assert.Contains("<IsPackable>false</IsPackable>", project, StringComparison.Ordinal);
         Assert.DoesNotContain("<PackageId>", project, StringComparison.Ordinal);
         Assert.Contains("<GenerateDocumentationFile>true</GenerateDocumentationFile>", project, StringComparison.Ordinal);
-        Assert.DoesNotContain("ProjectReference", project, StringComparison.Ordinal);
+        Assert.DoesNotContain("src/JYPPX.TensorRtSharp/", project, StringComparison.Ordinal);
+        Assert.DoesNotContain("src/JYPPX.CudaSharp/", project, StringComparison.Ordinal);
+        Assert.Contains("JYPPXYolo26ToolsPackageVersion", project, StringComparison.Ordinal);
+        Assert.Contains("JYPPX.TensorRT.CSharp.API.Tools", project, StringComparison.Ordinal);
         Assert.Contains("public static class YoloVisionCommand", program, StringComparison.Ordinal);
         Assert.Contains("public static int Run(string[] args)", program, StringComparison.Ordinal);
         Assert.Contains("return YoloVisionCommand.Run(args);", program, StringComparison.Ordinal);
@@ -29,17 +32,19 @@ public sealed class YoloVisionLocalPackageConsumerTests
     }
 
     [Fact]
-    public void ApplicationConsumesPublishedTensorRtAndProjectOwnedOpenCvPackages()
+    public void ApplicationSelectsSourceOrExactToolsPackageAndProjectOwnedOpenCvPackages()
     {
         string directoryProps = File.ReadAllText(Path.Combine(RepositoryPaths.Root, "applications", "YoloVision", "Directory.Build.props"));
-        string tensorRtPackages = File.ReadAllText(Path.Combine(RepositoryPaths.Root, "build", "JYPPX.PublicSamplePackages.props"));
+        string project = File.ReadAllText(Path.Combine(RepositoryPaths.Root, "applications", "YoloVision", "YoloVision.csproj"));
         string openCvPackages = File.ReadAllText(Path.Combine(RepositoryPaths.Root, "build", "JYPPX.OpenCvSamplePackages.props"));
 
-        Assert.Contains("JYPPX.PublicSamplePackages.props", directoryProps, StringComparison.Ordinal);
+        Assert.Contains("Directory.Build.props", directoryProps, StringComparison.Ordinal);
         Assert.Contains("JYPPX.OpenCvSamplePackages.props", directoryProps, StringComparison.Ordinal);
-        Assert.Contains("JYPPX.TensorRT.CSharp.API", tensorRtPackages, StringComparison.Ordinal);
+        Assert.Contains("'$(JYPPXYolo26ToolsPackageVersion)' == ''", project, StringComparison.Ordinal);
+        Assert.Contains("'$(JYPPXYolo26ToolsPackageVersion)' != ''", project, StringComparison.Ordinal);
+        Assert.Contains("Version=\"[$(JYPPXYolo26ToolsPackageVersion)]\"", project, StringComparison.Ordinal);
         Assert.Contains("JYPPX.OpenCV.CSharp.API", openCvPackages, StringComparison.Ordinal);
-        Assert.DoesNotContain("JYPPX.TensorRT.CSharp.API.YoloVision", tensorRtPackages, StringComparison.Ordinal);
+        Assert.DoesNotContain("JYPPX.TensorRT.CSharp.API.YoloVision", project, StringComparison.Ordinal);
     }
 
     [Fact]

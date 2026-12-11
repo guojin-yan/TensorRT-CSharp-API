@@ -1,0 +1,10 @@
+{
+  "container": "c97a3334daf98151ed00ab9e948aa87a1cec330c67d77d7e5e8f6f73b251ba35",
+  "networkMode": "none",
+  "labels": {
+    "jyppx.task": "TensorRtSharp401-wp0-20261208",
+    "org.opencontainers.image.version": "24.04"
+  },
+  "vendorLibrariesMounted": false,
+  "fixtureOnly": true
+}

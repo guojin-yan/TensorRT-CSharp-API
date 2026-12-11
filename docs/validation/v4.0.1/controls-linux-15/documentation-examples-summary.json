@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "recordedAtUtc": "2026-12-10T11:05:54.463989+00:00",
+  "bilingualArticles": 2,
+  "snippetsPerArticle": 11,
+  "snippetsCompiled": 22,
+  "sevenTaskResultMethodsPerArticle": 7,
+  "productProjectReference": false,
+  "actualPackageReferences": true,
+  "binaryChecks": [
+    {
+      "binary": "JYPPX.Shared.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "sha256": "6617e7a7ac40a940d9194ac9b408ceb189ff59c7ba70f7c2f9caa53e3505c1bc",
+      "exactPackageBytes": true
+    },
+    {
+      "binary": "JYPPX.CudaSharp.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "sha256": "7c9022f14b680d1c8af3cf9171531867f75881837e502f33f821abce399e2179",
+      "exactPackageBytes": true
+    },
+    {
+      "binary": "JYPPX.TensorRtSharp.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "sha256": "dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a",
+      "exactPackageBytes": true
+    },
+    {
+      "binary": "JYPPX.TensorRtSharp.Tools.dll",
+      "package": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261210.15.nupkg",
+      "sha256": "bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551",
+      "exactPackageBytes": true
+    }
+  ],
+  "assemblySha256": "1769f379a7486e1172f260cd94b0a95096242e50dfbc8482be558c33dd264384",
+  "inputEvidence": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/documentation-examples-inputs.json",
+    "sha256": "35448c04cd9b341acb1bb014a19dbed0978ec4aa9065302ea21f6211481b809b"
+  },
+  "buildLastLines": [
+    "  \u5df2\u8fd8\u539f E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\doc-examples\\Examples.csproj (\u7528\u65f6 1.66 \u79d2)\u3002",
+    "  Examples -> E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\doc-examples\\bin\\Release\\net8.0\\Examples.dll",
+    "",
+    "\u5df2\u6210\u529f\u751f\u6210\u3002",
+    "    0 \u4e2a\u8b66\u544a",
+    "    0 \u4e2a\u9519\u8bef",
+    "",
+    "\u5df2\u7528\u65f6\u95f4 00:00:06.49"
+  ],
+  "scope": "Compile-only check of unchanged article code bodies with explicit context parameters; not GPU result or model accuracy proof",
+  "published": false
+}

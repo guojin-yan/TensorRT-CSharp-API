@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "status": "resumed-per-file-cleanup-blocked",
+  "recordedAtUtc": "2026-12-11T01:55:42.046233+00:00",
+  "priorBlockedAuditObservations": 3,
+  "resumedAuditObservations": 1,
+  "blockedThresholdReached": false,
+  "successfulFileDeletions": 0,
+  "sampleFile": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tools-controls-15\\candidate15\\source\\src\\JYPPX.CudaSharp\\obj\\Release\\net10.0\\JYPPX.Cu.1AEFB486.Up2Date",
+  "sampleFileStillPresent": true,
+  "remainingLogicalBytes": 14982285793,
+  "remainingRoots": 2,
+  "automaticApprovalReason": "blocked by policy",
+  "alternateDeletionBypassUsed": false,
+  "userCleanupAuthorizationAlreadyPresent": true
+}

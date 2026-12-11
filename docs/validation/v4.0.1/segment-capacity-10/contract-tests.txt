@@ -1,0 +1,6 @@
+test_capacity_changes_preserve_input_and_rank_and_use_checked_payload_bounds (test_segment_capacity_contract.SegmentCapacityContractTests.test_capacity_changes_preserve_input_and_rank_and_use_checked_payload_bounds) ... ok
+
+----------------------------------------------------------------------
+Ran 1 test in 0.000s
+
+OK

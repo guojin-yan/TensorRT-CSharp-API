@@ -130,6 +130,17 @@ JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_create(JYPPX_Te
 JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_attach(JYPPX_TensorRtOutputAllocatorOwner* owner, JYPPX_TensorRtExecutionContext* context, const char* tensor_name, JYPPX_Boolean* out_attached);
 JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_detach(JYPPX_TensorRtOutputAllocatorOwner* owner, JYPPX_Boolean* out_detached);
 JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_get_info(JYPPX_TensorRtOutputAllocatorOwner* owner, JYPPX_TensorRtOutputAllocatorOwnerInfo* out_info);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_configure_readback(JYPPX_TensorRtOutputAllocatorOwner* owner, uint64_t maximum_live_bytes);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_execution_context_set_host_shape_input(JYPPX_TensorRtExecutionContext* context, const char* tensor_name, const JYPPX_CudaPinnedMemory* memory, size_t value_count);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_begin_readback_run(JYPPX_TensorRtOutputAllocatorOwner* owner, const JYPPX_CudaStream* stream);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_get_readback_shape(JYPPX_TensorRtOutputAllocatorOwner* owner, JYPPX_TensorRtDims* out_shape, uint64_t* out_generation);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_copy_readback(JYPPX_TensorRtOutputAllocatorOwner* owner, uint64_t generation, void* destination, size_t size);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_push_readback_context(JYPPX_TensorRtOutputAllocatorOwner* owner);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_pop_readback_context(void);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_validate_readback_stream(JYPPX_TensorRtOutputAllocatorOwner* owner, const JYPPX_CudaStream* stream);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_validate_readback_input(JYPPX_TensorRtOutputAllocatorOwner* owner, const JYPPX_CudaMemory* memory, uint64_t required_bytes);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_complete_readback_run(JYPPX_TensorRtOutputAllocatorOwner* owner);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_output_allocator_owner_get_readback_callback_counts(JYPPX_TensorRtOutputAllocatorOwner* owner, uint64_t* out_synchronous, uint64_t* out_asynchronous, uint64_t* out_nondefault_streams);
 JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_gpu_allocator_owner_create(JYPPX_TensorRtGpuAllocatorCallback callback, void* user_state, JYPPX_TensorRtGpuAllocatorOwner** out_owner);
 JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_gpu_allocator_owner_attach_runtime(JYPPX_TensorRtGpuAllocatorOwner* owner, JYPPX_TensorRtRuntime* runtime, JYPPX_Boolean* out_attached);
 JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_gpu_allocator_owner_attach_builder(JYPPX_TensorRtGpuAllocatorOwner* owner, JYPPX_TensorRtBuilder* builder, JYPPX_Boolean* out_attached);
@@ -544,6 +555,10 @@ JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_layer_reset_output_type(JYPPX_TensorRt
 JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_constant_layer_get_weights_info(JYPPX_TensorRtLayer* layer, JYPPX_TensorRtWeightsInfo* out_info);
 JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_convolution_layer_get_kernel_weights_info(JYPPX_TensorRtLayer* layer, JYPPX_TensorRtWeightsInfo* out_info);
 JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_convolution_layer_get_bias_weights_info(JYPPX_TensorRtLayer* layer, JYPPX_TensorRtWeightsInfo* out_info);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_layer_set_input(JYPPX_TensorRtLayer* layer, int32_t index, JYPPX_TensorRtTensor* tensor);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_layer_input_has_tensor(JYPPX_TensorRtLayer* layer, int32_t index, int32_t* out_has_tensor);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_convolution_layer_copy_weights(JYPPX_TensorRtLayer* layer, int32_t bias, int32_t data_type, void* destination, size_t element_count);
+JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_convolution_layer_set_weights(JYPPX_TensorRtLayer* layer, int32_t data_type, const void* kernel_values, size_t kernel_count, const void* bias_values, size_t bias_count);
 JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_deconvolution_layer_get_kernel_weights_info(JYPPX_TensorRtLayer* layer, JYPPX_TensorRtWeightsInfo* out_info);
 JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_deconvolution_layer_get_bias_weights_info(JYPPX_TensorRtLayer* layer, JYPPX_TensorRtWeightsInfo* out_info);
 JYPPX_C_API(JYPPX_StatusCode) jyppx_trt10_scale_layer_get_shift_weights_info(JYPPX_TensorRtLayer* layer, JYPPX_TensorRtWeightsInfo* out_info);

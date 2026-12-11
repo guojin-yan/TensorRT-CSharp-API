@@ -1,0 +1,73 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "version": "4.0.1-dev.20261209.5",
+  "recordedAtUtc": "2026-12-09T06:46:01.8586945+00:00",
+  "scope": "Completed final cache and performance validation, all public soak output allocators released",
+  "reports": [
+    {
+      "report": "windows-seven-performance.json",
+      "sha256": "ac472eb5ba0f8b0ea6a09310270af71c834964dff31a01f46b28744fe8f67bf3",
+      "configurations": 14,
+      "status": "passed",
+      "gpuStages": [
+        "H2D",
+        "execution",
+        "D2H"
+      ],
+      "hostStages": [
+        "submission",
+        "readback and validation",
+        "result materialization",
+        "end to end"
+      ],
+      "quantiles": [
+        "P50",
+        "P90",
+        "P95",
+        "P99"
+      ],
+      "warmup": 32,
+      "iterations": 256
+    },
+    {
+      "report": "candidate5-seven-performance.json",
+      "sha256": "92b1108ab3616fa00217a9dfa9f4685dcd8749f8941347e023b21f6856c82c7d",
+      "configurations": 14,
+      "status": "passed",
+      "gpuStages": [
+        "H2D",
+        "execution",
+        "D2H"
+      ],
+      "hostStages": [
+        "submission",
+        "readback and validation",
+        "result materialization",
+        "end to end"
+      ],
+      "quantiles": [
+        "P50",
+        "P90",
+        "P95",
+        "P99"
+      ],
+      "warmup": 32,
+      "iterations": 256
+    },
+    {
+      "report": "windows-real-cache-matrix.json",
+      "sha256": "20d6d1e97d0d700a761b52a012cd24754c926e40fb005d7d666ffd2a39ea09bc",
+      "checks": 29,
+      "status": "passed"
+    },
+    {
+      "report": "candidate5-real-cache-matrix.json",
+      "sha256": "6253d5b244eeb4c531c4185264411f1de75135ba913430a47212cd6439bb96fb",
+      "checks": 29,
+      "status": "passed"
+    }
+  ],
+  "fullReleasePassed": false,
+  "releaseGatesPromoted": false
+}

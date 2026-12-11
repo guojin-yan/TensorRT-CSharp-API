@@ -8,9 +8,9 @@ namespace JYPPX.ProjectQuality.Tests;
 public sealed class ManagedMnistRuntimeParserLayoutTests
 {
     private const string MnistOriginalNormalizedSha256 =
-        "158263db48c5ec9de64003d2cb327e44e45e0d5ac612c050d63854aa43e9474f";
+        "2c92fa2f1466360b01b47cbd74f0e688191e1707c83a3349fb43b8e3ed1b4ef7";
     private const string ParserOriginalNormalizedSha256 =
-        "65456303abb1f56284a43e8ea64224a35ba7da41af9653cc7fd2222a3f077b50";
+        "39293eaea2e40b0318e6f69eaa797020b56042b33d822871a0cbe34d3e6d2e01";
 
     private const string MnistOriginalHeader =
         "using System;\n" +

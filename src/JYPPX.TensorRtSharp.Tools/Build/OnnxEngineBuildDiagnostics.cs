@@ -7,8 +7,10 @@ using JYPPX.TensorRtSharp.Shared.Interop;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Formats and writes engine build and runtime reports.</summary>
 public static partial class OnnxEngineBuildDiagnostics
 {
+    /// <summary>Writes the observed build result to the requested report path.</summary>
     public static void WriteReport(OnnxEngineBuildResult result, string reportPath)
     {
         if (result == null)

@@ -1,0 +1,183 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-07T11:44:29.9372439+08:00",
+  "baseCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "stage": "first-generic-io-batch",
+  "status": "numeric-and-core-consumer-passed-full-release-pending",
+  "managedFrameworks": [
+    "net46",
+    "net461",
+    "net462",
+    "net47",
+    "net471",
+    "net472",
+    "net48",
+    "net481",
+    "netcoreapp3.1",
+    "net5.0",
+    "net6.0",
+    "net7.0",
+    "net8.0",
+    "net9.0",
+    "net10.0"
+  ],
+  "build": {
+    "warnings": 0,
+    "status": "passed",
+    "errors": 0
+  },
+  "targetedTests": [
+    {
+      "report": "managed-tests.trx",
+      "total": 22,
+      "passed": 22,
+      "failed": 0
+    },
+    {
+      "report": "public-api-tests.trx",
+      "total": 4,
+      "passed": 4,
+      "failed": 0
+    }
+  ],
+  "workPackages": {
+    "WP5": "core-local-feed-passed-tools-package-pending",
+    "WP8": "pending",
+    "WP9": "pending",
+    "WP1": "typed-and-input-derived-shapes-passed-native-owned-readback-pending",
+    "WP0": "upstream-assets-verified-e2e-exports-pending",
+    "WP7": "pinned-and-numeric-passed-visual-pending"
+  },
+  "nativeBridge": {
+    "packageVersion": "4.0.0",
+    "sha256": "2c08b9282d3b89b1b863a927912a87164f1c79a8f58a1d5c06a3e2afc57aab84"
+  },
+  "releaseGates": {
+    "postPublishValidated": false,
+    "canCreateReleaseTag": false,
+    "all24RemainPending": true
+  },
+  "protectedCopies": [
+    {
+      "path": "docs/articles/zh-cn/02-samples/smp-004-onnx-build-and-run - 副本.md",
+      "sha256": "39eb1417296e10d1a365d446f64657fb0eef486648e394fc8620ec2f49371915",
+      "lastWriteTimeUtc": "2026-08-17T00:24:19.470065Z"
+    },
+    {
+      "path": "docs/articles/zh-cn/02-samples/smp-005-refitted-plan - 副本.md",
+      "sha256": "c124c4dbdd66c62695ed896a229e1cb5d65e055a7f48b55a9e02ac97f9d0ce5d",
+      "lastWriteTimeUtc": "2026-08-12T17:13:27.0305754Z"
+    },
+    {
+      "path": "docs/articles/zh-cn/02-samples/smp-006-cuda-runtime-compilation - 副本.md",
+      "sha256": "e4a12a0992370570db00b558dd65a2bde837a0c51db6c98cc695f25d6a0cf877",
+      "lastWriteTimeUtc": "2026-08-17T13:38:34.2197565Z"
+    },
+    {
+      "path": "docs/articles/zh-cn/02-samples/smp-007-cuda-multistream - 副本.md",
+      "sha256": "5e3ed9f93fea3e241eb1c7b364e635efc197983c7ce1e315538a240785899fa3",
+      "lastWriteTimeUtc": "2026-08-17T13:33:08.4359142Z"
+    },
+    {
+      "path": "docs/articles/zh-cn/02-samples/smp-008-callback-lifecycle - 副本.md",
+      "sha256": "927cd3f776ccba00d2840d245da43ec16e537b22fd5aa9effc85f597659ab4ac",
+      "lastWriteTimeUtc": "2026-08-12T17:13:27.8861375Z"
+    },
+    {
+      "path": "docs/articles/zh-cn/02-samples/smp-009-resnet18-classification - 副本.md",
+      "sha256": "4ac7484bcbb5e0bce9eeac25a16c81c1b8cb3c1287569e149e8c6f08ae17da68",
+      "lastWriteTimeUtc": "2026-08-18T15:29:53.1659236Z"
+    }
+  ],
+  "sourceFiles": [
+    {
+      "path": "src/JYPPX.CudaSharp/Memory/CudaPinnedMemory.cs",
+      "sha256": "2269ad3d560fbb0e239773f537325a2415cf0f0f97840f13e5841670a2a83862"
+    },
+    {
+      "path": "src/JYPPX.CudaSharp/Memory/CudaMemory.TypedHostTransfers.cs",
+      "sha256": "ff2e5997cf5cf077991dcaa17d5dcbb251e48b109783d30deb707bcba0285bc8"
+    },
+    {
+      "path": "src/JYPPX.CudaSharp/Memory/CudaMemory.SpanHostTransfers.cs",
+      "sha256": "d075fc5e027845cbda6efdfa69c1ec1baef59223c055cc53578a7e6747b12832"
+    },
+    {
+      "path": "src/JYPPX.CudaSharp/Internal/Interop/Memory/NativeCudaApi.TypedHostTransfers.cs",
+      "sha256": "1ed96c67f2eb260d8b9597f6b01d9edae9353d9c3ec3d46944fdb4b61479d658"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtInferenceBindings.TypedHostTransfers.cs",
+      "sha256": "cf64bd9ea545e99e029427bdfce48ce6be2a52a863372436f0adfe51b2657a16"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtInferenceBindings.SpanHostTransfers.cs",
+      "sha256": "1526fa0345bfb726838261745a7bf9cb810fe59d1d0a6a33cdffd49c0cda2884"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TypedTensorIoValidationTests.cs",
+      "sha256": "9d982a92227212831fce46c87f2a6c44fbaf7943f5e220301fcc610f2db2d271"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RepositoryPaths.cs",
+      "sha256": "6285d39239157b363e051529e191bd85328e16b8e5b05fd933f6a15595a7887a"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.cs",
+      "sha256": "8dbd626bd682857238d14fb44c5098bbaf2728f88b893680a7974f350a2eef1b"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.Numeric.cs",
+      "sha256": "9ed8aa2feffd8fba8b2924ec843723a64f58720e1af81d66a9168e9ff4240b3f"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/Program.AllocatorPreflight.cs",
+      "sha256": "14172c1aedfe90542e05a6880f29f281466f058587b4ebadd9932e055a6e8915"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/TensorIoSmokeRunner.csproj",
+      "sha256": "1918d31d35d039e7a4d7b4ec07b821775e53b9728aecd8c25e4e953d716c117a"
+    },
+    {
+      "path": "eng/Test-TensorIoRuntime.ps1",
+      "sha256": "05f2c2dee178968337e299c41bbac884283c68b7c39048b74f79e1358def2eb0"
+    },
+    {
+      "path": "eng/Test-TensorIoPackageConsumer.ps1",
+      "sha256": "1d9bb9a19b391e41246ca93c44c0ae3e872e850753e1918e44d604713ed19ee8"
+    },
+    {
+      "path": "eng/Test-Yolo26UpstreamPreflight.ps1",
+      "sha256": "3194337ebd02ceed30468102d66dd96a894a17bd6aa84f567d0e2b630e264558"
+    },
+    {
+      "path": "tests/fixtures/package-consumers/TensorIo.PackageConsumer/TensorIo.PackageConsumer.csproj",
+      "sha256": "f6b71dc3ac6736ebf396b6b8935bdddee336ece8f234e44ffb6df5d4011070c5"
+    }
+  ],
+  "cleanup": {
+    "status": "passed",
+    "verifiedAtUtc": "2026-12-07T03:45:23.6882576+00:00",
+    "temporaryRoots": [
+      {
+        "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\v4.0.1\\tmp-io-20261207",
+        "removed": true
+      },
+      {
+        "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-io-20261207",
+        "removed": true
+      }
+    ],
+    "downloadsRemoved": true,
+    "localFeedsPackagesCachesAndBuildFilesRemoved": true,
+    "engineFilesCreated": false,
+    "rawTemporaryLogsRemoved": true,
+    "acceptanceJsonAndTrxRetained": true,
+    "protectedCopyCount": 6,
+    "protectedCopyHashesUnchangedDuringCleanup": true,
+    "newGeneratedSourceDirectories": [],
+    "userNuGetConfigurationModified": false,
+    "eFreeBytes": 349679616
+  },
+  "proofBoundary": "Builder numeric models and local candidate packages only; no ONNX parser, seven-task, Linux, FP16 inspector, offline network isolation, data-dependent readback, or release proof."
+}

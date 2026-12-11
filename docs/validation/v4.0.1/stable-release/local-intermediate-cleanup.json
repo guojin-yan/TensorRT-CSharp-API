@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "status": "moved-for-user-deletion",
+  "automaticDeletion": "blocked by policy",
+  "targets": [
+    {
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\native-production",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\native-production",
+      "bytes": 26159877.0,
+      "originalAbsent": true
+    },
+    {
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\bridge-assets",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\bridge-assets",
+      "bytes": 1219072.0,
+      "originalAbsent": true
+    },
+    {
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\source",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\stable\\source",
+      "bytes": 319383598.0,
+      "originalAbsent": true
+    },
+    {
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\sdk-feed",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\stable\\sdk-feed",
+      "bytes": 194183819.0,
+      "originalAbsent": true
+    },
+    {
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\packages",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\stable\\packages",
+      "bytes": 1189336992.0,
+      "originalAbsent": true
+    },
+    {
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\consumer-core",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\stable\\consumer-core",
+      "bytes": 5803182.0,
+      "originalAbsent": true
+    },
+    {
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\consumer-tools",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\stable\\consumer-tools",
+      "bytes": 6878555.0,
+      "originalAbsent": true
+    },
+    {
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\consumer-packages-core",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\stable\\consumer-packages-core",
+      "bytes": 113457929.0,
+      "originalAbsent": true
+    },
+    {
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\consumer-packages-tools",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\stable\\consumer-packages-tools",
+      "bytes": 114649557.0,
+      "originalAbsent": true
+    },
+    {
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable-controls",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\stable-controls",
+      "bytes": 1340567.0,
+      "originalAbsent": true
+    },
+    {
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable-budgets",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\stable-budgets",
+      "bytes": 165744.0,
+      "originalAbsent": true
+    },
+    {
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable-doc-managed",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\v401-stable-validation-20261211\\stable-doc-managed",
+      "bytes": 7170683.0,
+      "originalAbsent": true
+    }
+  ],
+  "allTargetsOnEDrive": true,
+  "retained": "Stable feed for publication comparison; runner and quality outputs still needed"
+}

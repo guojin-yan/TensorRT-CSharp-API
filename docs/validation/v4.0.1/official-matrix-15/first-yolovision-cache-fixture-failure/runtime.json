@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "status": "failed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "startedAtUtc": "2026-12-10T12:32:58.185597+00:00",
+  "scope": "Current YoloVision application sources, five exact local PackageReferences, raw RGB and actual OpenCV PNG decode, fixed ORT/direct PT thresholds and SVG output",
+  "runs": [],
+  "formalGatesPromoted": false,
+  "failure": {
+    "type": "AssertionError",
+    "message": ""
+  }
+}

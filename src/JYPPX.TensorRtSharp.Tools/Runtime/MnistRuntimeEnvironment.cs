@@ -11,6 +11,7 @@ namespace JYPPX.TensorRtSharp.Tools;
 /// </summary>
 public sealed class MnistRuntimeEnvironment
 {
+    /// <summary>Creates mnist runtime environment from the supplied values.</summary>
     public MnistRuntimeEnvironment(
         string hostOs,
         string processArchitecture,
@@ -37,28 +38,40 @@ public sealed class MnistRuntimeEnvironment
         BridgeVersion = bridgeVersion;
     }
 
+    /// <summary>Gets host os.</summary>
     public string HostOs { get; }
 
+    /// <summary>Gets process architecture.</summary>
     public string ProcessArchitecture { get; }
 
+    /// <summary>Gets machine name.</summary>
     public string MachineName { get; }
 
+    /// <summary>Gets gpu name.</summary>
     public string GpuName { get; }
 
+    /// <summary>Gets the CUDA GPU compute-capability identifier.</summary>
     public string ComputeCapability { get; }
 
+    /// <summary>Gets the reported GPU global memory in bytes.</summary>
     public ulong GpuMemoryBytes { get; }
 
+    /// <summary>Gets cuda driver version.</summary>
     public int CudaDriverVersion { get; }
 
+    /// <summary>Gets cuda runtime version.</summary>
     public int CudaRuntimeVersion { get; }
 
+    /// <summary>Gets cuda toolkit version.</summary>
     public string CudaToolkitVersion { get; }
 
+    /// <summary>Gets tensor rt version.</summary>
     public string TensorRtVersion { get; }
 
+    /// <summary>Gets bridge version.</summary>
     public string BridgeVersion { get; }
 
+    /// <summary>Captures deployment versions and capabilities from the supplied environment snapshot.</summary>
     public static MnistRuntimeEnvironment Capture(TensorRtEnvironmentSnapshot snapshot)
     {
         CudaDeviceProperties device = CudaDevice.CurrentProperties;

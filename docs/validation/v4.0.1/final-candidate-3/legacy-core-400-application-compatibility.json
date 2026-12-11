@@ -1,0 +1,221 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T03:03:32.7879463+00:00",
+  "scope": "current application source with existing Core 4.0.0 and no Tools",
+  "root": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\yolovision-legacy-400",
+  "owner": "77a9c61d404e4a59b3865c065dc637db",
+  "libraries": [
+    "JYPPX.OpenCV.CSharp.API/5.0.0",
+    "JYPPX.OpenCV.runtime.win-x64/5.0.0",
+    "JYPPX.TensorRT.CSharp.API/4.0.0"
+  ],
+  "corePackageSha256": "92bc106465dd87651118adbdaa8dbcb921cd117d685005ae1ae13f09cb80e038",
+  "packageSources": [
+    "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\yolovision-legacy-400\\feed"
+  ],
+  "startedWithEmptyCache": true,
+  "projectReferences": false,
+  "gpuExecuted": false,
+  "buildLogSha256": "0a274be3a95ff06dc524f241eb897afa0c3047aedb2edc0c09b97e205c02fa81",
+  "sourceFiles": [
+    {
+      "file": "Program.cs",
+      "sha256": "ad5b839875f2ee13884bf7f63f6bfaeb963bceb9ae377914dd3ef11abe99c1fa"
+    },
+    {
+      "file": "Yolo26Command.cs",
+      "sha256": "06f9b6bf62c6a90c3e17b6c4f856323f8eb157cd15ce9c4f5359971b8e972d87"
+    },
+    {
+      "file": "Yolo26Visualization.cs",
+      "sha256": "ccaca274b9a1b0847e6224d921db5b4fb94f28540cb9b2961c0b00856e765a56"
+    },
+    {
+      "file": "YoloCapabilityMatrix.cs",
+      "sha256": "8f8da8df6b5e6d7898d4b2e03257edd927ed6ed8e70f1892a42cdc1077cf52f6"
+    },
+    {
+      "file": "YoloClassificationPrediction.cs",
+      "sha256": "60859d4a9e84d4b7f161ab3508a60ba8787700a49724149d7fd5fc68621b63db"
+    },
+    {
+      "file": "YoloClassificationScoreMode.cs",
+      "sha256": "06bf6a681d92e614e12ea8d3ab38600931c488d29e0b5920208bf71d9ad1ac7e"
+    },
+    {
+      "file": "YoloDetection.cs",
+      "sha256": "8f71f9f14a570fd45510fbd2d598b4d8a1ffc2aa19dac2790e37d8fe2a46d010"
+    },
+    {
+      "file": "YoloDetectionDecoder.cs",
+      "sha256": "2414f7bf88503dd0b5ca36ad1ff601e9979085a311512b555f525fc04f519ae3"
+    },
+    {
+      "file": "YoloEndToEndOutput.cs",
+      "sha256": "c3f9b38c11d146b73272813d1c58a5c64628d05aa672fd2659093dd6aa043eb6"
+    },
+    {
+      "file": "YoloImagePreprocessor.cs",
+      "sha256": "1236cc38cf394216b40816295b149e0182c678583389fe9528236a8ad26fc837"
+    },
+    {
+      "file": "YoloMaskComposer.cs",
+      "sha256": "e7ac0ba812376e50ab2dc8849e4cd8ab1853f82bc43e42dfa3170e4e513ff5fc"
+    },
+    {
+      "file": "YoloModelFamily.cs",
+      "sha256": "bc05a62e8afced1c7c81fb967c822f6933bfda7cefbaa31bd891071f38608832"
+    },
+    {
+      "file": "YoloModelProfile.cs",
+      "sha256": "2b6ec25b13250075e7e5612aed9b1ae2e341d98451ad66dac4d3cd05efca2b56"
+    },
+    {
+      "file": "YoloMultiOutputMetadata.cs",
+      "sha256": "7f31e99b096eae914acc867b21b5f32a2ba6fb2dbe8ab681e670a6e30a02e28c"
+    },
+    {
+      "file": "YoloNmsMode.cs",
+      "sha256": "ddb9d81905adb14ad8ec971591b6261677502245aadb73ea80dc3c0613897dba"
+    },
+    {
+      "file": "YoloObbDecoder.cs",
+      "sha256": "cb7e810d25619fe3616521745a101475d19c0f9a1f49de0043d4f34a23f639d9"
+    },
+    {
+      "file": "YoloObbDetection.cs",
+      "sha256": "147d21ef385a805cc2b205a84b0fee35b731755e06d99f044be595a2b6fe248b"
+    },
+    {
+      "file": "YoloOutputLayout.cs",
+      "sha256": "44d168c2cbdc45999152b3af3c1056dfec0e5d8628581fb9305a9adb891ebdab"
+    },
+    {
+      "file": "YoloOutputLayoutInference.cs",
+      "sha256": "630ebe053ef38867e5ee5cf0b5df7aac4fc2490101374378458b29b2949e32a9"
+    },
+    {
+      "file": "YoloOutputTensorRole.cs",
+      "sha256": "b9af9277c6dee61573a122f11340f87f64cff9be8abfa298b8991173aa75ebe5"
+    },
+    {
+      "file": "YoloPoseDecoder.cs",
+      "sha256": "7f15616a0995cfea8fbbf96f8e47bddb1fe88f6f2e74d1c016dbdf86d67d2e5b"
+    },
+    {
+      "file": "YoloPoseKeypoint.cs",
+      "sha256": "afff71b179b482a8dddd05033b38abd160cdddb5fb4b9879bc5cfe5909cca2ba"
+    },
+    {
+      "file": "YoloPosePrediction.cs",
+      "sha256": "5eca608970e122387e79b0a3a62b8ea572495cba949e1b11bdc3ee48ea399756"
+    },
+    {
+      "file": "YoloPostprocessOptions.cs",
+      "sha256": "baa061847d345f6b33abf3f9d376013cac9c0897d3487a93a03e6a3afc227437"
+    },
+    {
+      "file": "YoloPreprocessOptions.cs",
+      "sha256": "709e4f78e91697d003b08ca48df975acfbe1d437ffbf79dd620b1e3ac4d33f7b"
+    },
+    {
+      "file": "YoloRuntimeOutputRoleResolver.cs",
+      "sha256": "89e95f26783c0db8f1e6fadd08dd25238fa4d82fe07b0e9d189fa97e553163af"
+    },
+    {
+      "file": "YoloRuntimeOutputSet.cs",
+      "sha256": "89ac35754ec3999ed3ba11fd384e22407ba9d96308240b64159d33bc01cc1a3a"
+    },
+    {
+      "file": "YoloRuntimeOutputTensor.cs",
+      "sha256": "5803de55fae229725c76c8833f2e835ff285bb844a2e2b0d288cd7e53786b9f5"
+    },
+    {
+      "file": "YoloSampleRunner.cs",
+      "sha256": "44fd6429d74d6e70b34755710206abfbab713548ce991d80b492ff2b93cb01f7"
+    },
+    {
+      "file": "YoloSegmentationMask.cs",
+      "sha256": "fe7455dea263a372a80e60dd3c06d17d6efdc7c2cfd43df976b7aa3986c6e649"
+    },
+    {
+      "file": "YoloSegmentationMaskArtifactWriter.cs",
+      "sha256": "e00d27bb66350c7d7d39d026905adb573b3002067ce832e20d29170867ba779b"
+    },
+    {
+      "file": "YoloSegmentationPrediction.cs",
+      "sha256": "51b2a7c7bc49b01024a927e3a2e3ae8696b72d488f9a45167df0392357004198"
+    },
+    {
+      "file": "YoloSegmentationSpatialTransform.cs",
+      "sha256": "95a5513bc4d849042b34436bf44ebdb0458af57838ca7473cbc0400d1dffcdf3"
+    },
+    {
+      "file": "YoloSemanticMap.cs",
+      "sha256": "2d6eadee71aa96c2cb9b35e2444f9ad7c36b650cd70f57c84f03a8e363457e2c"
+    },
+    {
+      "file": "YoloSemanticMapArtifactWriter.cs",
+      "sha256": "c7c26e1b1c0110c9e035dba4d1bd579d1a05057de89299e576d35136f49db79e"
+    },
+    {
+      "file": "YoloTaskType.cs",
+      "sha256": "dbf54cfa2b3b51eac6e5ae66a72ee120164233f405c7dea81e19f0e6a3b155e9"
+    },
+    {
+      "file": "YoloVisionOutputReport.cs",
+      "sha256": "226d33d4a355d4d086f30d0122c61ed7bb95a2559eaf2f9ca472d4ec7603c93c"
+    },
+    {
+      "file": "YoloVisionPreflightReport.cs",
+      "sha256": "a71b3f2cc70c8ab463ebe242c398340b9626153c96ffc417a63308392b712137"
+    },
+    {
+      "file": "YoloVisionResult.cs",
+      "sha256": "0e6fe8dc03aadad79e2f6e45004e0c1934ccb75e9a7da910735642e992692f07"
+    },
+    {
+      "file": "YoloVisionVisualizationWriter.cs",
+      "sha256": "61d08d327cc32430c7d53fc3c4ad9b92b625b1888e5d137fdb5aa9bbf9d272d5"
+    },
+    {
+      "file": "YoloXOutputDecoder.cs",
+      "sha256": "863922b3ff444c2ed16d39986e88ab14b700e0c77ce988964fb1e3e46fb28d50"
+    }
+  ],
+  "checks": [
+    {
+      "argument": "--self-test-end2end",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "output": [
+        "YoloVision Pipeline=legacy-host-postprocess",
+        "YoloVision ManagedSmoke=YOLOv10EndToEnd Passed=True Detections=2 Layout=EndToEndNms ApplyNms=False NmsMode=None",
+        "YoloVision ManagedSmokeBoundary=managed-array-decode-only IsRuntimeProof=False IsRealModelRuntimeProof=False IsPackageConsumerRuntimeProof=False"
+      ],
+      "passed": true
+    },
+    {
+      "argument": "--self-test-capabilities",
+      "exitCode": 0,
+      "expectedExitCode": 0,
+      "output": [
+        "YoloVision Pipeline=legacy-host-postprocess",
+        "YoloVision CapabilitySelfTest Passed=True Entries=60 Supported=55 Unsupported=5",
+        "YoloVision CapabilitySelfTestBoundary=offline-matrix-contract-only IsRuntimeProof=False IsRealModelRuntimeProof=False IsPackageConsumerRuntimeProof=False"
+      ],
+      "passed": true
+    },
+    {
+      "argument": "--yolo26",
+      "exitCode": 2,
+      "expectedExitCode": 2,
+      "output": [
+        "YOLO26 requires a build with the optional 4.0.1 Tools module."
+      ],
+      "passed": true
+    }
+  ],
+  "releaseGatesPromoted": false
+}

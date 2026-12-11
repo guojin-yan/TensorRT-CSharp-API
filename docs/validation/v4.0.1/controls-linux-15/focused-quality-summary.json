@@ -1,0 +1,61 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "platform": "Actual Ubuntu22.04.5 x64 WSL GPU",
+  "counters": {
+    "total": 186,
+    "executed": 186,
+    "passed": 186,
+    "failed": 0,
+    "error": 0,
+    "timeout": 0,
+    "aborted": 0,
+    "inconclusive": 0,
+    "passedButRunAborted": 0,
+    "notRunnable": 0,
+    "notExecuted": 0,
+    "disconnected": 0,
+    "warning": 0,
+    "completed": 0,
+    "inProgress": 0,
+    "pending": 0
+  },
+  "gpuAndFaultOptInsActuallyEnabled": true,
+  "actualGpuAndFaultTests": [
+    {
+      "name": "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.NativeHostShapeBindingRejectsWrongNamesCountsCapacityAndValues",
+      "outcome": "Passed"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.HostShapeInputsRunWithHostAndBorrowedDeviceDataWithinValueProfiles",
+      "outcome": "Passed"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.AllocationD2HCompletionAndDetachFailuresPreserveOwnershipUntilRetry",
+      "outcome": "Passed"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.MixedInputFaultsPreserveCallerOwnershipAndRetryableCompletion",
+      "outcome": "Passed"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.HostShapePinnedStorageSurvivesCompletionFailureUntilDisposeCanRetry",
+      "outcome": "Passed"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.ReadbackRejectsOldGenerationsShortDestinationsAndReadsAfterDetach",
+      "outcome": "Passed"
+    }
+  ],
+  "productReference": "Exact byte-checked .15 Core/Tools packages; no product ProjectReference",
+  "nativeReference": "Separately compiled opt-in test-hook Bridge, production consumer uses packaged production Bridge",
+  "trx": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/focused-quality.trx",
+    "sha256": "4f858f4c8fd0b323519c1a76819d454bd37846fbad0ae20e380802a9ea0870ce"
+  },
+  "projectInput": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/consumer-and-fixture-inputs.json",
+    "sha256": "1a349622377d0f34e0f44302ed54a4df96a09d1dcb240faf9ae22b05e1c28522"
+  }
+}

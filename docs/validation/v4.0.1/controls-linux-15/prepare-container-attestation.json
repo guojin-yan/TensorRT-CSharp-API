@@ -1,0 +1,37 @@
+{
+  "Id": "738033b601ea8df1d6dc15a5e0329ac9b6461bc3ac8b1dad0041d1e2c4cb472a",
+  "Name": "/jyppx-v40115-prepare",
+  "State": {
+    "Status": "exited",
+    "Running": false,
+    "Paused": false,
+    "Restarting": false,
+    "OOMKilled": false,
+    "Dead": false,
+    "Pid": 0,
+    "ExitCode": 0,
+    "Error": "",
+    "StartedAt": "2026-12-10T10:19:58.032358148Z",
+    "FinishedAt": "2026-12-10T10:27:19.212882179Z"
+  },
+  "Owner": "48f40ef27f8c48e1be021ade71c59f6b",
+  "ReadonlyRootfs": true,
+  "Mounts": [
+    {
+      "Type": "bind",
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\controls-linux-15",
+      "Destination": "/evidence",
+      "Mode": "",
+      "RW": true,
+      "Propagation": "rprivate"
+    },
+    {
+      "Type": "bind",
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15",
+      "Destination": "/work",
+      "Mode": "",
+      "RW": true,
+      "Propagation": "rprivate"
+    }
+  ]
+}

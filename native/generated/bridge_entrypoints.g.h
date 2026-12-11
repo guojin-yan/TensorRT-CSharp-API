@@ -2842,6 +2842,9 @@ JYPPX_C_API(BridgeStatusCode) jyppx_trt10_constant_layer_get_weights_info(JYPPX_
 // generated from manifest id=trt10-constant-layer-set-dimensions
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_constant_layer_set_dimensions(JYPPX_TensorRtLayer* layer, const JYPPX_TensorRtDims* dimensions);
 
+// generated from manifest id=trt10-convolution-layer-copy-weights
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_convolution_layer_copy_weights(JYPPX_TensorRtLayer* layer, int32_t bias, int32_t data_type, void* destination, size_t element_count);
+
 // generated from manifest id=trt10-convolution-layer-get-bias-weights-info
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_convolution_layer_get_bias_weights_info(JYPPX_TensorRtLayer* layer, JYPPX_TensorRtWeightsInfo* out_info);
 
@@ -2895,6 +2898,9 @@ JYPPX_C_API(BridgeStatusCode) jyppx_trt10_convolution_layer_set_pre_padding(JYPP
 
 // generated from manifest id=trt10-convolution-layer-set-stride-nd
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_convolution_layer_set_stride_nd(JYPPX_TensorRtLayer* layer, JYPPX_TensorRtDims* stride);
+
+// generated from manifest id=trt10-convolution-layer-set-weights
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_convolution_layer_set_weights(JYPPX_TensorRtLayer* layer, int32_t data_type, const void* kernel_values, size_t kernel_count, const void* bias_values, size_t bias_count);
 
 // generated from manifest id=trt10-cuda-engine-get-error-recorder-deferred
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_cuda_engine_get_error_recorder_deferred(void);
@@ -3394,6 +3400,9 @@ JYPPX_C_API(BridgeStatusCode) jyppx_trt10_execution_context_set_enqueue_emits_pr
 // generated from manifest id=trt10-execution-context-set-error-recorder-deferred
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_execution_context_set_error_recorder_deferred(void);
 
+// generated from manifest id=trt10-execution-context-set-host-shape-input
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_execution_context_set_host_shape_input(JYPPX_TensorRtExecutionContext* context, const char* tensor_name, const JYPPX_CudaPinnedMemory* memory, size_t value_count);
+
 // generated from manifest id=trt10-execution-context-set-input-consumed-event
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_execution_context_set_input_consumed_event(JYPPX_TensorRtExecutionContext* context, JYPPX_CudaEvent* event);
 
@@ -3769,6 +3778,9 @@ JYPPX_C_API(BridgeStatusCode) jyppx_trt10_layer_get_precision(JYPPX_TensorRtLaye
 // generated from manifest id=trt10-layer-get-type
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_layer_get_type(JYPPX_TensorRtLayer* layer, int32_t* out_type);
 
+// generated from manifest id=trt10-layer-input-has-tensor
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_layer_input_has_tensor(JYPPX_TensorRtLayer* layer, int32_t index, int32_t* out_has_tensor);
+
 // generated from manifest id=trt10-layer-output-type-is-set
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_layer_output_type_is_set(JYPPX_TensorRtLayer* layer, int32_t output_index, JYPPX_Boolean* out_is_set);
 
@@ -3780,6 +3792,9 @@ JYPPX_C_API(BridgeStatusCode) jyppx_trt10_layer_reset_output_type(JYPPX_TensorRt
 
 // generated from manifest id=trt10-layer-reset-precision
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_layer_reset_precision(JYPPX_TensorRtLayer* layer);
+
+// generated from manifest id=trt10-layer-set-input
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_layer_set_input(JYPPX_TensorRtLayer* layer, int32_t index, JYPPX_TensorRtTensor* tensor);
 
 // generated from manifest id=trt10-layer-set-metadata
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_layer_set_metadata(JYPPX_TensorRtLayer* layer, const char* metadata);
@@ -4342,6 +4357,18 @@ JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_notify_shape_deferred
 // generated from manifest id=trt10-output-allocator-owner-attach
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_attach(JYPPX_TensorRtOutputAllocatorOwner* owner, JYPPX_TensorRtExecutionContext* context, const char* tensor_name, JYPPX_Boolean* out_attached);
 
+// generated from manifest id=trt10-output-allocator-owner-begin-readback-run
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_begin_readback_run(JYPPX_TensorRtOutputAllocatorOwner* owner, const JYPPX_CudaStream* stream);
+
+// generated from manifest id=trt10-output-allocator-owner-complete-readback-run
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_complete_readback_run(JYPPX_TensorRtOutputAllocatorOwner* owner);
+
+// generated from manifest id=trt10-output-allocator-owner-configure-readback
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_configure_readback(JYPPX_TensorRtOutputAllocatorOwner* owner, uint64_t maximum_live_bytes);
+
+// generated from manifest id=trt10-output-allocator-owner-copy-readback
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_copy_readback(JYPPX_TensorRtOutputAllocatorOwner* owner, uint64_t generation, void* destination, size_t size);
+
 // generated from manifest id=trt10-output-allocator-owner-create
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_create(JYPPX_TensorRtOutputAllocatorCallback callback, void* user_state, JYPPX_TensorRtOutputAllocatorOwner** out_owner);
 
@@ -4350,6 +4377,24 @@ JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_detach(JYPPX_Te
 
 // generated from manifest id=trt10-output-allocator-owner-get-info
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_get_info(JYPPX_TensorRtOutputAllocatorOwner* owner, JYPPX_TensorRtOutputAllocatorOwnerInfo* out_info);
+
+// generated from manifest id=trt10-output-allocator-owner-get-readback-callback-counts
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_get_readback_callback_counts(JYPPX_TensorRtOutputAllocatorOwner* owner, uint64_t* out_synchronous, uint64_t* out_asynchronous, uint64_t* out_nondefault_streams);
+
+// generated from manifest id=trt10-output-allocator-owner-get-readback-shape
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_get_readback_shape(JYPPX_TensorRtOutputAllocatorOwner* owner, JYPPX_TensorRtDims* out_shape, uint64_t* out_generation);
+
+// generated from manifest id=trt10-output-allocator-owner-pop-readback-context
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_pop_readback_context(void);
+
+// generated from manifest id=trt10-output-allocator-owner-push-readback-context
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_push_readback_context(JYPPX_TensorRtOutputAllocatorOwner* owner);
+
+// generated from manifest id=trt10-output-allocator-owner-validate-readback-input
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_validate_readback_input(JYPPX_TensorRtOutputAllocatorOwner* owner, const JYPPX_CudaMemory* memory, uint64_t required_bytes);
+
+// generated from manifest id=trt10-output-allocator-owner-validate-readback-stream
+JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_owner_validate_readback_stream(JYPPX_TensorRtOutputAllocatorOwner* owner, const JYPPX_CudaStream* stream);
 
 // generated from manifest id=trt10-output-allocator-reallocate-output-deferred
 JYPPX_C_API(BridgeStatusCode) jyppx_trt10_output_allocator_reallocate_output_deferred(void);

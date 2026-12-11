@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared",
+  "inputs": [
+    {
+      "task": "detect",
+      "width": 640,
+      "height": 640,
+      "raw": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\matrix\\cases.raw\\detect.01.opt.images.bin",
+      "decodedRgbSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "png": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\yolovision-results\\62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df.png",
+      "pngSha256": "0574a71edf74dc968e8eb510245d30c2300f4322054bdf82d21ca6a0dfc20206"
+    },
+    {
+      "task": "segment",
+      "width": 640,
+      "height": 640,
+      "raw": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\matrix\\cases.raw\\segment.01.opt.images.bin",
+      "decodedRgbSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "png": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\yolovision-results\\62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df.png",
+      "pngSha256": "0574a71edf74dc968e8eb510245d30c2300f4322054bdf82d21ca6a0dfc20206"
+    },
+    {
+      "task": "semantic",
+      "width": 640,
+      "height": 640,
+      "raw": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\matrix\\cases.raw\\semantic.01.opt.images.bin",
+      "decodedRgbSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "png": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\yolovision-results\\62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df.png",
+      "pngSha256": "0574a71edf74dc968e8eb510245d30c2300f4322054bdf82d21ca6a0dfc20206"
+    },
+    {
+      "task": "depth",
+      "width": 640,
+      "height": 640,
+      "raw": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\matrix\\cases.raw\\depth.01.opt.images.bin",
+      "decodedRgbSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "png": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\yolovision-results\\62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df.png",
+      "pngSha256": "0574a71edf74dc968e8eb510245d30c2300f4322054bdf82d21ca6a0dfc20206"
+    },
+    {
+      "task": "classify",
+      "width": 640,
+      "height": 640,
+      "raw": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\matrix\\cases.raw\\classify.01.opt.images.bin",
+      "decodedRgbSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "png": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\yolovision-results\\62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df.png",
+      "pngSha256": "0574a71edf74dc968e8eb510245d30c2300f4322054bdf82d21ca6a0dfc20206"
+    },
+    {
+      "task": "pose",
+      "width": 640,
+      "height": 640,
+      "raw": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\matrix\\cases.raw\\pose.01.opt.images.bin",
+      "decodedRgbSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "png": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\yolovision-results\\62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df.png",
+      "pngSha256": "0574a71edf74dc968e8eb510245d30c2300f4322054bdf82d21ca6a0dfc20206"
+    },
+    {
+      "task": "obb",
+      "width": 640,
+      "height": 640,
+      "raw": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\matrix\\cases.raw\\obb.01.opt.images.bin",
+      "decodedRgbSha256": "6a959800780f2d5d8c45dffb0a67c66fb491b57881682694650535010bee8989",
+      "png": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\official\\yolovision-results\\6a959800780f2d5d8c45dffb0a67c66fb491b57881682694650535010bee8989.png",
+      "pngSha256": "80d5a6505e505ec1cc00b99ad5b8cad99f5646e38b09807aa399dc00910c7e5e"
+    }
+  ],
+  "imageFormat": "Lossless RGB PNG; application .png dispatch must call OpenCvSampleRgbImageDecoder, not managed BMP/PPM fallback"
+}

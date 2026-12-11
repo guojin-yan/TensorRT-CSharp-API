@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 2,
+  "recordedAtUtc": "2026-12-09T13:19:38.228205+00:00",
+  "status": "local-stage-complete-not-release-proof",
+  "candidate": "4.0.1-dev.20261209.10",
+  "activeSession": null,
+  "activeContainer": null,
+  "fullProjectQuality": {
+    "state": "completed",
+    "passed": 2388,
+    "failed": 0,
+    "skipped": 2,
+    "report": "project-quality-summary.json"
+  },
+  "sourceProductMatchesFrozenCandidate10": true,
+  "cleanup": {
+    "ownedTaskRootRemoved": true,
+    "allOriginalsRestored": true,
+    "generatedBinObj": 0,
+    "taskContainers": 0,
+    "protectedUserCopies": 6
+  },
+  "remaining": [
+    "Second physical CUDA device affinity negative test: pending, no environment available",
+    "TF32-enabled accuracy: independent failed-accuracy evidence retained; baseline thresholds unchanged"
+  ],
+  "userDecision": "Additional asset-license review waived by direct user instruction; no publication authorization",
+  "formalGateStates": "all24pending",
+  "goalStatus": "active",
+  "nextStep": "Review the remaining external environment condition without repeating completed matrices in an unchanged environment",
+  "summary": "stage-summary.json"
+}

@@ -1,0 +1,41 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T14:10:41.412223+00:00",
+  "scope": "API/doc supplement preservation; capacity task is separately active",
+  "productSourceFileCount": 940,
+  "productSourceMatchesFrozenCandidate10": true,
+  "protectedCopiesUnchanged": 6,
+  "trackedModifiedEntries": 94,
+  "untrackedEntries": 71,
+  "gitWhitespaceExitCode": 0,
+  "apiTemporaryRootRemoved": true,
+  "capacityTaskStillActive": true,
+  "proofs": [
+    {
+      "path": "public-api-compatibility.json",
+      "sha256": "5a79c9f5dbb9690647d87298820a20a1e982abdba3d071d4b0ba81e413d9a318"
+    },
+    {
+      "path": "seven-task-documentation-examples.json",
+      "sha256": "7d5fbc4626c3781aff99fc46271d2accaea9ee98a1a9d82f3edced34b3ae2410"
+    },
+    {
+      "path": "documentation-and-cleanup.json",
+      "sha256": "cb07666e1de2fe526a77b8e2edcdb78da64719802434e9cd9d7ae215c34f0ba9"
+    },
+    {
+      "path": "documentation-link-check.json",
+      "sha256": "8ce52191282009aeccae6ae538e81b13d7fb32097f6b91dbb122acbb42ef127e"
+    },
+    {
+      "path": "documentation-build-cleanup.json",
+      "sha256": "8f17e5e440130fcad9f6c50d023eb3953df7f332e323e99a4f76a7d1d7d73d36"
+    },
+    {
+      "path": "final-task-cleanup.json",
+      "sha256": "5842a45ad2b4ed5a054f23653ca08e69c38d6bc423f2db18e6d8f44c449f3b6c"
+    }
+  ],
+  "formalGatesPromoted": false
+}

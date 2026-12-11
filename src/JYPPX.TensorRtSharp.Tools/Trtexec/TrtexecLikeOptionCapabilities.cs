@@ -5,8 +5,10 @@ using System.Text.Json;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Describes one command option, its aliases and implementation boundary.</summary>
 public sealed class TrtexecLikeOptionCapability
 {
+    /// <summary>Creates trtexec like option capability from the supplied values.</summary>
     public TrtexecLikeOptionCapability(
         string option,
         string group,
@@ -23,21 +25,29 @@ public sealed class TrtexecLikeOptionCapability
         Aliases = aliases ?? Array.Empty<string>();
     }
 
+    /// <summary>Gets option.</summary>
     public string Option { get; }
 
+    /// <summary>Gets group.</summary>
     public string Group { get; }
 
+    /// <summary>Gets status.</summary>
     public string Status { get; }
 
+    /// <summary>Gets implementation class.</summary>
     public string ImplementationClass { get; }
 
+    /// <summary>Gets the limits on claims supported by this record.</summary>
     public string ProofBoundary { get; }
 
+    /// <summary>Gets aliases.</summary>
     public IReadOnlyList<string> Aliases { get; }
 }
 
+/// <summary>Lists supported command options, implementation status and evidence boundaries.</summary>
 public static class TrtexecLikeOptionCapabilities
 {
+    /// <summary>Gets entries.</summary>
     public static IReadOnlyList<TrtexecLikeOptionCapability> Entries { get; } =
         new[]
         {
@@ -80,6 +90,7 @@ public static class TrtexecLikeOptionCapabilities
             new TrtexecLikeOptionCapability("--evidenceSidecar", "evidence", "implemented", "owner-evidence-input", "Sidecars remain owner-filled evidence inputs and cannot promote templates.")
         };
 
+    /// <summary>Formats the observed MNIST runtime result as JSON.</summary>
     public static string FormatJson(string toolName)
     {
         string normalizedToolName = string.IsNullOrWhiteSpace(toolName) ? "trtexec-like" : toolName;

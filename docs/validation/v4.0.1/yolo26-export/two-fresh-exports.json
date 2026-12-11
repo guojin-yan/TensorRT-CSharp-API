@@ -1,0 +1,925 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "WP0 two consecutive fresh n exports on CPU",
+  "runnerSha256": "c5e72cda6d70a920f833948b592180d5f541f52bc7d1234fc92e20527af37008",
+  "exporterSha256": "ad094f21f4766b50fcc47f0ca09f171fca406ff3aa524b112ac1bdd1e44e2f64",
+  "graphComposerSha256": "85dbbaef3c0cefee591d41dc9182574d6bff19f467ba37789fed652f9b1c4139",
+  "comparatorSha256": "f3e5f5396a64d163efc0654d4e4c7f4d40b49080c771ef672674394bd948cd6a",
+  "environmentSha256": "dbb1c62f04571aa885bf709c711e5fc518a6ecc3a9ed2a395c846f15cc3d0acf",
+  "tasks": [
+    {
+      "task": "detect",
+      "status": "passed",
+      "modelSha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+      "firstOnnxSha256": "1e0ee1e83aa02df77f6e72d25e037000ae42d4d96276f049562439a791781114",
+      "secondOnnxSha256": "1e0ee1e83aa02df77f6e72d25e037000ae42d4d96276f049562439a791781114",
+      "onnxBytesEqual": true,
+      "graphInputsOutputsEqual": true,
+      "contractEqual": true,
+      "operatorCountsEqual": true,
+      "cases": [
+        {
+          "fixture": "detect.0.npz",
+          "fixtureSha256": "cdc66cb4355cf2fe3537689402e9bdd5ae4305ee5ee77c947d87b9e878d2b6e3",
+          "inputShape": [
+            1,
+            1080,
+            810,
+            3
+          ],
+          "repeatedOutputsExactlyEqual": true,
+          "firstVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "worstBox": {
+                "index": 0,
+                "actual": [
+                  5.575475692749023,
+                  228.8662109375,
+                  807.2330932617188,
+                  749.2353515625
+                ],
+                "expected": [
+                  5.575475692749023,
+                  228.8662109375,
+                  807.2330932617188,
+                  749.2353515625
+                ]
+              },
+              "paddingIsCanonical": true
+            },
+            "passed": true
+          },
+          "secondVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "worstBox": {
+                "index": 0,
+                "actual": [
+                  5.575475692749023,
+                  228.8662109375,
+                  807.2330932617188,
+                  749.2353515625
+                ],
+                "expected": [
+                  5.575475692749023,
+                  228.8662109375,
+                  807.2330932617188,
+                  749.2353515625
+                ]
+              },
+              "paddingIsCanonical": true
+            },
+            "passed": true
+          }
+        },
+        {
+          "fixture": "detect.1.npz",
+          "fixtureSha256": "f79f16cb7f6614d041bc313e3243e99e162d07a1e8e85c31f5a0aa1759df3a2f",
+          "inputShape": [
+            1,
+            359,
+            641,
+            3
+          ],
+          "repeatedOutputsExactlyEqual": true,
+          "firstVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "worstBox": {
+                "index": 0,
+                "actual": [
+                  371.1346130371094,
+                  19.846040725708008,
+                  577.2632446289062,
+                  352.8429260253906
+                ],
+                "expected": [
+                  371.1346130371094,
+                  19.846040725708008,
+                  577.2632446289062,
+                  352.8429260253906
+                ]
+              },
+              "paddingIsCanonical": true
+            },
+            "passed": true
+          },
+          "secondVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "worstBox": {
+                "index": 0,
+                "actual": [
+                  371.1346130371094,
+                  19.846040725708008,
+                  577.2632446289062,
+                  352.8429260253906
+                ],
+                "expected": [
+                  371.1346130371094,
+                  19.846040725708008,
+                  577.2632446289062,
+                  352.8429260253906
+                ]
+              },
+              "paddingIsCanonical": true
+            },
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "task": "segment",
+      "status": "passed",
+      "modelSha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+      "firstOnnxSha256": "d569f8ee2cc603618339df5518f6ed4961db0958e8fe068171c34ebfdaedbbd8",
+      "secondOnnxSha256": "d569f8ee2cc603618339df5518f6ed4961db0958e8fe068171c34ebfdaedbbd8",
+      "onnxBytesEqual": true,
+      "graphInputsOutputsEqual": true,
+      "contractEqual": true,
+      "operatorCountsEqual": true,
+      "cases": [
+        {
+          "fixture": "segment.0.npz",
+          "fixtureSha256": "3b385ba81a16c07b62ccf29376fa5a0e0547ccca31ee5e768a90f25559cfd8e9",
+          "inputShape": [
+            1,
+            1080,
+            810,
+            3
+          ],
+          "repeatedOutputsExactlyEqual": true,
+          "firstVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "worstBox": {
+                "index": 0,
+                "actual": [
+                  28.088701248168945,
+                  228.35292053222656,
+                  804.0227661132812,
+                  726.4708862304688
+                ],
+                "expected": [
+                  28.088701248168945,
+                  228.35292053222656,
+                  804.0227661132812,
+                  726.4708862304688
+                ]
+              },
+              "paddingIsCanonical": true,
+              "minimumMaskIoU": 1.0,
+              "paddingMasksAreZero": true
+            },
+            "passed": true
+          },
+          "secondVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "worstBox": {
+                "index": 0,
+                "actual": [
+                  28.088701248168945,
+                  228.35292053222656,
+                  804.0227661132812,
+                  726.4708862304688
+                ],
+                "expected": [
+                  28.088701248168945,
+                  228.35292053222656,
+                  804.0227661132812,
+                  726.4708862304688
+                ]
+              },
+              "paddingIsCanonical": true,
+              "minimumMaskIoU": 1.0,
+              "paddingMasksAreZero": true
+            },
+            "passed": true
+          }
+        },
+        {
+          "fixture": "segment.1.npz",
+          "fixtureSha256": "de57acc98937207f68100f1b8ffbdacd6cde11b2facd7903983eecd1c1a997e5",
+          "inputShape": [
+            1,
+            359,
+            641,
+            3
+          ],
+          "repeatedOutputsExactlyEqual": true,
+          "firstVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "worstBox": {
+                "index": 0,
+                "actual": [
+                  372.0267333984375,
+                  18.336376190185547,
+                  578.0292358398438,
+                  354.3746337890625
+                ],
+                "expected": [
+                  372.0267333984375,
+                  18.336376190185547,
+                  578.0292358398438,
+                  354.3746337890625
+                ]
+              },
+              "paddingIsCanonical": true,
+              "minimumMaskIoU": 1.0,
+              "paddingMasksAreZero": true
+            },
+            "passed": true
+          },
+          "secondVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "worstBox": {
+                "index": 0,
+                "actual": [
+                  372.0267333984375,
+                  18.336376190185547,
+                  578.0292358398438,
+                  354.3746337890625
+                ],
+                "expected": [
+                  372.0267333984375,
+                  18.336376190185547,
+                  578.0292358398438,
+                  354.3746337890625
+                ]
+              },
+              "paddingIsCanonical": true,
+              "minimumMaskIoU": 1.0,
+              "paddingMasksAreZero": true
+            },
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "task": "semantic",
+      "status": "passed",
+      "modelSha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+      "firstOnnxSha256": "5b533fe2efb89e64a3603460b22a970fd1bb2255288d33171df00ce7e76f2ae2",
+      "secondOnnxSha256": "5b533fe2efb89e64a3603460b22a970fd1bb2255288d33171df00ce7e76f2ae2",
+      "onnxBytesEqual": true,
+      "graphInputsOutputsEqual": true,
+      "contractEqual": true,
+      "operatorCountsEqual": true,
+      "cases": [
+        {
+          "fixture": "semantic.0.npz",
+          "fixtureSha256": "26ce00c4b1bdbc8fcbf2c359a637ed4482da3046fdec00a6e2688d968d5ad192",
+          "inputShape": [
+            1,
+            1080,
+            810,
+            3
+          ],
+          "repeatedOutputsExactlyEqual": true,
+          "firstVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "pixelAgreement": 1.0,
+              "perClassIoU": [
+                {
+                  "classId": 0,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 1,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 2,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 4,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 5,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 7,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 8,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 11,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 13,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 14,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 16,
+                  "iou": 1.0
+                }
+              ],
+              "meanIoU": 1.0
+            },
+            "passed": true
+          },
+          "secondVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "pixelAgreement": 1.0,
+              "perClassIoU": [
+                {
+                  "classId": 0,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 1,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 2,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 4,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 5,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 7,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 8,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 11,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 13,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 14,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 16,
+                  "iou": 1.0
+                }
+              ],
+              "meanIoU": 1.0
+            },
+            "passed": true
+          }
+        },
+        {
+          "fixture": "semantic.1.npz",
+          "fixtureSha256": "9d95e32b9a36a5f197ae1e5bc89258e0b59f4f7d15a3e33ae862e45ed946d897",
+          "inputShape": [
+            1,
+            359,
+            641,
+            3
+          ],
+          "repeatedOutputsExactlyEqual": true,
+          "firstVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "pixelAgreement": 1.0,
+              "perClassIoU": [
+                {
+                  "classId": 0,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 2,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 11,
+                  "iou": 1.0
+                }
+              ],
+              "meanIoU": 1.0
+            },
+            "passed": true
+          },
+          "secondVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "pixelAgreement": 1.0,
+              "perClassIoU": [
+                {
+                  "classId": 0,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 2,
+                  "iou": 1.0
+                },
+                {
+                  "classId": 11,
+                  "iou": 1.0
+                }
+              ],
+              "meanIoU": 1.0
+            },
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "task": "depth",
+      "status": "passed",
+      "modelSha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+      "firstOnnxSha256": "37cb8559d50c0158b12d5dc5f1bfd97301dbe81398c9224a35d134d07ad872e6",
+      "secondOnnxSha256": "37cb8559d50c0158b12d5dc5f1bfd97301dbe81398c9224a35d134d07ad872e6",
+      "onnxBytesEqual": true,
+      "graphInputsOutputsEqual": true,
+      "contractEqual": true,
+      "operatorCountsEqual": true,
+      "cases": [
+        {
+          "fixture": "depth.0.npz",
+          "fixtureSha256": "9545b245ccd77825bb54776a6c324fa7258726a24b393999092abc8fdf72161d",
+          "inputShape": [
+            1,
+            1080,
+            810,
+            3
+          ],
+          "repeatedOutputsExactlyEqual": true,
+          "firstVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "maximumAbsoluteMeters": 0.0,
+              "maximumRelativeError": 0.0,
+              "meanAbsoluteMeters": 0.0,
+              "rmseMeters": 0.0,
+              "absRel": 0.0,
+              "p99AbsoluteMeters": 0.0,
+              "p99RelativeError": 0.0
+            },
+            "passed": true
+          },
+          "secondVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "maximumAbsoluteMeters": 0.0,
+              "maximumRelativeError": 0.0,
+              "meanAbsoluteMeters": 0.0,
+              "rmseMeters": 0.0,
+              "absRel": 0.0,
+              "p99AbsoluteMeters": 0.0,
+              "p99RelativeError": 0.0
+            },
+            "passed": true
+          }
+        },
+        {
+          "fixture": "depth.1.npz",
+          "fixtureSha256": "9b12d37eb167b0c91195801d2128cfe9b3f8d37c8943f4a7d6de0c0952890dc3",
+          "inputShape": [
+            1,
+            359,
+            641,
+            3
+          ],
+          "repeatedOutputsExactlyEqual": true,
+          "firstVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "maximumAbsoluteMeters": 0.0,
+              "maximumRelativeError": 0.0,
+              "meanAbsoluteMeters": 0.0,
+              "rmseMeters": 0.0,
+              "absRel": 0.0,
+              "p99AbsoluteMeters": 0.0,
+              "p99RelativeError": 0.0
+            },
+            "passed": true
+          },
+          "secondVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "maximumAbsoluteMeters": 0.0,
+              "maximumRelativeError": 0.0,
+              "meanAbsoluteMeters": 0.0,
+              "rmseMeters": 0.0,
+              "absRel": 0.0,
+              "p99AbsoluteMeters": 0.0,
+              "p99RelativeError": 0.0
+            },
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "task": "classify",
+      "status": "passed",
+      "modelSha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81",
+      "firstOnnxSha256": "123521795fc97ee84ce190941d934fad689c98d5c68eac38cd8afabb56c784b0",
+      "secondOnnxSha256": "123521795fc97ee84ce190941d934fad689c98d5c68eac38cd8afabb56c784b0",
+      "onnxBytesEqual": true,
+      "graphInputsOutputsEqual": true,
+      "contractEqual": true,
+      "operatorCountsEqual": true,
+      "cases": [
+        {
+          "fixture": "classify.0.npz",
+          "fixtureSha256": "2cfeb7d977065136d786d487a5978b84b8d4fe55d17265c1385fd31adf93adb6",
+          "inputShape": [
+            1,
+            1080,
+            810,
+            3
+          ],
+          "repeatedOutputsExactlyEqual": true,
+          "firstVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0
+            },
+            "passed": true
+          },
+          "secondVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0
+            },
+            "passed": true
+          }
+        },
+        {
+          "fixture": "classify.1.npz",
+          "fixtureSha256": "eccbb3ccb98a69d37e3191059c3b0bd163431bdf3c90d110216858ecdee5ac3c",
+          "inputShape": [
+            1,
+            359,
+            641,
+            3
+          ],
+          "repeatedOutputsExactlyEqual": true,
+          "firstVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0
+            },
+            "passed": true
+          },
+          "secondVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0
+            },
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "task": "pose",
+      "status": "passed",
+      "modelSha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9",
+      "firstOnnxSha256": "1273d9cfb62d8ca0a7f58f525fb7cdc46a0745d597dbb89e09fc36bd0300af12",
+      "secondOnnxSha256": "1273d9cfb62d8ca0a7f58f525fb7cdc46a0745d597dbb89e09fc36bd0300af12",
+      "onnxBytesEqual": true,
+      "graphInputsOutputsEqual": true,
+      "contractEqual": true,
+      "operatorCountsEqual": true,
+      "cases": [
+        {
+          "fixture": "pose.0.npz",
+          "fixtureSha256": "e976e217a3ef45a34c873dd08db388ccb595ec7bd8b84d79b03c64f54ff18786",
+          "inputShape": [
+            1,
+            1080,
+            810,
+            3
+          ],
+          "repeatedOutputsExactlyEqual": true,
+          "firstVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "worstBox": {
+                "index": 0,
+                "actual": [
+                  47.43305206298828,
+                  396.9235534667969,
+                  240.2093505859375,
+                  908.9987182617188
+                ],
+                "expected": [
+                  47.43305206298828,
+                  396.9235534667969,
+                  240.2093505859375,
+                  908.9987182617188
+                ]
+              },
+              "paddingIsCanonical": true,
+              "maximumVisibleKeypointPixelError": 0.0,
+              "maximumKeypointConfidenceError": 0.0
+            },
+            "passed": true
+          },
+          "secondVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "worstBox": {
+                "index": 0,
+                "actual": [
+                  47.43305206298828,
+                  396.9235534667969,
+                  240.2093505859375,
+                  908.9987182617188
+                ],
+                "expected": [
+                  47.43305206298828,
+                  396.9235534667969,
+                  240.2093505859375,
+                  908.9987182617188
+                ]
+              },
+              "paddingIsCanonical": true,
+              "maximumVisibleKeypointPixelError": 0.0,
+              "maximumKeypointConfidenceError": 0.0
+            },
+            "passed": true
+          }
+        },
+        {
+          "fixture": "pose.1.npz",
+          "fixtureSha256": "2bcebf51142d6a4b4defa41fbcac2fcec634ecd5072a840fe51def9d63d8a9ff",
+          "inputShape": [
+            1,
+            359,
+            641,
+            3
+          ],
+          "repeatedOutputsExactlyEqual": true,
+          "firstVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "worstBox": {
+                "index": 0,
+                "actual": [
+                  367.5151672363281,
+                  20.65475082397461,
+                  565.7146606445312,
+                  353.8560485839844
+                ],
+                "expected": [
+                  367.5151672363281,
+                  20.65475082397461,
+                  565.7146606445312,
+                  353.8560485839844
+                ]
+              },
+              "paddingIsCanonical": true,
+              "maximumVisibleKeypointPixelError": 0.0,
+              "maximumKeypointConfidenceError": 0.0
+            },
+            "passed": true
+          },
+          "secondVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "worstBox": {
+                "index": 0,
+                "actual": [
+                  367.5151672363281,
+                  20.65475082397461,
+                  565.7146606445312,
+                  353.8560485839844
+                ],
+                "expected": [
+                  367.5151672363281,
+                  20.65475082397461,
+                  565.7146606445312,
+                  353.8560485839844
+                ]
+              },
+              "paddingIsCanonical": true,
+              "maximumVisibleKeypointPixelError": 0.0,
+              "maximumKeypointConfidenceError": 0.0
+            },
+            "passed": true
+          }
+        }
+      ]
+    },
+    {
+      "task": "obb",
+      "status": "passed",
+      "modelSha256": "6f51c78197aacda4a33be77294065a9001675fb893f56227a179731b53dbd2b0",
+      "firstOnnxSha256": "37c22b05a7e3bb69653435cc33e3b4985030b7a3172d2dc368948d2f48e778b0",
+      "secondOnnxSha256": "37c22b05a7e3bb69653435cc33e3b4985030b7a3172d2dc368948d2f48e778b0",
+      "onnxBytesEqual": true,
+      "graphInputsOutputsEqual": true,
+      "contractEqual": true,
+      "operatorCountsEqual": true,
+      "cases": [
+        {
+          "fixture": "obb.0.npz",
+          "fixtureSha256": "fb5edc3fd22e9f7352af3616c77d01029339e5b30de9ea658f39e4ebf0ab8d03",
+          "inputShape": [
+            1,
+            1080,
+            1920,
+            3
+          ],
+          "repeatedOutputsExactlyEqual": true,
+          "firstVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumRotatedBoxIoU": 0.9999999999999994,
+              "maximumPeriodicAngleError": 0.0,
+              "paddingIsCanonical": true
+            },
+            "passed": true
+          },
+          "secondVsRetainedOrt": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumRotatedBoxIoU": 0.9999999999999994,
+              "maximumPeriodicAngleError": 0.0,
+              "paddingIsCanonical": true
+            },
+            "passed": true
+          }
+        }
+      ]
+    }
+  ],
+  "cleanup": [
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\repeat-exports\\detect",
+      "ownerVerified": true,
+      "removedFiles": 5,
+      "removedBytes": 35289111,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\repeat-exports\\segment",
+      "ownerVerified": true,
+      "removedFiles": 5,
+      "removedBytes": 40289573,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\repeat-exports\\semantic",
+      "ownerVerified": true,
+      "removedFiles": 5,
+      "removedBytes": 22308178,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\repeat-exports\\depth",
+      "ownerVerified": true,
+      "removedFiles": 5,
+      "removedBytes": 75251330,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\repeat-exports\\classify",
+      "ownerVerified": true,
+      "removedFiles": 5,
+      "removedBytes": 39625541,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\repeat-exports\\pose",
+      "ownerVerified": true,
+      "removedFiles": 5,
+      "removedBytes": 44172320,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\repeat-exports\\obb",
+      "ownerVerified": true,
+      "removedFiles": 5,
+      "removedBytes": 36435943,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\repeat-exports",
+      "ownerVerified": true,
+      "removedFiles": 3,
+      "removedBytes": 147465,
+      "removed": true
+    }
+  ],
+  "gpuExecuted": false,
+  "releaseGatesPromoted": false,
+  "recordedAtUtc": "2026-12-09T03:03:13.125451+00:00"
+}

@@ -10,7 +10,8 @@
     "bridge"
   ],
   "managedPackageIds": [
-    "JYPPX.TensorRT.CSharp.API"
+    "JYPPX.TensorRT.CSharp.API",
+    "JYPPX.TensorRT.CSharp.API.Tools"
   ],
   "nonPublicSamplePackageIds": [
     "JYPPX.TensorRT.CSharp.API.YoloVision",

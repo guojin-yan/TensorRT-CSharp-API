@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "status": "ready",
+  "recordedAtUtc": "2026-12-09T01:43:15.2720687+00:00",
+  "os": "Microsoft Windows 10.0.26300",
+  "runtime": ".NET 8.0.31",
+  "stage": "Completed",
+  "code": "Ready",
+  "message": "",
+  "nextAction": "Run the named tensor/reference regression for this deployment.",
+  "expected": {
+    "tensorRt": "10.11",
+    "bridgeAbi": 1,
+    "vendorRuntimeBundled": false
+  },
+  "actual": {
+    "bridgeAbi": 1,
+    "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+    "coreVersion": "4.0.1.0",
+    "coreSha256": "796316b2332fb1f23d932e05d2a0ebd0394f567e0db743afbe5d7cf151aa8843"
+  },
+  "stages": [
+    {
+      "Name": "BridgeInitialized",
+      "Succeeded": true,
+      "Message": "Bridge loader initialized."
+    },
+    {
+      "Name": "GlobalInferLibVersion",
+      "Succeeded": true,
+      "Message": "Packed=101100"
+    },
+    {
+      "Name": "GlobalInferLibMajorVersion",
+      "Succeeded": true,
+      "Message": "Major=10"
+    },
+    {
+      "Name": "GlobalInferLibMinorVersion",
+      "Succeeded": true,
+      "Message": "Minor=11"
+    },
+    {
+      "Name": "GlobalInferLibPatchVersion",
+      "Succeeded": true,
+      "Message": "Patch=0"
+    },
+    {
+      "Name": "GlobalInferLibBuildVersion",
+      "Succeeded": true,
+      "Message": "Build=33"
+    },
+    {
+      "Name": "GlobalOnnxParserVersion",
+      "Succeeded": true,
+      "Message": "OnnxParser=100"
+    },
+    {
+      "Name": "GlobalLogger",
+      "Succeeded": true,
+      "Message": "HasGlobalLogger=False"
+    },
+    {
+      "Name": "GlobalPluginRegistry",
+      "Succeeded": true,
+      "Message": "Creators=7 Recursive=7 ParentSearch=True ErrorRecorder=False"
+    },
+    {
+      "Name": "LoggerCreate",
+      "Succeeded": true,
+      "Message": "Logger handle created successfully."
+    },
+    {
+      "Name": "BuilderCreate",
+      "Succeeded": true,
+      "Message": "Builder handle created successfully."
+    },
+    {
+      "Name": "RuntimeCreate",
+      "Succeeded": true,
+      "Message": "Runtime handle created successfully."
+    }
+  ],
+  "bridgeCandidates": [
+    {
+      "Source": 0,
+      "Name": "jyppxtrtbridge.dll",
+      "Path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\consumer-core\\bin\\Release\\net8.0\\jyppxtrtbridge.dll",
+      "Exists": false,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    },
+    {
+      "Source": 0,
+      "Name": "jyppxtrtbridge.dll",
+      "Path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\consumer-core\\bin\\Release\\net8.0\\runtimes\\win-x64\\native\\jyppxtrtbridge.dll",
+      "Exists": true,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    }
+  ],
+  "loadedModules": [
+    {
+      "Source": 1,
+      "Name": "JYPPX.CudaSharp.dll",
+      "Path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\consumer-core\\bin\\Release\\net8.0\\JYPPX.CudaSharp.dll",
+      "Exists": true,
+      "FileVersion": "4.0.1.0",
+      "ProductVersion": "4.0.1-dev.20261209.3",
+      "Diagnostic": ""
+    },
+    {
+      "Source": 1,
+      "Name": "jyppxtrtbridge.dll",
+      "Path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-3\\consumer-core\\bin\\Release\\net8.0\\runtimes\\win-x64\\native\\jyppxtrtbridge.dll",
+      "Exists": true,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    },
+    {
+      "Source": 1,
+      "Name": "nvinfer_10.dll",
+      "Path": "D:\\Program Files\\TensorRT-10.11.0.33-cu12\\lib\\nvinfer_10.dll",
+      "Exists": true,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    },
+    {
+      "Source": 1,
+      "Name": "nvcuda.dll",
+      "Path": "C:\\WINDOWS\\SYSTEM32\\nvcuda.dll",
+      "Exists": true,
+      "FileVersion": "32.0.15.7602",
+      "ProductVersion": "32.0.15.7602",
+      "Diagnostic": ""
+    },
+    {
+      "Source": 1,
+      "Name": "nvonnxparser_10.dll",
+      "Path": "D:\\Program Files\\TensorRT-10.11.0.33-cu12\\lib\\nvonnxparser_10.dll",
+      "Exists": true,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    },
+    {
+      "Source": 1,
+      "Name": "nvcuda64.dll",
+      "Path": "C:\\WINDOWS\\system32\\DriverStore\\FileRepository\\nvltui.inf_amd64_b21f2b39c1a1ef2e\\nvcuda64.dll",
+      "Exists": true,
+      "FileVersion": "32.0.15.7602",
+      "ProductVersion": "32.0.15.7602",
+      "Diagnostic": ""
+    },
+    {
+      "Source": 1,
+      "Name": "nvinfer_builder_resource_10.dll",
+      "Path": "D:\\Program Files\\TensorRT-10.11.0.33-cu12\\lib\\nvinfer_builder_resource_10.dll",
+      "Exists": true,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    }
+  ],
+  "dependencyDiagnostics": [],
+  "containsInputPayload": false,
+  "releaseGatesPromoted": false
+}

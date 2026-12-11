@@ -1,0 +1,16 @@
+{
+  "status": "stopped-after-first-failure",
+  "reason": "FP16 allowed precision in contract preprocessing; replacing baseline with explicit FP32 contract precision constraints",
+  "completedTasks": [
+    "detect"
+  ],
+  "pendingTasks": [
+    "segment",
+    "semantic",
+    "depth",
+    "classify",
+    "pose",
+    "obb"
+  ],
+  "thresholdsChanged": false
+}

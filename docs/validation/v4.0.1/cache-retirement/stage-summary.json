@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T17:14:09.7986435+08:00",
+  "status": "passed-with-external-release-prerequisites-pending",
+  "candidateVersion": "4.0.1-dev.20261209.7",
+  "change": "Bound owned cache retirement and recover matching-key remnants before read/write hits, preserving ReadOnly, unknown files and legacy ownership boundaries",
+  "sourceFiles": 940,
+  "productSourceMatchesCandidate": true,
+  "tests": [
+    {
+      "report": "before-cache-lifecycle-tests.trx",
+      "sha256": "f6640ec2e848699b1fa2a50156dc5d66e0f7507e89ff732fae904ae15934209c",
+      "total": 20,
+      "passed": 8,
+      "failed": 12,
+      "skipped": 0
+    },
+    {
+      "report": "after-cache-lifecycle-tests.trx",
+      "sha256": "621bc530bf8435871e03ff8dc0fdde188428244a3a28b6a7b3780b53b1f2ce37",
+      "total": 20,
+      "passed": 20,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "report": "windows-package-static.trx",
+      "sha256": "c7b6cb01344d52b13864a220320cd9ebce26906a6855b65b113df820fa7f8597",
+      "total": 78,
+      "passed": 78,
+      "failed": 0,
+      "skipped": 0
+    },
+    {
+      "report": "linux-package-static.trx",
+      "sha256": "0280d564abb2d1388ab2a01958cdbfbf87191d3781ac4d25b644b07a446bb4c6",
+      "total": 67,
+      "passed": 67,
+      "failed": 0,
+      "skipped": 0
+    }
+  ],
+  "windowsGpu": {
+    "status": "passed",
+    "checks": 16,
+    "processes": 19,
+    "successfulGpuInferences": 15,
+    "expectedRejections": 4,
+    "scope": "real TensorRT Parser/Builder/Serialize/Reload using a small synthetic cache fixture; not official YOLO correctness or accuracy",
+    "reconstructedPublicationStateNotActualProcessKill": true
+  },
+  "crossPlatformToolsAssemblySha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2",
+  "samePackageAssemblyVerifiedAcrossPlatforms": true,
+  "coreNumeric": {
+    "status": "passed",
+    "model": "core-builder-named-add-sub-fp32-no-tf32",
+    "lengths": [
+      1,
+      2,
+      8,
+      1
+    ],
+    "allElementsExact": true,
+    "toolsDependency": false,
+    "sourceProjectReferences": false
+  },
+  "coreFrameworks": 15,
+  "toolsTargetFramework": "net8.0",
+  "windowsManagedPackWarnings": 0,
+  "linuxLocaleWarningLines": 65,
+  "linuxRuntime": "Ubuntu 22.04, .NET 8.0.34, SDK 8.0.428; pure managed package tests",
+  "boundaries": [
+    "Official seven-task FP32/mixed-FP16 GPU accuracy remains version-scoped to candidate .5",
+    "Full ProjectQuality remains version-scoped to candidate .6; candidate .7 ran focused source/cache and actual-package CI tests",
+    "Linux .7 tests are managed, on an existing Ubuntu 22.04 image; they do not replace the Ubuntu 24.04 TensorRT GPU gate",
+    "Unowned legacy or unrecognized retired assets are intentionally retained for caller review",
+    "Second CUDA device remains pending per direct user confirmation; owner asset review and official publication authorization are still pending"
+  ],
+  "protectedUserCopies": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-004-onnx-build-and-run - 副本.md",
+      "sha256": "39eb1417296e10d1a365d446f64657fb0eef486648e394fc8620ec2f49371915",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-005-refitted-plan - 副本.md",
+      "sha256": "c124c4dbdd66c62695ed896a229e1cb5d65e055a7f48b55a9e02ac97f9d0ce5d",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-006-cuda-runtime-compilation - 副本.md",
+      "sha256": "e4a12a0992370570db00b558dd65a2bde837a0c51db6c98cc695f25d6a0cf877",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-007-cuda-multistream - 副本.md",
+      "sha256": "5e3ed9f93fea3e241eb1c7b364e635efc197983c7ce1e315538a240785899fa3",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-008-callback-lifecycle - 副本.md",
+      "sha256": "927cd3f776ccba00d2840d245da43ec16e537b22fd5aa9effc85f597659ab4ac",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-009-resnet18-classification - 副本.md",
+      "sha256": "4ac7484bcbb5e0bce9eeac25a16c81c1b8cb3c1287569e149e8c6f08ae17da68",
+      "unchanged": true
+    }
+  ],
+  "formalReleaseGatesPromoted": false,
+  "canCreateReleaseTag": false,
+  "tagCreated": false,
+  "packagesPublished": false,
+  "cleanupStatus": "passed",
+  "cleanup": {
+    "report": "final-cleanup-and-git-recheck.json",
+    "bytesRemoved": 3895284589,
+    "remainingTaskRoots": 0,
+    "remainingTaskLinks": 0,
+    "remainingTaskContainers": 0,
+    "remainingProductBuildOutputs": 0
+  }
+}

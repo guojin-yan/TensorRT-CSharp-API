@@ -12,6 +12,7 @@ list(APPEND CMAKE_MODULE_PATH "${CMAKE_CURRENT_SOURCE_DIR}/build/cmake")
 
 option(JYPPX_ENABLE_TENSORRT_BINDINGS "Enable TensorRT vendor-aware bridge sources when dependencies are discovered." OFF)
 option(JYPPX_ENABLE_CUDA_BINDINGS "Enable CUDA vendor-aware bridge sources when dependencies are discovered." OFF)
+option(JYPPX_DYNAMIC_OUTPUT_TEST_HOOKS "Enable owner-scoped dynamic-output CUDA fault injection exports in test builds only." OFF)
 set(JYPPX_TARGET_ARCH "x64" CACHE STRING "Primary target architecture. Future values may include arm64.")
 set_property(CACHE JYPPX_TARGET_ARCH PROPERTY STRINGS x64 arm64)
 set(JYPPX_CUDA_VERSION "" CACHE STRING "Exact CUDA toolkit version, for example 11.8, 12.1, 12.9, or 13.2.")
@@ -531,6 +532,7 @@ target_compile_definitions(jyppxtrtbridge
     JYPPX_HAS_TENSORRT_ONNX_CONFIG=${JYPPX_HAS_TENSORRT_ONNX_CONFIG_VALUE}
     JYPPX_ENABLE_CUDA_BINDINGS_FLAG=${JYPPX_ENABLE_CUDA_BINDINGS_VALUE}
     JYPPX_ENABLE_TENSORRT_BINDINGS_FLAG=${JYPPX_ENABLE_TENSORRT_BINDINGS_VALUE}
+    JYPPX_DYNAMIC_OUTPUT_TEST_HOOKS=$<BOOL:${JYPPX_DYNAMIC_OUTPUT_TEST_HOOKS}>
     JYPPX_CUDA_TOOLKIT_VERSION_TEXT="${JYPPX_CUDA_TOOLKIT_VERSION_TEXT}"
     JYPPX_TENSORRT_VERSION_TEXT="${JYPPX_TENSORRT_VERSION_TEXT}"
     JYPPX_TENSORRT_VERSION_MAJOR_NUM=${JYPPX_TENSORRT_VERSION_MAJOR_NUM}

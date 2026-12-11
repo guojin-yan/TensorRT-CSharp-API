@@ -8,9 +8,9 @@ namespace JYPPX.ProjectQuality.Tests;
 public sealed class ManagedOnnxEngineArtifactDiagnosticsLayoutTests
 {
     private const string ArtifactWriterOriginalNormalizedSha256 =
-        "ef0a5dbcb12d1924a2c764fc30c8997adc704f165053e8c11cd9a74ec525a5a7";
+        "15d8afd33ceb88f89beb452caab27a8f83046940d066ccc532b70b2817e8f52e";
     private const string BuildDiagnosticsOriginalNormalizedSha256 =
-        "10eff02bfbe95e2189c6a0d6cc5fda3846256c626c97b60a2c12345b3509a0a0";
+        "dde7988785b6a06a3029f8eadf7408b5ed76423600089e52c0666a3f700487b7";
 
     public static TheoryData<string, string[], string[]> WriterFeatureMembers => new()
     {

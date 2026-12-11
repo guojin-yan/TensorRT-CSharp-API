@@ -1,0 +1,12 @@
+TensorRT starting segment
+[12/08/2026-17:49:29] [TRT] [E] ITensor::getDimensions: Error Code 4: API Usage Error (/model.0/conv/Conv: IConvolutionLayer `input` and `kernel` must be of same type. `input` type is Half but `kernel` is of type Float.)
+[12/08/2026-17:49:29] [TRT] [E] IBuilder::buildSerializedNetwork: Error Code 4: API Usage Error (/model.0/conv/Conv: IConvolutionLayer `input` and `kernel` must be of same type. `input` type is Half but `kernel` is of type Float.)
+TensorRT segment failed
+TensorRT starting classify
+[12/08/2026-17:49:31] [TRT] [E] ITensor::getDimensions: Error Code 4: API Usage Error (/model.0/conv/Conv: IConvolutionLayer `input` and `kernel` must be of same type. `input` type is Half but `kernel` is of type Float.)
+[12/08/2026-17:49:31] [TRT] [E] IBuilder::buildSerializedNetwork: Error Code 4: API Usage Error (/model.0/conv/Conv: IConvolutionLayer `input` and `kernel` must be of same type. `input` type is Half but `kernel` is of type Float.)
+TensorRT classify failed
+TensorRT starting detect
+[12/08/2026-17:49:33] [TRT] [E] ITensor::getDimensions: Error Code 4: API Usage Error (/model.0/conv/Conv: IConvolutionLayer `input` and `kernel` must be of same type. `input` type is Half but `kernel` is of type Float.)
+[12/08/2026-17:49:33] [TRT] [E] IBuilder::buildSerializedNetwork: Error Code 4: API Usage Error (/model.0/conv/Conv: IConvolutionLayer `input` and `kernel` must be of same type. `input` type is Half but `kernel` is of type Float.)
+TensorRT detect failed

@@ -1,0 +1,9 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T02:06:18.5250004+00:00",
+  "status": "interrupted-for-runner-path-correction",
+  "reason": "Legacy private root finders only walk AppContext.BaseDirectory; out-of-repository outputs are outside their assumptions. Missing historical artifacts remain unvalidated.",
+  "partialLogSha256": "7b974febea672de7d832a7835adbb442574ceb39e06b136b8f1fcdee24ddd76c",
+  "completedFullSuite": false,
+  "releaseGatesPromoted": false
+}

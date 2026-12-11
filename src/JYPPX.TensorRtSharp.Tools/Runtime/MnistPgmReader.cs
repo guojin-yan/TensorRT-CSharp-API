@@ -11,6 +11,7 @@ namespace JYPPX.TensorRtSharp.Tools;
 /// </summary>
 public static class MnistPgmReader
 {
+    /// <summary>Reads the file into the documented typed representation.</summary>
     public static MnistPgmImage Read(string path)
     {
         if (string.IsNullOrWhiteSpace(path))
@@ -47,6 +48,7 @@ public static class MnistPgmReader
         return new MnistPgmImage(width, height, maxValue, pixels);
     }
 
+    /// <summary>Converts grayscale pixels into the MNIST Float32 input tensor.</summary>
     public static float[] ToTensorInput(MnistPgmImage image)
     {
         if (image == null)

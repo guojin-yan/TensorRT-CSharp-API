@@ -168,25 +168,5 @@ public sealed class AllocatorOwnerLedgerSafetyGateTests
         return RepositorySourceReader.Read(path);
     }
 
-    private static string FindRepositoryRoot()
-    {
-        string directory = AppContext.BaseDirectory;
-        while (!string.IsNullOrEmpty(directory))
-        {
-            if (File.Exists(Path.Combine(directory, "TensorRtSharp.sln")))
-            {
-                return directory;
-            }
-
-            DirectoryInfo? parent = Directory.GetParent(directory);
-            if (parent == null)
-            {
-                break;
-            }
-
-            directory = parent.FullName;
-        }
-
-        throw new InvalidOperationException("Repository root was not found.");
-    }
+    private static string FindRepositoryRoot() => RepositoryPaths.Root;
 }

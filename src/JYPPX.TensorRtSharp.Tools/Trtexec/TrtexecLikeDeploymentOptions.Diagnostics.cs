@@ -8,6 +8,7 @@ namespace JYPPX.TensorRtSharp.Tools;
 
 public sealed partial class TrtexecLikeDeploymentOptions
 {
+    /// <summary>Returns diagnostic text for the configured deployment controls.</summary>
     public IReadOnlyList<string> ToDiagnostics()
     {
         List<string> diagnostics = new List<string>
@@ -200,6 +201,7 @@ public sealed partial class TrtexecLikeDeploymentOptions
         return diagnostics;
     }
 
+    /// <summary>Gets scalar control summary.</summary>
     public string ScalarControlSummary => $"MaxNbTactics={MaxNbTactics?.ToString(CultureInfo.InvariantCulture) ?? string.Empty};TilingOptimizationLevel={TilingOptimizationLevel?.ToString() ?? string.Empty};L2LimitForTilingBytes={L2LimitForTilingBytes?.ToString(CultureInfo.InvariantCulture) ?? string.Empty};QuantizationFlags={QuantizationFlags?.ToString() ?? string.Empty}";
 
 }

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T15:41:48.1918562+08:00",
+  "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\bin\\Debug\\net8.0",
+  "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-quality-20261209-6\\managed\\bin\\JYPPX.ProjectQuality.Tests\\release",
+  "type": "Junction",
+  "purpose": "Nested inventory exporter uses dotnet test --no-build at the historical Debug output path; point it at this exact task-built assembly instead of stale binaries",
+  "sameDrive": true,
+  "probeExitCode": 0,
+  "currentAssemblySha256": "a4cc14651f10db9514b8f182c445794eaad9b70dda7e3fc364c149aaa1a5138f",
+  "linkRemoved": true,
+  "objEntry": {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\obj",
+    "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-quality-20261209-6\\managed\\obj\\JYPPX.ProjectQuality.Tests",
+    "type": "Junction",
+    "purpose": "Restore imported test SDK props for no-build inventory discovery without copying build outputs",
+    "linkRemoved": true
+  },
+  "discoveredCurrentTestCases": 2368
+}

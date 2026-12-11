@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T12:51:42.4639148+00:00",
+  "status": "passed",
+  "mode": "fingerprint-readonly",
+  "precision": "fp32",
+  "processId": 1,
+  "platform": "Ubuntu 22.04.5 LTS",
+  "runtime": ".NET 8.0.34",
+  "networkInterfaces": [
+    {
+      "Name": "lo",
+      "type": "Loopback",
+      "addresses": [
+        "127.0.0.1",
+        "::1"
+      ]
+    }
+  ],
+  "coreAssemblySha256": "49a1522ae6fb16c3388754929660bc166dffefb7cd338a2ebadaf13476cd84b5",
+  "toolsAssemblySha256": "1d98601b3f9b2ebde05e2ed0493b1ffa6b63be03dc6fd0e87617d8befd59c703",
+  "onnxSha256": "c97fbf3d4fe4462a52d3f16f5afc81e081e15917797bc710efd8a73f703456e3",
+  "releaseGatesPromoted": false,
+  "diagnostic": {
+    "stage": "EngineCacheValidation",
+    "Code": "EngineCacheIncompatible",
+    "Message": "Read-only key lock is missing.",
+    "expectedCode": "EngineCacheIncompatible",
+    "readOnlyCacheUnchanged": true,
+    "containsInputPayload": false,
+    "nextAction": "Use a matching model, Profile, precision and runtime fingerprint, or rebuild for this configuration."
+  }
+}

@@ -1,0 +1,124 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "localLinks": [
+    {
+      "source": "docs\\validation\\v4.0.1\\offline-candidate-8\\README.md",
+      "target": "runtime-summary.json",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\offline-candidate-8\\README.md",
+      "target": "tf32-qualification-failure.json",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "dynamic-output/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "borrowed-inputs/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "output-faults/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "yolo26-export/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "yolo26-contract/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "linux-runtime/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "yolo26-precision/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "yolo26-scale-preflight/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "yolo26-input-matrix/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "final-candidate-5/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "cache-compatibility/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "cache-retirement/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "offline-candidate-8/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\validation\\v4.0.1\\README.md",
+      "target": "offline-consumer-diagnostics.json",
+      "exists": true
+    },
+    {
+      "source": "docs\\releases\\4.0.1-unreleased.md",
+      "target": "../articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\releases\\4.0.1-unreleased.md",
+      "target": "../articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\releases\\4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\releases\\4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/final-candidate-5/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\releases\\4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/cache-compatibility/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\releases\\4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/cache-retirement/README.md",
+      "exists": true
+    },
+    {
+      "source": "docs\\releases\\4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/offline-candidate-8/README.md",
+      "exists": true
+    }
+  ],
+  "gitDiffCheckExit": 0,
+  "existingLineEndingWarningLines": 0,
+  "scope": "Acceptance-note links and whitespace after helper-only artifact-placement repair; compiled XML/DocFX evidence remains the earlier completed .8 build"
+}

@@ -1,0 +1,317 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T13:19:38.228205+00:00",
+  "candidateVersion": "4.0.1-dev.20261209.10",
+  "status": "local-validation-complete-with-explicit-qualification-limits",
+  "sourceCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "sourceProductFiles": 940,
+  "sourceProductMatchesFrozenCandidate": true,
+  "implementationChanges": [
+    "Separate Float32/Half output dtypes from named TF32 tactics and unexposed accumulation precision",
+    "Add TF32 policy and exact NVIDIA_TF32_OVERRIDE process setting to engine/timing compatibility",
+    "Fix BFloat16 being classified as Float32 without changing public APIs or reference thresholds"
+  ],
+  "numeric": {
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "model": "named left/right -> sum/difference Add/Sub",
+    "shapeSequence": [
+      1,
+      2,
+      8,
+      1
+    ],
+    "allElementsExact": true,
+    "pinnedFloat32TemporaryAllocationBytes": 0,
+    "wholeInferenceAllocationClaimedZero": false,
+    "coreDependsOnTools": false
+  },
+  "precisionCohorts": [
+    {
+      "platform": "windows",
+      "precision": "fp32",
+      "status": "passed",
+      "tasks": 7,
+      "cases": 63,
+      "passedCases": 63,
+      "failedCases": 0,
+      "report": "windows-fp32-seven.json",
+      "sha256": "e2e9aed3a7cf403ea2d41cf7a3107e7cca66b3c9397df8caa1ed7feaee8f8ae2"
+    },
+    {
+      "platform": "windows",
+      "precision": "tf32",
+      "status": "failed-accuracy",
+      "tasks": 7,
+      "cases": 63,
+      "passedCases": 45,
+      "failedCases": 18,
+      "report": "windows-tf32-seven.json",
+      "sha256": "e51d29d10aeb6b8bfd5a2f7a2519939a7aa11faf29cc40c39ab0af2b72a10f1a"
+    },
+    {
+      "platform": "windows",
+      "precision": "fp16",
+      "status": "passed",
+      "tasks": 7,
+      "cases": 63,
+      "passedCases": 63,
+      "failedCases": 0,
+      "report": "windows-fp16-seven.json",
+      "sha256": "1e4469d7703b13b075df60371942d52e7041a360877700a0d7d0ef422da2cc85"
+    },
+    {
+      "platform": "linux",
+      "precision": "fp32",
+      "status": "passed",
+      "tasks": 7,
+      "cases": 63,
+      "passedCases": 63,
+      "failedCases": 0,
+      "report": "linux-fp32-seven.json",
+      "sha256": "c8f6e41c7ced297ea45cc3f9f5de37904d578c33f23275ead1ed22d363177402"
+    },
+    {
+      "platform": "linux",
+      "precision": "tf32",
+      "status": "failed-accuracy",
+      "tasks": 7,
+      "cases": 63,
+      "passedCases": 45,
+      "failedCases": 18,
+      "report": "linux-tf32-seven.json",
+      "sha256": "6ac148517bd2a63a4bc00842ccd980b3b7edff7fa01e9836bc4da6db5997c961"
+    },
+    {
+      "platform": "linux",
+      "precision": "fp16",
+      "status": "passed",
+      "tasks": 7,
+      "cases": 63,
+      "passedCases": 63,
+      "failedCases": 0,
+      "report": "linux-fp16-seven.json",
+      "sha256": "8cf9e6e08ead2dbfbf44ef5816dbee1e5050ca44592feb0d8dbab61d709ced2f"
+    }
+  ],
+  "qualifiedFp32AndMixedFp16Cases": 252,
+  "independentTf32Cases": 126,
+  "tf32FailedCases": 36,
+  "tf32OnlyAllCasePassingTask": "semantic",
+  "tf32Qualification": "not-qualified-at-fixed-fp32-thresholds",
+  "thresholdsRelaxed": false,
+  "packageStaticTests": {
+    "windowsPassed": 92,
+    "linuxPassed": 81
+  },
+  "fullSourceQuality": {
+    "schemaVersion": 1,
+    "candidate": "4.0.1-dev.20261209.10",
+    "startedAtUtc": "2026-12-09T12:49:18.1632998+00:00",
+    "finishedAtUtc": "2026-12-09T13:02:04.7271458+00:00",
+    "status": "passed-with-explicit-native-opt-in-skips",
+    "exitCode": 0,
+    "testAssemblySha256": "f167ae97e82e80226bfa5e24e23f5430611f8590935e4961380caf82e3ff9b83",
+    "total": 2390,
+    "passed": 2388,
+    "failed": 0,
+    "skipped": 2,
+    "singleFullRun": true,
+    "failedTests": [],
+    "skippedTests": [
+      "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.ReadbackRejectsOldGenerationsShortDestinationsAndReadsAfterDetach",
+      "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.AllocationD2HCompletionAndDetachFailuresPreserveOwnershipUntilRetry"
+    ],
+    "report": "project-quality-final.trx",
+    "trxSha256": "717d312949d811f7ee9d781a90dae9756e6670b6a8bc1106e8a78098cad91dc2",
+    "fullManagedSuiteIsNotNativeFaultProof": true,
+    "releaseGatesPromoted": false
+  },
+  "packages": {
+    "nupkgCount": 4,
+    "toolsSymbolsPackage": true,
+    "coreTargetFrameworks": 15,
+    "toolsTargetFramework": "net8.0",
+    "independentConsumers": 4,
+    "sourceProjectReferences": false,
+    "readmeXmlAndDllBytesAudited": true,
+    "upstreamModelOrVendorPayloadBundled": false
+  },
+  "linux": {
+    "actualOs": "Ubuntu 22.04.5 LTS",
+    "bridgePackageDistro": "ubuntu22.04",
+    "network": "none",
+    "readOnlyRoot": true,
+    "fp32AndMixedFp16": "passed",
+    "independentCacheAndCorruptionRecovery": "passed",
+    "negativeDependencyDeployments": "passed",
+    "copiedNegativeDeploymentIsNotPackageConsumptionProof": true,
+    "nativeCompilerWarningLines": 375,
+    "staticTestNetSdk1188WarningLines": 65
+  },
+  "overrideValidation": {
+    "platforms": [
+      "windows",
+      "linux"
+    ],
+    "freshProcessOverride0ColdAndHit": "passed",
+    "timingEnvironmentMismatchRejectedWithoutMutation": true,
+    "defaultFp32IndependentHit": "passed",
+    "override0PassIsNotEnabledTf32Qualification": true
+  },
+  "referenceProvenance": {
+    "generationCandidate": "4.0.1-dev.20261209.9",
+    "graphs": 7,
+    "fixtures": 63,
+    "uniqueFilesRehashed": 610,
+    "reusedWithoutMathematicalChanges": true
+  },
+  "historicalBoundary": {
+    "candidate9": "Windows FP32 and TF32 completed; BFloat16 regression reproduced one expected failure, incomplete FP16 stopped, no Linux GPU run",
+    "candidate5": "Soak, scale, application migration and lifecycle runs retain their original version/source evidence; comparison does not create a new run",
+    "managedSourceDifferencesFromCandidate5": 3
+  },
+  "userDecision": {
+    "additionalManualAssetReview": "waived",
+    "instruction": "无需评审",
+    "evidence": "upstream-asset-owner-review.json",
+    "manualReviewClaimedPerformed": false,
+    "formalPublicationAuthorized": false
+  },
+  "remainingQualification": [
+    "Second physical CUDA device negative affinity test pending; user confirms no available environment",
+    "TF32-enabled mode remains numerically unqualified on the fixed reference matrix"
+  ],
+  "cleanup": {
+    "allOwnedTemporaryRootsRemoved": true,
+    "taskTemporaryParentEmpty": true,
+    "taskContainersRemaining": 0,
+    "generatedBinObjInSourceScope": 0,
+    "originalArtifactFilesRestored": 2281,
+    "protectedUserCopies": 6,
+    "lastThreeCleanupPassesLogicalBytes": 8173162333,
+    "physicalDiskReclamationNotInferred": true,
+    "preexistingUserArtifactsPreserved": true
+  },
+  "documentation": {
+    "compiledXmlAndDocfx": "passed",
+    "lateAcceptanceLinks": "passed",
+    "lateAcceptanceLinksChecked": 44
+  },
+  "formalGateCount": 24,
+  "formalGateStates": "all-pending",
+  "canCreateReleaseTag": false,
+  "formalPackagesPublished": false,
+  "evidence": [
+    {
+      "path": "candidate-build.json",
+      "sha256": "a262c4a49e94d3835735df6318be7cdbf378ab464ddbca87549698d10b5d4786"
+    },
+    {
+      "path": "package-provenance-audit.json",
+      "sha256": "ca790cecc7df1fed1a96ac7770ba814dd575f653f011ca1bde08a0377899141b"
+    },
+    {
+      "path": "reference-provenance-audit.json",
+      "sha256": "9c60f8f931ecb9b464af50c998611b79c300fdf6cb3a74ed7485d47ad3ec4fb1"
+    },
+    {
+      "path": "precision-matrix-summary.json",
+      "sha256": "a85c0d990deaf6dd9b340e9e2c360fc24e5568c1cb97897c2a9aefeaa7877bd6"
+    },
+    {
+      "path": "windows-core-numeric.json",
+      "sha256": "65aa15c8556b805df9fc6dfb7246fd07a02a338ba826c275868ee4efdae54934"
+    },
+    {
+      "path": "linux-core-numeric.json",
+      "sha256": "ae2bb91da8ac2cd32e7edc129ba12194bd673468cc238d1bbd6ef1e82cadf0a5"
+    },
+    {
+      "path": "windows-package-static.trx",
+      "sha256": "9b1a7ef7233fd5a720a07b98efe64935952bbadd2e6f781c1d5b8e26d83cab2f"
+    },
+    {
+      "path": "linux-package-static.trx",
+      "sha256": "c84e15ee286b76fa8b98bc9ff8459c52f40c0fd436acbbadf52e42656ba4ec44"
+    },
+    {
+      "path": "project-quality-build.json",
+      "sha256": "5d42e586111e8d19ea0280b9d5a367d59a93c6d0c2fc8d7cfb21456c062c07a3"
+    },
+    {
+      "path": "project-quality-summary.json",
+      "sha256": "7a0fe30d6b7f64491c1523fbd67ff14df6ea7263845c58e32417a6cd7f44ccb1"
+    },
+    {
+      "path": "project-quality-final.trx",
+      "sha256": "717d312949d811f7ee9d781a90dae9756e6670b6a8bc1106e8a78098cad91dc2"
+    },
+    {
+      "path": "project-quality-original-artifact-restoration.json",
+      "sha256": "7bffc246bea472d039906e023ebd861a9b0cba3a09b21043b850719f31aeaf14"
+    },
+    {
+      "path": "windows-override-cache-summary.json",
+      "sha256": "ddfb38e2e1f069eea227f1bd96a7f0025930e0251320f237e9db3b0cceface2d"
+    },
+    {
+      "path": "linux-override-cache-summary.json",
+      "sha256": "6ef965829bfbf5aa3c970a085cec215b0363abf320186cb9e02d6ced6c4b1da1"
+    },
+    {
+      "path": "windows-nvidia-override-timing-rejection.json",
+      "sha256": "7d10905848a3916f590500ac30c60eb4031adc276c575a802409d9ca5a983fa2"
+    },
+    {
+      "path": "linux-nvidia-override-timing-rejection.json",
+      "sha256": "be67013a9d841c7577fcdc17043591a68528ac46413003a089f307484d76a095"
+    },
+    {
+      "path": "linux-runtime-and-cache-summary.json",
+      "sha256": "407d4b3191b034bbf6e6195af2c51c57d7999c8546a93c2c4492ccb102812084"
+    },
+    {
+      "path": "linux-negative-diagnostics-summary.json",
+      "sha256": "9cc26dc7805c7315f2232fcab8bac888368ca401f4910d0e903f1122c2fc38b8"
+    },
+    {
+      "path": "historical-source-continuity.json",
+      "sha256": "9d03a7ec286e748ac31c288bf63dbfc6b12ffc707ccfb7ac4e93dff93df903ee"
+    },
+    {
+      "path": "documentation-and-cleanup.json",
+      "sha256": "2db6e4ac7df557326120cb40ecb51a598a6f241e1a3f6116ff650959f7fd395e"
+    },
+    {
+      "path": "final-documentation-link-check.json",
+      "sha256": "c3bff45280fbc03a93a38a512b8606fbaf9008eabd954d1726e9d686fb72f80b"
+    },
+    {
+      "path": "package-license-readiness.json",
+      "sha256": "43026f89b80b55574f9ed2066b1dc7ada87fdc7fb43d2843d67b94bfeefd1729"
+    },
+    {
+      "path": "upstream-asset-owner-review.json",
+      "sha256": "49b1b7d4eb57032c5b05bf85bca6f5a947d0600f0e0540208efe08b69837f8e1"
+    },
+    {
+      "path": "completed-windows10-cleanup.json",
+      "sha256": "69a91ef94a189e5323ec29371d7ad0a3621b2177512218e780468993474f3c8e"
+    },
+    {
+      "path": "completed-linux10-runtime-cleanup.json",
+      "sha256": "032575008342a3b836ac37064acc8555f9848f2a22768e852beb390964098ce4"
+    },
+    {
+      "path": "final-owned-root-cleanup.json",
+      "sha256": "7f891f9320a8bea4cfd97dfb293f08dbcb380c467f4b1011a95c2c8749695e9d"
+    },
+    {
+      "path": "final-source-git-and-preservation-audit.json",
+      "sha256": "0ffc5ebfdbd055aa1cde63b64c752103c84f49b71be5d26a520aeb61880ea6f4"
+    }
+  ]
+}

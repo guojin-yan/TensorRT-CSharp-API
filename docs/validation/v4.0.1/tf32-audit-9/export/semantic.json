@@ -1,0 +1,181 @@
+{
+  "task": "semantic",
+  "status": "ort-reference-passed",
+  "modelSha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+  "opset": 20,
+  "upstreamAutomaticOpset": 22,
+  "opsetSelectionReason": "TorchScript supported-symbolic ceiling 20",
+  "onnxSha256": "d399bd8893762db9a1f400dbf85e8c55ca93eaed85d46a1b09cdcea2890917ef",
+  "sizeBytes": 6278802,
+  "contractSha256": "2c325fc83fe00058292be2291beaec20bea75606f5793b41ce73b8513eeb2a2e",
+  "graphSignatureSha256": "b0b3e9ecaa82513002215ba1f408a876d8ea39a3c861d6b4f801884fe9ffdef4",
+  "operators": [
+    "ai.onnx::Add",
+    "ai.onnx::ArgMax",
+    "ai.onnx::Cast",
+    "ai.onnx::Concat",
+    "ai.onnx::Constant",
+    "ai.onnx::Conv",
+    "ai.onnx::Div",
+    "ai.onnx::Floor",
+    "ai.onnx::Gather",
+    "ai.onnx::GreaterOrEqual",
+    "ai.onnx::Identity",
+    "ai.onnx::Less",
+    "ai.onnx::MatMul",
+    "ai.onnx::Max",
+    "ai.onnx::MaxPool",
+    "ai.onnx::Min",
+    "ai.onnx::Mul",
+    "ai.onnx::Or",
+    "ai.onnx::Pad",
+    "ai.onnx::Range",
+    "ai.onnx::ReduceMin",
+    "ai.onnx::Reshape",
+    "ai.onnx::Resize",
+    "ai.onnx::Round",
+    "ai.onnx::Shape",
+    "ai.onnx::Sigmoid",
+    "ai.onnx::Slice",
+    "ai.onnx::Softmax",
+    "ai.onnx::Split",
+    "ai.onnx::Sub",
+    "ai.onnx::Transpose",
+    "ai.onnx::Where"
+  ],
+  "nodeCount": 450,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "class_map",
+      "dtype": "INT32",
+      "shape": [
+        1,
+        "source_height",
+        "source_width"
+      ],
+      "maximumElements": 4194304,
+      "maximumBytes": 16777216
+    }
+  ],
+  "onnxChecker": "passed",
+  "references": [
+    {
+      "image": {
+        "source": "bus.jpg",
+        "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63",
+        "decodedRgbSha256": "8739ae2c34b8713bcc185201414014011b601159d5ec717275e4a2625f9fbded",
+        "shape": [
+          1080,
+          810,
+          3
+        ]
+      },
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 1.0
+            },
+            {
+              "classId": 1,
+              "iou": 1.0
+            },
+            {
+              "classId": 2,
+              "iou": 1.0
+            },
+            {
+              "classId": 4,
+              "iou": 1.0
+            },
+            {
+              "classId": 5,
+              "iou": 1.0
+            },
+            {
+              "classId": 7,
+              "iou": 1.0
+            },
+            {
+              "classId": 8,
+              "iou": 1.0
+            },
+            {
+              "classId": 11,
+              "iou": 1.0
+            },
+            {
+              "classId": 13,
+              "iou": 1.0
+            },
+            {
+              "classId": 14,
+              "iou": 1.0
+            },
+            {
+              "classId": 16,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      }
+    },
+    {
+      "image": {
+        "source": "zidane.jpg",
+        "sourceFileSha256": "16d73869e3267a7d4ed00de8e860833bd1657c1b252e94c0c348277adc7b6edb",
+        "decodedRgbSha256": "cbaa029b5b230a25a9367a7c162116b40b507110fd70603760342741fe08a87c",
+        "shape": [
+          359,
+          641,
+          3
+        ]
+      },
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 1.0
+            },
+            {
+              "classId": 2,
+              "iou": 1.0
+            },
+            {
+              "classId": 11,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      }
+    }
+  ],
+  "tensorrt": {
+    "status": "pending"
+  },
+  "operatorConclusion": "pending-parser-preflight"
+}

@@ -1,0 +1,837 @@
+{
+  "schemaVersion": 1,
+  "scope": "WP0 Windows x64 FP32 development preflight",
+  "status": "development-preflight-passed",
+  "upstream": {
+    "version": "8.4.120",
+    "commit": "b103ba8d0944bfd8de69bfded9778ac5daadd956"
+  },
+  "wrapperVersion": "1.0.0-dev.1",
+  "tasks": [
+    {
+      "task": "detect",
+      "onnxChecker": "passed",
+      "upstreamReference": "ort-reference-passed",
+      "tensorrt": {
+        "version": "10.11.0.33",
+        "parser": "passed",
+        "parserErrors": [],
+        "precision": "fp32",
+        "tf32": "disabled",
+        "build": "passed",
+        "reload": "passed",
+        "cases": [
+          {
+            "case": "detect.0",
+            "inputShape": [
+              1,
+              1080,
+              810,
+              3
+            ],
+            "onnxRuntimeFp32": {
+              "shapesAndDtypesMatch": true,
+              "allFinite": true,
+              "metrics": {
+                "countMatches": true,
+                "classIdsAndOrderMatch": true,
+                "maxScoreAbsoluteError": 4.76837158203125e-07,
+                "minimumBoxIoU": 0.999999463558197,
+                "paddingIsCanonical": true
+              },
+              "passed": true
+            }
+          },
+          {
+            "case": "detect.1",
+            "inputShape": [
+              1,
+              359,
+              641,
+              3
+            ],
+            "onnxRuntimeFp32": {
+              "shapesAndDtypesMatch": true,
+              "allFinite": true,
+              "metrics": {
+                "countMatches": true,
+                "classIdsAndOrderMatch": true,
+                "maxScoreAbsoluteError": 1.5497207641601562e-06,
+                "minimumBoxIoU": 0.9999991655349731,
+                "paddingIsCanonical": true
+              },
+              "passed": true
+            }
+          }
+        ],
+        "engineSha256": "8c2b0b234e76d8be8d7f213a5040713afbb7387ef92e1fdb20e2ca7618ab0bca",
+        "engineBytes": 17534844,
+        "engineIo": [
+          {
+            "name": "images",
+            "dtype": "DataType.UINT8",
+            "shape": [
+              1,
+              -1,
+              -1,
+              3
+            ]
+          },
+          {
+            "name": "num_detections",
+            "dtype": "DataType.INT32",
+            "shape": [
+              1
+            ]
+          },
+          {
+            "name": "boxes",
+            "dtype": "DataType.FLOAT",
+            "shape": [
+              1,
+              100,
+              4
+            ]
+          },
+          {
+            "name": "scores",
+            "dtype": "DataType.FLOAT",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          {
+            "name": "class_ids",
+            "dtype": "DataType.INT32",
+            "shape": [
+              1,
+              100
+            ]
+          }
+        ],
+        "layerInfoSha256": "c001e983281cca8a56f1f14a997fd86a0d985e545f58ac068f509530ce9c04f1",
+        "layerCount": 375,
+        "status": "passed"
+      },
+      "operatorConclusion": "standard-op-build-reload-gpu-verified",
+      "onnxSha256": "12a91291ee9136a32fbb38f409ef16e93f704a8b595c914e258ccfa79e4fdc52",
+      "contractSha256": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4",
+      "report": "detect.json",
+      "reportSha256": "11d2bf747e71c6f1196b211fc81de55b3da89c5de0006da1c9dd6d97681f7724"
+    },
+    {
+      "task": "segment",
+      "onnxChecker": "passed",
+      "upstreamReference": "ort-reference-passed",
+      "tensorrt": {
+        "version": "10.11.0.33",
+        "parser": "passed",
+        "parserErrors": [],
+        "precision": "fp32",
+        "tf32": "disabled",
+        "build": "passed",
+        "reload": "passed",
+        "cases": [
+          {
+            "case": "segment.0",
+            "inputShape": [
+              1,
+              1080,
+              810,
+              3
+            ],
+            "onnxRuntimeFp32": {
+              "shapesAndDtypesMatch": true,
+              "allFinite": true,
+              "metrics": {
+                "countMatches": true,
+                "classIdsAndOrderMatch": true,
+                "maxScoreAbsoluteError": 2.384185791015625e-06,
+                "minimumBoxIoU": 0.9999997615814209,
+                "paddingIsCanonical": true,
+                "minimumMaskIoU": 1.0,
+                "paddingMasksAreZero": true
+              },
+              "passed": true
+            }
+          },
+          {
+            "case": "segment.1",
+            "inputShape": [
+              1,
+              359,
+              641,
+              3
+            ],
+            "onnxRuntimeFp32": {
+              "shapesAndDtypesMatch": true,
+              "allFinite": true,
+              "metrics": {
+                "countMatches": true,
+                "classIdsAndOrderMatch": true,
+                "maxScoreAbsoluteError": 6.556510925292969e-07,
+                "minimumBoxIoU": 0.9999993443489075,
+                "paddingIsCanonical": true,
+                "minimumMaskIoU": 1.0,
+                "paddingMasksAreZero": true
+              },
+              "passed": true
+            }
+          }
+        ],
+        "engineSha256": "47f5b8b0a1b339a75b69d9771bf75861906ba12a4df78b0f6fb2d84a4be35ccd",
+        "engineBytes": 19232724,
+        "engineIo": [
+          {
+            "name": "images",
+            "dtype": "DataType.UINT8",
+            "shape": [
+              1,
+              -1,
+              -1,
+              3
+            ]
+          },
+          {
+            "name": "num_detections",
+            "dtype": "DataType.INT32",
+            "shape": [
+              1
+            ]
+          },
+          {
+            "name": "boxes",
+            "dtype": "DataType.FLOAT",
+            "shape": [
+              1,
+              100,
+              4
+            ]
+          },
+          {
+            "name": "scores",
+            "dtype": "DataType.FLOAT",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          {
+            "name": "class_ids",
+            "dtype": "DataType.INT32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          {
+            "name": "masks",
+            "dtype": "DataType.UINT8",
+            "shape": [
+              1,
+              100,
+              -1,
+              -1
+            ]
+          }
+        ],
+        "layerInfoSha256": "ebecbc54802e8d3a713cfbcbc3f3eece8712f9a3b7430693f5b3b8e7beaa93b4",
+        "layerCount": 361,
+        "status": "passed"
+      },
+      "operatorConclusion": "standard-op-build-reload-gpu-verified",
+      "onnxSha256": "0ab88ec43c823e482410b76596bc5de3e0bf933dd2fdef273bf7eb3b331d9067",
+      "contractSha256": "e612482086ab270e1d55bf24566ee7f60e5d63a3e0228b4a2982b83da50388a1",
+      "report": "segment.json",
+      "reportSha256": "9014be17e1c35791817dd7100ef16433abba7add369d9523d77343fa73a38753"
+    },
+    {
+      "task": "semantic",
+      "onnxChecker": "passed",
+      "upstreamReference": "ort-reference-passed",
+      "tensorrt": {
+        "version": "10.11.0.33",
+        "parser": "passed",
+        "parserErrors": [],
+        "precision": "fp32",
+        "tf32": "disabled",
+        "build": "passed",
+        "reload": "passed",
+        "cases": [
+          {
+            "case": "semantic.0",
+            "inputShape": [
+              1,
+              1080,
+              810,
+              3
+            ],
+            "onnxRuntimeFp32": {
+              "shapesAndDtypesMatch": true,
+              "allFinite": true,
+              "metrics": {
+                "pixelAgreement": 1.0,
+                "perClassIoU": [
+                  {
+                    "classId": 0,
+                    "iou": 1.0
+                  },
+                  {
+                    "classId": 1,
+                    "iou": 1.0
+                  },
+                  {
+                    "classId": 2,
+                    "iou": 1.0
+                  },
+                  {
+                    "classId": 4,
+                    "iou": 1.0
+                  },
+                  {
+                    "classId": 5,
+                    "iou": 1.0
+                  },
+                  {
+                    "classId": 7,
+                    "iou": 1.0
+                  },
+                  {
+                    "classId": 8,
+                    "iou": 1.0
+                  },
+                  {
+                    "classId": 11,
+                    "iou": 1.0
+                  },
+                  {
+                    "classId": 13,
+                    "iou": 1.0
+                  },
+                  {
+                    "classId": 14,
+                    "iou": 1.0
+                  },
+                  {
+                    "classId": 16,
+                    "iou": 1.0
+                  }
+                ],
+                "meanIoU": 1.0
+              },
+              "passed": true
+            }
+          },
+          {
+            "case": "semantic.1",
+            "inputShape": [
+              1,
+              359,
+              641,
+              3
+            ],
+            "onnxRuntimeFp32": {
+              "shapesAndDtypesMatch": true,
+              "allFinite": true,
+              "metrics": {
+                "pixelAgreement": 1.0,
+                "perClassIoU": [
+                  {
+                    "classId": 0,
+                    "iou": 1.0
+                  },
+                  {
+                    "classId": 2,
+                    "iou": 1.0
+                  },
+                  {
+                    "classId": 11,
+                    "iou": 1.0
+                  }
+                ],
+                "meanIoU": 1.0
+              },
+              "passed": true
+            }
+          }
+        ],
+        "engineSha256": "b684261d8b571f76ed03b4a00d22641b8228511e4c78d19ef2c0548afd3b73db",
+        "engineBytes": 13566596,
+        "engineIo": [
+          {
+            "name": "images",
+            "dtype": "DataType.UINT8",
+            "shape": [
+              1,
+              -1,
+              -1,
+              3
+            ]
+          },
+          {
+            "name": "class_map",
+            "dtype": "DataType.INT32",
+            "shape": [
+              1,
+              -1,
+              -1
+            ]
+          }
+        ],
+        "layerInfoSha256": "d1540abe10e879b4facfafc65d691f4c1a57bc3670c9329d50ebf801d838898b",
+        "layerCount": 197,
+        "status": "passed"
+      },
+      "operatorConclusion": "standard-op-build-reload-gpu-verified",
+      "onnxSha256": "441b47b60ddb35091a817b3af15b928984d89934d1aeeb70cef5f878d3949bc8",
+      "contractSha256": "2c325fc83fe00058292be2291beaec20bea75606f5793b41ce73b8513eeb2a2e",
+      "report": "semantic.json",
+      "reportSha256": "832d7f768ccd0a0070c8ad53a77924dec69dd47e5d25d0714cfcdbfcdc8bd28c"
+    },
+    {
+      "task": "depth",
+      "onnxChecker": "passed",
+      "upstreamReference": "ort-reference-passed",
+      "tensorrt": {
+        "version": "10.11.0.33",
+        "parser": "passed",
+        "parserErrors": [],
+        "precision": "fp32",
+        "tf32": "disabled",
+        "build": "passed",
+        "reload": "passed",
+        "cases": [
+          {
+            "case": "depth.0",
+            "inputShape": [
+              1,
+              1080,
+              810,
+              3
+            ],
+            "onnxRuntimeFp32": {
+              "shapesAndDtypesMatch": true,
+              "allFinite": true,
+              "metrics": {
+                "maximumAbsoluteMeters": 0.0001373291015625,
+                "maximumRelativeError": 1.893896478577517e-05,
+                "meanAbsoluteMeters": 1.131004523813317e-06,
+                "rmseMeters": 2.9822149372193962e-06,
+                "absRel": 2.016902271861909e-07,
+                "p99AbsoluteMeters": 5.7220458984375e-06,
+                "p99RelativeError": 7.894686859799549e-07
+              },
+              "passed": true
+            }
+          },
+          {
+            "case": "depth.1",
+            "inputShape": [
+              1,
+              359,
+              641,
+              3
+            ],
+            "onnxRuntimeFp32": {
+              "shapesAndDtypesMatch": true,
+              "allFinite": true,
+              "metrics": {
+                "maximumAbsoluteMeters": 1.7881393432617188e-05,
+                "maximumRelativeError": 1.0292749720974825e-05,
+                "meanAbsoluteMeters": 2.849509144198237e-07,
+                "rmseMeters": 6.502884275505494e-07,
+                "absRel": 1.4532324144056474e-07,
+                "p99AbsoluteMeters": 1.430511474609375e-06,
+                "p99RelativeError": 6.74880482165463e-07
+              },
+              "passed": true
+            }
+          }
+        ],
+        "engineSha256": "4a8f586dffed8141c67bdcd374c6ca5052714e161f844eaa57a3115ac2d7f8a2",
+        "engineBytes": 35672308,
+        "engineIo": [
+          {
+            "name": "images",
+            "dtype": "DataType.UINT8",
+            "shape": [
+              1,
+              -1,
+              -1,
+              3
+            ]
+          },
+          {
+            "name": "depth_map",
+            "dtype": "DataType.FLOAT",
+            "shape": [
+              1,
+              -1,
+              -1
+            ]
+          }
+        ],
+        "layerInfoSha256": "a89fbdfa02cc1c2f5981ae1400585c81b4ae706f88051d5a72934fbad24fa6b6",
+        "layerCount": 301,
+        "status": "passed"
+      },
+      "operatorConclusion": "standard-op-build-reload-gpu-verified",
+      "onnxSha256": "05fecb7f32caa97d387fef71d6b5326f7a32d82bc5d8d8882fb98fdb4d087ab1",
+      "contractSha256": "dbedb09bdf9de989694d1d3fea6ac9b5c2dc4cee14890bbe0a7d8e1771ec8835",
+      "report": "depth.json",
+      "reportSha256": "50a770a70b51800a7e8e2ed4c5f0cd407cc67454df1f07879e3c4714f7a545c8"
+    },
+    {
+      "task": "classify",
+      "onnxChecker": "passed",
+      "upstreamReference": "ort-reference-passed",
+      "tensorrt": {
+        "version": "10.11.0.33",
+        "status": "passed",
+        "parser": "passed",
+        "parserErrors": [],
+        "precision": "fp32",
+        "tf32": "disabled",
+        "build": "passed",
+        "reload": "passed",
+        "cases": [
+          {
+            "case": "classify.0",
+            "inputShape": [
+              1,
+              1080,
+              810,
+              3
+            ],
+            "onnxRuntimeFp32": {
+              "shapesAndDtypesMatch": true,
+              "allFinite": true,
+              "metrics": {
+                "countMatches": true,
+                "classIdsAndOrderMatch": true,
+                "maxScoreAbsoluteError": 0.0004699528217315674
+              },
+              "passed": true
+            }
+          },
+          {
+            "case": "classify.1",
+            "inputShape": [
+              1,
+              359,
+              641,
+              3
+            ],
+            "onnxRuntimeFp32": {
+              "shapesAndDtypesMatch": true,
+              "allFinite": true,
+              "metrics": {
+                "countMatches": true,
+                "classIdsAndOrderMatch": true,
+                "maxScoreAbsoluteError": 0.0005965232849121094
+              },
+              "passed": true
+            }
+          }
+        ],
+        "engineSha256": "84f40eedf3e30dd2e3dfdf72337aaf93549f34d454edaa29d2e974e4112ad8ff",
+        "engineBytes": 14386684,
+        "engineIo": [
+          {
+            "name": "images",
+            "dtype": "DataType.UINT8",
+            "shape": [
+              1,
+              -1,
+              -1,
+              3
+            ]
+          },
+          {
+            "name": "topk_count",
+            "dtype": "DataType.INT32",
+            "shape": [
+              1
+            ]
+          },
+          {
+            "name": "class_ids",
+            "dtype": "DataType.INT32",
+            "shape": [
+              1,
+              5
+            ]
+          },
+          {
+            "name": "scores",
+            "dtype": "DataType.FLOAT",
+            "shape": [
+              1,
+              5
+            ]
+          }
+        ],
+        "layerInfoSha256": "f4f5172e2a29ffdba2a8493a73209b84f3a2ba10985021c658bd913a706173f0",
+        "layerCount": 157
+      },
+      "operatorConclusion": "standard-op-build-reload-gpu-verified",
+      "onnxSha256": "2856526c0cfd97094caf2f1fdf75a42324fea20ae03739a0d7bafc7458ac917c",
+      "contractSha256": "087f49b533caddb892763c0f3447cb21659963c6ec517bb8f4241ab9063daaac",
+      "report": "classify.json",
+      "reportSha256": "f754785d4a3dd0c754ef9b62ea64893e8cf959afe8eee4e994f685b825ebdcd9"
+    },
+    {
+      "task": "pose",
+      "onnxChecker": "passed",
+      "upstreamReference": "ort-reference-passed",
+      "tensorrt": {
+        "version": "10.11.0.33",
+        "parser": "passed",
+        "parserErrors": [],
+        "precision": "fp32",
+        "tf32": "disabled",
+        "build": "passed",
+        "reload": "passed",
+        "cases": [
+          {
+            "case": "pose.0",
+            "inputShape": [
+              1,
+              1080,
+              810,
+              3
+            ],
+            "onnxRuntimeFp32": {
+              "shapesAndDtypesMatch": true,
+              "allFinite": true,
+              "metrics": {
+                "countMatches": true,
+                "classIdsAndOrderMatch": true,
+                "maxScoreAbsoluteError": 5.364418029785156e-07,
+                "minimumBoxIoU": 0.9999992847442627,
+                "paddingIsCanonical": true,
+                "maximumVisibleKeypointPixelError": 0.0001258271950064227,
+                "maximumKeypointConfidenceError": 2.0265579223632812e-06
+              },
+              "passed": true
+            }
+          },
+          {
+            "case": "pose.1",
+            "inputShape": [
+              1,
+              359,
+              641,
+              3
+            ],
+            "onnxRuntimeFp32": {
+              "shapesAndDtypesMatch": true,
+              "allFinite": true,
+              "metrics": {
+                "countMatches": true,
+                "classIdsAndOrderMatch": true,
+                "maxScoreAbsoluteError": 1.7881393432617188e-07,
+                "minimumBoxIoU": 0.9999995231628418,
+                "paddingIsCanonical": true,
+                "maximumVisibleKeypointPixelError": 8.897326188161969e-05,
+                "maximumKeypointConfidenceError": 1.1920928955078125e-06
+              },
+              "passed": true
+            }
+          }
+        ],
+        "engineSha256": "1bce5d6903c0b96d05bc6df89bd43afa39008ccfeca28b35ddf0f3b94fd2b87f",
+        "engineBytes": 21626796,
+        "engineIo": [
+          {
+            "name": "images",
+            "dtype": "DataType.UINT8",
+            "shape": [
+              1,
+              -1,
+              -1,
+              3
+            ]
+          },
+          {
+            "name": "num_detections",
+            "dtype": "DataType.INT32",
+            "shape": [
+              1
+            ]
+          },
+          {
+            "name": "boxes",
+            "dtype": "DataType.FLOAT",
+            "shape": [
+              1,
+              100,
+              4
+            ]
+          },
+          {
+            "name": "scores",
+            "dtype": "DataType.FLOAT",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          {
+            "name": "class_ids",
+            "dtype": "DataType.INT32",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          {
+            "name": "keypoints",
+            "dtype": "DataType.FLOAT",
+            "shape": [
+              1,
+              100,
+              17,
+              3
+            ]
+          }
+        ],
+        "layerInfoSha256": "dad0ccfbef5da208be711f944504b2d2f87d6a6bb44d85383b8cfe21b18b0b07",
+        "layerCount": 361,
+        "status": "passed"
+      },
+      "operatorConclusion": "standard-op-build-reload-gpu-verified",
+      "onnxSha256": "e9669a14199a5014854d86e90da65da96522ad625ba7458331d4b55f30872a12",
+      "contractSha256": "711b616f66ae052ab287d7738a436277dbb18d1b1c7f5d00a3d527117ee97aff",
+      "report": "pose.json",
+      "reportSha256": "8b0124a7d75ed5122a6fb2f19980ee158e3c0d63abae7edc03ca3dbcf171b6f5"
+    },
+    {
+      "task": "obb",
+      "onnxChecker": "passed",
+      "upstreamReference": "ort-reference-passed",
+      "tensorrt": {
+        "version": "10.11.0.33",
+        "parser": "passed",
+        "parserErrors": [],
+        "precision": "fp32",
+        "tf32": "disabled",
+        "build": "passed",
+        "reload": "passed",
+        "cases": [
+          {
+            "case": "obb.0",
+            "inputShape": [
+              1,
+              1080,
+              1920,
+              3
+            ],
+            "onnxRuntimeFp32": {
+              "shapesAndDtypesMatch": true,
+              "allFinite": true,
+              "metrics": {
+                "countMatches": true,
+                "classIdsAndOrderMatch": true,
+                "maxScoreAbsoluteError": 8.344650268554688e-07,
+                "minimumRotatedBoxIoU": 0.999985634980902,
+                "maximumPeriodicAngleError": 2.980232238769531e-07,
+                "paddingIsCanonical": true
+              },
+              "passed": true
+            }
+          }
+        ],
+        "engineSha256": "3a20da52f82d3a9d636e8a94404b053cbe638e01ba02c4827e4184caf8eb729d",
+        "engineBytes": 21008036,
+        "engineIo": [
+          {
+            "name": "images",
+            "dtype": "DataType.UINT8",
+            "shape": [
+              1,
+              -1,
+              -1,
+              3
+            ]
+          },
+          {
+            "name": "num_detections",
+            "dtype": "DataType.INT32",
+            "shape": [
+              1
+            ]
+          },
+          {
+            "name": "obb_boxes",
+            "dtype": "DataType.FLOAT",
+            "shape": [
+              1,
+              100,
+              5
+            ]
+          },
+          {
+            "name": "scores",
+            "dtype": "DataType.FLOAT",
+            "shape": [
+              1,
+              100
+            ]
+          },
+          {
+            "name": "class_ids",
+            "dtype": "DataType.INT32",
+            "shape": [
+              1,
+              100
+            ]
+          }
+        ],
+        "layerInfoSha256": "c957b3004a5fc09f87fb39cddac7277278aeb333b783216a163c8e36acc3e821",
+        "layerCount": 355,
+        "status": "passed"
+      },
+      "operatorConclusion": "standard-op-build-reload-gpu-verified",
+      "onnxSha256": "3e9e50de2a587bebe92cf9f230659b9b3b60b6762efb68daf84cfbccd3082022",
+      "contractSha256": "27f98832113185fbe91068d9f5d77850b0830030c51d059195367446463b024f",
+      "report": "obb.json",
+      "reportSha256": "9311f49dcb4ac975ef92ad1b04bf188afe636d7d2031ab3d29c9edf915adba75"
+    }
+  ],
+  "inspectorDefaultLimits": {
+    "maxOnnxBytes": 536870912,
+    "maxMetadataValueBytes": 1048576,
+    "maxContractBytes": 1048576,
+    "maxGraphNodes": 100000,
+    "maxInitializers": 100000,
+    "maxInputs": 8,
+    "maxOutputs": 16,
+    "maxMetadataKeys": 128,
+    "maxOpsetImports": 8,
+    "maxTensorNameBytes": 512,
+    "maxRank": 8,
+    "maxDimension": 1048576,
+    "maxTensorElements": 1073741824,
+    "maxSourceHeight": 2048,
+    "maxSourceWidth": 2048,
+    "maxDetCapacity": 300,
+    "maxTopKCapacity": 1000,
+    "maxClassCount": 65536,
+    "maxKeypointCount": 1024,
+    "maxInputBytes": 12582912,
+    "maxDeviceOutputBytes": 536870912,
+    "maxHostResultBytes": 536870912
+  },
+  "canPromoteSevenTaskReleaseGate": false,
+  "canCreateReleaseTag": false,
+  "pending": [
+    "full input and negative matrix",
+    "Windows FP16 actual precision audit",
+    "Linux x64 FP32/FP16",
+    "Tools implementation and independent package consumers",
+    "license review",
+    "WP6 performance/soak/release evidence"
+  ]
+}

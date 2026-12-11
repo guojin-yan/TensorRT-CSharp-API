@@ -1,0 +1,23 @@
+{
+  "schemaVersion": 1,
+  "allRemoved": true,
+  "targets": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-segment-capacity-10\\uv-cache",
+      "files": 27282,
+      "logicalBytes": 1815142296.0,
+      "removed": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-segment-capacity-10\\wheelhouse",
+      "files": 3,
+      "logicalBytes": 331632817.0,
+      "removed": true
+    }
+  ],
+  "activeInstalledVenvPreserved": true,
+  "importedPinnedVersions": [
+    "2.8.0+cpu 1.19.1 1.23.2 8.4.120"
+  ],
+  "logicalBytesNotPhysicalDiskClaim": true
+}

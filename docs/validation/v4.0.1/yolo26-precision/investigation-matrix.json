@@ -1,0 +1,696 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-08T09:46:47.8182882+00:00",
+  "scope": "Windows TensorRT 10.11 FP16 precision investigations",
+  "strategies": [
+    {
+      "directory": "yolo26-precision",
+      "tasks": [
+        {
+          "task": "detect",
+          "status": "reference-failed",
+          "cases": [
+            {
+              "case": "detect.0",
+              "inputShape": [
+                1,
+                1080,
+                810,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": false,
+                  "maxScoreAbsoluteError": 0.005266427993774414,
+                  "minimumBoxIoU": 0.14940501749515533,
+                  "paddingIsCanonical": true
+                },
+                "passed": false
+              }
+            },
+            {
+              "case": "detect.1",
+              "inputShape": [
+                1,
+                359,
+                641,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.014811277389526367,
+                  "minimumBoxIoU": 0.9937831163406372,
+                  "paddingIsCanonical": true
+                },
+                "passed": false
+              }
+            }
+          ],
+          "fp16OutputLayers": 202,
+          "fp32OutputLayers": 14,
+          "reportSha256": "70545ab0d618b191d682db6e9c7f674aa1aaff822888079d01633eb1791335f8"
+        },
+        {
+          "task": "segment",
+          "status": "parser-passed",
+          "cases": [],
+          "fp16OutputLayers": null,
+          "fp32OutputLayers": null,
+          "reportSha256": "96f758d2a9dcd3ce085c7a9f26f3a9f35f0af5fc4458b30b43ad27b5ed7723b2"
+        }
+      ]
+    },
+    {
+      "directory": "yolo26-precision-protected",
+      "tasks": [
+        {
+          "task": "classify",
+          "status": "reference-failed",
+          "cases": [
+            {
+              "case": "classify.0",
+              "inputShape": [
+                1,
+                1080,
+                810,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": false,
+                  "maxScoreAbsoluteError": 0.29339414834976196
+                },
+                "passed": false
+              }
+            },
+            {
+              "case": "classify.1",
+              "inputShape": [
+                1,
+                359,
+                641,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": false,
+                  "maxScoreAbsoluteError": 0.24421972036361694
+                },
+                "passed": false
+              }
+            }
+          ],
+          "fp16OutputLayers": 95,
+          "fp32OutputLayers": 11,
+          "reportSha256": "218fe469d0e885d7201942d6246ad0ee1898b30cacd54872a00f6b53b5404558"
+        },
+        {
+          "task": "depth",
+          "status": "passed",
+          "cases": [
+            {
+              "case": "depth.0",
+              "inputShape": [
+                1,
+                1080,
+                810,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "maximumAbsoluteMeters": 0.07731342315673828,
+                  "maximumRelativeError": 0.007294904440641403,
+                  "meanAbsoluteMeters": 0.004617767408490181,
+                  "rmseMeters": 0.007708224933594465,
+                  "absRel": 0.0007493834127672017,
+                  "p99AbsoluteMeters": 0.031003952026367188,
+                  "p99RelativeError": 0.0029217046685516834
+                },
+                "passed": true
+              }
+            },
+            {
+              "case": "depth.1",
+              "inputShape": [
+                1,
+                359,
+                641,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "maximumAbsoluteMeters": 0.008070230484008789,
+                  "maximumRelativeError": 0.0036619503516703844,
+                  "meanAbsoluteMeters": 0.0010652098571881652,
+                  "rmseMeters": 0.0014009696897119284,
+                  "absRel": 0.0005376804620027542,
+                  "p99AbsoluteMeters": 0.004054225981235504,
+                  "p99RelativeError": 0.0017645411426201463
+                },
+                "passed": true
+              }
+            }
+          ],
+          "fp16OutputLayers": 215,
+          "fp32OutputLayers": 3,
+          "reportSha256": "4b39e849219260a9116ff129f21a922f755dd015de9e3151b5a530bb86226391"
+        },
+        {
+          "task": "detect",
+          "status": "reference-failed",
+          "cases": [
+            {
+              "case": "detect.0",
+              "inputShape": [
+                1,
+                1080,
+                810,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.0010974407196044922,
+                  "minimumBoxIoU": 0.9966261982917786,
+                  "paddingIsCanonical": true
+                },
+                "passed": true
+              }
+            },
+            {
+              "case": "detect.1",
+              "inputShape": [
+                1,
+                359,
+                641,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.002598702907562256,
+                  "minimumBoxIoU": 0.9925146102905273,
+                  "paddingIsCanonical": true
+                },
+                "passed": false
+              }
+            }
+          ],
+          "fp16OutputLayers": 236,
+          "fp32OutputLayers": 6,
+          "reportSha256": "49f16cdf1d5c03a07ad65f74ec9f324dcd18e3da42d9a76f64ff0617474a3733"
+        },
+        {
+          "task": "obb",
+          "status": "reference-failed",
+          "cases": [
+            {
+              "case": "obb.0",
+              "inputShape": [
+                1,
+                1080,
+                1920,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.0023076534271240234,
+                  "minimumRotatedBoxIoU": 0.0,
+                  "maximumPeriodicAngleError": 0.9870909452438354,
+                  "paddingIsCanonical": true
+                },
+                "passed": false
+              }
+            }
+          ],
+          "fp16OutputLayers": 251,
+          "fp32OutputLayers": 8,
+          "reportSha256": "4caee6cd41d7b82947a355cb5b79a09e2770bb651845f24a2253c896af1629b9"
+        },
+        {
+          "task": "pose",
+          "status": "passed",
+          "cases": [
+            {
+              "case": "pose.0",
+              "inputShape": [
+                1,
+                1080,
+                810,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.0015123486518859863,
+                  "minimumBoxIoU": 0.9973088502883911,
+                  "paddingIsCanonical": true,
+                  "maximumVisibleKeypointPixelError": 0.973289430141449,
+                  "maximumKeypointConfidenceError": 0.004329264163970947
+                },
+                "passed": true
+              }
+            },
+            {
+              "case": "pose.1",
+              "inputShape": [
+                1,
+                359,
+                641,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.0004780888557434082,
+                  "minimumBoxIoU": 0.9973028302192688,
+                  "paddingIsCanonical": true,
+                  "maximumVisibleKeypointPixelError": 0.3468092083930969,
+                  "maximumKeypointConfidenceError": 0.004346281290054321
+                },
+                "passed": true
+              }
+            }
+          ],
+          "fp16OutputLayers": 253,
+          "fp32OutputLayers": 9,
+          "reportSha256": "35f6d442efb50deeda7eb4f1eea68d7dfeed3d75de55cbd256978abd42640312"
+        },
+        {
+          "task": "segment",
+          "status": "reference-failed",
+          "cases": [
+            {
+              "case": "segment.0",
+              "inputShape": [
+                1,
+                1080,
+                810,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.008527696132659912,
+                  "minimumBoxIoU": 0.0,
+                  "paddingIsCanonical": true,
+                  "minimumMaskIoU": 0.0,
+                  "paddingMasksAreZero": true
+                },
+                "passed": false
+              }
+            },
+            {
+              "case": "segment.1",
+              "inputShape": [
+                1,
+                359,
+                641,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.0009200572967529297,
+                  "minimumBoxIoU": 0.9957181215286255,
+                  "paddingIsCanonical": true,
+                  "minimumMaskIoU": 0.9946815003400352,
+                  "paddingMasksAreZero": true
+                },
+                "passed": true
+              }
+            }
+          ],
+          "fp16OutputLayers": 250,
+          "fp32OutputLayers": 10,
+          "reportSha256": "32722b53df34122ce1c7446bc9b97d67f56120678da857daa94a6fbfb23e589a"
+        },
+        {
+          "task": "semantic",
+          "status": "passed",
+          "cases": [
+            {
+              "case": "semantic.0",
+              "inputShape": [
+                1,
+                1080,
+                810,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "pixelAgreement": 0.9992089620484682,
+                  "perClassIoU": [
+                    {
+                      "classId": 0,
+                      "iou": 0.9981158839177542
+                    },
+                    {
+                      "classId": 1,
+                      "iou": 0.9847300358003945
+                    },
+                    {
+                      "classId": 2,
+                      "iou": 0.9997775149591915
+                    },
+                    {
+                      "classId": 4,
+                      "iou": 0.9736842105263158
+                    },
+                    {
+                      "classId": 5,
+                      "iou": 0.9937069223853761
+                    },
+                    {
+                      "classId": 7,
+                      "iou": 0.9964607464607464
+                    },
+                    {
+                      "classId": 8,
+                      "iou": 0.9996505939902166
+                    },
+                    {
+                      "classId": 11,
+                      "iou": 0.9991491620416989
+                    },
+                    {
+                      "classId": 13,
+                      "iou": 0.9737604053564966
+                    },
+                    {
+                      "classId": 14,
+                      "iou": 0.9907692307692307
+                    },
+                    {
+                      "classId": 16,
+                      "iou": 0.9993382727004977
+                    }
+                  ],
+                  "meanIoU": 0.991740270809811
+                },
+                "passed": true
+              }
+            },
+            {
+              "case": "semantic.1",
+              "inputShape": [
+                1,
+                359,
+                641,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "pixelAgreement": 0.9985485770405746,
+                  "perClassIoU": [
+                    {
+                      "classId": 0,
+                      "iou": 0.9886685552407932
+                    },
+                    {
+                      "classId": 2,
+                      "iou": 0.9957096009021504
+                    },
+                    {
+                      "classId": 11,
+                      "iou": 0.9978228321488581
+                    }
+                  ],
+                  "meanIoU": 0.9940669960972673
+                },
+                "passed": true
+              }
+            }
+          ],
+          "fp16OutputLayers": 138,
+          "fp32OutputLayers": 5,
+          "reportSha256": "8a7d6698bdcf0a4a0b593607dd7eb5001c1fa81322e5d19c4a1d99699f3df32c"
+        }
+      ]
+    },
+    {
+      "directory": "yolo26-precision-convolution",
+      "tasks": [
+        {
+          "task": "classify",
+          "status": "passed",
+          "cases": [
+            {
+              "case": "classify.0",
+              "inputShape": [
+                1,
+                1080,
+                810,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.0005635917186737061
+                },
+                "passed": true
+              }
+            },
+            {
+              "case": "classify.1",
+              "inputShape": [
+                1,
+                359,
+                641,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.0006004571914672852
+                },
+                "passed": true
+              }
+            }
+          ],
+          "fp16OutputLayers": 5,
+          "fp32OutputLayers": 95,
+          "reportSha256": "69a5fe98626c71d65ee365012a96f4fb1253229a29f89deb16e827fe89f38a60"
+        },
+        {
+          "task": "detect",
+          "status": "passed",
+          "cases": [
+            {
+              "case": "detect.0",
+              "inputShape": [
+                1,
+                1080,
+                810,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.00021541118621826172,
+                  "minimumBoxIoU": 0.9976146817207336,
+                  "worstBox": {
+                    "index": 2,
+                    "actual": [
+                      223.0,
+                      405.25,
+                      345.0,
+                      863.0
+                    ],
+                    "expected": [
+                      223.063232421875,
+                      405.2968444824219,
+                      345.186279296875,
+                      863.1107788085938
+                    ]
+                  },
+                  "paddingIsCanonical": true
+                },
+                "passed": true
+              }
+            },
+            {
+              "case": "detect.1",
+              "inputShape": [
+                1,
+                359,
+                641,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.0003254413604736328,
+                  "minimumBoxIoU": 0.9964315295219421,
+                  "worstBox": {
+                    "index": 2,
+                    "actual": [
+                      216.875,
+                      215.5,
+                      262.25,
+                      356.0
+                    ],
+                    "expected": [
+                      216.93228149414062,
+                      215.5118408203125,
+                      262.3188171386719,
+                      355.89984130859375
+                    ]
+                  },
+                  "paddingIsCanonical": true
+                },
+                "passed": true
+              }
+            }
+          ],
+          "fp16OutputLayers": 17,
+          "fp32OutputLayers": 216,
+          "reportSha256": "a92eed5e18665c0cd758318b8b65c5406d1a2a6da5a7c38c6c665a7ae6af4c6d"
+        },
+        {
+          "task": "segment",
+          "status": "reference-failed",
+          "cases": [
+            {
+              "case": "segment.0",
+              "inputShape": [
+                1,
+                1080,
+                810,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.0017262101173400879,
+                  "minimumBoxIoU": 0.9949854612350464,
+                  "worstBox": {
+                    "index": 3,
+                    "actual": [
+                      667.5,
+                      403.25,
+                      810.0,
+                      881.5
+                    ],
+                    "expected": [
+                      667.9713134765625,
+                      403.392822265625,
+                      809.957763671875,
+                      882.0369873046875
+                    ]
+                  },
+                  "paddingIsCanonical": true,
+                  "minimumMaskIoU": 0.9993901656181795,
+                  "paddingMasksAreZero": true
+                },
+                "passed": false
+              }
+            },
+            {
+              "case": "segment.1",
+              "inputShape": [
+                1,
+                359,
+                641,
+                3
+              ],
+              "onnxRuntimeComparison": {
+                "shapesAndDtypesMatch": true,
+                "allFinite": true,
+                "metrics": {
+                  "countMatches": true,
+                  "classIdsAndOrderMatch": true,
+                  "maxScoreAbsoluteError": 0.0004200935363769531,
+                  "minimumBoxIoU": 0.9957181215286255,
+                  "worstBox": {
+                    "index": 2,
+                    "actual": [
+                      218.5,
+                      217.875,
+                      258.75,
+                      355.25
+                    ],
+                    "expected": [
+                      218.4876251220703,
+                      217.78636169433594,
+                      258.6418151855469,
+                      355.3394775390625
+                    ]
+                  },
+                  "paddingIsCanonical": true,
+                  "minimumMaskIoU": 0.9957790452270071,
+                  "paddingMasksAreZero": true
+                },
+                "passed": true
+              }
+            }
+          ],
+          "fp16OutputLayers": 29,
+          "fp32OutputLayers": 247,
+          "reportSha256": "2594ebe33579823182adda3aee3a31b6bbbdf38096d6d2cbb935108401896af5"
+        }
+      ]
+    }
+  ],
+  "outputTypesDoNotProveKernelAccumulatorPrecision": true,
+  "productionBuilderPrecisionPolicyValidated": false,
+  "releaseGatesPromoted": false
+}

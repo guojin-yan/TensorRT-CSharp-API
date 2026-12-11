@@ -17,16 +17,17 @@ namespace JYPPX.TensorRtSharp.Tools;
 
 public sealed partial class OnnxEngineBuildService
 {
-    private static int AddOptimizationProfile(TensorRtBuilder builder, TensorRtBuilderConfig config, OnnxEngineBuildOptions options)
+    private static int AddOptimizationProfile(TensorRtBuilder builder, TensorRtBuilderConfig config, OnnxEngineBuildOptions options,
+        Action<TensorRtOptimizationProfile>? configureProfile)
     {
-        if (options.ShapeProfile.IsEmpty && options.UsesExternalOnnx)
+        if (options.ShapeProfile.IsEmpty && options.UsesExternalOnnx && configureProfile == null)
         {
             // Static engines still expose their implicit profile as index zero for binding readback and execution.
             return 0;
         }
 
         using TensorRtOptimizationProfile profile = builder.CreateOptimizationProfile();
-        if (!options.ShapeProfile.IsEmpty)
+        if (!options.ShapeProfile.IsEmpty || options.UsesExternalOnnx)
         {
             foreach (EngineBuildShape minShape in options.ShapeProfile.MinShapes)
             {
@@ -38,6 +39,7 @@ public sealed partial class OnnxEngineBuildService
                 profile.SetShape(min.TensorName, new TensorRtDims(min.Dimensions), new TensorRtDims(opt.Dimensions), new TensorRtDims(max.Dimensions));
             }
 
+            configureProfile?.Invoke(profile);
             return config.AddOptimizationProfile(profile);
         }
 
@@ -46,6 +48,7 @@ public sealed partial class OnnxEngineBuildService
             new TensorRtDims(new[] { 1, 4 }),
             new TensorRtDims(new[] { 2, 4 }),
             new TensorRtDims(new[] { 4, 4 }));
+        configureProfile?.Invoke(profile);
         return config.AddOptimizationProfile(profile);
     }
 

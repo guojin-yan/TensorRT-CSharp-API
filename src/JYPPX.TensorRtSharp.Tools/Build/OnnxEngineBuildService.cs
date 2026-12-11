@@ -17,7 +17,12 @@ namespace JYPPX.TensorRtSharp.Tools;
 
 public sealed partial class OnnxEngineBuildService
 {
+    /// <summary>Executes the configured build, reload or sample runtime operation.</summary>
     public OnnxEngineBuildResult Execute(OnnxEngineBuildOptions options)
+        => ExecuteValidated(options, null);
+
+    internal OnnxEngineBuildResult ExecuteValidated(OnnxEngineBuildOptions options, Action<TensorRtNetworkDefinition>? validateParsedNetwork,
+        Action<TensorRtOptimizationProfile>? configureProfile = null)
     {
         if (options == null)
         {
@@ -32,7 +37,7 @@ public sealed partial class OnnxEngineBuildService
             {
                 try
                 {
-                    selectedDeviceResult = ExecuteCore(options);
+                    selectedDeviceResult = ExecuteCore(options, validateParsedNetwork, configureProfile);
                 }
                 catch (Exception exception)
                 {
@@ -53,10 +58,11 @@ public sealed partial class OnnxEngineBuildService
             return selectedDeviceResult ?? throw new InvalidOperationException("The selected-device TensorRtExec thread completed without a result.");
         }
 
-        return ExecuteCore(options);
+        return ExecuteCore(options, validateParsedNetwork, configureProfile);
     }
 
-    private static OnnxEngineBuildResult ExecuteCore(OnnxEngineBuildOptions options)
+    private static OnnxEngineBuildResult ExecuteCore(OnnxEngineBuildOptions options, Action<TensorRtNetworkDefinition>? validateParsedNetwork,
+        Action<TensorRtOptimizationProfile>? configureProfile)
     {
         List<string> log = new List<string>();
         OnnxEngineBuildEvidenceSidecar evidenceSidecar = OnnxEngineBuildEvidenceSidecarReader.Read(options.EvidenceSidecarPath);
@@ -301,8 +307,10 @@ public sealed partial class OnnxEngineBuildService
                 throw new InvalidOperationException(parser.GetErrorSummary());
             }
 
+            validateParsedNetwork?.Invoke(network);
+
             TrtexecLikeBuildPolicy.Apply(config, network, options.DeploymentOptions, log);
-            int profileIndex = AddOptimizationProfile(builder, config, options);
+            int profileIndex = AddOptimizationProfile(builder, config, options, configureProfile);
             TensorRtBuilderConfigDeploymentSnapshot? builderConfigDeploymentSnapshot = TryGetBuilderConfigDeploymentSnapshot(config, log);
             string enginePath = string.IsNullOrWhiteSpace(options.SaveEnginePath)
                 ? Path.Combine(Path.GetTempPath(), $"jyppx-onnx-to-engine-{Guid.NewGuid():N}.plan")

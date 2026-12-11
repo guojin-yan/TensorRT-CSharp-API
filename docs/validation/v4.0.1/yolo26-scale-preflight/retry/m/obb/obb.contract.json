@@ -1,0 +1,176 @@
+{
+  "name": "jyppx.yolo26.e2e",
+  "version": 1,
+  "task": "obb",
+  "modelScale": "m",
+  "classCount": 15,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "num_detections",
+      "dtype": "INT32",
+      "shape": [
+        1
+      ],
+      "maximumElements": 1,
+      "maximumBytes": 4
+    },
+    {
+      "name": "obb_boxes",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        100,
+        5
+      ],
+      "maximumElements": 500,
+      "maximumBytes": 2000
+    },
+    {
+      "name": "scores",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        100
+      ],
+      "maximumElements": 100,
+      "maximumBytes": 400
+    },
+    {
+      "name": "class_ids",
+      "dtype": "INT32",
+      "shape": [
+        1,
+        100
+      ],
+      "maximumElements": 100,
+      "maximumBytes": 400
+    }
+  ],
+  "pixels": {
+    "layout": "NHWC",
+    "colorOrder": "RGB",
+    "range": [
+      0,
+      255
+    ],
+    "decoded": true
+  },
+  "preprocess": {
+    "type": "letterbox",
+    "targetHeight": 1024,
+    "targetWidth": 1024,
+    "interpolation": "bilinear",
+    "antialias": false,
+    "paddingValue": 114,
+    "rounding": "ties-to-even; letterbox half-padding minus/plus 0.1",
+    "mean": [
+      0,
+      0,
+      0
+    ],
+    "std": [
+      1,
+      1,
+      1
+    ],
+    "scale": "1/255"
+  },
+  "profile": {
+    "images": {
+      "min": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "opt": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "max": [
+        1,
+        2048,
+        2048,
+        3
+      ]
+    }
+  },
+  "nmsMode": "none-native-e2e",
+  "scoreThreshold": 0.25,
+  "maxDetCapacity": 100,
+  "topKCapacity": 5,
+  "maskThreshold": 0.5,
+  "keypointCount": 0,
+  "boxFormat": "cxcywh-angle",
+  "coordinates": "source-pixel",
+  "scoreOrder": "descending; equal final scores retain lower native-head index",
+  "padding": {
+    "classId": -1,
+    "score": 0,
+    "other": 0
+  },
+  "plugins": [],
+  "labels": [
+    "plane",
+    "ship",
+    "storage tank",
+    "baseball diamond",
+    "tennis court",
+    "basketball court",
+    "ground track field",
+    "harbor",
+    "bridge",
+    "large vehicle",
+    "small vehicle",
+    "helicopter",
+    "roundabout",
+    "soccer ball field",
+    "swimming pool"
+  ],
+  "resourceLimits": {
+    "maxOnnxBytes": 536870912,
+    "maxMetadataValueBytes": 1048576,
+    "maxContractBytes": 1048576,
+    "maxGraphNodes": 100000,
+    "maxInitializers": 100000,
+    "maxInputs": 8,
+    "maxOutputs": 16,
+    "maxMetadataKeys": 128,
+    "maxOpsetImports": 8,
+    "maxTensorNameBytes": 512,
+    "maxRank": 8,
+    "maxDimension": 1048576,
+    "maxTensorElements": 1073741824,
+    "maxSourceHeight": 2048,
+    "maxSourceWidth": 2048,
+    "maxDetCapacity": 300,
+    "maxTopKCapacity": 1000,
+    "maxClassCount": 65536,
+    "maxKeypointCount": 1024,
+    "maxInputBytes": 12582912,
+    "maxDeviceOutputBytes": 536870912,
+    "maxHostResultBytes": 536870912
+  },
+  "angle": {
+    "unit": "radian",
+    "direction": "clockwise",
+    "range": "[0,pi)",
+    "period": "pi",
+    "width": "longer-side",
+    "upstream": "OBB26 raw radians; explicit equivalent-box long-side canonicalization"
+  }
+}

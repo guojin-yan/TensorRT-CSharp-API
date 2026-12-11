@@ -1,0 +1,128 @@
+{
+  "$schema": "../../bridge-api.schema.json",
+  "module": "tensorrt",
+  "versionLine": "10",
+  "apis": [
+    {
+      "id": "trt10-output-allocator-owner-configure-readback",
+      "entryPoint": "jyppx_trt10_output_allocator_owner_configure_readback",
+      "returnType": "BridgeStatusCode",
+      "ownership": "caller-owned",
+      "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10 && JYPPX_HAS_CUDA_TOOLKIT",
+      "parameters": [
+        { "name": "owner", "type": "JYPPX_TensorRtOutputAllocatorOwner*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" },
+        { "name": "maximum_live_bytes", "type": "uint64_t", "direction": "in" }
+      ]
+    },
+    {
+      "id": "trt10-output-allocator-owner-begin-readback-run",
+      "entryPoint": "jyppx_trt10_output_allocator_owner_begin_readback_run",
+      "returnType": "BridgeStatusCode",
+      "ownership": "caller-owned",
+      "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10 && JYPPX_HAS_CUDA_TOOLKIT",
+      "parameters": [
+        { "name": "owner", "type": "JYPPX_TensorRtOutputAllocatorOwner*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" },
+        { "name": "stream", "type": "const JYPPX_CudaStream*", "direction": "in", "managedType": "SafeCudaStreamHandle", "moduleManagedType": "SafeCudaStreamHandle" }
+      ]
+    },
+    {
+      "id": "trt10-output-allocator-owner-get-readback-shape",
+      "entryPoint": "jyppx_trt10_output_allocator_owner_get_readback_shape",
+      "returnType": "BridgeStatusCode",
+      "ownership": "caller-owned-copied-snapshot",
+      "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10 && JYPPX_HAS_CUDA_TOOLKIT",
+      "parameters": [
+        { "name": "owner", "type": "JYPPX_TensorRtOutputAllocatorOwner*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" },
+        { "name": "out_shape", "type": "JYPPX_TensorRtDims*", "direction": "out", "managedType": "out NativeTensorRtDims", "moduleManagedType": "out NativeTensorRtDims" },
+        { "name": "out_generation", "type": "uint64_t*", "direction": "out" }
+      ]
+    },
+    {
+      "id": "trt10-output-allocator-owner-copy-readback",
+      "entryPoint": "jyppx_trt10_output_allocator_owner_copy_readback",
+      "returnType": "BridgeStatusCode",
+      "ownership": "caller-owned",
+      "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10 && JYPPX_HAS_CUDA_TOOLKIT",
+      "parameters": [
+        { "name": "owner", "type": "JYPPX_TensorRtOutputAllocatorOwner*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" },
+        { "name": "generation", "type": "uint64_t", "direction": "in" },
+        { "name": "destination", "type": "void*", "direction": "in" },
+        { "name": "size", "type": "size_t", "direction": "in" }
+      ]
+    },
+    {
+      "id": "trt10-output-allocator-owner-push-readback-context",
+      "entryPoint": "jyppx_trt10_output_allocator_owner_push_readback_context",
+      "returnType": "BridgeStatusCode",
+      "ownership": "caller-owned",
+      "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10 && JYPPX_HAS_CUDA_TOOLKIT",
+      "parameters": [
+        { "name": "owner", "type": "JYPPX_TensorRtOutputAllocatorOwner*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" }
+      ]
+    },
+    {
+      "id": "trt10-output-allocator-owner-validate-readback-stream",
+      "entryPoint": "jyppx_trt10_output_allocator_owner_validate_readback_stream",
+      "returnType": "BridgeStatusCode",
+      "ownership": "caller-owned",
+      "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10 && JYPPX_HAS_CUDA_TOOLKIT",
+      "parameters": [
+        { "name": "owner", "type": "JYPPX_TensorRtOutputAllocatorOwner*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" },
+        { "name": "stream", "type": "const JYPPX_CudaStream*", "direction": "in", "managedType": "SafeCudaStreamHandle", "moduleManagedType": "SafeCudaStreamHandle" }
+      ]
+    },
+    {
+      "id": "trt10-output-allocator-owner-validate-readback-input",
+      "entryPoint": "jyppx_trt10_output_allocator_owner_validate_readback_input",
+      "returnType": "BridgeStatusCode",
+      "ownership": "caller-owned",
+      "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10 && JYPPX_HAS_CUDA_TOOLKIT",
+      "parameters": [
+        { "name": "owner", "type": "JYPPX_TensorRtOutputAllocatorOwner*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" },
+        { "name": "memory", "type": "const JYPPX_CudaMemory*", "direction": "in", "managedType": "SafeCudaMemoryHandle", "moduleManagedType": "SafeCudaMemoryHandle" },
+        { "name": "required_bytes", "type": "uint64_t", "direction": "in" }
+      ]
+    },
+    {
+      "id": "trt10-output-allocator-owner-complete-readback-run",
+      "entryPoint": "jyppx_trt10_output_allocator_owner_complete_readback_run",
+      "returnType": "BridgeStatusCode",
+      "ownership": "caller-owned",
+      "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10 && JYPPX_HAS_CUDA_TOOLKIT",
+      "parameters": [
+        { "name": "owner", "type": "JYPPX_TensorRtOutputAllocatorOwner*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" }
+      ]
+    },
+    {
+      "id": "trt10-output-allocator-owner-get-readback-callback-counts",
+      "entryPoint": "jyppx_trt10_output_allocator_owner_get_readback_callback_counts",
+      "returnType": "BridgeStatusCode",
+      "ownership": "caller-owned-copied-snapshot",
+      "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10 && JYPPX_HAS_CUDA_TOOLKIT",
+      "parameters": [
+        { "name": "owner", "type": "JYPPX_TensorRtOutputAllocatorOwner*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" },
+        { "name": "out_synchronous", "type": "uint64_t*", "direction": "out" },
+        { "name": "out_asynchronous", "type": "uint64_t*", "direction": "out" },
+        { "name": "out_nondefault_streams", "type": "uint64_t*", "direction": "out" }
+      ]
+    },
+    {
+      "id": "trt10-output-allocator-owner-pop-readback-context",
+      "entryPoint": "jyppx_trt10_output_allocator_owner_pop_readback_context",
+      "returnType": "BridgeStatusCode",
+      "ownership": "caller-owned",
+      "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10 && JYPPX_HAS_CUDA_TOOLKIT",
+      "parameters": []
+    }
+  ]
+}

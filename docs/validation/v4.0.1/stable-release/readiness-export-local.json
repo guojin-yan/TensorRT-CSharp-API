@@ -1,0 +1,12 @@
+{
+  "status": "prepared",
+  "version": "4.0.1",
+  "sourceCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "sourceCandidateVersion": "4.0.1-dev.20261210.15",
+  "productSourceFilesVerified": 942,
+  "preReleaseGates": 22,
+  "uniqueEvidenceFiles": 122,
+  "evidenceBytes": 9352477,
+  "readinessFile": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\v401-release-readiness\\release-readiness.json",
+  "outputDirectory": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\v401-release-readiness"
+}

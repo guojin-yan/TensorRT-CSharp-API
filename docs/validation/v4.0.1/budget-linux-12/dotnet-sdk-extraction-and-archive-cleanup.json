@@ -1,0 +1,10 @@
+{
+  "scope": "Extraction complete; actual Linux SDK invocation follows after runtime dependencies are ready",
+  "sha512": "33212bb99a2bf003973d41106c7e8fe94208a12958ff601d4a476be379403c85a7dc9183a6ec64dfb44ded7102965be09f35add1758e68e9251bae7891d7b7bf",
+  "schemaVersion": 1,
+  "status": "passed",
+  "bytes": 217266728,
+  "extractedTo": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-linux-12\\dotnet",
+  "archiveRemoved": true,
+  "sourceUrl": "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-linux-x64.tar.gz"
+}

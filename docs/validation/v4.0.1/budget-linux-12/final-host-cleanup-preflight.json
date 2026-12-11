@@ -1,0 +1,13 @@
+{
+  "activeHostProcesses": [],
+  "status": "preflight-passed",
+  "schemaVersion": 1,
+  "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-linux-12",
+  "owner": "4205a09685184ca5882b509f44e8ebe1",
+  "files": 15959,
+  "absolutePathAndOwnerVerified": true,
+  "allNeededEvidenceCopiedOutsideRoot": true,
+  "reparsePoints": 0,
+  "newLargeArtifactsOnlyOnE": true,
+  "logicalBytes": 6403218301.0
+}

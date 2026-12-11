@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T07:03:35.3016353+00:00",
+  "taskRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-20261209-6",
+  "owner": "TensorRtSharp401-cache-compatibility-20261209-6",
+  "temporaryDrive": "E:",
+  "baseCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "sdk": "10.0.401",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, GPU-34943fb3-11cd-dd8c-7dec-248781e47353, 6144 MiB, 576.02",
+  "gateFileSha256": "dffebb9df582714b693e0978d841dfff0d3591dad4dc6d5ce42431857a8abfb3",
+  "formalGatesPromoted": false,
+  "cleanupOfObsoleteOutputs": "automatic approval rejected two scoped deletion attempts with blocked by policy; none removed"
+}

@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T07:57:50.3609922+00:00",
+  "status": "verified-before-cleanup",
+  "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-quality-20261209-6",
+  "owner": "TensorRtSharp401-cache-quality-20261209-6",
+  "fileCount": 3884,
+  "bytes": 896781439,
+  "reparsePoints": 0,
+  "activeTaskValidationProcesses": 0,
+  "taskJunctions": 3,
+  "evidenceOutsideRoot": true,
+  "allOutputPathsOnDrive": "E:",
+  "knownOwnedBuildNodes": [],
+  "initialCombinedCleanupAutomaticReview": "Rejected with blocked by policy before any command ran; operations separated to verify and unlink exact task-owned paths without recursion"
+}

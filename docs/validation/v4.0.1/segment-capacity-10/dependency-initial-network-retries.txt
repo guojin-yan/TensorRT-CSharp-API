@@ -1,0 +1,35 @@
+Using Python 3.12.13 environment at: E:\GitSpace\TensorRT-CSharp-API-4.0\.codex-tmp\v401-segment-capacity-10\venv
+Resolved 48 packages in 12.07s
+Downloading networkx (2.0MiB)
+Downloading onnx (15.7MiB)
+Downloading matplotlib (8.9MiB)
+Downloading fonttools (2.8MiB)
+Downloading pillow (6.9MiB)
+Downloading ultralytics (1.4MiB)
+Downloading polars-runtime-32 (48.9MiB)
+Downloading numpy (12.0MiB)
+Downloading opencv-python (37.2MiB)
+Downloading torch (230.1MiB)
+Downloading sympy (6.0MiB)
+Downloading onnxruntime (12.8MiB)
+Downloading torchvision (1.5MiB)
+ Downloaded ultralytics
+ Downloaded torchvision
+ Downloaded networkx
+ Downloaded fonttools
+ Downloaded sympy
+ Downloaded pillow
+ Downloaded matplotlib
+ Downloaded numpy
+ Downloaded onnxruntime
+ Downloaded onnx
+Downloading torch (230.1MiB)
+WARN Retry attempt #0. Sleeping 1.6943709s before the next attempt
+WARN Retry attempt #0. Sleeping 1.4654739s before the next attempt
+WARN Retry attempt #1. Sleeping 3.0338896s before the next attempt
+WARN Retry attempt #1. Sleeping 3.6036281s before the next attempt
+WARN Retry attempt #2. Sleeping 5.4642632s before the next attempt
+WARN Retry attempt #2. Sleeping 3.2619132s before the next attempt
+Downloading opencv-python (37.2MiB)
+Downloading torch (230.1MiB)
+Downloading polars-runtime-32 (48.9MiB)

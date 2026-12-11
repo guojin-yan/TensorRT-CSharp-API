@@ -8,6 +8,7 @@ namespace JYPPX.TensorRtSharp.Tools;
 /// </summary>
 public sealed class MnistClassification
 {
+    /// <summary>Creates mnist classification from the supplied values.</summary>
     public MnistClassification(float[] probabilities, int predictedDigit, float confidence)
     {
         Probabilities = probabilities ?? throw new ArgumentNullException(nameof(probabilities));
@@ -15,9 +16,12 @@ public sealed class MnistClassification
         Confidence = confidence;
     }
 
+    /// <summary>Gets probabilities.</summary>
     public float[] Probabilities { get; }
 
+    /// <summary>Gets predicted digit.</summary>
     public int PredictedDigit { get; }
 
+    /// <summary>Gets confidence.</summary>
     public float Confidence { get; }
 }

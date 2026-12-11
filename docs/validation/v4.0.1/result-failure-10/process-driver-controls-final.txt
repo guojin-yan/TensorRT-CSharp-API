@@ -1,0 +1,11 @@
+test_foreign_owner_prevents_deletion (test_result_failure_processes.ResultFailureProcessControls.test_foreign_owner_prevents_deletion) ... ok
+test_outside_parent_prevents_deletion (test_result_failure_processes.ResultFailureProcessControls.test_outside_parent_prevents_deletion) ... ok
+test_parent_cleanup_preserves_unverified_worker (test_result_failure_processes.ResultFailureProcessControls.test_parent_cleanup_preserves_unverified_worker) ... ok
+test_rejects_convergence_after_deadline (test_result_failure_processes.ResultFailureProcessControls.test_rejects_convergence_after_deadline) ... ok
+test_requires_three_samples_inside_growth_limit (test_result_failure_processes.ResultFailureProcessControls.test_requires_three_samples_inside_growth_limit) ... ok
+test_zero_deadline_keeps_immediate_sampling_mode (test_result_failure_processes.ResultFailureProcessControls.test_zero_deadline_keeps_immediate_sampling_mode) ... ok
+
+----------------------------------------------------------------------
+Ran 6 tests in 0.024s
+
+OK

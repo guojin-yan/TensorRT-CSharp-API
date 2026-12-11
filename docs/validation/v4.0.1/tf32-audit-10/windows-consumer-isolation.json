@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T11:23:28.9692449+00:00",
+  "version": "4.0.1-dev.20261209.10",
+  "status": "passed",
+  "records": [
+    {
+      "consumer": "core",
+      "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate10\\consumer-core",
+      "packageCache": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate10\\consumer-packages-core",
+      "startedWithEmptyCache": true,
+      "packageIds": [
+        "JYPPX.TensorRT.CSharp.API",
+        "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge"
+      ],
+      "libraries": [
+        "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261209.10",
+        "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261209.10"
+      ],
+      "packageSources": [
+        "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate10\\feed"
+      ],
+      "projectReferences": false,
+      "buildWarnings": 0,
+      "runtimeValidated": false
+    },
+    {
+      "consumer": "tools",
+      "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate10\\consumer-tools",
+      "packageCache": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate10\\consumer-packages-tools",
+      "startedWithEmptyCache": true,
+      "packageIds": [
+        "JYPPX.TensorRT.CSharp.API",
+        "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge",
+        "JYPPX.TensorRT.CSharp.API.Tools"
+      ],
+      "libraries": [
+        "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261209.10",
+        "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261209.10",
+        "JYPPX.TensorRT.CSharp.API.Tools/4.0.1-dev.20261209.10"
+      ],
+      "packageSources": [
+        "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\candidate10\\feed"
+      ],
+      "projectReferences": false,
+      "buildWarnings": 0,
+      "runtimeValidated": false
+    }
+  ],
+  "releaseGatesPromoted": false
+}

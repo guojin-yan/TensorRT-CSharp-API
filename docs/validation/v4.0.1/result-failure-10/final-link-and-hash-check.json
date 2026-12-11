@@ -1,0 +1,248 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-10T01:15:34.203005+00:00",
+  "localLinksChecked": 38,
+  "links": [
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "dynamic-output/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\dynamic-output\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "borrowed-inputs/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\borrowed-inputs\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "output-faults/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\output-faults\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-export/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\yolo26-export\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-contract/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\yolo26-contract\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "linux-runtime/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\linux-runtime\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-precision/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\yolo26-precision\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-scale-preflight/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\yolo26-scale-preflight\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-input-matrix/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\yolo26-input-matrix\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "tf32-audit-10/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\tf32-audit-10\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "api-baseline-10/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\api-baseline-10\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "segment-capacity-10/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\segment-capacity-10\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "result-failure-10/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\result-failure-10\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "final-candidate-5/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\final-candidate-5\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "cache-compatibility/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\cache-compatibility\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "cache-retirement/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\cache-retirement\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "offline-candidate-8/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\offline-candidate-8\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "offline-consumer-diagnostics.json",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\offline-consumer-diagnostics.json"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\04-api\\api-008-v401-tensors-and-yolo26.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\en\\04-api\\api-008-v401-tensors-and-yolo26.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/final-candidate-5/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\final-candidate-5\\README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/cache-compatibility/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\cache-compatibility\\README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/cache-retirement/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\cache-retirement\\README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/offline-candidate-8/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\offline-candidate-8\\README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/tf32-audit-10/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\tf32-audit-10\\README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/api-baseline-10/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\api-baseline-10\\README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/segment-capacity-10/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\segment-capacity-10\\README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/result-failure-10/README.md",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\result-failure-10\\README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/result-failure-10/README.md",
+      "target": "stage-summary.json",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\result-failure-10\\stage-summary.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/result-failure-10/README.md",
+      "target": "process-repeat.json",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\result-failure-10\\process-repeat.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/result-failure-10/README.md",
+      "target": "bounded-exit-convergence/process-repeat.json",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\result-failure-10\\bounded-exit-convergence\\process-repeat.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/result-failure-10/README.md",
+      "target": "process-sample-policy-verification.json",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\result-failure-10\\process-sample-policy-verification.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/result-failure-10/README.md",
+      "target": "process-driver-controls-final.txt",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\result-failure-10\\process-driver-controls-final.txt"
+    },
+    {
+      "source": "docs/validation/v4.0.1/result-failure-10/README.md",
+      "target": "build-verification.json",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\result-failure-10\\build-verification.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/result-failure-10/README.md",
+      "target": "final-cleanup.json",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\result-failure-10\\final-cleanup.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/result-failure-10/README.md",
+      "target": "final-guard-tests-cleanup.json",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\result-failure-10\\final-guard-tests-cleanup.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/result-failure-10/README.md",
+      "target": "final-preservation-audit.json",
+      "resolved": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\result-failure-10\\final-preservation-audit.json"
+    }
+  ],
+  "hashedEvidenceReferencesChecked": 303,
+  "proofInputs": [
+    {
+      "path": "docs\\validation\\v4.0.1\\completion-audit\\plan-requirements-evidence-map.json",
+      "sha256": "1392e7b2316242ddd404ea84a79e85f21af9dd8c8fee048d0169c666221e6cee"
+    },
+    {
+      "path": "docs\\validation\\v4.0.1\\completion-audit\\risk-decision-evidence-map.json",
+      "sha256": "3c9884ea1c8d3d51e0e414ef3e7eddb247ce9563bd996ba17165bf4848515e76"
+    },
+    {
+      "path": "docs\\validation\\v4.0.1\\completion-audit\\current-requirements-audit.json",
+      "sha256": "4682bd01c924c265921406d17a1888b70bf71044e17583f03b17e623151d701b"
+    },
+    {
+      "path": "docs\\validation\\v4.0.1\\completion-audit\\yolo26-release-gate-summary.json",
+      "sha256": "83da6c7388efd2224057980fede78c1b12763018f2a19cb187852984dd553377"
+    },
+    {
+      "path": "docs\\validation\\v4.0.1\\result-failure-10\\stage-summary.json",
+      "sha256": "75ac7a90dce79bb36f0cf9b20443c782e867b06fac87b7c260f77c1c7bf40fdf"
+    },
+    {
+      "path": "docs\\validation\\v4.0.1\\result-failure-10\\validation-sources.json",
+      "sha256": "7c10b39c244192ed262cd47bf71ac8cddb8237d9be87c90f8835fab2224c83e5"
+    }
+  ],
+  "finalDocumentationFiles": [
+    {
+      "path": "docs/validation/v4.0.1/README.md",
+      "sha256": "cf02efc3677c8070c8dc9d9984f4e81fd23576ff68b4f98af1d515ab965a6ad5"
+    },
+    {
+      "path": "docs/releases/4.0.1-unreleased.md",
+      "sha256": "932bcd2d73703f28003e120fe883db94d551d08f88e4bd54d0fa0914484892d6"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/README.md",
+      "sha256": "16944ced53f247785c9c83b5b165ec38f837a46dbae4dec5a0e80942364fa9ac"
+    },
+    {
+      "path": "smoke/README.md",
+      "sha256": "a4033d517dacd671931f5e009f605f452ebfeb0ba0cc22f03316a7c7dcf84f93"
+    }
+  ],
+  "plannedArtifactMatchesRetainedSnapshot": true,
+  "formalGatesStillPending": 24,
+  "docfxRebuildClaimedThisStage": false,
+  "initialIndexMismatch": "Three current-index references to deliberately updated requirement/risk/gate indices refreshed after initial mismatch was retained",
+  "sitePublished": false
+}

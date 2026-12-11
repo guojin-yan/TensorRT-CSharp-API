@@ -1,0 +1,439 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "R-005 official Segment output capacities",
+  "baseCandidate": "4.0.1-dev.20261209.10",
+  "model": {
+    "task": "segment",
+    "model": "yolo26n-seg.pt",
+    "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+    "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.pt",
+    "sizeBytes": 6719965,
+    "sha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+    "githubAdvertisedSha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+    "downloadVerified": true,
+    "runtimeStatus": "pending",
+    "onnxContractStatus": "pending"
+  },
+  "environmentSha256": "49f6570582f34419cd971e793d224df122b95cd35aef16b8f0d2abaedabf9875",
+  "sourceImage": {
+    "name": "bus.jpg",
+    "sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+  },
+  "runnerSha256": "921179850c324a18da59054de38afcd01c38b42534c4063b349fab8f55d1be8d",
+  "variants": [
+    {
+      "name": "m50",
+      "capacity": 50,
+      "maximumSourceSize": 2048,
+      "expectedDefaultBudgetRejection": false,
+      "onnxSha256": "fd0ab46de809eab407a2eb260f90c97dd5bc88b1fb333b873e75e803d3187715",
+      "contractSha256": "cbc008540f576a6a29a4f24481c71755af804a09c3b54f67ee03143dda956e62",
+      "onnxBytes": 11197961,
+      "maximumFinalOutputBytes": 209716404,
+      "cases": [
+        {
+          "name": "min",
+          "shape": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "referenceArchiveSha256": "90caec50885a152a4b5968a67af4be44fc762dbefe664ed925c3427e9f697074",
+          "referenceArchiveBytes": 4251,
+          "logicalOutputBytes": 52404,
+          "directPytorchComparison": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "paddingIsCanonical": true,
+              "minimumMaskIoU": 1.0,
+              "paddingMasksAreZero": true
+            },
+            "passed": true
+          },
+          "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "name": "opt",
+          "shape": [
+            1,
+            640,
+            640,
+            3
+          ],
+          "referenceArchiveSha256": "40bbb2b7ba778c52192377db9fc8f237b685f55c95d7ceaa2d8d8be4943203dd",
+          "referenceArchiveBytes": 939351,
+          "logicalOutputBytes": 20481204,
+          "directPytorchComparison": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 3.5762786865234375e-07,
+              "minimumBoxIoU": 0.9999988079071045,
+              "worstBox": {
+                "index": 1,
+                "actual": [
+                  19.385284423828125,
+                  135.12652587890625,
+                  622.653564453125,
+                  433.1417236328125
+                ],
+                "expected": [
+                  19.38519287109375,
+                  135.1264190673828,
+                  622.6534423828125,
+                  433.1416015625
+                ]
+              },
+              "paddingIsCanonical": true,
+              "minimumMaskIoU": 1.0,
+              "paddingMasksAreZero": true
+            },
+            "passed": true
+          },
+          "inputSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df"
+        },
+        {
+          "name": "max",
+          "shape": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "referenceArchiveSha256": "ba2f4781014ab58cf4d3cc9c8cbe43bc3da341a373945b86016044a03ef0f707",
+          "referenceArchiveBytes": 7982716,
+          "logicalOutputBytes": 209716404,
+          "directPytorchComparison": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 2.980232238769531e-07,
+              "minimumBoxIoU": 0.999998927116394,
+              "worstBox": {
+                "index": 1,
+                "actual": [
+                  57.80205154418945,
+                  432.01007080078125,
+                  1995.8831787109375,
+                  1391.1451416015625
+                ],
+                "expected": [
+                  57.80322265625,
+                  432.01019287109375,
+                  1995.883544921875,
+                  1391.145263671875
+                ]
+              },
+              "paddingIsCanonical": true,
+              "minimumMaskIoU": 1.0,
+              "paddingMasksAreZero": true
+            },
+            "passed": true
+          },
+          "inputSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1"
+        }
+      ],
+      "onnxChecker": "passed",
+      "status": "passed"
+    },
+    {
+      "name": "m100",
+      "capacity": 100,
+      "maximumSourceSize": 2048,
+      "expectedDefaultBudgetRejection": false,
+      "onnxSha256": "0ff7128ea305211a19f1b58fc950d766db68ff6a2f06ce47df91f5a59277e497",
+      "contractSha256": "e612482086ab270e1d55bf24566ee7f60e5d63a3e0228b4a2982b83da50388a1",
+      "onnxBytes": 11197969,
+      "maximumFinalOutputBytes": 419432804,
+      "cases": [
+        {
+          "name": "min",
+          "shape": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "referenceArchiveSha256": "0f18e57957368652b9f9e08156e23eaae02831e2830d8c3b8980c1281d0850c5",
+          "referenceArchiveBytes": 4311,
+          "logicalOutputBytes": 104804,
+          "directPytorchComparison": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "paddingIsCanonical": true,
+              "minimumMaskIoU": 1.0,
+              "paddingMasksAreZero": true
+            },
+            "passed": true
+          },
+          "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "name": "opt",
+          "shape": [
+            1,
+            640,
+            640,
+            3
+          ],
+          "referenceArchiveSha256": "3a59236c6ad4c5f9de4a2b978c1198c85889318d972964125ad9e1d3637b7071",
+          "referenceArchiveBytes": 959271,
+          "logicalOutputBytes": 40962404,
+          "directPytorchComparison": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 3.5762786865234375e-07,
+              "minimumBoxIoU": 0.9999988079071045,
+              "worstBox": {
+                "index": 1,
+                "actual": [
+                  19.385284423828125,
+                  135.12652587890625,
+                  622.653564453125,
+                  433.1417236328125
+                ],
+                "expected": [
+                  19.38519287109375,
+                  135.1264190673828,
+                  622.6534423828125,
+                  433.1416015625
+                ]
+              },
+              "paddingIsCanonical": true,
+              "minimumMaskIoU": 1.0,
+              "paddingMasksAreZero": true
+            },
+            "passed": true
+          },
+          "inputSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df"
+        },
+        {
+          "name": "max",
+          "shape": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "referenceArchiveSha256": "29f031da43a91841b7813f3eaf8449443e8a6cae1a1bd7fdbbac4312254350dc",
+          "referenceArchiveBytes": 8186551,
+          "logicalOutputBytes": 419432804,
+          "directPytorchComparison": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 2.980232238769531e-07,
+              "minimumBoxIoU": 0.999998927116394,
+              "worstBox": {
+                "index": 1,
+                "actual": [
+                  57.80205154418945,
+                  432.01007080078125,
+                  1995.8831787109375,
+                  1391.1451416015625
+                ],
+                "expected": [
+                  57.80322265625,
+                  432.01019287109375,
+                  1995.883544921875,
+                  1391.145263671875
+                ]
+              },
+              "paddingIsCanonical": true,
+              "minimumMaskIoU": 1.0,
+              "paddingMasksAreZero": true
+            },
+            "passed": true
+          },
+          "inputSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1"
+        }
+      ],
+      "onnxChecker": "passed",
+      "status": "passed"
+    },
+    {
+      "name": "m300",
+      "capacity": 300,
+      "maximumSourceSize": 1280,
+      "expectedDefaultBudgetRejection": false,
+      "onnxSha256": "8510b1d31572b4af64dd5eb5c2f97c67c548134cdc4c21735def450a13cecf6b",
+      "contractSha256": "8ad5af61549632cb0f7e791091f46c88330a77d7c3961250296fe667e87eabda",
+      "onnxBytes": 11197976,
+      "maximumFinalOutputBytes": 491527204,
+      "cases": [
+        {
+          "name": "min",
+          "shape": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "referenceArchiveSha256": "a3c00357a4e029f0eb52397814bf538c6fafd3916abb04920a5d1f30a9500d6c",
+          "referenceArchiveBytes": 4538,
+          "logicalOutputBytes": 314404,
+          "directPytorchComparison": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 0.0,
+              "minimumBoxIoU": 1.0,
+              "paddingIsCanonical": true,
+              "minimumMaskIoU": 1.0,
+              "paddingMasksAreZero": true
+            },
+            "passed": true
+          },
+          "inputSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "name": "opt",
+          "shape": [
+            1,
+            640,
+            640,
+            3
+          ],
+          "referenceArchiveSha256": "d03b3801b8df6ef3b7edf9504d8a4b8f5081524b0bfbd3d85db3e470b51b2ef9",
+          "referenceArchiveBytes": 1038932,
+          "logicalOutputBytes": 122887204,
+          "directPytorchComparison": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 3.5762786865234375e-07,
+              "minimumBoxIoU": 0.9999988079071045,
+              "worstBox": {
+                "index": 1,
+                "actual": [
+                  19.385284423828125,
+                  135.12652587890625,
+                  622.653564453125,
+                  433.1417236328125
+                ],
+                "expected": [
+                  19.38519287109375,
+                  135.1264190673828,
+                  622.6534423828125,
+                  433.1416015625
+                ]
+              },
+              "paddingIsCanonical": true,
+              "minimumMaskIoU": 1.0,
+              "paddingMasksAreZero": true
+            },
+            "passed": true
+          },
+          "inputSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df"
+        },
+        {
+          "name": "max",
+          "shape": [
+            1,
+            1280,
+            1280,
+            3
+          ],
+          "referenceArchiveSha256": "2016aad42c052f09fbe55582cd81efb030987c6c26b87344efea6e512a8cb474",
+          "referenceArchiveBytes": 3789658,
+          "logicalOutputBytes": 491527204,
+          "directPytorchComparison": {
+            "shapesAndDtypesMatch": true,
+            "allFinite": true,
+            "metrics": {
+              "countMatches": true,
+              "classIdsAndOrderMatch": true,
+              "maxScoreAbsoluteError": 4.172325134277344e-07,
+              "minimumBoxIoU": 0.9999986290931702,
+              "worstBox": {
+                "index": 3,
+                "actual": [
+                  350.5938720703125,
+                  483.89569091796875,
+                  545.0736083984375,
+                  1016.3690795898438
+                ],
+                "expected": [
+                  350.59381103515625,
+                  483.89556884765625,
+                  545.073486328125,
+                  1016.3692016601562
+                ]
+              },
+              "paddingIsCanonical": true,
+              "minimumMaskIoU": 1.0,
+              "paddingMasksAreZero": true
+            },
+            "passed": true
+          },
+          "inputSha256": "6b144fe6d3a4b4f25fdb7c7327bb2e634004176a2f0328a8efd70bf8e338e8ac"
+        }
+      ],
+      "onnxChecker": "passed",
+      "status": "passed"
+    },
+    {
+      "name": "m300-oversized",
+      "capacity": 300,
+      "maximumSourceSize": 2048,
+      "expectedDefaultBudgetRejection": true,
+      "onnxSha256": "ae302889acb61c91633b8462bccee8467be577e69f2a8d46f1945c2410894a3f",
+      "contractSha256": "287c96f339ef150668fcd365a99faed11b1a04665a95fa8542114669ef8a2fff",
+      "onnxBytes": 11197978,
+      "maximumFinalOutputBytes": 1258298404,
+      "cases": [],
+      "onnxChecker": "passed",
+      "status": "negative-model-prepared-no-runtime-allocation"
+    }
+  ],
+  "resourceLimitsUnchanged": {
+    "maxOnnxBytes": 536870912,
+    "maxMetadataValueBytes": 1048576,
+    "maxContractBytes": 1048576,
+    "maxGraphNodes": 100000,
+    "maxInitializers": 100000,
+    "maxInputs": 8,
+    "maxOutputs": 16,
+    "maxMetadataKeys": 128,
+    "maxOpsetImports": 8,
+    "maxTensorNameBytes": 512,
+    "maxRank": 8,
+    "maxDimension": 1048576,
+    "maxTensorElements": 1073741824,
+    "maxSourceHeight": 2048,
+    "maxSourceWidth": 2048,
+    "maxDetCapacity": 300,
+    "maxTopKCapacity": 1000,
+    "maxClassCount": 65536,
+    "maxKeypointCount": 1024,
+    "maxInputBytes": 12582912,
+    "maxDeviceOutputBytes": 536870912,
+    "maxHostResultBytes": 536870912
+  },
+  "releaseGatesPromoted": false
+}

@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "python": "3.12.13",
+  "checks": [
+    "preexisting writable task-local Ultralytics and Matplotlib roots",
+    "stale config environment replaced without a caller-cwd fallback",
+    "unowned root rejected before environment changes or writes",
+    "three modified helper scripts parse successfully"
+  ],
+  "scope": "standard-library artifact-placement regression; no new model/GPU run",
+  "runtimeReferenceReportsRemainFromPriorHelperRevision": true,
+  "temporaryRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-config-8",
+  "releaseGatesPromoted": false
+}

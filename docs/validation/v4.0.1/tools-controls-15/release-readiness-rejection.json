@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T10:14:45.4313399+00:00",
+  "status": "expected-rejection",
+  "message": "Required gate is pending, failed or lacks evidence: GATE-UPSTREAM-PIN",
+  "candidate": "4.0.1-dev.20261210.15",
+  "secondPhysicalDevice": "user-waived-not-executed",
+  "noGatePromoted": true,
+  "publicationAuthorized": false
+}

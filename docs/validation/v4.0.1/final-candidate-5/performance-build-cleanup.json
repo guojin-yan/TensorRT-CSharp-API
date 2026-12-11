@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:01:38.1737518+00:00",
+  "records": [
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\transient-performance-build-packages",
+      "removedFiles": 111,
+      "removedBytes": 114443203.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\portable-performance-host",
+      "removedFiles": 9,
+      "removedBytes": 5717724.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\consumer-tools\\obj",
+      "removedFiles": 21,
+      "removedBytes": 414855.0,
+      "removed": true
+    }
+  ],
+  "onlyRunnableHostOutputsRetained": true
+}

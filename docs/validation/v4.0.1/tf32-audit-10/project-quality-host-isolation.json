@@ -1,0 +1,67 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T20:31:14.9119834+08:00",
+  "owner": "9d3c2175d7994731b3e78f246f26df04",
+  "sameDrive": "E:",
+  "allLinksTaskOwned": true,
+  "links": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\test-analysis",
+      "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\working-artifacts\\test-analysis",
+      "type": "Junction",
+      "purpose": "Isolate default quality-test writes while preserving existing ignored artifacts"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\final-release",
+      "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\working-artifacts\\final-release",
+      "type": "Junction",
+      "purpose": "Isolate default quality-test writes while preserving existing ignored artifacts"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\.codex-qa-v401-10",
+      "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\artifacts\\bin\\JYPPX.ProjectQuality.Tests\\release",
+      "type": "Junction",
+      "purpose": "Use current quality assembly and NuGet imports at legacy repository output paths"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\bin\\Debug\\net8.0",
+      "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\artifacts\\bin\\JYPPX.ProjectQuality.Tests\\release",
+      "type": "Junction",
+      "purpose": "Use current quality assembly and NuGet imports at legacy repository output paths"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\obj",
+      "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\artifacts\\obj\\JYPPX.ProjectQuality.Tests",
+      "type": "Junction",
+      "purpose": "Use current quality assembly and NuGet imports at legacy repository output paths"
+    }
+  ],
+  "originalArtifacts": [
+    {
+      "name": "test-analysis",
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\test-analysis",
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\original-artifacts\\test-analysis",
+      "working": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\working-artifacts\\test-analysis",
+      "originalFileCount": 702,
+      "originalLogicalBytes": 12066437.0,
+      "manifestSha256": "1622d3ac70907d80a332f3f5cdfc7667c4a809275b158db857031df9778093cb"
+    },
+    {
+      "name": "final-release",
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\final-release",
+      "original": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\original-artifacts\\final-release",
+      "working": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\working-artifacts\\final-release",
+      "originalFileCount": 1425,
+      "originalLogicalBytes": 16587346.0,
+      "manifestSha256": "42275367ce8946b670d3ee46afa7b550aeaf91501f917967e4974d0869b7b795"
+    }
+  ],
+  "testAssemblySha256": "f167ae97e82e80226bfa5e24e23f5430611f8590935e4961380caf82e3ff9b83",
+  "fullSuiteExecuted": true,
+  "restored": true,
+  "interfaceCoverageOriginalBackup": {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\original-interface-coverage",
+    "files": 154,
+    "logicalBytes": 18858213.0
+  }
+}

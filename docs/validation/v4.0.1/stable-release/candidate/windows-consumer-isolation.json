@@ -1,0 +1,51 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T06:36:50.6319673+00:00",
+  "version": "4.0.1",
+  "status": "passed",
+  "records": [
+    {
+      "consumer": "core",
+      "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\consumer-core",
+      "packageCache": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\consumer-packages-core",
+      "startedWithEmptyCache": true,
+      "packageIds": [
+        "JYPPX.TensorRT.CSharp.API",
+        "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge"
+      ],
+      "libraries": [
+        "JYPPX.TensorRT.CSharp.API/4.0.1",
+        "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1"
+      ],
+      "packageSources": [
+        "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\feed"
+      ],
+      "projectReferences": false,
+      "buildWarnings": 0,
+      "runtimeValidated": false
+    },
+    {
+      "consumer": "tools",
+      "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\consumer-tools",
+      "packageCache": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\consumer-packages-tools",
+      "startedWithEmptyCache": true,
+      "packageIds": [
+        "JYPPX.TensorRT.CSharp.API",
+        "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge",
+        "JYPPX.TensorRT.CSharp.API.Tools"
+      ],
+      "libraries": [
+        "JYPPX.TensorRT.CSharp.API/4.0.1",
+        "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1",
+        "JYPPX.TensorRT.CSharp.API.Tools/4.0.1"
+      ],
+      "packageSources": [
+        "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\stable\\feed"
+      ],
+      "projectReferences": false,
+      "buildWarnings": 0,
+      "runtimeValidated": false
+    }
+  ],
+  "releaseGatesPromoted": false
+}

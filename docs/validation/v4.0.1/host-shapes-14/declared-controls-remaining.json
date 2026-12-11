@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T09:06:16.121579+00:00",
+  "status": "incomplete-local-implementation",
+  "genericPrerequisitesCompleted": [
+    "candidate13 RunMixed",
+    "candidate14 Int32 Host shape-inference binding,profile values,pinned lifetime"
+  ],
+  "remainingLocal": [
+    "Implement graph-declared optional control Builder/Session path, including bounded target-size and runtime controls, cache identity and effective-control result validation; fixed-only rejection does not satisfy plan",
+    "Run current mixed/control/Host-shape implementation regressions on Linux and assess remaining Windows-only Core lifecycle fixtures"
+  ],
+  "fixedControlOfficialAccuracyDoesNotProveControls": true,
+  "newUserDecisionRequired": false,
+  "rejections": [
+    {
+      "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Build/Yolo26EngineBuilder.cs",
+      "sha256": "8a5792bce8f8056d668c1bb4417834842d4bb3230bbae400afc4a20b851b9f73"
+    },
+    {
+      "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Session/Yolo26Session.cs",
+      "sha256": "b4a514d4331eea82aa33c4af775cb920e7504e8c1e2624781e971641071fac16"
+    }
+  ],
+  "formalGatesPromoted": false
+}

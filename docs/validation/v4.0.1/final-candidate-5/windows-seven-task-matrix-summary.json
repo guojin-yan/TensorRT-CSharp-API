@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "version": "4.0.1-dev.20261209.5",
+  "recordedAtUtc": "2026-12-09T05:36:58.9486301+00:00",
+  "platform": "Windows x64",
+  "tensorRt": "10.11.0.33",
+  "scope": "real isolated .5 Tools/Core/Bridge PackageReference; Host/Device/padded rows and independent results",
+  "matrices": [
+    {
+      "report": "windows-seven-profile-fp32.json",
+      "sha256": "8b82f46e1c7d50837b72c0a8c18af7d4d2f66f491e54a9d78cb3fc1a91686a94",
+      "tasks": 7,
+      "cases": 35,
+      "status": "passed",
+      "allDirectPtReferences": true
+    },
+    {
+      "report": "windows-seven-profile-fp16.json",
+      "sha256": "cd3573f8f91b39712830acaa88eb3d6fa6128a6afae171984246b120abf959d5",
+      "tasks": 7,
+      "cases": 35,
+      "status": "passed",
+      "allDirectPtReferences": true
+    },
+    {
+      "report": "windows-seven-extended-fp32.json",
+      "sha256": "bb1152b16ecdeab63b34ca4bffc11490454445e0179b2e6f603f6c0d3a45425a",
+      "tasks": 7,
+      "cases": 28,
+      "status": "passed",
+      "allDirectPtReferences": true
+    },
+    {
+      "report": "windows-seven-extended-fp16.json",
+      "sha256": "f7d4904afc89d2f582437ebe5d2b787d47db75985d58710da5a326f64f233ecd",
+      "tasks": 7,
+      "cases": 28,
+      "status": "passed",
+      "allDirectPtReferences": true
+    }
+  ],
+  "totalInputCases": 126,
+  "perCaseHostDevicePaddingExecutions": 3,
+  "thresholdsUnchanged": true,
+  "fullReleasePassed": false,
+  "releaseGatesPromoted": false
+}

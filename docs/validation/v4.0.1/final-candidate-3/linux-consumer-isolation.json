@@ -1,0 +1,75 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "version": "4.0.1-dev.20261209.3",
+  "records": [
+    {
+      "consumer": "core",
+      "root": "/opt/jyppx-linux-core-consumer-3",
+      "packageCache": [
+        "/opt/jyppx-offline-core-packages-3"
+      ],
+      "projectReferences": false,
+      "sources": [
+        "/opt/jyppx-candidate-feed-3"
+      ],
+      "libraries": {
+        "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261209.3": "m8RyEB56A549DQNnC+TieN+hvnnagmvhy2kyOvhNDOla4FpvFAgL30hd4YKm41Xe9i8Iza3sY1tHnqjHqA19+w==",
+        "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261209.3": "TPhePjpJHUYBgjSRHJ95/WS40goauTSMksAVJA/MM7fQb8+qNWs44nvLfQ87pV6FfnM189B/9ZRVVyH/Ccpyjg=="
+      },
+      "managedDllSha256": {
+        "JYPPX.Shared.dll": "4dabf8845f67b94aeef54d94c3865cc50637e7ee353646faf6a832dc474fdde8",
+        "Yolo26.LinuxPackageConsumer.dll": "c59280752e78fc023d2fd401beea48cd368392e8ed586eb14442886ebc3864b6",
+        "JYPPX.CudaSharp.dll": "a9251173243e63dd336062beab9c2de68b12c07bfe7dc80a16b440b1748286ed",
+        "JYPPX.TensorRtSharp.dll": "796316b2332fb1f23d932e05d2a0ebd0394f567e0db743afbe5d7cf151aa8843"
+      },
+      "rawSourceConsumer": false
+    },
+    {
+      "consumer": "tools",
+      "root": "/opt/jyppx-linux-tools-consumer-3",
+      "packageCache": [
+        "/opt/jyppx-offline-tools-packages-3"
+      ],
+      "projectReferences": false,
+      "sources": [
+        "/opt/jyppx-candidate-feed-3"
+      ],
+      "libraries": {
+        "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261209.3": "m8RyEB56A549DQNnC+TieN+hvnnagmvhy2kyOvhNDOla4FpvFAgL30hd4YKm41Xe9i8Iza3sY1tHnqjHqA19+w==",
+        "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261209.3": "TPhePjpJHUYBgjSRHJ95/WS40goauTSMksAVJA/MM7fQb8+qNWs44nvLfQ87pV6FfnM189B/9ZRVVyH/Ccpyjg==",
+        "JYPPX.TensorRT.CSharp.API.Tools/4.0.1-dev.20261209.3": "bep23V+NxatQWsnDuAmA7+GoYUAAaytQQdKVTyG/jttMSPBC6OrJzbbQJ96SCR9Bhz6mPNpiMeGAE8t4vt2yCA=="
+      },
+      "managedDllSha256": {
+        "JYPPX.Shared.dll": "4dabf8845f67b94aeef54d94c3865cc50637e7ee353646faf6a832dc474fdde8",
+        "Yolo26.LinuxPackageConsumer.dll": "d04dc74465695aa6e234d51c6e06e1df4e2b9a29d2ee3c68ec5649b21bfc8390",
+        "JYPPX.CudaSharp.dll": "a9251173243e63dd336062beab9c2de68b12c07bfe7dc80a16b440b1748286ed",
+        "JYPPX.TensorRtSharp.dll": "796316b2332fb1f23d932e05d2a0ebd0394f567e0db743afbe5d7cf151aa8843",
+        "JYPPX.TensorRtSharp.Tools.dll": "7a27d5e079aaee8e9d6da151365dea3ca7abd0b4578c34c286565322c3be7c9e"
+      },
+      "rawSourceConsumer": false
+    }
+  ],
+  "networkInterfaces": [
+    "lo"
+  ],
+  "runtimeValidated": false,
+  "packages": [
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261209.3.nupkg",
+      "bytes": 15905415,
+      "sha256": "d367b5c89c79196a4a8c145ce78473a0b6a95b202f1b8e42fc3bfc0420f7eb26"
+    },
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1-dev.20261209.3.nupkg",
+      "bytes": 558826,
+      "sha256": "488337800dec19bbf061094af7160759e56f2a4e9abe3f02dc10a9fa419b0653"
+    },
+    {
+      "name": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261209.3.nupkg",
+      "bytes": 271216,
+      "sha256": "9a478bddcf072e41b34527f8f79e9e0575dc8b4ffaaabaf8d8aedac96cffc2d5"
+    }
+  ],
+  "releaseGatesPromoted": false
+}

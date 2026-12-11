@@ -1,0 +1,176 @@
+{
+  "schemaVersion": 3,
+  "workPackage": "WP9",
+  "recordedAtUtc": "2026-12-09T12:56:04.489394+00:00",
+  "status": "passed-for-recorded-current-candidate-core-and-detect-workloads",
+  "runtimeEvidenceVersion": "4.0.1-dev.20261209.10",
+  "latestRuntimeCodeCandidate": "4.0.1-dev.20261209.10",
+  "isNewRuntimeExecution": true,
+  "fullWp9RequirementSatisfiedForRecordedEnvironment": true,
+  "networkEvidence": {
+    "positiveConsumerInterfaces": [
+      "lo"
+    ],
+    "positiveConsumerNetwork": "none",
+    "negativeDeploymentNetwork": "none",
+    "readOnlyContainerRoot": true,
+    "allPersistentTaskArtifacts": "E drive bind mounts"
+  },
+  "packageConsumers": {
+    "corePackages": 2,
+    "toolsPackages": 3,
+    "projectReferences": false,
+    "startedWithEmptyPackageCaches": true,
+    "sources": [
+      "/work/candidate10/feed"
+    ],
+    "isolationReportIsBuildMetadataOnly": true,
+    "runtimeProofIsSeparatelyLinked": true
+  },
+  "numeric": {
+    "status": "passed",
+    "model": "named-left-right-sum-difference-add-sub",
+    "shapeSequence": [
+      1,
+      2,
+      8,
+      1
+    ],
+    "allElementsExact": true,
+    "toolsDependency": false
+  },
+  "tools": {
+    "task": "official-yolo26n-detect",
+    "inputContract": "UInt8 NHWC decoded pixels",
+    "tf32": false,
+    "referenceFixtures": 9,
+    "references": [
+      "ONNX Runtime",
+      "direct frozen Ultralytics 8.4.120 .pt"
+    ],
+    "coldBuild": "passed",
+    "secondProcessVerifiedHit": "passed",
+    "corruptReadOnlyUnchanged": "passed",
+    "fingerprintReadOnlyUnchanged": "passed",
+    "corruptReadWriteRebuild": "passed",
+    "retiredDirectoriesAfterRebuild": 0,
+    "additionalRecordedMatrices": "Seven tasks, 63 cases per mode; default FP32 and explicit mixed FP16 passed"
+  },
+  "dependencyFaults": [
+    "NativeBridgeUnavailable",
+    "BridgeAbiMismatch",
+    "VendorRuntimeUnavailable"
+  ],
+  "dependencyFaultScope": "Copied sealed negative deployments; separate from positive PackageReference consumption",
+  "actualEnvironment": {
+    "os": "Ubuntu 22.04.5 LTS",
+    "framework": ".NET 8.0.34",
+    "sdk": "8.0.428",
+    "tensorRt": "10.11.0.33",
+    "cudaRuntime": "12.9.79",
+    "gpu": "RTX 3060 Laptop 6 GiB",
+    "driver": "576.02",
+    "localBridgePackageIdIncludesUbuntu2404": false,
+    "bridgePackageDistro": "ubuntu22.04",
+    "ubuntu2404RunClaimed": false
+  },
+  "tf32": {
+    "independentEvidence": "tf32-audit-10/precision-matrix-summary.json",
+    "status": "failed-accuracy-on-both-recorded-platforms",
+    "notPartOfPassedFp32OfflineCohort": true,
+    "override0PassingResultIsNotEnabledTf32Qualification": true
+  },
+  "historicalReports": [
+    {
+      "path": "offline-candidate-8/wp9-report-original.json",
+      "sha256": "8ceba454a1d0546e26576033b32ba6a0c89aefbc69d515b9dd885c715c9cdbaa",
+      "runtimeEvidenceVersion": "4.0.1-dev.20261209.8"
+    },
+    {
+      "path": "offline-candidate-8/historical-candidate5-index.json",
+      "sha256": "0e34f50e9000910037bcf9027a5b2f957e01902d24d13d4ce8f79b96e6ea050d",
+      "runtimeEvidenceVersion": "4.0.1-dev.20261209.5"
+    }
+  ],
+  "evidence": [
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-gpu-container-attestation.json",
+      "sha256": "a6dc4c9ac50429f986d799cb7f7c57b116f232493458d27b42e00c0ad2c23df7"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-fingerprint-container-attestation.json",
+      "sha256": "7ab8d8b9eaa440a63f56a3a5f6de606e4f02a63d40dc03c369dff5941d522685"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-consumer-preparation.json",
+      "sha256": "5c31df78914d4c414d41d1b62ce1f7e3e6a619a3bce419bfdef3d34a9500cd16"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/package-provenance-audit.json",
+      "sha256": "ca790cecc7df1fed1a96ac7770ba814dd575f653f011ca1bde08a0377899141b"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/reference-provenance-audit.json",
+      "sha256": "9c60f8f931ecb9b464af50c998611b79c300fdf6cb3a74ed7485d47ad3ec4fb1"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-core-numeric.json",
+      "sha256": "ae2bb91da8ac2cd32e7edc129ba12194bd673468cc238d1bbd6ef1e82cadf0a5"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-core-diagnostic-probe.json",
+      "sha256": "65f574828b320dd00423cd6b8906bac89453771226cec7d6352d95869ba542c2"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-package-static.trx",
+      "sha256": "c84e15ee286b76fa8b98bc9ff8459c52f40c0fd436acbbadf52e42656ba4ec44"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-fp32-seven.json",
+      "sha256": "c8f6e41c7ced297ea45cc3f9f5de37904d578c33f23275ead1ed22d363177402"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-tf32-seven.json",
+      "sha256": "6ac148517bd2a63a4bc00842ccd980b3b7edff7fa01e9836bc4da6db5997c961"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-fp16-seven.json",
+      "sha256": "8cf9e6e08ead2dbfbf44ef5816dbee1e5050ca44592feb0d8dbab61d709ced2f"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-nvidia-override-timing-rejection.json",
+      "sha256": "be67013a9d841c7577fcdc17043591a68528ac46413003a089f307484d76a095"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-override0-first.json",
+      "sha256": "c96448b43ec97bc47c828bb54f8637798ba1fb30aec6f7409bdb69ed58bd9bbb"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-override0-second.json",
+      "sha256": "211ed02275032809c5b0eabc64f66f1ae51f971a8788491aae52ef6b7660c267"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-detect-independent-fp32-hit.json",
+      "sha256": "70aa52b1a2b54145ae9211e72bbd2441172e50982712197ddbe176f0d5127288"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-detect-fp32-corrupt-readonly.json",
+      "sha256": "05bf89b199e129e893c68ffb78ef4fe198db9a2e88d2677ebba5d5d6480e0585"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-detect-fp32-repair.json",
+      "sha256": "4e7d36790497c53b94bc329c38acecdea85c28500dfc9bf25926a15af030de9c"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-detect-fp32-fingerprint-readonly.json",
+      "sha256": "df5b7c23446f462e1f0e354c4ec9b2adb434661a3f354bb0e57f97ada3f1efc5"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tf32-audit-10/linux-negative-diagnostics-summary.json",
+      "sha256": "9cc26dc7805c7315f2232fcab8bac888368ca401f4910d0e903f1122c2fc38b8"
+    }
+  ],
+  "releaseGatesPromoted": false,
+  "canCreateReleaseTag": false,
+  "formalPackagesPublished": false
+}

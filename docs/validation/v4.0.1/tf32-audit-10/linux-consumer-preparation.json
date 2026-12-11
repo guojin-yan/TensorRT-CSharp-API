@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "actualLinuxDistro": "Ubuntu 22.04.5 LTS",
+  "bridgePackageId": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt10.11.cuda12.9.cudnn9.22.Bridge",
+  "version": "4.0.1-dev.20261209.10",
+  "bridgeSha256": "32d4f6390d41c3c10b250ccc03dd5360e9ac10e04010ee10d7e193ac054bd4b2",
+  "nativeSourceUnchangedSinceCompilation": true,
+  "vendorRuntimeBundled": false,
+  "sourceProjectReferences": false,
+  "runtimeValidated": false,
+  "source": "Local development Bridge built from project native sources, external NVIDIA runtime installed in E mount"
+}

@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T05:49:14.7277345+00:00",
+  "ownerVerified": true,
+  "reason": "Builds completed and complete runnable outputs already copied to isolated consumers",
+  "records": [
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\consumer-packages-tools",
+      "removedFiles": 111,
+      "removedBytes": 114443203.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\yolovision-packages",
+      "removedFiles": 198,
+      "removedBytes": 260221341.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\opencv-feed",
+      "removedFiles": 2,
+      "removedBytes": 32372291.0,
+      "removed": true
+    }
+  ],
+  "runtimeDllsAndNativeOutputsPreserved": true,
+  "noNewTemporaryLocationsCreated": true
+}

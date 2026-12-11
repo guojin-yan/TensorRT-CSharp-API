@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\Ultralytics",
+  "file": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\Ultralytics\\settings.json",
+  "bytes": 519,
+  "sha256": "66fd0b5e2743efa48cc4de36368fff03bbc496851414382d1bc552c4e57486b1",
+  "createdAtUtc": "2026-12-09T09:51:40.3148072Z",
+  "absentFromInitialGitStatus": true,
+  "contentsAreGeneratedUpstreamSettings": true,
+  "linkCount": 0,
+  "reason": "Reference helpers imported upstream before their configured root existed, causing a current-directory fallback",
+  "removalApprovedByTaskScope": true
+}

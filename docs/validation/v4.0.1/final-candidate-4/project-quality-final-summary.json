@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T11:52:51.6021914+08:00",
+  "total": 2359,
+  "passed": 2357,
+  "failed": 0,
+  "skipped": 2,
+  "trx": "project-quality-final.trx",
+  "trxSha256": "d7ee11ca18ebdd418ddd4cdfe17965e8f40992eda4b64ff302800c0628c4291c",
+  "scope": "current source CPU ProjectQuality suite; opt-in native GPU tests remain separately scoped",
+  "junction": {
+    "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\.codex-v401-quality-final4",
+    "target": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4\\quality-final",
+    "ownerVerified": true,
+    "typeVerified": "Junction",
+    "linkRemoved": true,
+    "targetPreserved": true
+  },
+  "releaseGatesPromoted": false,
+  "skippedTests": [
+    "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.ReadbackRejectsOldGenerationsShortDestinationsAndReadsAfterDetach",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.AllocationD2HCompletionAndDetachFailuresPreserveOwnershipUntilRetry"
+  ],
+  "skippedCountSource": "Individual UnitTestResult NotExecuted outcomes; VSTest Counters.notExecuted reports zero while total-executed is two"
+}

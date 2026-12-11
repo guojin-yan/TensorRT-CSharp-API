@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T02:13:08.5932367+00:00",
+  "status": "passed",
+  "records": [
+    {
+      "check": "input-stride-length-enum-device-capacity-disposed",
+      "status": "passed",
+      "negativeCases": 6
+    },
+    {
+      "check": "actual-foreign-cuda-context",
+      "status": "passed",
+      "sessionMemoryStreamRejected": true,
+      "physicalOtherGpu": "pending-single-gpu"
+    },
+    {
+      "check": "input-host-device-budgets-before-enqueue",
+      "status": "passed",
+      "negativeCases": 3
+    },
+    {
+      "check": "actual-blocked-gpu-run",
+      "status": "passed",
+      "concurrentRunRejected": true,
+      "callerWrappersDisposedDuringRun": true,
+      "disposeWaitedForCompletion": true,
+      "liveOutputBytesAfterDispose": 0
+    }
+  ],
+  "failure": null,
+  "releaseGatesPromoted": false
+}

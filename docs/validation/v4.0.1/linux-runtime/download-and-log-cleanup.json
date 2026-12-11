@@ -1,0 +1,10 @@
+{
+  "recordedAtUtc": "2026-12-08T09:58:11.3716510+00:00",
+  "taskOwnerVerified": true,
+  "completedBuildDirectoryRemoved": true,
+  "installedWheelDownloadsRemoved": true,
+  "topLevelCompletedLogCount": 44,
+  "activePrecisionLogPreserved": true,
+  "nativeDiagnosticRetained": "yolo26-precision-explicit/build-diagnostic.txt",
+  "releaseGatesPromoted": false
+}

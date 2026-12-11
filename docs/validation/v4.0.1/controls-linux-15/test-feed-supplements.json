@@ -1,0 +1,668 @@
+{
+  "schemaVersion": 1,
+  "rounds": [
+    {
+      "recordedAtUtc": "2026-12-10T10:38:17.007773+00:00",
+      "sourceCacheReadOnly": true,
+      "originalRestoreLogSha256": "c6188670ab1555cdac87016014e25386a3e863e1921c8e3acfb430a9b8a258c0",
+      "originalErrors": [
+        "  Determining projects to restore...",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Collections.Immutable. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package Microsoft.Win32.Primitives. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.AppContext. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Collections. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Collections.Concurrent. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Console. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Diagnostics.Debug. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Diagnostics.Tools. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Diagnostics.Tracing. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Globalization. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Globalization.Calendars. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.IO. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.IO.Compression. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.IO.Compression.ZipFile. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.IO.FileSystem. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.IO.FileSystem.Primitives. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Linq. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Linq.Expressions. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Net.Http. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Net.Primitives. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Net.Sockets. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.ObjectModel. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Reflection. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Reflection.Extensions. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Reflection.Primitives. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Resources.ResourceManager. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Runtime. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Runtime.Extensions. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Runtime.Handles. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Runtime.InteropServices. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Runtime.InteropServices.RuntimeInformation. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Runtime.Numerics. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Security.Cryptography.Algorithms. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Security.Cryptography.Encoding. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Security.Cryptography.Primitives. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Security.Cryptography.X509Certificates. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Text.Encoding. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Text.Encoding.Extensions. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Text.RegularExpressions. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Threading. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Threading.Tasks. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Threading.Timer. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Xml.ReaderWriter. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Xml.XDocument. No packages exist with this id in source(s): local",
+        "  Failed to restore /work/focused-tests/Focused.csproj (in 13.99 sec)."
+      ],
+      "missingPackages": [
+        "Microsoft.Win32.Primitives",
+        "System.AppContext",
+        "System.Collections",
+        "System.Collections.Concurrent",
+        "System.Collections.Immutable",
+        "System.Console",
+        "System.Diagnostics.Debug",
+        "System.Diagnostics.Tools",
+        "System.Diagnostics.Tracing",
+        "System.Globalization",
+        "System.Globalization.Calendars",
+        "System.IO",
+        "System.IO.Compression",
+        "System.IO.Compression.ZipFile",
+        "System.IO.FileSystem",
+        "System.IO.FileSystem.Primitives",
+        "System.Linq",
+        "System.Linq.Expressions",
+        "System.Net.Http",
+        "System.Net.Primitives",
+        "System.Net.Sockets",
+        "System.ObjectModel",
+        "System.Reflection",
+        "System.Reflection.Extensions",
+        "System.Reflection.Primitives",
+        "System.Resources.ResourceManager",
+        "System.Runtime",
+        "System.Runtime.Extensions",
+        "System.Runtime.Handles",
+        "System.Runtime.InteropServices",
+        "System.Runtime.InteropServices.RuntimeInformation",
+        "System.Runtime.Numerics",
+        "System.Security.Cryptography.Algorithms",
+        "System.Security.Cryptography.Encoding",
+        "System.Security.Cryptography.Primitives",
+        "System.Security.Cryptography.X509Certificates",
+        "System.Text.Encoding",
+        "System.Text.Encoding.Extensions",
+        "System.Text.RegularExpressions",
+        "System.Threading",
+        "System.Threading.Tasks",
+        "System.Threading.Timer",
+        "System.Xml.ReaderWriter",
+        "System.Xml.XDocument"
+      ],
+      "copiedArchives": [
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\microsoft.win32.primitives\\4.3.0\\microsoft.win32.primitives.4.3.0.nupkg",
+          "file": "microsoft.win32.primitives.4.3.0.nupkg",
+          "sha256": "98134398f5cd4d6e785cb9cf014c0146f90839114ceff8f40f42364b240f0c48",
+          "bytes": 63333
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.appcontext\\4.3.0\\system.appcontext.4.3.0.nupkg",
+          "file": "system.appcontext.4.3.0.nupkg",
+          "sha256": "ca0f792cd40ec05940d6d5b15dd42457226a4f8027a0373e0029ab36fcc68998",
+          "bytes": 147030
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.collections\\4.3.0\\system.collections.4.3.0.nupkg",
+          "file": "system.collections.4.3.0.nupkg",
+          "sha256": "69f63b554b43eb0ff9998aab71ef2442bbc321f4b61970c834387bdc88f124a7",
+          "bytes": 810001
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.collections.concurrent\\4.3.0\\system.collections.concurrent.4.3.0.nupkg",
+          "file": "system.collections.concurrent.4.3.0.nupkg",
+          "sha256": "28c6390df2670de22c6b5dc3a6abf237c36445e644300167966360955a052172",
+          "bytes": 502676
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.collections.immutable\\1.5.0\\system.collections.immutable.1.5.0.nupkg",
+          "file": "system.collections.immutable.1.5.0.nupkg",
+          "sha256": "0658aa6252fd9ed6cc5e8e5decd52b297c1837e3ea772a83212e5ba78a95afb4",
+          "bytes": 804405
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.collections.immutable\\5.0.0\\system.collections.immutable.5.0.0.nupkg",
+          "file": "system.collections.immutable.5.0.0.nupkg",
+          "sha256": "19dc122232cc334b957c4e7a55448b54d8295b407ffe809e4858fcfe14a56ccf",
+          "bytes": 623075
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.collections.immutable\\8.0.0\\system.collections.immutable.8.0.0.nupkg",
+          "file": "system.collections.immutable.8.0.0.nupkg",
+          "sha256": "17b3958ca370a6a6d487c95389d6ea256622e3bea7b2af67fba934f90551a37c",
+          "bytes": 787241
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.console\\4.3.0\\system.console.4.3.0.nupkg",
+          "file": "system.console.4.3.0.nupkg",
+          "sha256": "5e1dcf3c166bd290db0da2bc0041db746cfb78f2ba622d59c91588d4933a99ba",
+          "bytes": 102397
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.diagnostics.debug\\4.3.0\\system.diagnostics.debug.4.3.0.nupkg",
+          "file": "system.diagnostics.debug.4.3.0.nupkg",
+          "sha256": "7e403bf528cf6d27a211cadb6d4b1bef4bbd07bc2a6ec74cf6cd4b9e82a3d203",
+          "bytes": 149774
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.diagnostics.tools\\4.3.0\\system.diagnostics.tools.4.3.0.nupkg",
+          "file": "system.diagnostics.tools.4.3.0.nupkg",
+          "sha256": "8153afd522ba0297b415084256534e77d72f40a06f331457f4ad093d58bcc346",
+          "bytes": 67227
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.diagnostics.tracing\\4.3.0\\system.diagnostics.tracing.4.3.0.nupkg",
+          "file": "system.diagnostics.tracing.4.3.0.nupkg",
+          "sha256": "8421136691c719584f62f6f80b47e1e33b3ef33bf818fa22c5a8242d98e96bd4",
+          "bytes": 581864
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.globalization\\4.3.0\\system.globalization.4.3.0.nupkg",
+          "file": "system.globalization.4.3.0.nupkg",
+          "sha256": "71a2f4a51985484b1aa1e65e58de414d0b46ac0b5a40fc058bc60e64f646e6b2",
+          "bytes": 589136
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.globalization.calendars\\4.3.0\\system.globalization.calendars.4.3.0.nupkg",
+          "file": "system.globalization.calendars.4.3.0.nupkg",
+          "sha256": "b8d383d043951609d2d9f30abcc884b48f5a3b0d34f8f7f2fc7faab9c01094f7",
+          "bytes": 177689
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.io\\4.3.0\\system.io.4.3.0.nupkg",
+          "file": "system.io.4.3.0.nupkg",
+          "sha256": "aeeca74077a414fe703eb0e257284d891217799fc8f4da632b9a54f873c38916",
+          "bytes": 703652
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.io.compression\\4.3.0\\system.io.compression.4.3.0.nupkg",
+          "file": "system.io.compression.4.3.0.nupkg",
+          "sha256": "7f93eb4254208f95e3d999c7c575bc5e23a2bda06f7ea0daa3d49be805629f20",
+          "bytes": 485197
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.io.compression.zipfile\\4.3.0\\system.io.compression.zipfile.4.3.0.nupkg",
+          "file": "system.io.compression.zipfile.4.3.0.nupkg",
+          "sha256": "59097e2605acf8669131e89a8531546eb8655c81daa737294c55db46f02dbefb",
+          "bytes": 113746
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.io.filesystem\\4.3.0\\system.io.filesystem.4.3.0.nupkg",
+          "file": "system.io.filesystem.4.3.0.nupkg",
+          "sha256": "bcd2189ef95acae563d167d17d82a90eb843a6d961a75a4df026269557764d7c",
+          "bytes": 274316
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.io.filesystem.primitives\\4.3.0\\system.io.filesystem.primitives.4.3.0.nupkg",
+          "file": "system.io.filesystem.primitives.4.3.0.nupkg",
+          "sha256": "2cc9df83c5706afb3d70c9eaf67347f085ad02d49f934fc5cb8b3846df6bd648",
+          "bytes": 94996
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.linq\\4.3.0\\system.linq.4.3.0.nupkg",
+          "file": "system.linq.4.3.0.nupkg",
+          "sha256": "479ba248bde5e9add7ad74922fa8f3faafcf732550cc4001ca2b9764d4aa0ff0",
+          "bytes": 512550
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.linq.expressions\\4.3.0\\system.linq.expressions.4.3.0.nupkg",
+          "file": "system.linq.expressions.4.3.0.nupkg",
+          "sha256": "fb7a6f85963bae2a7c1c26df7542f38e50bd14f645a58a10c6191cb859b6c24f",
+          "bytes": 1928029
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.net.http\\4.3.0\\system.net.http.4.3.0.nupkg",
+          "file": "system.net.http.4.3.0.nupkg",
+          "sha256": "528041ed63c3a760677bf7f0c4a1749c4f20ac9e85cd3317753fe37eca618fc4",
+          "bytes": 1371903
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.net.primitives\\4.3.0\\system.net.primitives.4.3.0.nupkg",
+          "file": "system.net.primitives.4.3.0.nupkg",
+          "sha256": "318ed9eaf3ad14c6c429a2d6f6739265e023716a700ad74eeff5b59a41990731",
+          "bytes": 769347
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.net.sockets\\4.3.0\\system.net.sockets.4.3.0.nupkg",
+          "file": "system.net.sockets.4.3.0.nupkg",
+          "sha256": "8a5eddaf9553fd058383fd1cba1fb812cdaef0b63fffeaaa898f416666314aeb",
+          "bytes": 135695
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.objectmodel\\4.3.0\\system.objectmodel.4.3.0.nupkg",
+          "file": "system.objectmodel.4.3.0.nupkg",
+          "sha256": "82d9919163f62b0af79c7b43874c98b5c7b7f33d70ac6cdbe9f8e6e2ff3037a4",
+          "bytes": 321655
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.reflection\\4.3.0\\system.reflection.4.3.0.nupkg",
+          "file": "system.reflection.4.3.0.nupkg",
+          "sha256": "35049946964bbed3d60e5be6308746c5c56ec949f0f76654468d215ec12c8576",
+          "bytes": 700821
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.reflection.extensions\\4.3.0\\system.reflection.extensions.4.3.0.nupkg",
+          "file": "system.reflection.extensions.4.3.0.nupkg",
+          "sha256": "98c38263351e9e3778ad621fabbcc85fd3c5624fdd694c85d00f25d616f27409",
+          "bytes": 99740
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.reflection.primitives\\4.3.0\\system.reflection.primitives.4.3.0.nupkg",
+          "file": "system.reflection.primitives.4.3.0.nupkg",
+          "sha256": "e68830581e2f9504e5de38e4d718e7886da8cdb1488d94cbf6e834bac650b813",
+          "bytes": 281679
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.resources.resourcemanager\\4.3.0\\system.resources.resourcemanager.4.3.0.nupkg",
+          "file": "system.resources.resourcemanager.4.3.0.nupkg",
+          "sha256": "89d88e0fddf16dbadbc304a70f898e440f51622fc3fd4e3c79152c9ff5a7586a",
+          "bytes": 85908
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.runtime\\4.3.0\\system.runtime.4.3.0.nupkg",
+          "file": "system.runtime.4.3.0.nupkg",
+          "sha256": "e75f35dd65e9048b2e03a7d4b44e57691423716750dbf966128909b7deeed118",
+          "bytes": 7263712
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.runtime.extensions\\4.3.0\\system.runtime.extensions.4.3.0.nupkg",
+          "file": "system.runtime.extensions.4.3.0.nupkg",
+          "sha256": "c0b0c79a8cebf38bf55b6cd8096631c63d0547424360749545a46e0e6d1b77fa",
+          "bytes": 1060357
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.runtime.handles\\4.3.0\\system.runtime.handles.4.3.0.nupkg",
+          "file": "system.runtime.handles.4.3.0.nupkg",
+          "sha256": "289e5a5e81a9079e98ebe89ea4191da71fc07da243022b71e2fae42ea47b826b",
+          "bytes": 54854
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.runtime.interopservices\\4.3.0\\system.runtime.interopservices.4.3.0.nupkg",
+          "file": "system.runtime.interopservices.4.3.0.nupkg",
+          "sha256": "f2c0c7f965097c247eedee277e97ed8fffa5b2d122662c56501b9e476ce61e02",
+          "bytes": 2597020
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.runtime.interopservices.runtimeinformation\\4.0.0\\system.runtime.interopservices.runtimeinformation.4.0.0.nupkg",
+          "file": "system.runtime.interopservices.runtimeinformation.4.0.0.nupkg",
+          "sha256": "e63e776a66fbe80dd23e21370749654f65cfc74e7cf82804ece5cbe1b2da953e",
+          "bytes": 165972
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.runtime.interopservices.runtimeinformation\\4.3.0\\system.runtime.interopservices.runtimeinformation.4.3.0.nupkg",
+          "file": "system.runtime.interopservices.runtimeinformation.4.3.0.nupkg",
+          "sha256": "318a65ebf6720ba8639b359121efa20e895d38c5b599f6f05ec76e0275c82860",
+          "bytes": 179546
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.runtime.numerics\\4.3.0\\system.runtime.numerics.4.3.0.nupkg",
+          "file": "system.runtime.numerics.4.3.0.nupkg",
+          "sha256": "3f98c70a031b80531888e36fce668a15e3aa7002033eefd4f1b395acd3d82aa7",
+          "bytes": 283763
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.security.cryptography.algorithms\\4.3.0\\system.security.cryptography.algorithms.4.3.0.nupkg",
+          "file": "system.security.cryptography.algorithms.4.3.0.nupkg",
+          "sha256": "b4026f35295ccd8049dc4776e007b6edae79b6afe7e03ddfb9b35077070a580f",
+          "bytes": 402204
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.security.cryptography.encoding\\4.3.0\\system.security.cryptography.encoding.4.3.0.nupkg",
+          "file": "system.security.cryptography.encoding.4.3.0.nupkg",
+          "sha256": "62e81ef3d37a33e35c6e572f5cc7b21d9ea46437f006fdcb3cc0e217c1e126cb",
+          "bytes": 144382
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.security.cryptography.primitives\\4.3.0\\system.security.cryptography.primitives.4.3.0.nupkg",
+          "file": "system.security.cryptography.primitives.4.3.0.nupkg",
+          "sha256": "7e7162ec1dd29d58f96be05b8179db8e718dbd6ac2114e87a7fc23b235b3df5f",
+          "bytes": 81382
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.security.cryptography.x509certificates\\4.3.0\\system.security.cryptography.x509certificates.4.3.0.nupkg",
+          "file": "system.security.cryptography.x509certificates.4.3.0.nupkg",
+          "sha256": "306dd5fe8c03876ef718250fb061ab68dc1a56973276ea65dc4b4f5e3e93546d",
+          "bytes": 706727
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.text.encoding\\4.3.0\\system.text.encoding.4.3.0.nupkg",
+          "file": "system.text.encoding.4.3.0.nupkg",
+          "sha256": "19cb475462d901afebaa404d86c0469ec89674acafe950ee6d8a4692e3a404b8",
+          "bytes": 327281
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.text.encoding.extensions\\4.3.0\\system.text.encoding.extensions.4.3.0.nupkg",
+          "file": "system.text.encoding.extensions.4.3.0.nupkg",
+          "sha256": "bee7c75e0f1000ac4796e8cf1c772bb46c00a859ac083e872a37c30221f20187",
+          "bytes": 244195
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.text.regularexpressions\\4.3.0\\system.text.regularexpressions.4.3.0.nupkg",
+          "file": "system.text.regularexpressions.4.3.0.nupkg",
+          "sha256": "54b0a4d43d6470ddb06c07b777461033f3ea0ac3c73aeaa5058d72776628f8ad",
+          "bytes": 530523
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.threading\\4.3.0\\system.threading.4.3.0.nupkg",
+          "file": "system.threading.4.3.0.nupkg",
+          "sha256": "643437751e29cd5c266aa060e2169c65a55e9d0ff7c8017fb95ec15d95e38967",
+          "bytes": 708088
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.threading.tasks\\4.3.0\\system.threading.tasks.4.3.0.nupkg",
+          "file": "system.threading.tasks.4.3.0.nupkg",
+          "sha256": "679ad77c9d445e9dc6df620a646899ea4a0c8d1bb49fc0b5346af0a5d21e9f8c",
+          "bytes": 840017
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.threading.timer\\4.3.0\\system.threading.timer.4.3.0.nupkg",
+          "file": "system.threading.timer.4.3.0.nupkg",
+          "sha256": "a6686c96685084fdf64d66c1ce82132d9e01a0e441a98936e4e59baeed38a7db",
+          "bytes": 77054
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.xml.readerwriter\\4.3.0\\system.xml.readerwriter.4.3.0.nupkg",
+          "file": "system.xml.readerwriter.4.3.0.nupkg",
+          "sha256": "410f0a814d25bb817952787e4db79c84efffcda00667831f82f5bbd829f58730",
+          "bytes": 1388897
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.xml.xdocument\\4.3.0\\system.xml.xdocument.4.3.0.nupkg",
+          "file": "system.xml.xdocument.4.3.0.nupkg",
+          "sha256": "ad6b5d72672e12534e4b309e85f9722b01e40d1a623a1249b3c09e4349750822",
+          "bytes": 591350
+        }
+      ]
+    },
+    {
+      "recordedAtUtc": "2026-12-10T10:39:15.505997+00:00",
+      "sourceCacheReadOnly": true,
+      "originalRestoreLogSha256": "1a71b41edc6278da09b4c31e69b1da8d2d3e0505e8dbed087ed20a21f83f9535",
+      "originalErrors": [
+        "  Determining projects to restore...",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package Microsoft.NETCore.Targets. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.native.System. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.native.System.IO.Compression. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Buffers. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Reflection.Emit. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Reflection.Emit.ILGeneration. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Reflection.Emit.Lightweight. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Reflection.TypeExtensions. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.native.System.Net.Http. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.native.System.Security.Cryptography.OpenSsl. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Diagnostics.DiagnosticSource. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Globalization.Extensions. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Security.Cryptography.OpenSsl. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.native.System.Security.Cryptography.Apple. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Security.Cryptography.Cng. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Security.Cryptography.Csp. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package System.Threading.Tasks.Extensions. No packages exist with this id in source(s): local",
+        "  Failed to restore /work/focused-tests/Focused.csproj (in 45.13 sec)."
+      ],
+      "missingPackages": [
+        "Microsoft.NETCore.Targets",
+        "System.Buffers",
+        "System.Diagnostics.DiagnosticSource",
+        "System.Globalization.Extensions",
+        "System.Reflection.Emit",
+        "System.Reflection.Emit.ILGeneration",
+        "System.Reflection.Emit.Lightweight",
+        "System.Reflection.TypeExtensions",
+        "System.Security.Cryptography.Cng",
+        "System.Security.Cryptography.Csp",
+        "System.Security.Cryptography.OpenSsl",
+        "System.Threading.Tasks.Extensions",
+        "runtime.native.System",
+        "runtime.native.System.IO.Compression",
+        "runtime.native.System.Net.Http",
+        "runtime.native.System.Security.Cryptography.Apple",
+        "runtime.native.System.Security.Cryptography.OpenSsl"
+      ],
+      "copiedArchives": [
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\microsoft.netcore.targets\\1.1.0\\microsoft.netcore.targets.1.1.0.nupkg",
+          "file": "microsoft.netcore.targets.1.1.0.nupkg",
+          "sha256": "d00a90da0312f22365624ac3f81c6d220edc5cc9ebf71647b4a02e3786e37da4",
+          "bytes": 18162
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.buffers\\4.3.0\\system.buffers.4.3.0.nupkg",
+          "file": "system.buffers.4.3.0.nupkg",
+          "sha256": "5ea6566f829dd38f7ad21e14f6c7a2be32ac78603f60422976995f1d81d0f639",
+          "bytes": 35171
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.buffers\\4.5.1\\system.buffers.4.5.1.nupkg",
+          "file": "system.buffers.4.5.1.nupkg",
+          "sha256": "c30b3dd2c7e2f4cee4b823d692fd42118309b42ab1f5007f923d329a5b0d6b12",
+          "bytes": 93737
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.diagnostics.diagnosticsource\\4.3.0\\system.diagnostics.diagnosticsource.4.3.0.nupkg",
+          "file": "system.diagnostics.diagnosticsource.4.3.0.nupkg",
+          "sha256": "3852516f4ca07a9d19df20c12f002033f4e47ece09083b6c361c031fd71dd57c",
+          "bytes": 120125
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.globalization.extensions\\4.3.0\\system.globalization.extensions.4.3.0.nupkg",
+          "file": "system.globalization.extensions.4.3.0.nupkg",
+          "sha256": "9a6256036ed3d06455b853fdfec8fee13ad1e06256af33489363c3adbafb4509",
+          "bytes": 142949
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.reflection.emit\\4.3.0\\system.reflection.emit.4.3.0.nupkg",
+          "file": "system.reflection.emit.4.3.0.nupkg",
+          "sha256": "e4b8640e6872d85912c6e95747e6ec4ed333754dd5cb2b99cecc69eff0f0c885",
+          "bytes": 219534
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.reflection.emit\\4.7.0\\system.reflection.emit.4.7.0.nupkg",
+          "file": "system.reflection.emit.4.7.0.nupkg",
+          "sha256": "170fc24910fec1a8c7d4ca9f292dd0fec22b507ec63782be17e0f1ebc50f3488",
+          "bytes": 406832
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.reflection.emit.ilgeneration\\4.3.0\\system.reflection.emit.ilgeneration.4.3.0.nupkg",
+          "file": "system.reflection.emit.ilgeneration.4.3.0.nupkg",
+          "sha256": "98a4649c41cd96ce20911c2b1208b7f41faf49a033fc6b772002ed4bdf313670",
+          "bytes": 124567
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.reflection.emit.lightweight\\4.3.0\\system.reflection.emit.lightweight.4.3.0.nupkg",
+          "file": "system.reflection.emit.lightweight.4.3.0.nupkg",
+          "sha256": "acac786bdc9929c6a39684991ebe02293549e958e1f799e2fb3b333f15a38762",
+          "bytes": 84426
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.reflection.emit.lightweight\\4.7.0\\system.reflection.emit.lightweight.4.7.0.nupkg",
+          "file": "system.reflection.emit.lightweight.4.7.0.nupkg",
+          "sha256": "5745b3fd45283481dd4c64bd7b54d1f3dbb9f33263a3fc0f516c3a55a5727255",
+          "bytes": 155693
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.reflection.typeextensions\\4.3.0\\system.reflection.typeextensions.4.3.0.nupkg",
+          "file": "system.reflection.typeextensions.4.3.0.nupkg",
+          "sha256": "e14e3f5cd4009dd7604081c826adcfd93f3484dd283dd536b827a086c0d35a78",
+          "bytes": 187842
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.security.cryptography.cng\\4.3.0\\system.security.cryptography.cng.4.3.0.nupkg",
+          "file": "system.security.cryptography.cng.4.3.0.nupkg",
+          "sha256": "bb5eefcbac0d86aa24f754ab54b9e8d8cd44ccb1d99ba54c71af39c5b54286cc",
+          "bytes": 290620
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.security.cryptography.csp\\4.3.0\\system.security.cryptography.csp.4.3.0.nupkg",
+          "file": "system.security.cryptography.csp.4.3.0.nupkg",
+          "sha256": "a1e7dd4d4fd9d8f594f6795ab7cba24431aafcf199a123d182430bd75a66bcf4",
+          "bytes": 117553
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.security.cryptography.openssl\\4.3.0\\system.security.cryptography.openssl.4.3.0.nupkg",
+          "file": "system.security.cryptography.openssl.4.3.0.nupkg",
+          "sha256": "0cbf83dac73626b422078a007148204c5c83f30dda2c48c97e877924f7be3b3e",
+          "bytes": 71949
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.threading.tasks.extensions\\4.3.0\\system.threading.tasks.extensions.4.3.0.nupkg",
+          "file": "system.threading.tasks.extensions.4.3.0.nupkg",
+          "sha256": "5f6850e63f9fc5c9a79bcf0b7bf9126af8e218e9a472e98119364a04bbe8acf7",
+          "bytes": 52499
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.threading.tasks.extensions\\4.5.2\\system.threading.tasks.extensions.4.5.2.nupkg",
+          "file": "system.threading.tasks.extensions.4.5.2.nupkg",
+          "sha256": "12a245f53a693074cabe947a7a6add03ad736a5316dc7c2b67b8fa067e1b06ea",
+          "bytes": 87298
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\system.threading.tasks.extensions\\4.5.4\\system.threading.tasks.extensions.4.5.4.nupkg",
+          "file": "system.threading.tasks.extensions.4.5.4.nupkg",
+          "sha256": "a304a963cc0796c5179f9c6b7d8022bbce3b2fa7c029eb6196f631f7b462d678",
+          "bytes": 89582
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.native.system\\4.3.0\\runtime.native.system.4.3.0.nupkg",
+          "file": "runtime.native.system.4.3.0.nupkg",
+          "sha256": "64165aa1d9e3bcb5c04d6a575da90581ccba3fe82386c8455e6825acbe710f96",
+          "bytes": 16854
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.native.system.io.compression\\4.3.0\\runtime.native.system.io.compression.4.3.0.nupkg",
+          "file": "runtime.native.system.io.compression.4.3.0.nupkg",
+          "sha256": "0d69d7b38be52a853a5b1c6f080ad326ea55eac5f78816d987c49ba9f1da71ef",
+          "bytes": 16918
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.native.system.net.http\\4.3.0\\runtime.native.system.net.http.4.3.0.nupkg",
+          "file": "runtime.native.system.net.http.4.3.0.nupkg",
+          "sha256": "739e7a3f285e470a588707818d27c8c04c991e701407c8d68a8c8a11ca7fd9d8",
+          "bytes": 16894
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.native.system.security.cryptography.apple\\4.3.0\\runtime.native.system.security.cryptography.apple.4.3.0.nupkg",
+          "file": "runtime.native.system.security.cryptography.apple.4.3.0.nupkg",
+          "sha256": "d88841bf48baa5370ecabf05148c9f3c469a087526259f036302d4c09fb9c1ac",
+          "bytes": 16967
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "file": "runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "sha256": "272d352a1b5c0a5db08cca59587f97ddf8477159fe4b296558563ccd6973ffa2",
+          "bytes": 17048
+        }
+      ]
+    },
+    {
+      "recordedAtUtc": "2026-12-10T10:40:23.650905+00:00",
+      "sourceCacheReadOnly": true,
+      "originalRestoreLogSha256": "26a82b3f740f8ba2bd10653228bd299da80af93f14002e44d6a9e6c468123ecf",
+      "originalErrors": [
+        "  Determining projects to restore...",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl. No packages exist with this id in source(s): local",
+        "/work/focused-tests/Focused.csproj : error NU1101: Unable to find package runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple. No packages exist with this id in source(s): local",
+        "  Failed to restore /work/focused-tests/Focused.csproj (in 9.98 sec)."
+      ],
+      "missingPackages": [
+        "runtime.debian.8-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "runtime.fedora.23-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "runtime.fedora.24-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "runtime.opensuse.13.2-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "runtime.opensuse.42.1-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.Apple",
+        "runtime.osx.10.10-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "runtime.rhel.7-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "runtime.ubuntu.14.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "runtime.ubuntu.16.04-x64.runtime.native.System.Security.Cryptography.OpenSsl",
+        "runtime.ubuntu.16.10-x64.runtime.native.System.Security.Cryptography.OpenSsl"
+      ],
+      "copiedArchives": [
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.debian.8-x64.runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.debian.8-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "file": "runtime.debian.8-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "sha256": "2d750f2d7dc3271b14d4f7775308ced4f3bd34cd9e94d1035debb632efef369b",
+          "bytes": 44390
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.fedora.23-x64.runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.fedora.23-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "file": "runtime.fedora.23-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "sha256": "a9e4aa69423cd3e96ac3930ae2f32998ed0265aaab99892dc29e8bfaf4006f42",
+          "bytes": 42827
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.fedora.24-x64.runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.fedora.24-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "file": "runtime.fedora.24-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "sha256": "4ab1ea4fdc2b081b3120b5ad68980629de8e766c66f3f321eca8740949195730",
+          "bytes": 42833
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.opensuse.13.2-x64.runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.opensuse.13.2-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "file": "runtime.opensuse.13.2-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "sha256": "c32bf4d20765a9ff1c93111d57b13e425f61248a0f726604bb27966f93b3de63",
+          "bytes": 44200
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.opensuse.42.1-x64.runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.opensuse.42.1-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "file": "runtime.opensuse.42.1-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "sha256": "ce2f9be2c085ac0f500624860c3ef13d5dbbaf78871a557df60a725548d199ce",
+          "bytes": 44118
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.osx.10.10-x64.runtime.native.system.security.cryptography.apple\\4.3.0\\runtime.osx.10.10-x64.runtime.native.system.security.cryptography.apple.4.3.0.nupkg",
+          "file": "runtime.osx.10.10-x64.runtime.native.system.security.cryptography.apple.4.3.0.nupkg",
+          "sha256": "b1eae477803b17a79c88f88f26d532272c73740b6ea4471621943d9e9b44cc83",
+          "bytes": 19581
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.osx.10.10-x64.runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.osx.10.10-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "file": "runtime.osx.10.10-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "sha256": "8326d053a98f81a595deb046d9d6c7ead4f7b41abc9a0cdedcf44e76cb969d7d",
+          "bytes": 37682
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.rhel.7-x64.runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.rhel.7-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "file": "runtime.rhel.7-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "sha256": "56c3fbd8656f7969c652f4bfbe33902efd54f341f62bc9d9e1f0c0988eb51e6e",
+          "bytes": 42668
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.ubuntu.14.04-x64.runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.ubuntu.14.04-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "file": "runtime.ubuntu.14.04-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "sha256": "e322866bf22b3422ae437cda0f320b74d3c3df66cd772eb1af981d2628321798",
+          "bytes": 43118
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.ubuntu.16.04-x64.runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.ubuntu.16.04-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "file": "runtime.ubuntu.16.04-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "sha256": "1e674986146c895a0e382714bc0c1d8e93118b2b92c1d72012fda3f61c62f997",
+          "bytes": 42901
+        },
+        {
+          "source": "C:\\Users\\guoji\\.nuget\\packages\\runtime.ubuntu.16.10-x64.runtime.native.system.security.cryptography.openssl\\4.3.0\\runtime.ubuntu.16.10-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "file": "runtime.ubuntu.16.10-x64.runtime.native.system.security.cryptography.openssl.4.3.0.nupkg",
+          "sha256": "a551542ae3cf231d1e7502a3cd1a27df32aaf338731c4ce4a3f95cd3557f8ddc",
+          "bytes": 42939
+        }
+      ]
+    }
+  ]
+}

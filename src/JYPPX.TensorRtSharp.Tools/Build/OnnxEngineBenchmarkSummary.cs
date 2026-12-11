@@ -9,8 +9,10 @@ using JYPPX.TensorRtSharp;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Summarizes bounded benchmark runs, warmup, stream configuration and measured samples.</summary>
 public sealed class OnnxEngineBenchmarkSummary
 {
+    /// <summary>Creates onnx engine benchmark summary from the supplied values.</summary>
     public OnnxEngineBenchmarkSummary(
         IReadOnlyList<float> timingSamplesMilliseconds,
         int? avgRunsRequested,
@@ -80,6 +82,7 @@ public sealed class OnnxEngineBenchmarkSummary
         MeasurementRoundsPerContext = measurementRoundsPerContext ?? Array.Empty<int>();
     }
 
+    /// <summary>Gets an empty record with no observed execution evidence.</summary>
     public static OnnxEngineBenchmarkSummary Empty { get; } = new OnnxEngineBenchmarkSummary(
         Array.Empty<float>(),
         avgRunsRequested: null,
@@ -97,36 +100,52 @@ public sealed class OnnxEngineBenchmarkSummary
         idleTimeMillisecondsApplied: 0,
         benchmarkBoundary: "benchmark-skipped; no runtime timing samples were produced.");
 
+    /// <summary>Gets raw benchmark timing samples in milliseconds.</summary>
     public IReadOnlyList<float> TimingSamplesMilliseconds { get; }
 
+    /// <summary>Gets timing sample count.</summary>
     public int TimingSampleCount => TimingSamplesMilliseconds.Count;
 
+    /// <summary>Gets averaged benchmark samples in milliseconds.</summary>
     public IReadOnlyList<float> AveragedTimingSamplesMilliseconds { get; }
 
+    /// <summary>Gets averaged timing sample count.</summary>
     public int AveragedTimingSampleCount => AveragedTimingSamplesMilliseconds.Count;
 
+    /// <summary>Gets the arithmetic mean of measured elapsed times in milliseconds.</summary>
     public float? AverageElapsedMilliseconds => TimingSampleCount == 0 ? null : TimingSamplesMilliseconds.Sum() / TimingSampleCount;
 
+    /// <summary>Gets the smallest measured elapsed time in milliseconds.</summary>
     public float? MinElapsedMilliseconds => TimingSampleCount == 0 ? null : TimingSamplesMilliseconds.Min();
 
+    /// <summary>Gets the largest measured elapsed time in milliseconds.</summary>
     public float? MaxElapsedMilliseconds => TimingSampleCount == 0 ? null : TimingSamplesMilliseconds.Max();
 
+    /// <summary>Gets avg runs requested.</summary>
     public int? AvgRunsRequested { get; }
 
+    /// <summary>Gets avg runs executed.</summary>
     public int AvgRunsExecuted { get; }
 
+    /// <summary>Gets percentile requested.</summary>
     public float? PercentileRequested { get; }
 
+    /// <summary>Gets the requested elapsed-time percentile in milliseconds, when measured.</summary>
     public float? PercentileElapsedMilliseconds { get; }
 
+    /// <summary>Gets threads requested.</summary>
     public int? ThreadsRequested { get; }
 
+    /// <summary>Gets threads executed.</summary>
     public int ThreadsExecuted { get; }
 
+    /// <summary>Gets no data transfers requested.</summary>
     public bool NoDataTransfersRequested { get; }
 
+    /// <summary>Gets no data transfers applied.</summary>
     public bool NoDataTransfersApplied { get; }
 
+    /// <summary>Gets use spin wait requested.</summary>
     public bool UseSpinWaitRequested { get; }
 
     /// <summary>Gets whether CUDA event polling was applied. 获取是否实际应用了 CUDA event 轮询。</summary>
@@ -141,43 +160,61 @@ public sealed class OnnxEngineBenchmarkSummary
     /// <summary>Gets the controlled CUDA graph fallback diagnostic. 获取 CUDA graph 受控回退诊断。</summary>
     public string UseCudaGraphFallbackReason { get; }
 
+    /// <summary>Gets sleep time milliseconds requested.</summary>
     public int? SleepTimeMillisecondsRequested { get; }
 
+    /// <summary>Gets sleep time milliseconds applied.</summary>
     public int SleepTimeMillisecondsApplied { get; }
 
+    /// <summary>Gets idle time milliseconds requested.</summary>
     public int? IdleTimeMillisecondsRequested { get; }
 
+    /// <summary>Gets idle time milliseconds applied.</summary>
     public int IdleTimeMillisecondsApplied { get; }
 
+    /// <summary>Gets benchmark boundary.</summary>
     public string BenchmarkBoundary { get; }
 
+    /// <summary>Gets iterations requested.</summary>
     public int IterationsRequested { get; }
 
+    /// <summary>Gets measurement rounds executed.</summary>
     public int MeasurementRoundsExecuted { get; }
 
+    /// <summary>Gets the observed inference iteration count.</summary>
     public int InferenceIterationsExecuted { get; }
 
+    /// <summary>Gets warm up milliseconds requested.</summary>
     public int WarmUpMillisecondsRequested { get; }
 
+    /// <summary>Gets warm up elapsed milliseconds.</summary>
     public double WarmUpElapsedMilliseconds { get; }
 
+    /// <summary>Gets the observed warmup iteration count.</summary>
     public int WarmUpIterationsExecuted { get; }
 
+    /// <summary>Gets duration seconds requested.</summary>
     public int DurationSecondsRequested { get; }
 
+    /// <summary>Gets measurement elapsed milliseconds.</summary>
     public double MeasurementElapsedMilliseconds { get; }
 
+    /// <summary>Gets streams requested.</summary>
     public int StreamsRequested { get; }
 
+    /// <summary>Gets inf streams requested.</summary>
     public int? InfStreamsRequested { get; }
 
+    /// <summary>Gets execution contexts created.</summary>
     public int ExecutionContextsCreated { get; }
 
+    /// <summary>Gets concurrent streams executed.</summary>
     public int ConcurrentStreamsExecuted { get; }
 
     /// <summary>Gets executed measurement rounds for each context. 获取每个 context 实际执行的测量轮次。</summary>
     public IReadOnlyList<int> MeasurementRoundsPerContext { get; }
 
+    /// <summary>Summarizes the supplied timing samples using the requested benchmark controls.</summary>
     public static OnnxEngineBenchmarkSummary Create(
         IReadOnlyList<float> timingSamplesMilliseconds,
         TrtexecLikeRuntimeOptions runtimeOptions,

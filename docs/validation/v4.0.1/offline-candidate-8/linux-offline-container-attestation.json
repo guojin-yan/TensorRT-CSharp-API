@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T10:11:58.4377065+00:00",
+  "containerName": "/jyppx-v4018-offline",
+  "imageId": "sha256:0e0a0fc6d18feda9db1590da249ac93e8d5abfea8f4c3c0c849ce512b5ef8982",
+  "actualOs": "Ubuntu 22.04.5 LTS",
+  "networkMode": "none",
+  "readOnlyRoot": true,
+  "logDriver": "none",
+  "bindMounts": [
+    {
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8",
+      "Destination": "/work",
+      "RW": true
+    },
+    {
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\offline-candidate-8",
+      "Destination": "/evidence",
+      "RW": true
+    }
+  ],
+  "tmpfs": {
+    "/root": "rw,size=32m,mode=700",
+    "/tmp": "rw,size=128m,mode=1777"
+  },
+  "deviceRequests": [
+    {
+      "Driver": "",
+      "Count": -1,
+      "DeviceIDs": null,
+      "Capabilities": [
+        [
+          "gpu"
+        ]
+      ],
+      "Options": {}
+    }
+  ],
+  "sizeRwMetadataBytes": 90112,
+  "packageRestoreCachesStartedAbsent": true,
+  "sourceTreeMounted": false,
+  "knownBridgePackageIdNamesUbuntu2404": true,
+  "bridgeActuallyBuiltOn": "Ubuntu 22.04.5 LTS g++11.4",
+  "scope": "Local development package validation on the actual recorded OS; not an Ubuntu 24.04 run",
+  "releaseGatesPromoted": false
+}

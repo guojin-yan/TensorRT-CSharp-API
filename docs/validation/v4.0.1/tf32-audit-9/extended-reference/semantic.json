@@ -1,0 +1,225 @@
+{
+  "task": "semantic",
+  "status": "ort-reference-passed",
+  "modelSha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999",
+  "opset": 20,
+  "upstreamAutomaticOpset": 22,
+  "opsetSelectionReason": "TorchScript supported-symbolic ceiling 20",
+  "onnxSha256": "d399bd8893762db9a1f400dbf85e8c55ca93eaed85d46a1b09cdcea2890917ef",
+  "sizeBytes": 6278802,
+  "contractSha256": "2c325fc83fe00058292be2291beaec20bea75606f5793b41ce73b8513eeb2a2e",
+  "graphSignatureSha256": "b0b3e9ecaa82513002215ba1f408a876d8ea39a3c861d6b4f801884fe9ffdef4",
+  "operators": [
+    "ai.onnx::Add",
+    "ai.onnx::ArgMax",
+    "ai.onnx::Cast",
+    "ai.onnx::Concat",
+    "ai.onnx::Constant",
+    "ai.onnx::Conv",
+    "ai.onnx::Div",
+    "ai.onnx::Floor",
+    "ai.onnx::Gather",
+    "ai.onnx::GreaterOrEqual",
+    "ai.onnx::Identity",
+    "ai.onnx::Less",
+    "ai.onnx::MatMul",
+    "ai.onnx::Max",
+    "ai.onnx::MaxPool",
+    "ai.onnx::Min",
+    "ai.onnx::Mul",
+    "ai.onnx::Or",
+    "ai.onnx::Pad",
+    "ai.onnx::Range",
+    "ai.onnx::ReduceMin",
+    "ai.onnx::Reshape",
+    "ai.onnx::Resize",
+    "ai.onnx::Round",
+    "ai.onnx::Shape",
+    "ai.onnx::Sigmoid",
+    "ai.onnx::Slice",
+    "ai.onnx::Softmax",
+    "ai.onnx::Split",
+    "ai.onnx::Sub",
+    "ai.onnx::Transpose",
+    "ai.onnx::Where"
+  ],
+  "nodeCount": 450,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "class_map",
+      "dtype": "INT32",
+      "shape": [
+        1,
+        "source_height",
+        "source_width"
+      ],
+      "maximumElements": 4194304,
+      "maximumBytes": 16777216
+    }
+  ],
+  "onnxChecker": "passed",
+  "references": [
+    {
+      "case": "semantic.10.landscape-non32",
+      "inputShape": [
+        1,
+        35,
+        67,
+        3
+      ],
+      "decodedRgbSha256": "bcfef150bcbce824480eaaa0b60b6673627c8bdd92ade6a1a13002137bb40b06",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 1.0
+            },
+            {
+              "classId": 2,
+              "iou": 1.0
+            },
+            {
+              "classId": 13,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": false,
+      "kind": "landscape-non32",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "semantic.11.portrait-non32",
+      "inputShape": [
+        1,
+        67,
+        35,
+        3
+      ],
+      "decodedRgbSha256": "f1c2d699b0bf766158e32272a9309bda5bc3729f63fc72029968434ba12503d4",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 0,
+              "iou": 1.0
+            },
+            {
+              "classId": 1,
+              "iou": 1.0
+            },
+            {
+              "classId": 2,
+              "iou": 1.0
+            },
+            {
+              "classId": 13,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": false,
+      "kind": "portrait-non32",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "semantic.12.white-square-non32",
+      "inputShape": [
+        1,
+        641,
+        641,
+        3
+      ],
+      "decodedRgbSha256": "792c8ccfb16f63a3b6f5d6aecad728bc6a0c1fbbe78ff56824f2836f71bb4215",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 2,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": false,
+      "kind": "white-square-non32",
+      "randomSeed": null,
+      "sourceFileSha256": null
+    },
+    {
+      "case": "semantic.13.noise-non32",
+      "inputShape": [
+        1,
+        257,
+        513,
+        3
+      ],
+      "decodedRgbSha256": "0935a86f57e63277efb9812b3af92acc4d04843debd576fc65a3a97126b76e3e",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "pixelAgreement": 1.0,
+          "perClassIoU": [
+            {
+              "classId": 3,
+              "iou": 1.0
+            },
+            {
+              "classId": 8,
+              "iou": 1.0
+            }
+          ],
+          "meanIoU": 1.0
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": false,
+      "kind": "noise-non32",
+      "randomSeed": 20261209,
+      "sourceFileSha256": null
+    }
+  ],
+  "tensorrt": {
+    "status": "pending"
+  },
+  "operatorConclusion": "profile-reference-pending",
+  "inputMatrix": "portrait-landscape-white-noise",
+  "baselineReportSha256": "268d1212161074c166d757b16a4220570a432d51eff0e875e816cc697f05aefd"
+}

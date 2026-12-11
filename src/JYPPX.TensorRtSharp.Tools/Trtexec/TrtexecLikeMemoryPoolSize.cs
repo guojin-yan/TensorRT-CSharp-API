@@ -6,8 +6,10 @@ using JYPPX.TensorRtSharp;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Associates a TensorRT memory-pool name with a byte limit.</summary>
 public sealed class TrtexecLikeMemoryPoolSize
 {
+    /// <summary>Creates trtexec like memory pool size from the supplied values.</summary>
     public TrtexecLikeMemoryPoolSize(string name, ulong sizeMiB)
     {
         Name = string.IsNullOrWhiteSpace(name) ? throw new ArgumentException("Memory pool name is required.", nameof(name)) : name.Trim();
@@ -15,10 +17,13 @@ public sealed class TrtexecLikeMemoryPoolSize
         SizeBytes = checked(sizeMiB * 1024UL * 1024UL);
     }
 
+    /// <summary>Gets name.</summary>
     public string Name { get; }
 
+    /// <summary>Gets size mib.</summary>
     public ulong SizeMiB { get; }
 
+    /// <summary>Gets size bytes.</summary>
     public ulong SizeBytes { get; }
 
     /// <summary>
@@ -47,6 +52,7 @@ public sealed class TrtexecLikeMemoryPoolSize
         };
     }
 
+    /// <summary>Formats this memory-pool limit as a command argument.</summary>
     public string ToArgumentSegment()
     {
         return Name + ":" + SizeMiB.ToString(CultureInfo.InvariantCulture);

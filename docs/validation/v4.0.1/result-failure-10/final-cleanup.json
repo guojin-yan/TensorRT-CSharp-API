@@ -1,0 +1,15 @@
+{
+  "sharedCachesAndSdkPreserved": true,
+  "otherVolumesUsedForNewArtifacts": false,
+  "newDownloads": 0,
+  "recordedAtUtc": "2026-12-10T01:10:07.0957063+00:00",
+  "priorNativeAndWorkerCleanupReportsRetained": true,
+  "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-result-failure-10",
+  "temporaryRootsRemaining": [],
+  "owner": "c55a8efaeaa54cc4ace990e1c473db08",
+  "status": "passed",
+  "removed": true,
+  "bytesReclaimedThisStep": 52695075.0,
+  "noTaskContainersCreated": true,
+  "schemaVersion": 1
+}

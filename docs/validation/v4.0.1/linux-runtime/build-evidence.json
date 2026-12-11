@@ -1,0 +1,2388 @@
+{
+  "schemaVersion": 1,
+  "scope": "Linux x64 Docker Ubuntu 24.04 TensorRT 10.11 FP32 development preflight",
+  "runtimeReportSha256": "8009895b8d6900f2ebd50874ef94de35cc0a80040812a8d81ee33994540753d9",
+  "status": "passed",
+  "tasks": [
+    {
+      "task": "detect",
+      "cacheKey": "d2ef2ede4a3dab0941b5d8ff07256610499966f46eadf6e739d2ec03b8ccca41",
+      "manifest": {
+        "schemaVersion": 1,
+        "key": "d2ef2ede4a3dab0941b5d8ff07256610499966f46eadf6e739d2ec03b8ccca41",
+        "files": {
+          "build-report.json": "7e27e5d706f53e07bee381baf1a88bdcec626e7a908a371e65ce0ba55ded63d6",
+          "contract.snapshot.json": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4",
+          "identity.json": "d2ef2ede4a3dab0941b5d8ff07256610499966f46eadf6e739d2ec03b8ccca41",
+          "layer-info.json": "b202fc6fe7b817883271782f65f7c2f17cd42600e40cc5d07f86bb2b769dcb8f",
+          "model.engine": "8069fe2aa1711a510d6904c06689e2b3a107f41dc03bfe60ec1de8668d7777d5",
+          "timing-cache.manifest.json": "95ada1dd0724d3745b6de1edbf4a04b2eae3563bf6afa61c1e8c8b7c14b7e463",
+          "timing.cache": "d7be53d6503260f3c8e14f70d1f7e721ecd2993b92214933e26a03c8dea82bed"
+        }
+      },
+      "identity": {
+        "contractSha256": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "coreVersion": "4.0.0",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.0",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "os": "Ubuntu 24.04.5 LTS",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "tf32": false,
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "toolsVersion": "4.0.0",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "12a91291ee9136a32fbb38f409ef16e93f704a8b595c914e258ccfa79e4fdc52",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 1,
+        "timingCacheInputSha256": ""
+      },
+      "build": {
+        "State": "external-onnx-build-only",
+        "ParserPreflightSnapshot": {
+          "Line": 10,
+          "ParseAttempted": true,
+          "ParseSucceeded": true,
+          "DiagnosticsState": "copied-readback",
+          "ErrorCount": 0,
+          "CopiedDiagnosticCount": 0,
+          "DiagnosticSummary": "ONNX parser reported no errors.",
+          "IdentityOperatorSupported": true,
+          "ModelSupportAttempted": true,
+          "ModelSupportState": "copied-readback",
+          "ModelSupported": false,
+          "SupportedSubgraphCount": 0,
+          "UnsupportedSubgraphCount": 1,
+          "CopiedSubgraphCount": 1,
+          "CopiedSupportedSubgraphCount": 0,
+          "CopiedUnsupportedSubgraphCount": 1,
+          "CopiedNodeCount": 702,
+          "EvidenceKind": "copied-parser-preflight",
+          "EvidenceBoundary": "copied parser diagnostics and support counters are build/preflight evidence only; they do not prove real-model-runtime or package-consumer-runtime.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false,
+          "CanDeleteDeferredRecord": false
+        },
+        "BindingMetadata": {
+          "Attempted": true,
+          "Succeeded": true,
+          "State": "build-engine-readback",
+          "EngineName": "Unnamed Network 0",
+          "ProfileIndex": 0,
+          "ContextReadinessAttached": false,
+          "IsReadyForEnqueue": false,
+          "TensorCount": 5,
+          "InputCount": 1,
+          "OutputCount": 4,
+          "Tensors": [
+            {
+              "Index": 0,
+              "Name": "images",
+              "IOMode": "Input",
+              "DataType": "UInt8",
+              "EngineShape": [
+                1,
+                -1,
+                -1,
+                3
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 1,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear UINT8 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": [
+                1,
+                32,
+                32,
+                3
+              ],
+              "ProfileOptShape": [
+                1,
+                640,
+                640,
+                3
+              ],
+              "ProfileMaxShape": [
+                1,
+                2048,
+                2048,
+                3
+              ],
+              "Diagnostics": []
+            },
+            {
+              "Index": 1,
+              "Name": "num_detections",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 2,
+              "Name": "boxes",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100,
+                4
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 3,
+              "Name": "scores",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 4,
+              "Name": "class_ids",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            }
+          ],
+          "Diagnostics": [
+            "num_detections: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "num_detections: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "num_detections: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "boxes: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "boxes: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "boxes: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+          ],
+          "EvidenceKind": "copied-pointer-free-TensorRtEngineBindingReport",
+          "EvidenceBoundary": "Copied pointer-free engine binding metadata is deployment diagnostics only. It does not validate tensor semantics, output correctness, real-model-runtime, package-consumer-runtime, or release readiness.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "LayerInfoArtifact": {
+          "Requested": true,
+          "Collected": true,
+          "Source": "Build",
+          "State": "export-written",
+          "InformationFormat": "Json",
+          "ContentKind": "json-document",
+          "RequestedProfilingVerbosity": "detailed",
+          "LayerCount": 361,
+          "DumpRequested": false,
+          "ExportRequested": true,
+          "ExportWritten": true,
+          "ExportPath": "/opt/jyppx-linux-engines/detect/.d2ef2ede4a3dab0941b5d8ff07256610499966f46eadf6e739d2ec03b8ccca41.build-64d881df881a4145be1eccf7bea26d1b/layer-info.json",
+          "LengthBytes": 544493,
+          "Sha256": "b202fc6fe7b817883271782f65f7c2f17cd42600e40cc5d07f86bb2b769dcb8f",
+          "Diagnostics": [],
+          "EvidenceBoundary": "Copied TensorRT engine-inspector layer metadata only. It cannot promote runtime, model, package-consumer, or release proof.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "TimingCacheArtifact": {
+          "InputRequested": false,
+          "InputApplied": true,
+          "InputPath": "",
+          "InputLengthBytes": 0,
+          "InputSha256": "",
+          "OutputRequested": true,
+          "OutputWritten": true,
+          "OutputPath": "/opt/jyppx-linux-engines/detect/.d2ef2ede4a3dab0941b5d8ff07256610499966f46eadf6e739d2ec03b8ccca41.build-64d881df881a4145be1eccf7bea26d1b/timing.cache",
+          "OutputLengthBytes": 464952,
+          "OutputSha256": "d7be53d6503260f3c8e14f70d1f7e721ecd2993b92214933e26a03c8dea82bed",
+          "State": "imported-and-exported",
+          "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+        },
+        "fingerprint": {
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "cudaRuntime": 12090,
+          "cudaDriver": 12090,
+          "gpu": {
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "Major": 8,
+            "Minor": 6,
+            "TotalGlobalMemory": 6441926656
+          },
+          "os": "Ubuntu 24.04.5 LTS",
+          "architecture": "X64",
+          "coreVersion": "4.0.0",
+          "cudaVersion": "4.0.0",
+          "toolsVersion": "4.0.0",
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "bridgeAbiVersion": 1,
+          "precision": "fp32",
+          "tf32": false,
+          "workspaceBytes": 536870912,
+          "builderOptimizationLevel": 3,
+          "tacticSources": "TensorRT-default",
+          "plugins": []
+        },
+        "runtimeAccuracyValidated": false
+      },
+      "timing": {
+        "environmentFingerprint": "624f495308c5d6a92424c4dc7aa8dc843a1a8931ed992faff4911b7b5db2d8a3",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "d7be53d6503260f3c8e14f70d1f7e721ecd2993b92214933e26a03c8dea82bed",
+        "schemaVersion": 1
+      },
+      "layerInfoSha256": "b202fc6fe7b817883271782f65f7c2f17cd42600e40cc5d07f86bb2b769dcb8f",
+      "layerCount": 361,
+      "layerTypes": {
+        "unknown": 361
+      }
+    },
+    {
+      "task": "classify",
+      "cacheKey": "a851ca1fb328ea8ce136815567ea58023f5a253e9acfe2d437cafcf9e3e47ec5",
+      "manifest": {
+        "schemaVersion": 1,
+        "key": "a851ca1fb328ea8ce136815567ea58023f5a253e9acfe2d437cafcf9e3e47ec5",
+        "files": {
+          "build-report.json": "8bad946522e1a5653cb23eda315c03788978f97795a40918129422586f333417",
+          "contract.snapshot.json": "087f49b533caddb892763c0f3447cb21659963c6ec517bb8f4241ab9063daaac",
+          "identity.json": "a851ca1fb328ea8ce136815567ea58023f5a253e9acfe2d437cafcf9e3e47ec5",
+          "layer-info.json": "fc17f98cec407789b62bbe8dace7875232781501924678024272aef91bcddcbd",
+          "model.engine": "cfb5773e2f6aaff61d39cc447ac8ab959dd6137c6896851d0fb5b83ed45781c9",
+          "timing-cache.manifest.json": "51e942a83d0c0eda76858419a8ddd8a242004220450228eb3bf18cc4a45be62a",
+          "timing.cache": "dd59c38bb5d7d817a97627f5c129552478707e60f7c8df86efa8f56f6b3bc143"
+        }
+      },
+      "identity": {
+        "contractSha256": "087f49b533caddb892763c0f3447cb21659963c6ec517bb8f4241ab9063daaac",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "coreVersion": "4.0.0",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.0",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "os": "Ubuntu 24.04.5 LTS",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "tf32": false,
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "toolsVersion": "4.0.0",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "2856526c0cfd97094caf2f1fdf75a42324fea20ae03739a0d7bafc7458ac917c",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 1,
+        "timingCacheInputSha256": ""
+      },
+      "build": {
+        "State": "external-onnx-build-only",
+        "ParserPreflightSnapshot": {
+          "Line": 10,
+          "ParseAttempted": true,
+          "ParseSucceeded": true,
+          "DiagnosticsState": "copied-readback",
+          "ErrorCount": 0,
+          "CopiedDiagnosticCount": 0,
+          "DiagnosticSummary": "ONNX parser reported no errors.",
+          "IdentityOperatorSupported": true,
+          "ModelSupportAttempted": true,
+          "ModelSupportState": "copied-readback",
+          "ModelSupported": false,
+          "SupportedSubgraphCount": 0,
+          "UnsupportedSubgraphCount": 1,
+          "CopiedSubgraphCount": 1,
+          "CopiedSupportedSubgraphCount": 0,
+          "CopiedUnsupportedSubgraphCount": 1,
+          "CopiedNodeCount": 303,
+          "EvidenceKind": "copied-parser-preflight",
+          "EvidenceBoundary": "copied parser diagnostics and support counters are build/preflight evidence only; they do not prove real-model-runtime or package-consumer-runtime.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false,
+          "CanDeleteDeferredRecord": false
+        },
+        "BindingMetadata": {
+          "Attempted": true,
+          "Succeeded": true,
+          "State": "build-engine-readback",
+          "EngineName": "Unnamed Network 0",
+          "ProfileIndex": 0,
+          "ContextReadinessAttached": false,
+          "IsReadyForEnqueue": false,
+          "TensorCount": 4,
+          "InputCount": 1,
+          "OutputCount": 3,
+          "Tensors": [
+            {
+              "Index": 0,
+              "Name": "images",
+              "IOMode": "Input",
+              "DataType": "UInt8",
+              "EngineShape": [
+                1,
+                -1,
+                -1,
+                3
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 1,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear UINT8 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": [
+                1,
+                32,
+                32,
+                3
+              ],
+              "ProfileOptShape": [
+                1,
+                640,
+                640,
+                3
+              ],
+              "ProfileMaxShape": [
+                1,
+                2048,
+                2048,
+                3
+              ],
+              "Diagnostics": []
+            },
+            {
+              "Index": 1,
+              "Name": "topk_count",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 2,
+              "Name": "class_ids",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1,
+                5
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 3,
+              "Name": "scores",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                5
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            }
+          ],
+          "Diagnostics": [
+            "topk_count: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "topk_count: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "topk_count: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+          ],
+          "EvidenceKind": "copied-pointer-free-TensorRtEngineBindingReport",
+          "EvidenceBoundary": "Copied pointer-free engine binding metadata is deployment diagnostics only. It does not validate tensor semantics, output correctness, real-model-runtime, package-consumer-runtime, or release readiness.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "LayerInfoArtifact": {
+          "Requested": true,
+          "Collected": true,
+          "Source": "Build",
+          "State": "export-written",
+          "InformationFormat": "Json",
+          "ContentKind": "json-document",
+          "RequestedProfilingVerbosity": "detailed",
+          "LayerCount": 168,
+          "DumpRequested": false,
+          "ExportRequested": true,
+          "ExportWritten": true,
+          "ExportPath": "/opt/jyppx-linux-engines/classify/.a851ca1fb328ea8ce136815567ea58023f5a253e9acfe2d437cafcf9e3e47ec5.build-2fc233c4ccc7443cb945525238b1886d/layer-info.json",
+          "LengthBytes": 229342,
+          "Sha256": "fc17f98cec407789b62bbe8dace7875232781501924678024272aef91bcddcbd",
+          "Diagnostics": [],
+          "EvidenceBoundary": "Copied TensorRT engine-inspector layer metadata only. It cannot promote runtime, model, package-consumer, or release proof.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "TimingCacheArtifact": {
+          "InputRequested": false,
+          "InputApplied": true,
+          "InputPath": "",
+          "InputLengthBytes": 0,
+          "InputSha256": "",
+          "OutputRequested": true,
+          "OutputWritten": true,
+          "OutputPath": "/opt/jyppx-linux-engines/classify/.a851ca1fb328ea8ce136815567ea58023f5a253e9acfe2d437cafcf9e3e47ec5.build-2fc233c4ccc7443cb945525238b1886d/timing.cache",
+          "OutputLengthBytes": 319578,
+          "OutputSha256": "dd59c38bb5d7d817a97627f5c129552478707e60f7c8df86efa8f56f6b3bc143",
+          "State": "imported-and-exported",
+          "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+        },
+        "fingerprint": {
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "cudaRuntime": 12090,
+          "cudaDriver": 12090,
+          "gpu": {
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "Major": 8,
+            "Minor": 6,
+            "TotalGlobalMemory": 6441926656
+          },
+          "os": "Ubuntu 24.04.5 LTS",
+          "architecture": "X64",
+          "coreVersion": "4.0.0",
+          "cudaVersion": "4.0.0",
+          "toolsVersion": "4.0.0",
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "bridgeAbiVersion": 1,
+          "precision": "fp32",
+          "tf32": false,
+          "workspaceBytes": 536870912,
+          "builderOptimizationLevel": 3,
+          "tacticSources": "TensorRT-default",
+          "plugins": []
+        },
+        "runtimeAccuracyValidated": false
+      },
+      "timing": {
+        "environmentFingerprint": "624f495308c5d6a92424c4dc7aa8dc843a1a8931ed992faff4911b7b5db2d8a3",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "dd59c38bb5d7d817a97627f5c129552478707e60f7c8df86efa8f56f6b3bc143",
+        "schemaVersion": 1
+      },
+      "layerInfoSha256": "fc17f98cec407789b62bbe8dace7875232781501924678024272aef91bcddcbd",
+      "layerCount": 168,
+      "layerTypes": {
+        "unknown": 168
+      }
+    },
+    {
+      "task": "semantic",
+      "cacheKey": "bbcd46a55799e8dc17d7d64fb2eed0162909ab904fd85783f7f2d2c33a7b997c",
+      "manifest": {
+        "schemaVersion": 1,
+        "key": "bbcd46a55799e8dc17d7d64fb2eed0162909ab904fd85783f7f2d2c33a7b997c",
+        "files": {
+          "build-report.json": "27c7220c3ef1eb91b2ffde7882dcdcf62092eefa4bd4dda135ce552a0da17baf",
+          "contract.snapshot.json": "2c325fc83fe00058292be2291beaec20bea75606f5793b41ce73b8513eeb2a2e",
+          "identity.json": "bbcd46a55799e8dc17d7d64fb2eed0162909ab904fd85783f7f2d2c33a7b997c",
+          "layer-info.json": "f26bf14c6337d9609f579464e2b4833b28765512ffbb58d7918566dc9fe55b19",
+          "model.engine": "1f2c614e955b4c818b23a6a0075b7c3ce0cdffe6aa5d782e9836c802b313188d",
+          "timing-cache.manifest.json": "1af061ac2d498c5bbcc53d84bc853a1e88747c2fcc214e573e7f5aa9445dd4cc",
+          "timing.cache": "e83ba5df20c25f574d977595b7b2b0cb47c4674c7ab9eda50a3c5ed7e475db03"
+        }
+      },
+      "identity": {
+        "contractSha256": "2c325fc83fe00058292be2291beaec20bea75606f5793b41ce73b8513eeb2a2e",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "coreVersion": "4.0.0",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.0",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "os": "Ubuntu 24.04.5 LTS",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "tf32": false,
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "toolsVersion": "4.0.0",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "441b47b60ddb35091a817b3af15b928984d89934d1aeeb70cef5f878d3949bc8",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 1,
+        "timingCacheInputSha256": ""
+      },
+      "build": {
+        "State": "external-onnx-build-only",
+        "ParserPreflightSnapshot": {
+          "Line": 10,
+          "ParseAttempted": true,
+          "ParseSucceeded": true,
+          "DiagnosticsState": "copied-readback",
+          "ErrorCount": 0,
+          "CopiedDiagnosticCount": 0,
+          "DiagnosticSummary": "ONNX parser reported no errors.",
+          "IdentityOperatorSupported": true,
+          "ModelSupportAttempted": true,
+          "ModelSupportState": "copied-readback",
+          "ModelSupported": false,
+          "SupportedSubgraphCount": 0,
+          "UnsupportedSubgraphCount": 1,
+          "CopiedSubgraphCount": 1,
+          "CopiedSupportedSubgraphCount": 0,
+          "CopiedUnsupportedSubgraphCount": 1,
+          "CopiedNodeCount": 450,
+          "EvidenceKind": "copied-parser-preflight",
+          "EvidenceBoundary": "copied parser diagnostics and support counters are build/preflight evidence only; they do not prove real-model-runtime or package-consumer-runtime.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false,
+          "CanDeleteDeferredRecord": false
+        },
+        "BindingMetadata": {
+          "Attempted": true,
+          "Succeeded": true,
+          "State": "build-engine-readback",
+          "EngineName": "Unnamed Network 0",
+          "ProfileIndex": 0,
+          "ContextReadinessAttached": false,
+          "IsReadyForEnqueue": false,
+          "TensorCount": 2,
+          "InputCount": 1,
+          "OutputCount": 1,
+          "Tensors": [
+            {
+              "Index": 0,
+              "Name": "images",
+              "IOMode": "Input",
+              "DataType": "UInt8",
+              "EngineShape": [
+                1,
+                -1,
+                -1,
+                3
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 1,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear UINT8 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": [
+                1,
+                32,
+                32,
+                3
+              ],
+              "ProfileOptShape": [
+                1,
+                640,
+                640,
+                3
+              ],
+              "ProfileMaxShape": [
+                1,
+                2048,
+                2048,
+                3
+              ],
+              "Diagnostics": []
+            },
+            {
+              "Index": 1,
+              "Name": "class_map",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1,
+                -1,
+                -1
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            }
+          ],
+          "Diagnostics": [
+            "class_map: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_map: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_map: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+          ],
+          "EvidenceKind": "copied-pointer-free-TensorRtEngineBindingReport",
+          "EvidenceBoundary": "Copied pointer-free engine binding metadata is deployment diagnostics only. It does not validate tensor semantics, output correctness, real-model-runtime, package-consumer-runtime, or release readiness.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "LayerInfoArtifact": {
+          "Requested": true,
+          "Collected": true,
+          "Source": "Build",
+          "State": "export-written",
+          "InformationFormat": "Json",
+          "ContentKind": "json-document",
+          "RequestedProfilingVerbosity": "detailed",
+          "LayerCount": 227,
+          "DumpRequested": false,
+          "ExportRequested": true,
+          "ExportWritten": true,
+          "ExportPath": "/opt/jyppx-linux-engines/semantic/.bbcd46a55799e8dc17d7d64fb2eed0162909ab904fd85783f7f2d2c33a7b997c.build-f67489641df54969abb2fffc739a95d9/layer-info.json",
+          "LengthBytes": 330377,
+          "Sha256": "f26bf14c6337d9609f579464e2b4833b28765512ffbb58d7918566dc9fe55b19",
+          "Diagnostics": [],
+          "EvidenceBoundary": "Copied TensorRT engine-inspector layer metadata only. It cannot promote runtime, model, package-consumer, or release proof.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "TimingCacheArtifact": {
+          "InputRequested": false,
+          "InputApplied": true,
+          "InputPath": "",
+          "InputLengthBytes": 0,
+          "InputSha256": "",
+          "OutputRequested": true,
+          "OutputWritten": true,
+          "OutputPath": "/opt/jyppx-linux-engines/semantic/.bbcd46a55799e8dc17d7d64fb2eed0162909ab904fd85783f7f2d2c33a7b997c.build-f67489641df54969abb2fffc739a95d9/timing.cache",
+          "OutputLengthBytes": 312619,
+          "OutputSha256": "e83ba5df20c25f574d977595b7b2b0cb47c4674c7ab9eda50a3c5ed7e475db03",
+          "State": "imported-and-exported",
+          "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+        },
+        "fingerprint": {
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "cudaRuntime": 12090,
+          "cudaDriver": 12090,
+          "gpu": {
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "Major": 8,
+            "Minor": 6,
+            "TotalGlobalMemory": 6441926656
+          },
+          "os": "Ubuntu 24.04.5 LTS",
+          "architecture": "X64",
+          "coreVersion": "4.0.0",
+          "cudaVersion": "4.0.0",
+          "toolsVersion": "4.0.0",
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "bridgeAbiVersion": 1,
+          "precision": "fp32",
+          "tf32": false,
+          "workspaceBytes": 536870912,
+          "builderOptimizationLevel": 3,
+          "tacticSources": "TensorRT-default",
+          "plugins": []
+        },
+        "runtimeAccuracyValidated": false
+      },
+      "timing": {
+        "environmentFingerprint": "624f495308c5d6a92424c4dc7aa8dc843a1a8931ed992faff4911b7b5db2d8a3",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "e83ba5df20c25f574d977595b7b2b0cb47c4674c7ab9eda50a3c5ed7e475db03",
+        "schemaVersion": 1
+      },
+      "layerInfoSha256": "f26bf14c6337d9609f579464e2b4833b28765512ffbb58d7918566dc9fe55b19",
+      "layerCount": 227,
+      "layerTypes": {
+        "unknown": 227
+      }
+    },
+    {
+      "task": "depth",
+      "cacheKey": "15ad25fe338af8152304fd128438ade8b3fb920f01382efcce1ebe44d02a63cd",
+      "manifest": {
+        "schemaVersion": 1,
+        "key": "15ad25fe338af8152304fd128438ade8b3fb920f01382efcce1ebe44d02a63cd",
+        "files": {
+          "build-report.json": "0fd81735762012169d2881dce149aecc56ce30084fee1a4d81777c6964190de7",
+          "contract.snapshot.json": "dbedb09bdf9de989694d1d3fea6ac9b5c2dc4cee14890bbe0a7d8e1771ec8835",
+          "identity.json": "15ad25fe338af8152304fd128438ade8b3fb920f01382efcce1ebe44d02a63cd",
+          "layer-info.json": "b1bdd961d65e1663c95339b714314fee3b7ac16e7a021c699c3c64e37947dca9",
+          "model.engine": "4be62e612b8d218af6fcfc70df73fa601b4b64e03f61dca7d3693065a9e1b91e",
+          "timing-cache.manifest.json": "781bf4526a82f280392cc83afec798a7a0784e61f0b807a0af6eb2e54823decb",
+          "timing.cache": "3935ccbd94f8ceceacd9743ea2cdbaf7ce975832b003e9da02536de6825856e0"
+        }
+      },
+      "identity": {
+        "contractSha256": "dbedb09bdf9de989694d1d3fea6ac9b5c2dc4cee14890bbe0a7d8e1771ec8835",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "coreVersion": "4.0.0",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.0",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "os": "Ubuntu 24.04.5 LTS",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "tf32": false,
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "toolsVersion": "4.0.0",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "05fecb7f32caa97d387fef71d6b5326f7a32d82bc5d8d8882fb98fdb4d087ab1",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 1,
+        "timingCacheInputSha256": ""
+      },
+      "build": {
+        "State": "external-onnx-build-only",
+        "ParserPreflightSnapshot": {
+          "Line": 10,
+          "ParseAttempted": true,
+          "ParseSucceeded": true,
+          "DiagnosticsState": "copied-readback",
+          "ErrorCount": 0,
+          "CopiedDiagnosticCount": 0,
+          "DiagnosticSummary": "ONNX parser reported no errors.",
+          "IdentityOperatorSupported": true,
+          "ModelSupportAttempted": true,
+          "ModelSupportState": "copied-readback",
+          "ModelSupported": false,
+          "SupportedSubgraphCount": 0,
+          "UnsupportedSubgraphCount": 1,
+          "CopiedSubgraphCount": 1,
+          "CopiedSupportedSubgraphCount": 0,
+          "CopiedUnsupportedSubgraphCount": 1,
+          "CopiedNodeCount": 592,
+          "EvidenceKind": "copied-parser-preflight",
+          "EvidenceBoundary": "copied parser diagnostics and support counters are build/preflight evidence only; they do not prove real-model-runtime or package-consumer-runtime.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false,
+          "CanDeleteDeferredRecord": false
+        },
+        "BindingMetadata": {
+          "Attempted": true,
+          "Succeeded": true,
+          "State": "build-engine-readback",
+          "EngineName": "Unnamed Network 0",
+          "ProfileIndex": 0,
+          "ContextReadinessAttached": false,
+          "IsReadyForEnqueue": false,
+          "TensorCount": 2,
+          "InputCount": 1,
+          "OutputCount": 1,
+          "Tensors": [
+            {
+              "Index": 0,
+              "Name": "images",
+              "IOMode": "Input",
+              "DataType": "UInt8",
+              "EngineShape": [
+                1,
+                -1,
+                -1,
+                3
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 1,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear UINT8 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": [
+                1,
+                32,
+                32,
+                3
+              ],
+              "ProfileOptShape": [
+                1,
+                640,
+                640,
+                3
+              ],
+              "ProfileMaxShape": [
+                1,
+                2048,
+                2048,
+                3
+              ],
+              "Diagnostics": []
+            },
+            {
+              "Index": 1,
+              "Name": "depth_map",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                -1,
+                -1
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            }
+          ],
+          "Diagnostics": [
+            "depth_map: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "depth_map: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "depth_map: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+          ],
+          "EvidenceKind": "copied-pointer-free-TensorRtEngineBindingReport",
+          "EvidenceBoundary": "Copied pointer-free engine binding metadata is deployment diagnostics only. It does not validate tensor semantics, output correctness, real-model-runtime, package-consumer-runtime, or release readiness.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "LayerInfoArtifact": {
+          "Requested": true,
+          "Collected": true,
+          "Source": "Build",
+          "State": "export-written",
+          "InformationFormat": "Json",
+          "ContentKind": "json-document",
+          "RequestedProfilingVerbosity": "detailed",
+          "LayerCount": 299,
+          "DumpRequested": false,
+          "ExportRequested": true,
+          "ExportWritten": true,
+          "ExportPath": "/opt/jyppx-linux-engines/depth/.15ad25fe338af8152304fd128438ade8b3fb920f01382efcce1ebe44d02a63cd.build-e449e481204b457babeb325f85ad4935/layer-info.json",
+          "LengthBytes": 452929,
+          "Sha256": "b1bdd961d65e1663c95339b714314fee3b7ac16e7a021c699c3c64e37947dca9",
+          "Diagnostics": [],
+          "EvidenceBoundary": "Copied TensorRT engine-inspector layer metadata only. It cannot promote runtime, model, package-consumer, or release proof.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "TimingCacheArtifact": {
+          "InputRequested": false,
+          "InputApplied": true,
+          "InputPath": "",
+          "InputLengthBytes": 0,
+          "InputSha256": "",
+          "OutputRequested": true,
+          "OutputWritten": true,
+          "OutputPath": "/opt/jyppx-linux-engines/depth/.15ad25fe338af8152304fd128438ade8b3fb920f01382efcce1ebe44d02a63cd.build-e449e481204b457babeb325f85ad4935/timing.cache",
+          "OutputLengthBytes": 323512,
+          "OutputSha256": "3935ccbd94f8ceceacd9743ea2cdbaf7ce975832b003e9da02536de6825856e0",
+          "State": "imported-and-exported",
+          "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+        },
+        "fingerprint": {
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "cudaRuntime": 12090,
+          "cudaDriver": 12090,
+          "gpu": {
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "Major": 8,
+            "Minor": 6,
+            "TotalGlobalMemory": 6441926656
+          },
+          "os": "Ubuntu 24.04.5 LTS",
+          "architecture": "X64",
+          "coreVersion": "4.0.0",
+          "cudaVersion": "4.0.0",
+          "toolsVersion": "4.0.0",
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "bridgeAbiVersion": 1,
+          "precision": "fp32",
+          "tf32": false,
+          "workspaceBytes": 536870912,
+          "builderOptimizationLevel": 3,
+          "tacticSources": "TensorRT-default",
+          "plugins": []
+        },
+        "runtimeAccuracyValidated": false
+      },
+      "timing": {
+        "environmentFingerprint": "624f495308c5d6a92424c4dc7aa8dc843a1a8931ed992faff4911b7b5db2d8a3",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "3935ccbd94f8ceceacd9743ea2cdbaf7ce975832b003e9da02536de6825856e0",
+        "schemaVersion": 1
+      },
+      "layerInfoSha256": "b1bdd961d65e1663c95339b714314fee3b7ac16e7a021c699c3c64e37947dca9",
+      "layerCount": 299,
+      "layerTypes": {
+        "unknown": 299
+      }
+    },
+    {
+      "task": "pose",
+      "cacheKey": "95fcc6f122924cb51b582322698868c88f0d3a491b1476ca53e868241d6a8f17",
+      "manifest": {
+        "schemaVersion": 1,
+        "key": "95fcc6f122924cb51b582322698868c88f0d3a491b1476ca53e868241d6a8f17",
+        "files": {
+          "build-report.json": "53ea0a929b47ee92ecb8e7a7dffdeecfa2027365342465f32bed832a30f853d2",
+          "contract.snapshot.json": "711b616f66ae052ab287d7738a436277dbb18d1b1c7f5d00a3d527117ee97aff",
+          "identity.json": "95fcc6f122924cb51b582322698868c88f0d3a491b1476ca53e868241d6a8f17",
+          "layer-info.json": "aa13bdf1e5a888d89e3aed821a650f26a7a70f7751aac5615625b8acf56c0a58",
+          "model.engine": "6e1d687c1e1771b540ceec5a0bd11b289bf29b6e67fef8a084429fd986ed2271",
+          "timing-cache.manifest.json": "ea080b91c4ecc47f56c12d56a9a2347acb8cccfb336fd4444bac6c5555ca5616",
+          "timing.cache": "e661e65f8d78b8f054ca076eb4686b3a6d202c381bd0b138a19fd6607bd331ab"
+        }
+      },
+      "identity": {
+        "contractSha256": "711b616f66ae052ab287d7738a436277dbb18d1b1c7f5d00a3d527117ee97aff",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "coreVersion": "4.0.0",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.0",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "os": "Ubuntu 24.04.5 LTS",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "tf32": false,
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "toolsVersion": "4.0.0",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "e9669a14199a5014854d86e90da65da96522ad625ba7458331d4b55f30872a12",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 1,
+        "timingCacheInputSha256": ""
+      },
+      "build": {
+        "State": "external-onnx-build-only",
+        "ParserPreflightSnapshot": {
+          "Line": 10,
+          "ParseAttempted": true,
+          "ParseSucceeded": true,
+          "DiagnosticsState": "copied-readback",
+          "ErrorCount": 0,
+          "CopiedDiagnosticCount": 0,
+          "DiagnosticSummary": "ONNX parser reported no errors.",
+          "IdentityOperatorSupported": true,
+          "ModelSupportAttempted": true,
+          "ModelSupportState": "copied-readback",
+          "ModelSupported": false,
+          "SupportedSubgraphCount": 0,
+          "UnsupportedSubgraphCount": 1,
+          "CopiedSubgraphCount": 1,
+          "CopiedSupportedSubgraphCount": 0,
+          "CopiedUnsupportedSubgraphCount": 1,
+          "CopiedNodeCount": 777,
+          "EvidenceKind": "copied-parser-preflight",
+          "EvidenceBoundary": "copied parser diagnostics and support counters are build/preflight evidence only; they do not prove real-model-runtime or package-consumer-runtime.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false,
+          "CanDeleteDeferredRecord": false
+        },
+        "BindingMetadata": {
+          "Attempted": true,
+          "Succeeded": true,
+          "State": "build-engine-readback",
+          "EngineName": "Unnamed Network 0",
+          "ProfileIndex": 0,
+          "ContextReadinessAttached": false,
+          "IsReadyForEnqueue": false,
+          "TensorCount": 6,
+          "InputCount": 1,
+          "OutputCount": 5,
+          "Tensors": [
+            {
+              "Index": 0,
+              "Name": "images",
+              "IOMode": "Input",
+              "DataType": "UInt8",
+              "EngineShape": [
+                1,
+                -1,
+                -1,
+                3
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 1,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear UINT8 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": [
+                1,
+                32,
+                32,
+                3
+              ],
+              "ProfileOptShape": [
+                1,
+                640,
+                640,
+                3
+              ],
+              "ProfileMaxShape": [
+                1,
+                2048,
+                2048,
+                3
+              ],
+              "Diagnostics": []
+            },
+            {
+              "Index": 1,
+              "Name": "num_detections",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 2,
+              "Name": "boxes",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100,
+                4
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 3,
+              "Name": "scores",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 4,
+              "Name": "class_ids",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 5,
+              "Name": "keypoints",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100,
+                17,
+                3
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            }
+          ],
+          "Diagnostics": [
+            "num_detections: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "num_detections: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "num_detections: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "boxes: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "boxes: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "boxes: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "keypoints: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "keypoints: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "keypoints: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+          ],
+          "EvidenceKind": "copied-pointer-free-TensorRtEngineBindingReport",
+          "EvidenceBoundary": "Copied pointer-free engine binding metadata is deployment diagnostics only. It does not validate tensor semantics, output correctness, real-model-runtime, package-consumer-runtime, or release readiness.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "LayerInfoArtifact": {
+          "Requested": true,
+          "Collected": true,
+          "Source": "Build",
+          "State": "export-written",
+          "InformationFormat": "Json",
+          "ContentKind": "json-document",
+          "RequestedProfilingVerbosity": "detailed",
+          "LayerCount": 339,
+          "DumpRequested": false,
+          "ExportRequested": true,
+          "ExportWritten": true,
+          "ExportPath": "/opt/jyppx-linux-engines/pose/.95fcc6f122924cb51b582322698868c88f0d3a491b1476ca53e868241d6a8f17.build-b8b039a38d094d36aa9bddacce564712/layer-info.json",
+          "LengthBytes": 535787,
+          "Sha256": "aa13bdf1e5a888d89e3aed821a650f26a7a70f7751aac5615625b8acf56c0a58",
+          "Diagnostics": [],
+          "EvidenceBoundary": "Copied TensorRT engine-inspector layer metadata only. It cannot promote runtime, model, package-consumer, or release proof.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "TimingCacheArtifact": {
+          "InputRequested": false,
+          "InputApplied": true,
+          "InputPath": "",
+          "InputLengthBytes": 0,
+          "InputSha256": "",
+          "OutputRequested": true,
+          "OutputWritten": true,
+          "OutputPath": "/opt/jyppx-linux-engines/pose/.95fcc6f122924cb51b582322698868c88f0d3a491b1476ca53e868241d6a8f17.build-b8b039a38d094d36aa9bddacce564712/timing.cache",
+          "OutputLengthBytes": 497549,
+          "OutputSha256": "e661e65f8d78b8f054ca076eb4686b3a6d202c381bd0b138a19fd6607bd331ab",
+          "State": "imported-and-exported",
+          "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+        },
+        "fingerprint": {
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "cudaRuntime": 12090,
+          "cudaDriver": 12090,
+          "gpu": {
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "Major": 8,
+            "Minor": 6,
+            "TotalGlobalMemory": 6441926656
+          },
+          "os": "Ubuntu 24.04.5 LTS",
+          "architecture": "X64",
+          "coreVersion": "4.0.0",
+          "cudaVersion": "4.0.0",
+          "toolsVersion": "4.0.0",
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "bridgeAbiVersion": 1,
+          "precision": "fp32",
+          "tf32": false,
+          "workspaceBytes": 536870912,
+          "builderOptimizationLevel": 3,
+          "tacticSources": "TensorRT-default",
+          "plugins": []
+        },
+        "runtimeAccuracyValidated": false
+      },
+      "timing": {
+        "environmentFingerprint": "624f495308c5d6a92424c4dc7aa8dc843a1a8931ed992faff4911b7b5db2d8a3",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "e661e65f8d78b8f054ca076eb4686b3a6d202c381bd0b138a19fd6607bd331ab",
+        "schemaVersion": 1
+      },
+      "layerInfoSha256": "aa13bdf1e5a888d89e3aed821a650f26a7a70f7751aac5615625b8acf56c0a58",
+      "layerCount": 339,
+      "layerTypes": {
+        "unknown": 339
+      }
+    },
+    {
+      "task": "obb",
+      "cacheKey": "5835fd07c89ccd1219621c42ff68a2b7ef0a2feab7b6eb3923966dea9649ecdc",
+      "manifest": {
+        "schemaVersion": 1,
+        "key": "5835fd07c89ccd1219621c42ff68a2b7ef0a2feab7b6eb3923966dea9649ecdc",
+        "files": {
+          "build-report.json": "d3b73071e54b1626cfb3a6055b94e7f7c5f5f38a26fcb5cbc5657bf8c24cb77b",
+          "contract.snapshot.json": "27f98832113185fbe91068d9f5d77850b0830030c51d059195367446463b024f",
+          "identity.json": "5835fd07c89ccd1219621c42ff68a2b7ef0a2feab7b6eb3923966dea9649ecdc",
+          "layer-info.json": "d590182a6bdb68d6c57138dcb007969b65cd926e03fd74e18cee1c406c6be11c",
+          "model.engine": "fb82669850037a7be224f80848a56d682d46fd94f4b9d85c0ee360b28a692381",
+          "timing-cache.manifest.json": "279539886c3a05ebc0ccf3825dff68bdd6cd80ec2a1c6aa70c537df8735555b8",
+          "timing.cache": "d0d68d408f60ba40f3cfd1998336d05825c69cbeae943b8eb4ceaa5217b64a6f"
+        }
+      },
+      "identity": {
+        "contractSha256": "27f98832113185fbe91068d9f5d77850b0830030c51d059195367446463b024f",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "coreVersion": "4.0.0",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.0",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "os": "Ubuntu 24.04.5 LTS",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "tf32": false,
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "toolsVersion": "4.0.0",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "3e9e50de2a587bebe92cf9f230659b9b3b60b6762efb68daf84cfbccd3082022",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 1,
+        "timingCacheInputSha256": ""
+      },
+      "build": {
+        "State": "external-onnx-build-only",
+        "ParserPreflightSnapshot": {
+          "Line": 10,
+          "ParseAttempted": true,
+          "ParseSucceeded": true,
+          "DiagnosticsState": "copied-readback",
+          "ErrorCount": 0,
+          "CopiedDiagnosticCount": 0,
+          "DiagnosticSummary": "ONNX parser reported no errors.",
+          "IdentityOperatorSupported": true,
+          "ModelSupportAttempted": true,
+          "ModelSupportState": "copied-readback",
+          "ModelSupported": false,
+          "SupportedSubgraphCount": 0,
+          "UnsupportedSubgraphCount": 1,
+          "CopiedSubgraphCount": 1,
+          "CopiedSupportedSubgraphCount": 0,
+          "CopiedUnsupportedSubgraphCount": 1,
+          "CopiedNodeCount": 756,
+          "EvidenceKind": "copied-parser-preflight",
+          "EvidenceBoundary": "copied parser diagnostics and support counters are build/preflight evidence only; they do not prove real-model-runtime or package-consumer-runtime.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false,
+          "CanDeleteDeferredRecord": false
+        },
+        "BindingMetadata": {
+          "Attempted": true,
+          "Succeeded": true,
+          "State": "build-engine-readback",
+          "EngineName": "Unnamed Network 0",
+          "ProfileIndex": 0,
+          "ContextReadinessAttached": false,
+          "IsReadyForEnqueue": false,
+          "TensorCount": 5,
+          "InputCount": 1,
+          "OutputCount": 4,
+          "Tensors": [
+            {
+              "Index": 0,
+              "Name": "images",
+              "IOMode": "Input",
+              "DataType": "UInt8",
+              "EngineShape": [
+                1,
+                -1,
+                -1,
+                3
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 1,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear UINT8 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": [
+                1,
+                32,
+                32,
+                3
+              ],
+              "ProfileOptShape": [
+                1,
+                640,
+                640,
+                3
+              ],
+              "ProfileMaxShape": [
+                1,
+                2048,
+                2048,
+                3
+              ],
+              "Diagnostics": []
+            },
+            {
+              "Index": 1,
+              "Name": "num_detections",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 2,
+              "Name": "obb_boxes",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100,
+                5
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 3,
+              "Name": "scores",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 4,
+              "Name": "class_ids",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            }
+          ],
+          "Diagnostics": [
+            "num_detections: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "num_detections: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "num_detections: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "obb_boxes: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "obb_boxes: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "obb_boxes: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+          ],
+          "EvidenceKind": "copied-pointer-free-TensorRtEngineBindingReport",
+          "EvidenceBoundary": "Copied pointer-free engine binding metadata is deployment diagnostics only. It does not validate tensor semantics, output correctness, real-model-runtime, package-consumer-runtime, or release readiness.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "LayerInfoArtifact": {
+          "Requested": true,
+          "Collected": true,
+          "Source": "Build",
+          "State": "export-written",
+          "InformationFormat": "Json",
+          "ContentKind": "json-document",
+          "RequestedProfilingVerbosity": "detailed",
+          "LayerCount": 341,
+          "DumpRequested": false,
+          "ExportRequested": true,
+          "ExportWritten": true,
+          "ExportPath": "/opt/jyppx-linux-engines/obb/.5835fd07c89ccd1219621c42ff68a2b7ef0a2feab7b6eb3923966dea9649ecdc.build-6d2c1da6a05643a4b45d4bb7d594e098/layer-info.json",
+          "LengthBytes": 537855,
+          "Sha256": "d590182a6bdb68d6c57138dcb007969b65cd926e03fd74e18cee1c406c6be11c",
+          "Diagnostics": [],
+          "EvidenceBoundary": "Copied TensorRT engine-inspector layer metadata only. It cannot promote runtime, model, package-consumer, or release proof.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "TimingCacheArtifact": {
+          "InputRequested": false,
+          "InputApplied": true,
+          "InputPath": "",
+          "InputLengthBytes": 0,
+          "InputSha256": "",
+          "OutputRequested": true,
+          "OutputWritten": true,
+          "OutputPath": "/opt/jyppx-linux-engines/obb/.5835fd07c89ccd1219621c42ff68a2b7ef0a2feab7b6eb3923966dea9649ecdc.build-6d2c1da6a05643a4b45d4bb7d594e098/timing.cache",
+          "OutputLengthBytes": 513332,
+          "OutputSha256": "d0d68d408f60ba40f3cfd1998336d05825c69cbeae943b8eb4ceaa5217b64a6f",
+          "State": "imported-and-exported",
+          "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+        },
+        "fingerprint": {
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "cudaRuntime": 12090,
+          "cudaDriver": 12090,
+          "gpu": {
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "Major": 8,
+            "Minor": 6,
+            "TotalGlobalMemory": 6441926656
+          },
+          "os": "Ubuntu 24.04.5 LTS",
+          "architecture": "X64",
+          "coreVersion": "4.0.0",
+          "cudaVersion": "4.0.0",
+          "toolsVersion": "4.0.0",
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "bridgeAbiVersion": 1,
+          "precision": "fp32",
+          "tf32": false,
+          "workspaceBytes": 536870912,
+          "builderOptimizationLevel": 3,
+          "tacticSources": "TensorRT-default",
+          "plugins": []
+        },
+        "runtimeAccuracyValidated": false
+      },
+      "timing": {
+        "environmentFingerprint": "624f495308c5d6a92424c4dc7aa8dc843a1a8931ed992faff4911b7b5db2d8a3",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "d0d68d408f60ba40f3cfd1998336d05825c69cbeae943b8eb4ceaa5217b64a6f",
+        "schemaVersion": 1
+      },
+      "layerInfoSha256": "d590182a6bdb68d6c57138dcb007969b65cd926e03fd74e18cee1c406c6be11c",
+      "layerCount": 341,
+      "layerTypes": {
+        "unknown": 341
+      }
+    },
+    {
+      "task": "segment",
+      "cacheKey": "b578187ef9c910e648a6e542f13b7d82fa02403054a93d7b856e619cebf83589",
+      "manifest": {
+        "schemaVersion": 1,
+        "key": "b578187ef9c910e648a6e542f13b7d82fa02403054a93d7b856e619cebf83589",
+        "files": {
+          "build-report.json": "4a14e080a1ac1c6928e3beec5fb54aa8da55c2a8b7956c4e27d117dd134dee04",
+          "contract.snapshot.json": "e612482086ab270e1d55bf24566ee7f60e5d63a3e0228b4a2982b83da50388a1",
+          "identity.json": "b578187ef9c910e648a6e542f13b7d82fa02403054a93d7b856e619cebf83589",
+          "layer-info.json": "c78b26e61d18dcfe41047289b1114a3380b752bf671a872d40a596192bbbf83e",
+          "model.engine": "247bc67348b60c2eee695f0e1a91cefa9f753efd56a9be31797155daa85432f0",
+          "timing-cache.manifest.json": "1ddf520985621bca5b78d4b533daf9761e0f655cd3aaeed9db8600cdcab2a0d9",
+          "timing.cache": "ac2a40a54940223e738662fadf23cff65d8b0f565626a801bd9cc9cad84f2921"
+        }
+      },
+      "identity": {
+        "contractSha256": "e612482086ab270e1d55bf24566ee7f60e5d63a3e0228b4a2982b83da50388a1",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "coreVersion": "4.0.0",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.0",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "os": "Ubuntu 24.04.5 LTS",
+          "plugins": [],
+          "precision": "fp32",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "tf32": false,
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "toolsVersion": "4.0.0",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "0ab88ec43c823e482410b76596bc5de3e0bf933dd2fdef273bf7eb3b331d9067",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 1,
+        "timingCacheInputSha256": ""
+      },
+      "build": {
+        "State": "external-onnx-build-only",
+        "ParserPreflightSnapshot": {
+          "Line": 10,
+          "ParseAttempted": true,
+          "ParseSucceeded": true,
+          "DiagnosticsState": "copied-readback",
+          "ErrorCount": 0,
+          "CopiedDiagnosticCount": 0,
+          "DiagnosticSummary": "ONNX parser reported no errors.",
+          "IdentityOperatorSupported": true,
+          "ModelSupportAttempted": true,
+          "ModelSupportState": "copied-readback",
+          "ModelSupported": false,
+          "SupportedSubgraphCount": 0,
+          "UnsupportedSubgraphCount": 1,
+          "CopiedSubgraphCount": 1,
+          "CopiedSupportedSubgraphCount": 0,
+          "CopiedUnsupportedSubgraphCount": 1,
+          "CopiedNodeCount": 824,
+          "EvidenceKind": "copied-parser-preflight",
+          "EvidenceBoundary": "copied parser diagnostics and support counters are build/preflight evidence only; they do not prove real-model-runtime or package-consumer-runtime.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false,
+          "CanDeleteDeferredRecord": false
+        },
+        "BindingMetadata": {
+          "Attempted": true,
+          "Succeeded": true,
+          "State": "build-engine-readback",
+          "EngineName": "Unnamed Network 0",
+          "ProfileIndex": 0,
+          "ContextReadinessAttached": false,
+          "IsReadyForEnqueue": false,
+          "TensorCount": 6,
+          "InputCount": 1,
+          "OutputCount": 5,
+          "Tensors": [
+            {
+              "Index": 0,
+              "Name": "images",
+              "IOMode": "Input",
+              "DataType": "UInt8",
+              "EngineShape": [
+                1,
+                -1,
+                -1,
+                3
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 1,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear UINT8 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": [
+                1,
+                32,
+                32,
+                3
+              ],
+              "ProfileOptShape": [
+                1,
+                640,
+                640,
+                3
+              ],
+              "ProfileMaxShape": [
+                1,
+                2048,
+                2048,
+                3
+              ],
+              "Diagnostics": []
+            },
+            {
+              "Index": 1,
+              "Name": "num_detections",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 2,
+              "Name": "boxes",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100,
+                4
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 3,
+              "Name": "scores",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 4,
+              "Name": "class_ids",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            },
+            {
+              "Index": 5,
+              "Name": "masks",
+              "IOMode": "Output",
+              "DataType": "UInt8",
+              "EngineShape": [
+                1,
+                100,
+                -1,
+                -1
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 1,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear UINT8 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+              ]
+            }
+          ],
+          "Diagnostics": [
+            "num_detections: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "num_detections: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "num_detections: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "boxes: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "boxes: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "boxes: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "scores: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "class_ids: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "masks: Min: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "masks: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')",
+            "masks: Max: Native TensorRT dimensions contain an invalid rank. (Parameter 'native')"
+          ],
+          "EvidenceKind": "copied-pointer-free-TensorRtEngineBindingReport",
+          "EvidenceBoundary": "Copied pointer-free engine binding metadata is deployment diagnostics only. It does not validate tensor semantics, output correctness, real-model-runtime, package-consumer-runtime, or release readiness.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "LayerInfoArtifact": {
+          "Requested": true,
+          "Collected": true,
+          "Source": "Build",
+          "State": "export-written",
+          "InformationFormat": "Json",
+          "ContentKind": "json-document",
+          "RequestedProfilingVerbosity": "detailed",
+          "LayerCount": 372,
+          "DumpRequested": false,
+          "ExportRequested": true,
+          "ExportWritten": true,
+          "ExportPath": "/opt/jyppx-linux-engines/segment/.b578187ef9c910e648a6e542f13b7d82fa02403054a93d7b856e619cebf83589.build-9ab3f23c14b74176b0a5772e72940f95/layer-info.json",
+          "LengthBytes": 578655,
+          "Sha256": "c78b26e61d18dcfe41047289b1114a3380b752bf671a872d40a596192bbbf83e",
+          "Diagnostics": [],
+          "EvidenceBoundary": "Copied TensorRT engine-inspector layer metadata only. It cannot promote runtime, model, package-consumer, or release proof.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "TimingCacheArtifact": {
+          "InputRequested": false,
+          "InputApplied": true,
+          "InputPath": "",
+          "InputLengthBytes": 0,
+          "InputSha256": "",
+          "OutputRequested": true,
+          "OutputWritten": true,
+          "OutputPath": "/opt/jyppx-linux-engines/segment/.b578187ef9c910e648a6e542f13b7d82fa02403054a93d7b856e619cebf83589.build-9ab3f23c14b74176b0a5772e72940f95/timing.cache",
+          "OutputLengthBytes": 598175,
+          "OutputSha256": "ac2a40a54940223e738662fadf23cff65d8b0f565626a801bd9cc9cad84f2921",
+          "State": "imported-and-exported",
+          "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+        },
+        "fingerprint": {
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "cudaRuntime": 12090,
+          "cudaDriver": 12090,
+          "gpu": {
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "Major": 8,
+            "Minor": 6,
+            "TotalGlobalMemory": 6441926656
+          },
+          "os": "Ubuntu 24.04.5 LTS",
+          "architecture": "X64",
+          "coreVersion": "4.0.0",
+          "cudaVersion": "4.0.0",
+          "toolsVersion": "4.0.0",
+          "coreAssemblySha256": "88c39bd9f55d76f217e005dd68d628575169193b8dd4b8adf9ad91457a8fceca",
+          "toolsAssemblySha256": "4cb73a36dc8aaf85fa32d029afaf7f01186841efa466367d2e53101a7e88a9f6",
+          "nativeBridgeSha256": "e076c90f288b8c62ae0ef56757c5a335f700bcf5cef7e24e647c825cf9f82e01",
+          "bridgeAbiVersion": 1,
+          "precision": "fp32",
+          "tf32": false,
+          "workspaceBytes": 536870912,
+          "builderOptimizationLevel": 3,
+          "tacticSources": "TensorRT-default",
+          "plugins": []
+        },
+        "runtimeAccuracyValidated": false
+      },
+      "timing": {
+        "environmentFingerprint": "624f495308c5d6a92424c4dc7aa8dc843a1a8931ed992faff4911b7b5db2d8a3",
+        "ignoreMismatch": false,
+        "inputSha256": "",
+        "outputSha256": "ac2a40a54940223e738662fadf23cff65d8b0f565626a801bd9cc9cad84f2921",
+        "schemaVersion": 1
+      },
+      "layerInfoSha256": "c78b26e61d18dcfe41047289b1114a3380b752bf671a872d40a596192bbbf83e",
+      "layerCount": 372,
+      "layerTypes": {
+        "unknown": 372
+      }
+    }
+  ],
+  "releaseGatesPromoted": false
+}

@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T09:33:46.245Z",
+  "status": "waived-by-explicit-user-instruction",
+  "instruction": "目前这个第二块GPU测试条件没有，就先不管了，放行这一块，做好记录",
+  "authorizedBy": "human-user-in-this-chat",
+  "scope": "Negative affinity tests using allocations or Streams from a second physical CUDA device",
+  "reason": "Only one physical CUDA GPU is available; no second-device test environment is available.",
+  "testExecuted": false,
+  "testPassed": false,
+  "releaseBlocking": false,
+  "appliesTo": [
+    "WP1",
+    "R-015",
+    "GATE-EXECUTION-COMPLETION-DEVICE-AFFINITY (second-physical-device subcase only)"
+  ],
+  "retainedRequirements": [
+    "Same-device foreign CUDA context rejection",
+    "Caller-owned Device memory and Stream ownership through completion",
+    "Synchronous Run and retryable Dispose lifecycle validation"
+  ],
+  "otherReleaseGatesPromoted": false,
+  "formalPublicationAuthorized": false,
+  "historicalPendingRecordsSuperseded": true
+}

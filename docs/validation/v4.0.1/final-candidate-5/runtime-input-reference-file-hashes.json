@@ -1,0 +1,3458 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T05:27:02.2081189+00:00",
+  "scope": "Exact frozen ONNX and actual raw UInt8/ORT/PT bytes used by package consumers before task cleanup",
+  "records": [
+    {
+      "directory": "onnx",
+      "files": [
+        {
+          "file": "classify.e2e.onnx",
+          "bytes": 11288829,
+          "sha256": "2856526c0cfd97094caf2f1fdf75a42324fea20ae03739a0d7bafc7458ac917c"
+        },
+        {
+          "file": "classify.native.onnx",
+          "bytes": 11261417,
+          "sha256": "c16ddb0fa2af2ea7f591e717095634af5c0ad667e82191b7fc2a734cae88c249"
+        },
+        {
+          "file": "depth.e2e.onnx",
+          "bytes": 20756118,
+          "sha256": "05fecb7f32caa97d387fef71d6b5326f7a32d82bc5d8d8882fb98fdb4d087ab1"
+        },
+        {
+          "file": "depth.native.onnx",
+          "bytes": 20740767,
+          "sha256": "b96f2985850cdd7ddbdeaa7b5d5a041cadc93fa64dac985e5520939f8654d025"
+        },
+        {
+          "file": "detect.e2e.onnx",
+          "bytes": 9920786,
+          "sha256": "12a91291ee9136a32fbb38f409ef16e93f704a8b595c914e258ccfa79e4fdc52"
+        },
+        {
+          "file": "detect.native.onnx",
+          "bytes": 9903054,
+          "sha256": "48595d89e23cb4d5463c3bdbeae52151f3812111dd5639018e299425fc08bebb"
+        },
+        {
+          "file": "obb.e2e.onnx",
+          "bytes": 10182548,
+          "sha256": "3e9e50de2a587bebe92cf9f230659b9b3b60b6762efb68daf84cfbccd3082022"
+        },
+        {
+          "file": "obb.native.onnx",
+          "bytes": 10163458,
+          "sha256": "8c1517e5332d79ebebb6c60ba15a78ad129bbbdf421dedc230785130aeda4e72"
+        },
+        {
+          "file": "pose.e2e.onnx",
+          "bytes": 12104307,
+          "sha256": "e9669a14199a5014854d86e90da65da96522ad625ba7458331d4b55f30872a12"
+        },
+        {
+          "file": "pose.native.onnx",
+          "bytes": 12085100,
+          "sha256": "16389cb06c45967778b7f3386c12ec9471a6bfd7c3360adea40701b2e1ece30d"
+        },
+        {
+          "file": "segment.e2e.onnx",
+          "bytes": 11197969,
+          "sha256": "0ab88ec43c823e482410b76596bc5de3e0bf933dd2fdef273bf7eb3b331d9067"
+        },
+        {
+          "file": "segment.native.onnx",
+          "bytes": 11173638,
+          "sha256": "a1e7a4400e1c7a4aeaa5e00b047c040ddc38c5ae91c4d058c316828866697d0d"
+        },
+        {
+          "file": "semantic.e2e.onnx",
+          "bytes": 6278802,
+          "sha256": "441b47b60ddb35091a817b3af15b928984d89934d1aeeb70cef5f878d3949bc8"
+        },
+        {
+          "file": "semantic.native.onnx",
+          "bytes": 6263259,
+          "sha256": "bb43a842dd124686d1574577df903691f8c5a5b1f3c2a20d6de7e86fda1c32ee"
+        }
+      ]
+    },
+    {
+      "directory": "cases.raw",
+      "files": [
+        {
+          "file": "classify.0.class_ids.bin",
+          "bytes": 20,
+          "sha256": "5064fe799ea0fd56b7529278e59a7e94a18a927e4a79d1b03e90dcd977072000"
+        },
+        {
+          "file": "classify.0.images.bin",
+          "bytes": 2624400,
+          "sha256": "8739ae2c34b8713bcc185201414014011b601159d5ec717275e4a2625f9fbded"
+        },
+        {
+          "file": "classify.0.json",
+          "bytes": 344,
+          "sha256": "44bfa6ddd08f19935ac90d25444b2debd5d64c0126e479b363c4a0a3825cc95c"
+        },
+        {
+          "file": "classify.0.scores.bin",
+          "bytes": 20,
+          "sha256": "95480ea5b14f8bbbf5d4a2ba58f424394d6457f12a784af1980df7de2bfacf9e"
+        },
+        {
+          "file": "classify.0.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "classify.1.class_ids.bin",
+          "bytes": 20,
+          "sha256": "8f21869a9b132a16d36bc16e8a3b7d300dfe2091fe7cb212d74ea6348ae956d1"
+        },
+        {
+          "file": "classify.1.images.bin",
+          "bytes": 690357,
+          "sha256": "cbaa029b5b230a25a9367a7c162116b40b507110fd70603760342741fe08a87c"
+        },
+        {
+          "file": "classify.1.json",
+          "bytes": 343,
+          "sha256": "62a5bf99bf74565d86c200b5a4de68cd19c93157845b39b185b15e92f0aae6eb"
+        },
+        {
+          "file": "classify.1.scores.bin",
+          "bytes": 20,
+          "sha256": "87501a46d8c9a536ed279c1921365e794e42698e26dde34d03621ec35183327d"
+        },
+        {
+          "file": "classify.1.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "depth.0.depth_map.bin",
+          "bytes": 3499200,
+          "sha256": "f99a15c76e1c5bad8807f881f14143319b4c9f5e2bb2f0e5df6788cfe0321eab"
+        },
+        {
+          "file": "depth.0.images.bin",
+          "bytes": 2624400,
+          "sha256": "8739ae2c34b8713bcc185201414014011b601159d5ec717275e4a2625f9fbded"
+        },
+        {
+          "file": "depth.0.json",
+          "bytes": 181,
+          "sha256": "60a7f9efa1a455b1286092c7d5477a15a68a98d0b534eb15f5a3e61966f7a8f8"
+        },
+        {
+          "file": "depth.1.depth_map.bin",
+          "bytes": 920476,
+          "sha256": "282f6e8fbf3196932c372c1c1d589861df6db4bafb43b6ea5d6b86fcc7c4e60b"
+        },
+        {
+          "file": "depth.1.images.bin",
+          "bytes": 690357,
+          "sha256": "cbaa029b5b230a25a9367a7c162116b40b507110fd70603760342741fe08a87c"
+        },
+        {
+          "file": "depth.1.json",
+          "bytes": 179,
+          "sha256": "91fff90ad06fc86c4e356dacbdfa82f3e96ddb14067a6f078be8e248ee5f3a0a"
+        },
+        {
+          "file": "detect.0.boxes.bin",
+          "bytes": 1600,
+          "sha256": "f8f8a97f323360120ac345e0abe01c73160b71f80fa010aedf35a377c59142b2"
+        },
+        {
+          "file": "detect.0.class_ids.bin",
+          "bytes": 400,
+          "sha256": "ef3526ce016733ddad52c11c0fafcc00157ac8e46fa2fdf86382749fa5ebb136"
+        },
+        {
+          "file": "detect.0.images.bin",
+          "bytes": 2624400,
+          "sha256": "8739ae2c34b8713bcc185201414014011b601159d5ec717275e4a2625f9fbded"
+        },
+        {
+          "file": "detect.0.json",
+          "bytes": 431,
+          "sha256": "3e73ba35fb01f850972dac23ea1a9b1f8f24c08ee298f27514b383f9b0389e80"
+        },
+        {
+          "file": "detect.0.num_detections.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "detect.0.scores.bin",
+          "bytes": 400,
+          "sha256": "3eaf1fd53878e66007f2d7a89f609995fffd9b7d2070a336c14e946d6567f205"
+        },
+        {
+          "file": "detect.1.boxes.bin",
+          "bytes": 1600,
+          "sha256": "52631dcc16b94ca4bddca90a28885e160bb009b3be30645a8261e0c7f4a76b53"
+        },
+        {
+          "file": "detect.1.class_ids.bin",
+          "bytes": 400,
+          "sha256": "d6c009969221e7798a167c1132a2f57d97d216496ed217e357d0ceef7f3230a4"
+        },
+        {
+          "file": "detect.1.images.bin",
+          "bytes": 690357,
+          "sha256": "cbaa029b5b230a25a9367a7c162116b40b507110fd70603760342741fe08a87c"
+        },
+        {
+          "file": "detect.1.json",
+          "bytes": 430,
+          "sha256": "37a07ccdcc77ef60239c634a65d9c583f444d21b35233f912f87f7d624fa6289"
+        },
+        {
+          "file": "detect.1.num_detections.bin",
+          "bytes": 4,
+          "sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178"
+        },
+        {
+          "file": "detect.1.scores.bin",
+          "bytes": 400,
+          "sha256": "fb6fae53745dfc8016077afebaacb613f52a44956e464eb33f2af6c55c7e7037"
+        },
+        {
+          "file": "obb.0.class_ids.bin",
+          "bytes": 400,
+          "sha256": "2d55a4878d242c44de4302e4ceba7152737b0716b115d97331861c332e249a1d"
+        },
+        {
+          "file": "obb.0.images.bin",
+          "bytes": 6220800,
+          "sha256": "ccc278b07f872fd5cd48dc27875838b3519920c0f955fafabb373c7293ac2409"
+        },
+        {
+          "file": "obb.0.json",
+          "bytes": 425,
+          "sha256": "46f562f49a1b5fe58a9807a8a6e92fefd3efbb15354429feb94b61d9c2708e2c"
+        },
+        {
+          "file": "obb.0.num_detections.bin",
+          "bytes": 4,
+          "sha256": "40e736c02a102a050e1555781b4171020a4279adaa7ed9ca3cc9633a0ade9c37"
+        },
+        {
+          "file": "obb.0.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "83d3cdeb9330a9f4d17a8d6de2c9478e21451519030b283c3ebd2c57261469e6"
+        },
+        {
+          "file": "obb.0.scores.bin",
+          "bytes": 400,
+          "sha256": "d62a6b41a4ae5178021e3b114f0d772d5d3c8de0abb82b4dd14c580c6c7dad76"
+        },
+        {
+          "file": "pose.0.boxes.bin",
+          "bytes": 1600,
+          "sha256": "6be4e2fe39d1fe77ced8719c3645b1be551b4ce66caf24859ba7ea0395d2a5cb"
+        },
+        {
+          "file": "pose.0.class_ids.bin",
+          "bytes": 400,
+          "sha256": "743357a12448188c5653a57405cec4dd90d67f3d9d272a6f2ce2eaf47d838533"
+        },
+        {
+          "file": "pose.0.images.bin",
+          "bytes": 2624400,
+          "sha256": "8739ae2c34b8713bcc185201414014011b601159d5ec717275e4a2625f9fbded"
+        },
+        {
+          "file": "pose.0.json",
+          "bytes": 514,
+          "sha256": "3cb4816290f33cf258ddf116fef33bf3ede6e639214ada2985ed1355ef22ab9a"
+        },
+        {
+          "file": "pose.0.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "eb8f7c4231386fa46892ec2be70eb5270f5f975e6feb9b59675fb0b4b61b4881"
+        },
+        {
+          "file": "pose.0.num_detections.bin",
+          "bytes": 4,
+          "sha256": "fb5e512425fc9449316ec95969ebe71e2d576dbab833d61e2a5b9330fd70ee02"
+        },
+        {
+          "file": "pose.0.scores.bin",
+          "bytes": 400,
+          "sha256": "326e7b7a55902319ef930d0301b0bd8dd5d289cee0ab9f9eb8322a0e09a41689"
+        },
+        {
+          "file": "pose.1.boxes.bin",
+          "bytes": 1600,
+          "sha256": "63fab2a207386bf8afc49629f0ef241cecd915881995da1f5a6a614fd65719e5"
+        },
+        {
+          "file": "pose.1.class_ids.bin",
+          "bytes": 400,
+          "sha256": "59700341b5a05751d6c39684aca9a05e36a578be04d6f1c29fda083440e5b629"
+        },
+        {
+          "file": "pose.1.images.bin",
+          "bytes": 690357,
+          "sha256": "cbaa029b5b230a25a9367a7c162116b40b507110fd70603760342741fe08a87c"
+        },
+        {
+          "file": "pose.1.json",
+          "bytes": 513,
+          "sha256": "ca2c5d8495b8983ef2776116649edf4b5a900718b97d4364d6b6c7a7aef1da04"
+        },
+        {
+          "file": "pose.1.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "45ee94aaa6743218fe72f7a43fa59087159574cf2b17f6a516c7161b0bba9d43"
+        },
+        {
+          "file": "pose.1.num_detections.bin",
+          "bytes": 4,
+          "sha256": "26b25d457597a7b0463f9620f666dd10aa2c4373a505967c7c8d70922a2d6ece"
+        },
+        {
+          "file": "pose.1.scores.bin",
+          "bytes": 400,
+          "sha256": "983505b44533f66c7d6bea82a28bc6208031451790eb8f146fad054837ad756f"
+        },
+        {
+          "file": "segment.0.boxes.bin",
+          "bytes": 1600,
+          "sha256": "aec098e2dbd75ab8e6b75b36249305efac3a10a151b1cadf4cefe5acace4998e"
+        },
+        {
+          "file": "segment.0.class_ids.bin",
+          "bytes": 400,
+          "sha256": "b84541c474c621076b9bf47d237e42c0960aa88e3056ef0af168463b76ff0813"
+        },
+        {
+          "file": "segment.0.images.bin",
+          "bytes": 2624400,
+          "sha256": "8739ae2c34b8713bcc185201414014011b601159d5ec717275e4a2625f9fbded"
+        },
+        {
+          "file": "segment.0.json",
+          "bytes": 526,
+          "sha256": "2823a7d870e5ed2bc1e42ad74ffb14d2b67e9f0ff078907b857e4704c6f502bf"
+        },
+        {
+          "file": "segment.0.masks.bin",
+          "bytes": 87480000,
+          "sha256": "77c2ebbbf17b91ea1f872d295d778d1fbf4e4bea0d990f37691ab614961782f1"
+        },
+        {
+          "file": "segment.0.num_detections.bin",
+          "bytes": 4,
+          "sha256": "fb5e512425fc9449316ec95969ebe71e2d576dbab833d61e2a5b9330fd70ee02"
+        },
+        {
+          "file": "segment.0.scores.bin",
+          "bytes": 400,
+          "sha256": "ee7e455c06b9c337f30e3c22fef08712ed071b20a31e715be5264be014e646ac"
+        },
+        {
+          "file": "segment.1.boxes.bin",
+          "bytes": 1600,
+          "sha256": "357623bc24379161f7b14ee5c2ce7f202d8fbb3388069fceaee535fbf7d3f1c5"
+        },
+        {
+          "file": "segment.1.class_ids.bin",
+          "bytes": 400,
+          "sha256": "d6c009969221e7798a167c1132a2f57d97d216496ed217e357d0ceef7f3230a4"
+        },
+        {
+          "file": "segment.1.images.bin",
+          "bytes": 690357,
+          "sha256": "cbaa029b5b230a25a9367a7c162116b40b507110fd70603760342741fe08a87c"
+        },
+        {
+          "file": "segment.1.json",
+          "bytes": 524,
+          "sha256": "8198ec7c5c117b5bb8ea880e3f284ecad4cb06166aa0a1d69f062c4781844931"
+        },
+        {
+          "file": "segment.1.masks.bin",
+          "bytes": 23011900,
+          "sha256": "50346bba3caa24b9ca9b0fa268dff76dca427712567f775f448298129aa2769e"
+        },
+        {
+          "file": "segment.1.num_detections.bin",
+          "bytes": 4,
+          "sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178"
+        },
+        {
+          "file": "segment.1.scores.bin",
+          "bytes": 400,
+          "sha256": "8773ba5e6bff9c57f7e4b8d87302738a835837845e5e531dc163282148ce9b17"
+        },
+        {
+          "file": "semantic.0.class_map.bin",
+          "bytes": 3499200,
+          "sha256": "c7938c9bab2a71b905bc39cf47e1288668db0df1c02b682baf74ccfe4107da27"
+        },
+        {
+          "file": "semantic.0.images.bin",
+          "bytes": 2624400,
+          "sha256": "8739ae2c34b8713bcc185201414014011b601159d5ec717275e4a2625f9fbded"
+        },
+        {
+          "file": "semantic.0.json",
+          "bytes": 185,
+          "sha256": "7b0184adb1caffe7c561501f3702fe6a94a89f33551173d78a89a8b0990601d6"
+        },
+        {
+          "file": "semantic.1.class_map.bin",
+          "bytes": 920476,
+          "sha256": "f8317966f80c3f8e634cd0f5942d32b3c04a056bc94ad4653e633485015cf41c"
+        },
+        {
+          "file": "semantic.1.images.bin",
+          "bytes": 690357,
+          "sha256": "cbaa029b5b230a25a9367a7c162116b40b507110fd70603760342741fe08a87c"
+        },
+        {
+          "file": "semantic.1.json",
+          "bytes": 183,
+          "sha256": "4a7528768e787d6c8d59d1b0656a10b4cf3a743396e27b00bf28ad121749e155"
+        }
+      ]
+    },
+    {
+      "directory": "profile-matrix/cases.raw",
+      "files": [
+        {
+          "file": "classify.00.min.class_ids.bin",
+          "bytes": 20,
+          "sha256": "1da0c6e6b6dcddd05d2ab87928c1f5519b18ff220e32069cd70ad2b4aa73423c"
+        },
+        {
+          "file": "classify.00.min.images.bin",
+          "bytes": 3072,
+          "sha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "file": "classify.00.min.json",
+          "bytes": 549,
+          "sha256": "661d0eadf041284dc748217828250efe13162efa8e08e3589039ef3f4e578b94"
+        },
+        {
+          "file": "classify.00.min.scores.bin",
+          "bytes": 20,
+          "sha256": "8a39a82fe46678b89fd679bb61f39cea5f5680b2dbbe8d2cd6fe282ab99d1461"
+        },
+        {
+          "file": "classify.00.min.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "classify.01.opt.class_ids.bin",
+          "bytes": 20,
+          "sha256": "3231f81cdf55b01e7d14676c916667c6f762dd882e3b6f45a307910bf97da40b"
+        },
+        {
+          "file": "classify.01.opt.images.bin",
+          "bytes": 1228800,
+          "sha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df"
+        },
+        {
+          "file": "classify.01.opt.json",
+          "bytes": 551,
+          "sha256": "64e97962cf476631d176150cca197db28968bcae698b505335e7066cfd3e4a27"
+        },
+        {
+          "file": "classify.01.opt.scores.bin",
+          "bytes": 20,
+          "sha256": "d2007e406d33a8d5d154e895b100a042fb6fc85ddf1bf6cc900135f710b50004"
+        },
+        {
+          "file": "classify.01.opt.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "classify.02.max.class_ids.bin",
+          "bytes": 20,
+          "sha256": "3231f81cdf55b01e7d14676c916667c6f762dd882e3b6f45a307910bf97da40b"
+        },
+        {
+          "file": "classify.02.max.images.bin",
+          "bytes": 12582912,
+          "sha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1"
+        },
+        {
+          "file": "classify.02.max.json",
+          "bytes": 553,
+          "sha256": "730b4097c173de554e20ffcb8e98187730c992fe2f2576e42554c614a8d72131"
+        },
+        {
+          "file": "classify.02.max.scores.bin",
+          "bytes": 20,
+          "sha256": "66814db231a89006fd9a18c8176571ac5966a5dcaa48972aedffcefec77d97e2"
+        },
+        {
+          "file": "classify.02.max.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "classify.03.return-min.class_ids.bin",
+          "bytes": 20,
+          "sha256": "1da0c6e6b6dcddd05d2ab87928c1f5519b18ff220e32069cd70ad2b4aa73423c"
+        },
+        {
+          "file": "classify.03.return-min.images.bin",
+          "bytes": 3072,
+          "sha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "file": "classify.03.return-min.json",
+          "bytes": 577,
+          "sha256": "ce589ffca04e1b3f7c83a63c2d38e1f9fdacc8a6a377dfcf585f4d2c77c95eee"
+        },
+        {
+          "file": "classify.03.return-min.scores.bin",
+          "bytes": 20,
+          "sha256": "8a39a82fe46678b89fd679bb61f39cea5f5680b2dbbe8d2cd6fe282ab99d1461"
+        },
+        {
+          "file": "classify.03.return-min.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "classify.04.zero.class_ids.bin",
+          "bytes": 20,
+          "sha256": "77041cbd177007751c1894273176584bf24ac7a1e4c7609d8adb2884c6baeefb"
+        },
+        {
+          "file": "classify.04.zero.images.bin",
+          "bytes": 1228800,
+          "sha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c"
+        },
+        {
+          "file": "classify.04.zero.json",
+          "bytes": 555,
+          "sha256": "40312bd9798dfec2d1c2c22f2be7a8ceaae5dbb05ea058e7d2093d1dd781bc21"
+        },
+        {
+          "file": "classify.04.zero.scores.bin",
+          "bytes": 20,
+          "sha256": "333c61361396a6828649e38a56fd7d75879be7407471813a2d8fbb8514aceed1"
+        },
+        {
+          "file": "classify.04.zero.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "depth.00.min.depth_map.bin",
+          "bytes": 4096,
+          "sha256": "593bf7a737450c428451db6c86f93d43952b132870fe58bfebf5fb20754653c9"
+        },
+        {
+          "file": "depth.00.min.images.bin",
+          "bytes": 3072,
+          "sha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "file": "depth.00.min.json",
+          "bytes": 299,
+          "sha256": "89a52c36dc22c35a34ee51ea3fbc9ce22714d9f1ffe415c71987700956c547d3"
+        },
+        {
+          "file": "depth.01.opt.depth_map.bin",
+          "bytes": 1638400,
+          "sha256": "e2af70005f9a6d99ed25b8d26293d2055b191ed3e34ae002340d2c916d67f611"
+        },
+        {
+          "file": "depth.01.opt.images.bin",
+          "bytes": 1228800,
+          "sha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df"
+        },
+        {
+          "file": "depth.01.opt.json",
+          "bytes": 303,
+          "sha256": "5f8881f118f33859bf1b8604f9b80198b6df98ef6368e58dc4a4b18746c43827"
+        },
+        {
+          "file": "depth.02.max.depth_map.bin",
+          "bytes": 16777216,
+          "sha256": "327ffffa6be9f47e3d97e321b38da5f1d2d5af999ed06f6b07f8be356214b3e1"
+        },
+        {
+          "file": "depth.02.max.images.bin",
+          "bytes": 12582912,
+          "sha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1"
+        },
+        {
+          "file": "depth.02.max.json",
+          "bytes": 307,
+          "sha256": "2b8ba9cc6839efd2d8f87edf612a607b7077214de576bdbcd71276ce16565d68"
+        },
+        {
+          "file": "depth.03.return-min.depth_map.bin",
+          "bytes": 4096,
+          "sha256": "593bf7a737450c428451db6c86f93d43952b132870fe58bfebf5fb20754653c9"
+        },
+        {
+          "file": "depth.03.return-min.images.bin",
+          "bytes": 3072,
+          "sha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "file": "depth.03.return-min.json",
+          "bytes": 313,
+          "sha256": "bfae5cc860724b82ba42bcccc33f059be36458aba2821de2a54a4d54b04cc931"
+        },
+        {
+          "file": "depth.04.zero.depth_map.bin",
+          "bytes": 1638400,
+          "sha256": "3994484898a52c3fde8dd98e44429bf74aee82f55491a1cdeb3925ec7062677c"
+        },
+        {
+          "file": "depth.04.zero.images.bin",
+          "bytes": 1228800,
+          "sha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c"
+        },
+        {
+          "file": "depth.04.zero.json",
+          "bytes": 305,
+          "sha256": "e47f0eb717e3cc7547fc6246621e46d2f32598402af7c706aa24879ad054f2fd"
+        },
+        {
+          "file": "detect.00.min.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "detect.00.min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "detect.00.min.images.bin",
+          "bytes": 3072,
+          "sha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "file": "detect.00.min.json",
+          "bytes": 692,
+          "sha256": "919f54e97be3660d3fd4669992b16b80df0fc25f6a73eb6fca95b0c5944364f3"
+        },
+        {
+          "file": "detect.00.min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "detect.00.min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "detect.01.opt.boxes.bin",
+          "bytes": 1600,
+          "sha256": "fcc42579bf691abc461cc9b7e0a452efb05e3f71467a642dfc4e1dccff38571a"
+        },
+        {
+          "file": "detect.01.opt.class_ids.bin",
+          "bytes": 400,
+          "sha256": "29fe4c0b42f542ae334cb33e91f58ec119d6a8aa82f8200a5052fb160d43f910"
+        },
+        {
+          "file": "detect.01.opt.images.bin",
+          "bytes": 1228800,
+          "sha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df"
+        },
+        {
+          "file": "detect.01.opt.json",
+          "bytes": 694,
+          "sha256": "a53996cc0ef9139ff44e0f87c4fff8efeef90ca9503329121f89be1341da14e8"
+        },
+        {
+          "file": "detect.01.opt.num_detections.bin",
+          "bytes": 4,
+          "sha256": "7aa8ca4a02506da9133d8f889678b76f716ce45d02e22fdb7b70a15e56a0eff8"
+        },
+        {
+          "file": "detect.01.opt.scores.bin",
+          "bytes": 400,
+          "sha256": "4a5517b77fd91bcdc95f843ee0102a798a86607bbd7aecf08b8953040509ae63"
+        },
+        {
+          "file": "detect.02.max.boxes.bin",
+          "bytes": 1600,
+          "sha256": "748c4eff14dd00ebf7e02e33dfe0cf20a13920383e26212ebf9d452d0609e83f"
+        },
+        {
+          "file": "detect.02.max.class_ids.bin",
+          "bytes": 400,
+          "sha256": "bda91fbdf5d4e76f18740a771ed50ee4d6984a9a4ed47021d9b5e03d2987d469"
+        },
+        {
+          "file": "detect.02.max.images.bin",
+          "bytes": 12582912,
+          "sha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1"
+        },
+        {
+          "file": "detect.02.max.json",
+          "bytes": 696,
+          "sha256": "832e9816c713d162fc410ae9760c74dec2ce8345b140668c9f80d48390e49a3b"
+        },
+        {
+          "file": "detect.02.max.num_detections.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "detect.02.max.scores.bin",
+          "bytes": 400,
+          "sha256": "df687fb66a8c4018671d501991ef26ea5fcd6d08559e77f6b12e314e63990c3d"
+        },
+        {
+          "file": "detect.03.return-min.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "detect.03.return-min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "detect.03.return-min.images.bin",
+          "bytes": 3072,
+          "sha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "file": "detect.03.return-min.json",
+          "bytes": 727,
+          "sha256": "d0c9de77552fb743df93d277bc70569c4d0bad6d7a9be13a908f6547070b7366"
+        },
+        {
+          "file": "detect.03.return-min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "detect.03.return-min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "detect.04.zero.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "detect.04.zero.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "detect.04.zero.images.bin",
+          "bytes": 1228800,
+          "sha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c"
+        },
+        {
+          "file": "detect.04.zero.json",
+          "bytes": 699,
+          "sha256": "8f3f308dd499c01e172ce43ca28534df8ba3dbc381cc50237d905663fb797dd3"
+        },
+        {
+          "file": "detect.04.zero.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "detect.04.zero.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "obb.00.min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "obb.00.min.images.bin",
+          "bytes": 3072,
+          "sha256": "e8dedd0f84c133bd75d2ede62a11a30fa68ccb12db61e6789d9fab4f7b2daa17"
+        },
+        {
+          "file": "obb.00.min.json",
+          "bytes": 685,
+          "sha256": "3b3a9f4b015fb578769a35ba841136735aa2b07aa64fd2ddff52cf152e83b8ae"
+        },
+        {
+          "file": "obb.00.min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "obb.00.min.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+        },
+        {
+          "file": "obb.00.min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "obb.01.opt.class_ids.bin",
+          "bytes": 400,
+          "sha256": "2d55a4878d242c44de4302e4ceba7152737b0716b115d97331861c332e249a1d"
+        },
+        {
+          "file": "obb.01.opt.images.bin",
+          "bytes": 1228800,
+          "sha256": "6a959800780f2d5d8c45dffb0a67c66fb491b57881682694650535010bee8989"
+        },
+        {
+          "file": "obb.01.opt.json",
+          "bytes": 687,
+          "sha256": "67181ab401bb8f9ff530cfae248876671150f615abc8329ffe6c3c08f769c1a2"
+        },
+        {
+          "file": "obb.01.opt.num_detections.bin",
+          "bytes": 4,
+          "sha256": "40e736c02a102a050e1555781b4171020a4279adaa7ed9ca3cc9633a0ade9c37"
+        },
+        {
+          "file": "obb.01.opt.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2b80e101aaaea8371784e02ea513a22677e4edc3c4d227af28671862adc15a76"
+        },
+        {
+          "file": "obb.01.opt.scores.bin",
+          "bytes": 400,
+          "sha256": "0ca414b3cf4e5f5aa37f5c069e9ab9d16ed6a53764e3df12ac1fe2addc3a64a3"
+        },
+        {
+          "file": "obb.02.max.class_ids.bin",
+          "bytes": 400,
+          "sha256": "2d55a4878d242c44de4302e4ceba7152737b0716b115d97331861c332e249a1d"
+        },
+        {
+          "file": "obb.02.max.images.bin",
+          "bytes": 12582912,
+          "sha256": "969b5a44aea9814beb3906d290637f5cc7be4cbee17047d3e0174ea5cf6c2c9e"
+        },
+        {
+          "file": "obb.02.max.json",
+          "bytes": 689,
+          "sha256": "52137530999549b174ad8d3f8d91567d01f57cef580db6a4544e917135240bb7"
+        },
+        {
+          "file": "obb.02.max.num_detections.bin",
+          "bytes": 4,
+          "sha256": "40e736c02a102a050e1555781b4171020a4279adaa7ed9ca3cc9633a0ade9c37"
+        },
+        {
+          "file": "obb.02.max.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "98120cb573cafb05be5b37a163bc6633c15fe6c1b0ae7b71316e6c1c1a1ccfef"
+        },
+        {
+          "file": "obb.02.max.scores.bin",
+          "bytes": 400,
+          "sha256": "f96bfed45dea3b99ed2cc9dde817548f5b2489ea40f3d387ae7f352cf80efcb4"
+        },
+        {
+          "file": "obb.03.return-min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "obb.03.return-min.images.bin",
+          "bytes": 3072,
+          "sha256": "e8dedd0f84c133bd75d2ede62a11a30fa68ccb12db61e6789d9fab4f7b2daa17"
+        },
+        {
+          "file": "obb.03.return-min.json",
+          "bytes": 720,
+          "sha256": "b44fc02145a9da299fc95f851fee39bb972e9abf2a02e893b895aab4fcb5448e"
+        },
+        {
+          "file": "obb.03.return-min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "obb.03.return-min.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+        },
+        {
+          "file": "obb.03.return-min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "obb.04.zero.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "obb.04.zero.images.bin",
+          "bytes": 1228800,
+          "sha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c"
+        },
+        {
+          "file": "obb.04.zero.json",
+          "bytes": 692,
+          "sha256": "5225b6a046b68261f11816f3029e528f9380bd23b40e32609c5d1ab14676a0c8"
+        },
+        {
+          "file": "obb.04.zero.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "obb.04.zero.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+        },
+        {
+          "file": "obb.04.zero.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pose.00.min.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pose.00.min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pose.00.min.images.bin",
+          "bytes": 3072,
+          "sha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "file": "pose.00.min.json",
+          "bytes": 838,
+          "sha256": "dac02f856c6c54e026b6b453de42bb16b72c4afeba7b0ee06eec615698c2eeb6"
+        },
+        {
+          "file": "pose.00.min.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pose.00.min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pose.00.min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pose.01.opt.boxes.bin",
+          "bytes": 1600,
+          "sha256": "bc7a7b1ab1f9bed764aa54cf20746b777352f1cd9690d5b4430ad292113fb37a"
+        },
+        {
+          "file": "pose.01.opt.class_ids.bin",
+          "bytes": 400,
+          "sha256": "743357a12448188c5653a57405cec4dd90d67f3d9d272a6f2ce2eaf47d838533"
+        },
+        {
+          "file": "pose.01.opt.images.bin",
+          "bytes": 1228800,
+          "sha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df"
+        },
+        {
+          "file": "pose.01.opt.json",
+          "bytes": 840,
+          "sha256": "425d30ebada7267a750b995707e44256e0bce4599632ec368eef9e5186fa2023"
+        },
+        {
+          "file": "pose.01.opt.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "004fb61a40418bfb5950d5441e1bc97bc257d018d047cbfebc8d27559224725b"
+        },
+        {
+          "file": "pose.01.opt.num_detections.bin",
+          "bytes": 4,
+          "sha256": "fb5e512425fc9449316ec95969ebe71e2d576dbab833d61e2a5b9330fd70ee02"
+        },
+        {
+          "file": "pose.01.opt.scores.bin",
+          "bytes": 400,
+          "sha256": "4fac8d4b79706c68cf6ce33f57a59a401143b343b0b24b7b2728512928027877"
+        },
+        {
+          "file": "pose.02.max.boxes.bin",
+          "bytes": 1600,
+          "sha256": "a90ee7ee98e1cb619cc1617906efb4faece7d88a0e4056180376f9f3c46fff93"
+        },
+        {
+          "file": "pose.02.max.class_ids.bin",
+          "bytes": 400,
+          "sha256": "743357a12448188c5653a57405cec4dd90d67f3d9d272a6f2ce2eaf47d838533"
+        },
+        {
+          "file": "pose.02.max.images.bin",
+          "bytes": 12582912,
+          "sha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1"
+        },
+        {
+          "file": "pose.02.max.json",
+          "bytes": 842,
+          "sha256": "9a9cca23ee55b934d3f6e487718b59591a06280eb78177f75ed82fda12d974cf"
+        },
+        {
+          "file": "pose.02.max.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "c8ac07559a7e1bb719456209afcaa58889fd45df640fdf956e50130416429fac"
+        },
+        {
+          "file": "pose.02.max.num_detections.bin",
+          "bytes": 4,
+          "sha256": "fb5e512425fc9449316ec95969ebe71e2d576dbab833d61e2a5b9330fd70ee02"
+        },
+        {
+          "file": "pose.02.max.scores.bin",
+          "bytes": 400,
+          "sha256": "12f182b25aa4c403f8bfba160838f971e31e402fdf9975165060407fe54c6009"
+        },
+        {
+          "file": "pose.03.return-min.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pose.03.return-min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pose.03.return-min.images.bin",
+          "bytes": 3072,
+          "sha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "file": "pose.03.return-min.json",
+          "bytes": 880,
+          "sha256": "f058e7d906c8b31bea41980a921c82e43a205f2d456768d3b7341599ff6aabd6"
+        },
+        {
+          "file": "pose.03.return-min.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pose.03.return-min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pose.03.return-min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pose.04.zero.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pose.04.zero.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pose.04.zero.images.bin",
+          "bytes": 1228800,
+          "sha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c"
+        },
+        {
+          "file": "pose.04.zero.json",
+          "bytes": 846,
+          "sha256": "08227833c3141782a35e0d390307c68758da2cf461f341d8a13b8eb528297b57"
+        },
+        {
+          "file": "pose.04.zero.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pose.04.zero.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pose.04.zero.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "segment.00.min.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "segment.00.min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "segment.00.min.images.bin",
+          "bytes": 3072,
+          "sha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "file": "segment.00.min.json",
+          "bytes": 847,
+          "sha256": "d978dd46fb8415c4e917048adfeb9b77dea481cacfd25711641998d97088b347"
+        },
+        {
+          "file": "segment.00.min.masks.bin",
+          "bytes": 102400,
+          "sha256": "f627ca4c2c322f15db26152df306bd4f983f0146409b81a4341b9b340c365a16"
+        },
+        {
+          "file": "segment.00.min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "segment.00.min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "segment.01.opt.boxes.bin",
+          "bytes": 1600,
+          "sha256": "28133ef4197e2ecbe6f7314a508a223751ff0966d60f4222088bb7166c4b1659"
+        },
+        {
+          "file": "segment.01.opt.class_ids.bin",
+          "bytes": 400,
+          "sha256": "bda91fbdf5d4e76f18740a771ed50ee4d6984a9a4ed47021d9b5e03d2987d469"
+        },
+        {
+          "file": "segment.01.opt.images.bin",
+          "bytes": 1228800,
+          "sha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df"
+        },
+        {
+          "file": "segment.01.opt.json",
+          "bytes": 851,
+          "sha256": "132b90f48669aacbfa9dd1e3d11e1ed30ed720427a1f9cc3c2a9e867dd977fb2"
+        },
+        {
+          "file": "segment.01.opt.masks.bin",
+          "bytes": 40960000,
+          "sha256": "c00d28c229e7da2271ea3a5132eabecbe775eb0ff9849b8bd69882be5848272d"
+        },
+        {
+          "file": "segment.01.opt.num_detections.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "segment.01.opt.scores.bin",
+          "bytes": 400,
+          "sha256": "4483aa0791c020e36b4098a326154ed5a97cafeed49db3ed0b2ef5438b01894a"
+        },
+        {
+          "file": "segment.02.max.boxes.bin",
+          "bytes": 1600,
+          "sha256": "fba322808ce3d861fd170c3eb2ad7c06ee21f1d40e0af1555e49e859402e60c5"
+        },
+        {
+          "file": "segment.02.max.class_ids.bin",
+          "bytes": 400,
+          "sha256": "bda91fbdf5d4e76f18740a771ed50ee4d6984a9a4ed47021d9b5e03d2987d469"
+        },
+        {
+          "file": "segment.02.max.images.bin",
+          "bytes": 12582912,
+          "sha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1"
+        },
+        {
+          "file": "segment.02.max.json",
+          "bytes": 855,
+          "sha256": "362b5234b8a423b01f3dd0bed3545da4e91abd128b26d54ed31b8c670353a93d"
+        },
+        {
+          "file": "segment.02.max.masks.bin",
+          "bytes": 419430400,
+          "sha256": "78e37f473bb9100407db6bc7ce0aac108a05172b6bf57fb36cfc1de0aad7fd2d"
+        },
+        {
+          "file": "segment.02.max.num_detections.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "segment.02.max.scores.bin",
+          "bytes": 400,
+          "sha256": "5b7e354feda4dcc370ee3879cd6f9c966b14c2d6c1e0099d23c3ffe4c110932f"
+        },
+        {
+          "file": "segment.03.return-min.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "segment.03.return-min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "segment.03.return-min.images.bin",
+          "bytes": 3072,
+          "sha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "file": "segment.03.return-min.json",
+          "bytes": 889,
+          "sha256": "b0d27a249dda18c3d84730211237b7b1f78e356d3d731b0a1ae9587b4e87e78d"
+        },
+        {
+          "file": "segment.03.return-min.masks.bin",
+          "bytes": 102400,
+          "sha256": "f627ca4c2c322f15db26152df306bd4f983f0146409b81a4341b9b340c365a16"
+        },
+        {
+          "file": "segment.03.return-min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "segment.03.return-min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "segment.04.zero.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "segment.04.zero.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "segment.04.zero.images.bin",
+          "bytes": 1228800,
+          "sha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c"
+        },
+        {
+          "file": "segment.04.zero.json",
+          "bytes": 857,
+          "sha256": "42914b8d47f813b0f0b7c39d2094d041db66a968fa0907e2864b3ee77700e132"
+        },
+        {
+          "file": "segment.04.zero.masks.bin",
+          "bytes": 40960000,
+          "sha256": "ba07c5523c5c37a1f14c4d78357b4f7d6e628fa3bd4bee204b7bf7af1b16758a"
+        },
+        {
+          "file": "segment.04.zero.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "segment.04.zero.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "semantic.00.min.class_map.bin",
+          "bytes": 4096,
+          "sha256": "53352b5ae8a7c7c3ae0476c148840b645641ea4b586512905ec6d2eb9233ff76"
+        },
+        {
+          "file": "semantic.00.min.images.bin",
+          "bytes": 3072,
+          "sha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "file": "semantic.00.min.json",
+          "bytes": 303,
+          "sha256": "e345c9859961fa36d523df4ae76240bdf3cc59a5a76728d175a53329e8b7242f"
+        },
+        {
+          "file": "semantic.01.opt.class_map.bin",
+          "bytes": 1638400,
+          "sha256": "4602fb4d9664443306482698d17cd40ec0eb9ea58912fec0a4ec9ab2efed4312"
+        },
+        {
+          "file": "semantic.01.opt.images.bin",
+          "bytes": 1228800,
+          "sha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df"
+        },
+        {
+          "file": "semantic.01.opt.json",
+          "bytes": 307,
+          "sha256": "599d8f9b721dd9beaee9433929fbd6637af687bb9d8dc3992264e3abc3c85d52"
+        },
+        {
+          "file": "semantic.02.max.class_map.bin",
+          "bytes": 16777216,
+          "sha256": "030c75c37edeb33a4148309c53ce30e7a8724cd04b63b0e577a68c974d819d17"
+        },
+        {
+          "file": "semantic.02.max.images.bin",
+          "bytes": 12582912,
+          "sha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1"
+        },
+        {
+          "file": "semantic.02.max.json",
+          "bytes": 311,
+          "sha256": "b3ec0c4b6c8662bb458a685dc96249eed2a6f89b600330521ec11a113c54138c"
+        },
+        {
+          "file": "semantic.03.return-min.class_map.bin",
+          "bytes": 4096,
+          "sha256": "53352b5ae8a7c7c3ae0476c148840b645641ea4b586512905ec6d2eb9233ff76"
+        },
+        {
+          "file": "semantic.03.return-min.images.bin",
+          "bytes": 3072,
+          "sha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557"
+        },
+        {
+          "file": "semantic.03.return-min.json",
+          "bytes": 317,
+          "sha256": "87bb7965c850735f322cd1e794efed63bce07adc4864ee3e8ce7139e85f27a04"
+        },
+        {
+          "file": "semantic.04.zero.class_map.bin",
+          "bytes": 1638400,
+          "sha256": "650a96bd12414ff22d6200809b9001d9621ac0ced338ea19ea9d76c8ab96d6b4"
+        },
+        {
+          "file": "semantic.04.zero.images.bin",
+          "bytes": 1228800,
+          "sha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c"
+        },
+        {
+          "file": "semantic.04.zero.json",
+          "bytes": 309,
+          "sha256": "16f7eeb0ba4c24e1f64e757cb1e06e13d9fea6e262e08243fb5be9023f919a03"
+        },
+        {
+          "file": "pytorch/classify.00.min.class_ids.bin",
+          "bytes": 20,
+          "sha256": "1da0c6e6b6dcddd05d2ab87928c1f5519b18ff220e32069cd70ad2b4aa73423c"
+        },
+        {
+          "file": "pytorch/classify.00.min.json",
+          "bytes": 705,
+          "sha256": "098664fc3730f3c6b40fde30420918a3f95f3bf30afc2ae86b37c397322d7707"
+        },
+        {
+          "file": "pytorch/classify.00.min.scores.bin",
+          "bytes": 20,
+          "sha256": "0292ce6b95a7adf45a00618ceb8b1a4f84dc39fcb96448f11bcd461bcd771fbe"
+        },
+        {
+          "file": "pytorch/classify.00.min.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "pytorch/classify.01.opt.class_ids.bin",
+          "bytes": 20,
+          "sha256": "3231f81cdf55b01e7d14676c916667c6f762dd882e3b6f45a307910bf97da40b"
+        },
+        {
+          "file": "pytorch/classify.01.opt.json",
+          "bytes": 707,
+          "sha256": "df40e5a9a55916486cb7c368a4b18d2d054a0b74e82441bd9f360710d67200c0"
+        },
+        {
+          "file": "pytorch/classify.01.opt.scores.bin",
+          "bytes": 20,
+          "sha256": "93b16d5eb63bcf14e4e82822b3e2ec3567e84e1a8985cea4aef501bc394cf1c5"
+        },
+        {
+          "file": "pytorch/classify.01.opt.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "pytorch/classify.02.max.class_ids.bin",
+          "bytes": 20,
+          "sha256": "3231f81cdf55b01e7d14676c916667c6f762dd882e3b6f45a307910bf97da40b"
+        },
+        {
+          "file": "pytorch/classify.02.max.json",
+          "bytes": 709,
+          "sha256": "48ca184419d697660b66371345d38b8bf6f751d972a37b907c398cdef24aa7bc"
+        },
+        {
+          "file": "pytorch/classify.02.max.scores.bin",
+          "bytes": 20,
+          "sha256": "44d6031e2b4d199ddab557d3d7bfeabae4209e0c4f11feb99bdb971c12316d37"
+        },
+        {
+          "file": "pytorch/classify.02.max.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "pytorch/classify.03.return-min.class_ids.bin",
+          "bytes": 20,
+          "sha256": "1da0c6e6b6dcddd05d2ab87928c1f5519b18ff220e32069cd70ad2b4aa73423c"
+        },
+        {
+          "file": "pytorch/classify.03.return-min.json",
+          "bytes": 733,
+          "sha256": "359310884dea577bce673d771666a15dc5ce6039c613f315d9cca8891d9009a8"
+        },
+        {
+          "file": "pytorch/classify.03.return-min.scores.bin",
+          "bytes": 20,
+          "sha256": "0292ce6b95a7adf45a00618ceb8b1a4f84dc39fcb96448f11bcd461bcd771fbe"
+        },
+        {
+          "file": "pytorch/classify.03.return-min.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "pytorch/classify.04.zero.class_ids.bin",
+          "bytes": 20,
+          "sha256": "77041cbd177007751c1894273176584bf24ac7a1e4c7609d8adb2884c6baeefb"
+        },
+        {
+          "file": "pytorch/classify.04.zero.json",
+          "bytes": 711,
+          "sha256": "c5c2171bb2d56bbe82c670bdeb5212fabeacbded79f58d4e38880ae69edba80a"
+        },
+        {
+          "file": "pytorch/classify.04.zero.scores.bin",
+          "bytes": 20,
+          "sha256": "906a2d53daa5645c89f6d5178904908b8dfbc8049767ec033cfbe41d805b5a64"
+        },
+        {
+          "file": "pytorch/classify.04.zero.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "pytorch/depth.00.min.depth_map.bin",
+          "bytes": 4096,
+          "sha256": "f44a52adfbebe5d70c7b976a34853832a8f684ed1456db4c29f8799506e5dd74"
+        },
+        {
+          "file": "pytorch/depth.00.min.json",
+          "bytes": 439,
+          "sha256": "1862c01ac45e6d5d377093a069f5f88e7aa5b403cb8be75c472b4d49848dbbff"
+        },
+        {
+          "file": "pytorch/depth.01.opt.depth_map.bin",
+          "bytes": 1638400,
+          "sha256": "03e62e7122f6cc58131b8e916173a77774483245f69f312e56bbdf897bc7808b"
+        },
+        {
+          "file": "pytorch/depth.01.opt.json",
+          "bytes": 443,
+          "sha256": "9fd4e4eca6de24da51d9265846ca623a2bc8065691b6be6dd4fa107c48f43f60"
+        },
+        {
+          "file": "pytorch/depth.02.max.depth_map.bin",
+          "bytes": 16777216,
+          "sha256": "f8cfa4b67564aaa744fdbcc3ff8e1aed067343ebee70fa9741f9eace0f3ed7c3"
+        },
+        {
+          "file": "pytorch/depth.02.max.json",
+          "bytes": 447,
+          "sha256": "588ed5d56dd591c46aa21a57452d4c319674a1277b641b14ce12a584edc7b381"
+        },
+        {
+          "file": "pytorch/depth.03.return-min.depth_map.bin",
+          "bytes": 4096,
+          "sha256": "f44a52adfbebe5d70c7b976a34853832a8f684ed1456db4c29f8799506e5dd74"
+        },
+        {
+          "file": "pytorch/depth.03.return-min.json",
+          "bytes": 453,
+          "sha256": "5cb419f26d83d13ebf7e59c667444eaa69e7077733ba86469bbbba6b1d6ad21a"
+        },
+        {
+          "file": "pytorch/depth.04.zero.depth_map.bin",
+          "bytes": 1638400,
+          "sha256": "99f48796aa885ca4a0599d52f4e40dffed30f7302093c8bfbe7b975687c55727"
+        },
+        {
+          "file": "pytorch/depth.04.zero.json",
+          "bytes": 445,
+          "sha256": "82d6ffbea07a19628e31c1a89de106d66b70839dae6cb031ee73631bcb97dfbf"
+        },
+        {
+          "file": "pytorch/detect.00.min.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/detect.00.min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/detect.00.min.json",
+          "bytes": 856,
+          "sha256": "8afbdadf272b4b54c5744dbf821a5fa6dbfe4ffda561018b07b409956d2373c7"
+        },
+        {
+          "file": "pytorch/detect.00.min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/detect.00.min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/detect.01.opt.boxes.bin",
+          "bytes": 1600,
+          "sha256": "3959dc6f54fedae5aa3b7da98cde04e2b4e5d7a5a5afed38966a7bea56a7ab95"
+        },
+        {
+          "file": "pytorch/detect.01.opt.class_ids.bin",
+          "bytes": 400,
+          "sha256": "29fe4c0b42f542ae334cb33e91f58ec119d6a8aa82f8200a5052fb160d43f910"
+        },
+        {
+          "file": "pytorch/detect.01.opt.json",
+          "bytes": 858,
+          "sha256": "8a2b7df18bd81d1398e76b3d1eaaed6b10c926afe0338c42a68b983f6daf5fd2"
+        },
+        {
+          "file": "pytorch/detect.01.opt.num_detections.bin",
+          "bytes": 4,
+          "sha256": "7aa8ca4a02506da9133d8f889678b76f716ce45d02e22fdb7b70a15e56a0eff8"
+        },
+        {
+          "file": "pytorch/detect.01.opt.scores.bin",
+          "bytes": 400,
+          "sha256": "4028bb723cce3e9ca34e65663a2f23f523cdd653c058f60456c6734cf3e4e792"
+        },
+        {
+          "file": "pytorch/detect.02.max.boxes.bin",
+          "bytes": 1600,
+          "sha256": "cdd472063d6ceb2b82b38b2d7d64c893fa48bf0fea5674c594feb5eff1bae431"
+        },
+        {
+          "file": "pytorch/detect.02.max.class_ids.bin",
+          "bytes": 400,
+          "sha256": "bda91fbdf5d4e76f18740a771ed50ee4d6984a9a4ed47021d9b5e03d2987d469"
+        },
+        {
+          "file": "pytorch/detect.02.max.json",
+          "bytes": 860,
+          "sha256": "2cfb12f6525f63b9a4664131b3423412a49d5800ff684398e6fdd6416da20413"
+        },
+        {
+          "file": "pytorch/detect.02.max.num_detections.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "pytorch/detect.02.max.scores.bin",
+          "bytes": 400,
+          "sha256": "efac7d6d7d1a840bdeb4ae2acf62dad886ce356afd72ddfe5fd5b50e3b7f7b33"
+        },
+        {
+          "file": "pytorch/detect.03.return-min.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/detect.03.return-min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/detect.03.return-min.json",
+          "bytes": 891,
+          "sha256": "0245dd59f296859ef3aa2a140191eaa16833cc47d7963991a0418c009fbb0ea1"
+        },
+        {
+          "file": "pytorch/detect.03.return-min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/detect.03.return-min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/detect.04.zero.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/detect.04.zero.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/detect.04.zero.json",
+          "bytes": 863,
+          "sha256": "6f7ffa14bb1c364a6f7c040f6900f3a4e16905373d688fca5395f8b8cd62962e"
+        },
+        {
+          "file": "pytorch/detect.04.zero.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/detect.04.zero.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/obb.00.min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/obb.00.min.json",
+          "bytes": 849,
+          "sha256": "f170045771eb9de96831c92cda27ac2d2cd08c3cc313f8513e0a0e92d873e9eb"
+        },
+        {
+          "file": "pytorch/obb.00.min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/obb.00.min.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+        },
+        {
+          "file": "pytorch/obb.00.min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/obb.01.opt.class_ids.bin",
+          "bytes": 400,
+          "sha256": "2d55a4878d242c44de4302e4ceba7152737b0716b115d97331861c332e249a1d"
+        },
+        {
+          "file": "pytorch/obb.01.opt.json",
+          "bytes": 851,
+          "sha256": "6ca15a24c68f677333c1a01602cedc58b11c717e6607a4d783af98a1f7508d3b"
+        },
+        {
+          "file": "pytorch/obb.01.opt.num_detections.bin",
+          "bytes": 4,
+          "sha256": "40e736c02a102a050e1555781b4171020a4279adaa7ed9ca3cc9633a0ade9c37"
+        },
+        {
+          "file": "pytorch/obb.01.opt.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "d05cc9d9fa523a1903e3b0a1566c3f89a0ce2e3889d38d827bf6aaa08f27c5d4"
+        },
+        {
+          "file": "pytorch/obb.01.opt.scores.bin",
+          "bytes": 400,
+          "sha256": "a854733a64b4a82c83f74802a7cc78ba71d1366f4b6e638ed9f3eacda9197af4"
+        },
+        {
+          "file": "pytorch/obb.02.max.class_ids.bin",
+          "bytes": 400,
+          "sha256": "2d55a4878d242c44de4302e4ceba7152737b0716b115d97331861c332e249a1d"
+        },
+        {
+          "file": "pytorch/obb.02.max.json",
+          "bytes": 853,
+          "sha256": "067d598342e172de93c00c5da949ec400b0f108109154a3f8fdeae88bf413a86"
+        },
+        {
+          "file": "pytorch/obb.02.max.num_detections.bin",
+          "bytes": 4,
+          "sha256": "40e736c02a102a050e1555781b4171020a4279adaa7ed9ca3cc9633a0ade9c37"
+        },
+        {
+          "file": "pytorch/obb.02.max.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "a8040b0bb06404099bc797d28dd019a934313cd6420019f756fb59afe3863489"
+        },
+        {
+          "file": "pytorch/obb.02.max.scores.bin",
+          "bytes": 400,
+          "sha256": "7fa499faa7fed1734b424fbdd995498d599a8b3f82622da9ed99e1fee89c6439"
+        },
+        {
+          "file": "pytorch/obb.03.return-min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/obb.03.return-min.json",
+          "bytes": 884,
+          "sha256": "47a19011b9886c38e58a2604a4d9b94590096f52ba556c7f2da7418c4339daf0"
+        },
+        {
+          "file": "pytorch/obb.03.return-min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/obb.03.return-min.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+        },
+        {
+          "file": "pytorch/obb.03.return-min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/obb.04.zero.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/obb.04.zero.json",
+          "bytes": 856,
+          "sha256": "3848c1cdfa186571940b5476d132a46863243ad73884df916c622de7d71ab1cf"
+        },
+        {
+          "file": "pytorch/obb.04.zero.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/obb.04.zero.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+        },
+        {
+          "file": "pytorch/obb.04.zero.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/pose.00.min.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/pose.00.min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/pose.00.min.json",
+          "bytes": 1010,
+          "sha256": "eac7b446b2b84c9da520d123c022cfcaccff8d7d5e0215279f46efd4bd21e017"
+        },
+        {
+          "file": "pytorch/pose.00.min.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pytorch/pose.00.min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/pose.00.min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/pose.01.opt.boxes.bin",
+          "bytes": 1600,
+          "sha256": "6e61a6b3fbc4fa61080832ce445182ba6d58621a3423e7b99625483c8ff55bcc"
+        },
+        {
+          "file": "pytorch/pose.01.opt.class_ids.bin",
+          "bytes": 400,
+          "sha256": "743357a12448188c5653a57405cec4dd90d67f3d9d272a6f2ce2eaf47d838533"
+        },
+        {
+          "file": "pytorch/pose.01.opt.json",
+          "bytes": 1012,
+          "sha256": "44a0f3156510d56f0cd79913944bb6bffb4888a3e855a2504a3437866d1e5b60"
+        },
+        {
+          "file": "pytorch/pose.01.opt.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "16401b294e0a95d82871e64242ea0186f357be82826fda1d2708a1e9001f2b8d"
+        },
+        {
+          "file": "pytorch/pose.01.opt.num_detections.bin",
+          "bytes": 4,
+          "sha256": "fb5e512425fc9449316ec95969ebe71e2d576dbab833d61e2a5b9330fd70ee02"
+        },
+        {
+          "file": "pytorch/pose.01.opt.scores.bin",
+          "bytes": 400,
+          "sha256": "3a568c823f3c3eaa68baf099dce375f813768f5f5c2b3b7e876740707ed521c4"
+        },
+        {
+          "file": "pytorch/pose.02.max.boxes.bin",
+          "bytes": 1600,
+          "sha256": "c2f94c54c25c46dabf62dbe2f129f1e660f29edf2d0565d693cf565b4d805667"
+        },
+        {
+          "file": "pytorch/pose.02.max.class_ids.bin",
+          "bytes": 400,
+          "sha256": "743357a12448188c5653a57405cec4dd90d67f3d9d272a6f2ce2eaf47d838533"
+        },
+        {
+          "file": "pytorch/pose.02.max.json",
+          "bytes": 1014,
+          "sha256": "293f2ddcd540d53b11c5bb4586260af36a11065f123ffa333aade6012878a621"
+        },
+        {
+          "file": "pytorch/pose.02.max.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "e326036478f7a1f238131bf95884fa22fa65292d3bc75988e8f81be7cdb2f0e9"
+        },
+        {
+          "file": "pytorch/pose.02.max.num_detections.bin",
+          "bytes": 4,
+          "sha256": "fb5e512425fc9449316ec95969ebe71e2d576dbab833d61e2a5b9330fd70ee02"
+        },
+        {
+          "file": "pytorch/pose.02.max.scores.bin",
+          "bytes": 400,
+          "sha256": "e778d05bcc734886ac79ba8ecf65652dc241e2d8ecd15900d25f5b94c53a4002"
+        },
+        {
+          "file": "pytorch/pose.03.return-min.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/pose.03.return-min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/pose.03.return-min.json",
+          "bytes": 1052,
+          "sha256": "e84f9e34af47ef6d52c9563aa1e0077cbf3af24faf11a2eec04386179afa5dd0"
+        },
+        {
+          "file": "pytorch/pose.03.return-min.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pytorch/pose.03.return-min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/pose.03.return-min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/pose.04.zero.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/pose.04.zero.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/pose.04.zero.json",
+          "bytes": 1018,
+          "sha256": "ba459b6480d6441c9b330f816fc64ae53805e7ed09570ee11f8d8dced9538785"
+        },
+        {
+          "file": "pytorch/pose.04.zero.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pytorch/pose.04.zero.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/pose.04.zero.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/segment.00.min.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/segment.00.min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/segment.00.min.json",
+          "bytes": 1019,
+          "sha256": "bc7084080c859d6604b5c02a2eb62e4066ec386c48dd4e7fd6177b2b11df574e"
+        },
+        {
+          "file": "pytorch/segment.00.min.masks.bin",
+          "bytes": 102400,
+          "sha256": "f627ca4c2c322f15db26152df306bd4f983f0146409b81a4341b9b340c365a16"
+        },
+        {
+          "file": "pytorch/segment.00.min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/segment.00.min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/segment.01.opt.boxes.bin",
+          "bytes": 1600,
+          "sha256": "34c0deb81ef1313fc045519db34af38c0a89c706ce3276cfe7579177a5a0a2bd"
+        },
+        {
+          "file": "pytorch/segment.01.opt.class_ids.bin",
+          "bytes": 400,
+          "sha256": "bda91fbdf5d4e76f18740a771ed50ee4d6984a9a4ed47021d9b5e03d2987d469"
+        },
+        {
+          "file": "pytorch/segment.01.opt.json",
+          "bytes": 1023,
+          "sha256": "0d034fd431a47ced81250f363c48c320e6baf950526db0c089685ff0cdcfe3d4"
+        },
+        {
+          "file": "pytorch/segment.01.opt.masks.bin",
+          "bytes": 40960000,
+          "sha256": "c00d28c229e7da2271ea3a5132eabecbe775eb0ff9849b8bd69882be5848272d"
+        },
+        {
+          "file": "pytorch/segment.01.opt.num_detections.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "pytorch/segment.01.opt.scores.bin",
+          "bytes": 400,
+          "sha256": "f3f978d8b6c0cc2aa8f004dda1139d31a511f61b587c62c98bd3bfd89766fccf"
+        },
+        {
+          "file": "pytorch/segment.02.max.boxes.bin",
+          "bytes": 1600,
+          "sha256": "2948fb1e601119315540ad2d967d030b048fab9edb41d77fd92dba8a0563eef5"
+        },
+        {
+          "file": "pytorch/segment.02.max.class_ids.bin",
+          "bytes": 400,
+          "sha256": "bda91fbdf5d4e76f18740a771ed50ee4d6984a9a4ed47021d9b5e03d2987d469"
+        },
+        {
+          "file": "pytorch/segment.02.max.json",
+          "bytes": 1027,
+          "sha256": "56d7e33eaaa012bd8a2542f764e5d684e8357293177981aed973b86475254f91"
+        },
+        {
+          "file": "pytorch/segment.02.max.masks.bin",
+          "bytes": 419430400,
+          "sha256": "78e37f473bb9100407db6bc7ce0aac108a05172b6bf57fb36cfc1de0aad7fd2d"
+        },
+        {
+          "file": "pytorch/segment.02.max.num_detections.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "pytorch/segment.02.max.scores.bin",
+          "bytes": 400,
+          "sha256": "9bb6eff86c2031eb4852ff70bd9d98ad2c14a7286c8bfc65810dcbd323cd3624"
+        },
+        {
+          "file": "pytorch/segment.03.return-min.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/segment.03.return-min.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/segment.03.return-min.json",
+          "bytes": 1061,
+          "sha256": "a13210446009dd579abe17b25efa0bff03260a977423c857ad9d38733b76ab0a"
+        },
+        {
+          "file": "pytorch/segment.03.return-min.masks.bin",
+          "bytes": 102400,
+          "sha256": "f627ca4c2c322f15db26152df306bd4f983f0146409b81a4341b9b340c365a16"
+        },
+        {
+          "file": "pytorch/segment.03.return-min.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/segment.03.return-min.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/segment.04.zero.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/segment.04.zero.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/segment.04.zero.json",
+          "bytes": 1029,
+          "sha256": "bd9c8b17dba13f26c2083d534e0661a60dea9f0c25b9a9a802fbbca74bcf96a0"
+        },
+        {
+          "file": "pytorch/segment.04.zero.masks.bin",
+          "bytes": 40960000,
+          "sha256": "ba07c5523c5c37a1f14c4d78357b4f7d6e628fa3bd4bee204b7bf7af1b16758a"
+        },
+        {
+          "file": "pytorch/segment.04.zero.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/segment.04.zero.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/semantic.00.min.class_map.bin",
+          "bytes": 4096,
+          "sha256": "53352b5ae8a7c7c3ae0476c148840b645641ea4b586512905ec6d2eb9233ff76"
+        },
+        {
+          "file": "pytorch/semantic.00.min.json",
+          "bytes": 443,
+          "sha256": "c022fcceaeb65362593a046fbfc66b09548717a6d6eb090b2450c16be4a59128"
+        },
+        {
+          "file": "pytorch/semantic.01.opt.class_map.bin",
+          "bytes": 1638400,
+          "sha256": "4602fb4d9664443306482698d17cd40ec0eb9ea58912fec0a4ec9ab2efed4312"
+        },
+        {
+          "file": "pytorch/semantic.01.opt.json",
+          "bytes": 447,
+          "sha256": "0ccddea7a31cd8f765bfabe8374afd23c98cffc74e3047acc707305da3a3d18c"
+        },
+        {
+          "file": "pytorch/semantic.02.max.class_map.bin",
+          "bytes": 16777216,
+          "sha256": "030c75c37edeb33a4148309c53ce30e7a8724cd04b63b0e577a68c974d819d17"
+        },
+        {
+          "file": "pytorch/semantic.02.max.json",
+          "bytes": 451,
+          "sha256": "f4a33ce74e24b432b95f4b7b8871a9893834fd069726825916505b8a19b710a5"
+        },
+        {
+          "file": "pytorch/semantic.03.return-min.class_map.bin",
+          "bytes": 4096,
+          "sha256": "53352b5ae8a7c7c3ae0476c148840b645641ea4b586512905ec6d2eb9233ff76"
+        },
+        {
+          "file": "pytorch/semantic.03.return-min.json",
+          "bytes": 457,
+          "sha256": "ea1515e47628436a9a412260ade9b004b087d8237403a6ada40e46c7788f46f2"
+        },
+        {
+          "file": "pytorch/semantic.04.zero.class_map.bin",
+          "bytes": 1638400,
+          "sha256": "650a96bd12414ff22d6200809b9001d9621ac0ced338ea19ea9d76c8ab96d6b4"
+        },
+        {
+          "file": "pytorch/semantic.04.zero.json",
+          "bytes": 449,
+          "sha256": "109afeea7d45c047a9d8301b6339c40323f5fc5a49c083e746765e73e648267d"
+        }
+      ]
+    },
+    {
+      "directory": "extended-input-matrix/cases.raw",
+      "files": [
+        {
+          "file": "classify.10.landscape-non32.class_ids.bin",
+          "bytes": 20,
+          "sha256": "97d7e041a549b0ed8d32ecf224c234386be19e525307b983a1c721348f196109"
+        },
+        {
+          "file": "classify.10.landscape-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "bcfef150bcbce824480eaaa0b60b6673627c8bdd92ade6a1a13002137bb40b06"
+        },
+        {
+          "file": "classify.10.landscape-non32.json",
+          "bytes": 597,
+          "sha256": "4a2309e4822508fd8463830b05706039b268966504c21e81920a9b00b8357b0e"
+        },
+        {
+          "file": "classify.10.landscape-non32.scores.bin",
+          "bytes": 20,
+          "sha256": "56dd5a826aad03d19fa3ebecf4fe5f3eba321c2db43ac3f683434da23f99d8e1"
+        },
+        {
+          "file": "classify.10.landscape-non32.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "classify.11.portrait-non32.class_ids.bin",
+          "bytes": 20,
+          "sha256": "1efbedc629138a071babd6e3eb4b42389053ae4ff02647441fc4ac66ecb002ff"
+        },
+        {
+          "file": "classify.11.portrait-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "f1c2d699b0bf766158e32272a9309bda5bc3729f63fc72029968434ba12503d4"
+        },
+        {
+          "file": "classify.11.portrait-non32.json",
+          "bytes": 593,
+          "sha256": "275f0e72bca0b6db7cd9fbbc2d4eefc9056532d156505e3170b6e6390c1a8bc1"
+        },
+        {
+          "file": "classify.11.portrait-non32.scores.bin",
+          "bytes": 20,
+          "sha256": "be0e557d439a0a5eb8a085223d775ba4794c71debdeeb9c2b5a36e7dc31bbae5"
+        },
+        {
+          "file": "classify.11.portrait-non32.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "classify.12.white-square-non32.class_ids.bin",
+          "bytes": 20,
+          "sha256": "917fde150ad3a11066c1c8d51e21f7efefed5073c8913e4bab29cab352d9c07a"
+        },
+        {
+          "file": "classify.12.white-square-non32.images.bin",
+          "bytes": 1232643,
+          "sha256": "792c8ccfb16f63a3b6f5d6aecad728bc6a0c1fbbe78ff56824f2836f71bb4215"
+        },
+        {
+          "file": "classify.12.white-square-non32.json",
+          "bytes": 611,
+          "sha256": "15f25dc9e755feb0d61234386cc8d256bc33d3a1a03267c3d9ebe6973c271298"
+        },
+        {
+          "file": "classify.12.white-square-non32.scores.bin",
+          "bytes": 20,
+          "sha256": "a6c934c903916f308610e941fe98756daf94b741e716f16ff9fc783cf74d7368"
+        },
+        {
+          "file": "classify.12.white-square-non32.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "classify.13.noise-non32.class_ids.bin",
+          "bytes": 20,
+          "sha256": "7f10d11697bf14bbe56f1a7c027ce19c321f4bd63494ac9e1c5e0aa6ce909e63"
+        },
+        {
+          "file": "classify.13.noise-non32.images.bin",
+          "bytes": 395523,
+          "sha256": "0935a86f57e63277efb9812b3af92acc4d04843debd576fc65a3a97126b76e3e"
+        },
+        {
+          "file": "classify.13.noise-non32.json",
+          "bytes": 583,
+          "sha256": "90ca82cfb6bd076fa79fcd9031b608253a82403536ac427a78ec6a4ed790a2c6"
+        },
+        {
+          "file": "classify.13.noise-non32.scores.bin",
+          "bytes": 20,
+          "sha256": "2c472671c99c15757b1bdde4c103c7b0f51e11507963d8d77480e9ce69b220f5"
+        },
+        {
+          "file": "classify.13.noise-non32.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "depth.10.landscape-non32.depth_map.bin",
+          "bytes": 9380,
+          "sha256": "c9e70d036df3430097227dbd9cf3e8787b483e46eb3eaa2c0243ecdc76ebb81a"
+        },
+        {
+          "file": "depth.10.landscape-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "bcfef150bcbce824480eaaa0b60b6673627c8bdd92ade6a1a13002137bb40b06"
+        },
+        {
+          "file": "depth.10.landscape-non32.json",
+          "bytes": 323,
+          "sha256": "cfb49db9460020dd38770e09fbc732f6ae6a2b9f2175fd5cc87b8d54c5c27bbe"
+        },
+        {
+          "file": "depth.11.portrait-non32.depth_map.bin",
+          "bytes": 9380,
+          "sha256": "b33a9582f09a157904b228e13eef074b2de9d4b98134079d1ad8eee0d688ad77"
+        },
+        {
+          "file": "depth.11.portrait-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "f1c2d699b0bf766158e32272a9309bda5bc3729f63fc72029968434ba12503d4"
+        },
+        {
+          "file": "depth.11.portrait-non32.json",
+          "bytes": 321,
+          "sha256": "bf6781900a8841673e11eebe1a204ba16e8cdc8c851c54e3e52985d3a9b2cf64"
+        },
+        {
+          "file": "depth.12.white-square-non32.depth_map.bin",
+          "bytes": 1643524,
+          "sha256": "00119d119fb97f587b11742d49165f8b3e4efce4f0ec0a78681ac6de959ee7aa"
+        },
+        {
+          "file": "depth.12.white-square-non32.images.bin",
+          "bytes": 1232643,
+          "sha256": "792c8ccfb16f63a3b6f5d6aecad728bc6a0c1fbbe78ff56824f2836f71bb4215"
+        },
+        {
+          "file": "depth.12.white-square-non32.json",
+          "bytes": 333,
+          "sha256": "7889288ab21bec7577fd21466a2a07a1a2698d28aed3559e65f519fc0d90a4b6"
+        },
+        {
+          "file": "depth.13.noise-non32.depth_map.bin",
+          "bytes": 527364,
+          "sha256": "d7208c0dfd5613d3ad7eeca29bad35c014650a08b51897e8ae1a78f1cce2ada0"
+        },
+        {
+          "file": "depth.13.noise-non32.images.bin",
+          "bytes": 395523,
+          "sha256": "0935a86f57e63277efb9812b3af92acc4d04843debd576fc65a3a97126b76e3e"
+        },
+        {
+          "file": "depth.13.noise-non32.json",
+          "bytes": 319,
+          "sha256": "fb2a98cecff6f574653d8f3e186fdc5638d17d86debc5eff8e061dae44506c01"
+        },
+        {
+          "file": "detect.10.landscape-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "d3901e51e0c5379a3f116230295fee442f963e858248f291a5c07ae848907936"
+        },
+        {
+          "file": "detect.10.landscape-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c21e07f5243352eb4a87897502aaaa352c93c33fcd57066cf84eb7595859cddb"
+        },
+        {
+          "file": "detect.10.landscape-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "bcfef150bcbce824480eaaa0b60b6673627c8bdd92ade6a1a13002137bb40b06"
+        },
+        {
+          "file": "detect.10.landscape-non32.json",
+          "bytes": 752,
+          "sha256": "8c7345027f946467c5d9b11c13a62c608897aec12e8f072ea10e4ac9999d12aa"
+        },
+        {
+          "file": "detect.10.landscape-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "67abdd721024f0ff4e0b3f4c2fc13bc5bad42d0b7851d456d88d203d15aaa450"
+        },
+        {
+          "file": "detect.10.landscape-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "f4d10ea8ada08c87c162d3e0e1745527e2ff72e7f21a2efb4b0577c0f4c10c8c"
+        },
+        {
+          "file": "detect.11.portrait-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "af419ff883302e4bea32eac5670bb4ad9b76bb4638caaeb644177b467e2dc558"
+        },
+        {
+          "file": "detect.11.portrait-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "731792a08be2d8022dc4696b98f4f08fbbfdd157e548748865773b7d4cea2a83"
+        },
+        {
+          "file": "detect.11.portrait-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "f1c2d699b0bf766158e32272a9309bda5bc3729f63fc72029968434ba12503d4"
+        },
+        {
+          "file": "detect.11.portrait-non32.json",
+          "bytes": 747,
+          "sha256": "455ee2e7c6ddcf685a8ea15fe3e5c95d98847a943356dcd272571c2c0c5fb256"
+        },
+        {
+          "file": "detect.11.portrait-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "67abdd721024f0ff4e0b3f4c2fc13bc5bad42d0b7851d456d88d203d15aaa450"
+        },
+        {
+          "file": "detect.11.portrait-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7c5e48db4407830c5dd536e66bb385c9a2f345eb1e04d2205762ed6a9817c660"
+        },
+        {
+          "file": "detect.12.white-square-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "detect.12.white-square-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "detect.12.white-square-non32.images.bin",
+          "bytes": 1232643,
+          "sha256": "792c8ccfb16f63a3b6f5d6aecad728bc6a0c1fbbe78ff56824f2836f71bb4215"
+        },
+        {
+          "file": "detect.12.white-square-non32.json",
+          "bytes": 769,
+          "sha256": "fa675d1c0056594d9934fef53c75196842208ae41a95c3ce7e05b6cec7a0901e"
+        },
+        {
+          "file": "detect.12.white-square-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "detect.12.white-square-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "detect.13.noise-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "detect.13.noise-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "detect.13.noise-non32.images.bin",
+          "bytes": 395523,
+          "sha256": "0935a86f57e63277efb9812b3af92acc4d04843debd576fc65a3a97126b76e3e"
+        },
+        {
+          "file": "detect.13.noise-non32.json",
+          "bytes": 734,
+          "sha256": "7f504c7f3d38140b9d63753feeeab9f258235496f77cd7e8fad3d394ab3b34fc"
+        },
+        {
+          "file": "detect.13.noise-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "detect.13.noise-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "obb.10.landscape-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "de776d234f9e2b917f6f29bbfa9b07a6ab607241e50903039d358b57a4b95daf"
+        },
+        {
+          "file": "obb.10.landscape-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "d593b17bca8d63c7d7fceb026488a48fdcf61d94705ca071c77a2462f541f68b"
+        },
+        {
+          "file": "obb.10.landscape-non32.json",
+          "bytes": 745,
+          "sha256": "3394af6f1c4264edf9caaed7e341d01f1984070e7ce8eb500235c63dc6fdc1e3"
+        },
+        {
+          "file": "obb.10.landscape-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178"
+        },
+        {
+          "file": "obb.10.landscape-non32.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "f84e5882e6e651708c1278c6bc529ff1beefe7b3d0bf1e596de3ab113de2c653"
+        },
+        {
+          "file": "obb.10.landscape-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "d8d3234dac92d7571b84a8816a2c517dcdf93649bb8e127ed19cbc153d0c5997"
+        },
+        {
+          "file": "obb.11.portrait-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "obb.11.portrait-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "466628733b84af3fb362d47decdabc084ea546b789543a3006d68d47aacd75b0"
+        },
+        {
+          "file": "obb.11.portrait-non32.json",
+          "bytes": 740,
+          "sha256": "ced989ac928f48a1671aaafd8bd0ecce90a46107d1dfa76542d81ecdc0e18487"
+        },
+        {
+          "file": "obb.11.portrait-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "obb.11.portrait-non32.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+        },
+        {
+          "file": "obb.11.portrait-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "obb.12.white-square-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "obb.12.white-square-non32.images.bin",
+          "bytes": 1232643,
+          "sha256": "792c8ccfb16f63a3b6f5d6aecad728bc6a0c1fbbe78ff56824f2836f71bb4215"
+        },
+        {
+          "file": "obb.12.white-square-non32.json",
+          "bytes": 762,
+          "sha256": "e50ddc2003ecc9f9c0f4605c37be3098c4f76e4d08d0cf1d8432c649a1aff5f0"
+        },
+        {
+          "file": "obb.12.white-square-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "obb.12.white-square-non32.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+        },
+        {
+          "file": "obb.12.white-square-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "obb.13.noise-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "obb.13.noise-non32.images.bin",
+          "bytes": 395523,
+          "sha256": "0935a86f57e63277efb9812b3af92acc4d04843debd576fc65a3a97126b76e3e"
+        },
+        {
+          "file": "obb.13.noise-non32.json",
+          "bytes": 727,
+          "sha256": "9163e61e1b73bf130312427d4e429bfeb808ae17d3f93db8a83e4d2131ff386e"
+        },
+        {
+          "file": "obb.13.noise-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "obb.13.noise-non32.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+        },
+        {
+          "file": "obb.13.noise-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pose.10.landscape-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pose.10.landscape-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pose.10.landscape-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "bcfef150bcbce824480eaaa0b60b6673627c8bdd92ade6a1a13002137bb40b06"
+        },
+        {
+          "file": "pose.10.landscape-non32.json",
+          "bytes": 910,
+          "sha256": "fca9a8167a32867dab2a9691eb06c477100b976ac5f4eb0c16e0451449a1dec5"
+        },
+        {
+          "file": "pose.10.landscape-non32.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pose.10.landscape-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pose.10.landscape-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pose.11.portrait-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pose.11.portrait-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pose.11.portrait-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "f1c2d699b0bf766158e32272a9309bda5bc3729f63fc72029968434ba12503d4"
+        },
+        {
+          "file": "pose.11.portrait-non32.json",
+          "bytes": 904,
+          "sha256": "6d196edcfd83b7dc16330294990c0177742d4248d9b60e9a8a2cc818494a26f7"
+        },
+        {
+          "file": "pose.11.portrait-non32.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pose.11.portrait-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pose.11.portrait-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pose.12.white-square-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pose.12.white-square-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pose.12.white-square-non32.images.bin",
+          "bytes": 1232643,
+          "sha256": "792c8ccfb16f63a3b6f5d6aecad728bc6a0c1fbbe78ff56824f2836f71bb4215"
+        },
+        {
+          "file": "pose.12.white-square-non32.json",
+          "bytes": 930,
+          "sha256": "df036151f6742c214455bf98e9da49d4a4d1c34ceddb833bfe889277616a3000"
+        },
+        {
+          "file": "pose.12.white-square-non32.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pose.12.white-square-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pose.12.white-square-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pose.13.noise-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pose.13.noise-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pose.13.noise-non32.images.bin",
+          "bytes": 395523,
+          "sha256": "0935a86f57e63277efb9812b3af92acc4d04843debd576fc65a3a97126b76e3e"
+        },
+        {
+          "file": "pose.13.noise-non32.json",
+          "bytes": 888,
+          "sha256": "bf45ce8dd29758576236f50b5ac49150fa6333173b7b053b75338d3eb07c7245"
+        },
+        {
+          "file": "pose.13.noise-non32.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pose.13.noise-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pose.13.noise-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "segment.10.landscape-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "3f97f6835f24120661f4b24d563baa232596614f72feb014f036e9028fea799d"
+        },
+        {
+          "file": "segment.10.landscape-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "d7956a81d5f49118e3969fb65aeca8636ef054fa0bd9236be3950ca47b46a8e4"
+        },
+        {
+          "file": "segment.10.landscape-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "bcfef150bcbce824480eaaa0b60b6673627c8bdd92ade6a1a13002137bb40b06"
+        },
+        {
+          "file": "segment.10.landscape-non32.json",
+          "bytes": 919,
+          "sha256": "5a6ad90b2c627ae183a59a7c23d9c6cce13f29397168f564cf57f212f30f25d3"
+        },
+        {
+          "file": "segment.10.landscape-non32.masks.bin",
+          "bytes": 234500,
+          "sha256": "7c7df0feb1eef6f9a8fe1d7a058814497691f3a865e017d2d8ffa181001eee1e"
+        },
+        {
+          "file": "segment.10.landscape-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178"
+        },
+        {
+          "file": "segment.10.landscape-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "66adc7e9b450506f82d8b84baab9e4d10ad1f769c36627541c894fde3b7b09ae"
+        },
+        {
+          "file": "segment.11.portrait-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "segment.11.portrait-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "segment.11.portrait-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "f1c2d699b0bf766158e32272a9309bda5bc3729f63fc72029968434ba12503d4"
+        },
+        {
+          "file": "segment.11.portrait-non32.json",
+          "bytes": 913,
+          "sha256": "e499c00419d10a636eb9e22c280364f3e1264ed614631e77e0f7009a71b30fbe"
+        },
+        {
+          "file": "segment.11.portrait-non32.masks.bin",
+          "bytes": 234500,
+          "sha256": "838af955a80a2f292e6bf4dc88dc4596e9108fd541a0414e9037b2fb9503cf98"
+        },
+        {
+          "file": "segment.11.portrait-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "segment.11.portrait-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "segment.12.white-square-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "segment.12.white-square-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "segment.12.white-square-non32.images.bin",
+          "bytes": 1232643,
+          "sha256": "792c8ccfb16f63a3b6f5d6aecad728bc6a0c1fbbe78ff56824f2836f71bb4215"
+        },
+        {
+          "file": "segment.12.white-square-non32.json",
+          "bytes": 941,
+          "sha256": "cd07ecca3e3fd2ac9731908778418a4d70a51f6e4433d4ce57980e6e82a73a58"
+        },
+        {
+          "file": "segment.12.white-square-non32.masks.bin",
+          "bytes": 41088100,
+          "sha256": "21a122caa4f864d939da2d9e449d29bd5b494298bf30f3a8d9942342ec430f21"
+        },
+        {
+          "file": "segment.12.white-square-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "segment.12.white-square-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "segment.13.noise-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "segment.13.noise-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "segment.13.noise-non32.images.bin",
+          "bytes": 395523,
+          "sha256": "0935a86f57e63277efb9812b3af92acc4d04843debd576fc65a3a97126b76e3e"
+        },
+        {
+          "file": "segment.13.noise-non32.json",
+          "bytes": 899,
+          "sha256": "6e428084bfdafbc528c3d12bf710d63c673da366228a98eae66baee923c10817"
+        },
+        {
+          "file": "segment.13.noise-non32.masks.bin",
+          "bytes": 13184100,
+          "sha256": "dcd9f67ff362944655c1d1621433deb40c6778a776d5c5ce1e6bd888d803a0d3"
+        },
+        {
+          "file": "segment.13.noise-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "segment.13.noise-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "semantic.10.landscape-non32.class_map.bin",
+          "bytes": 9380,
+          "sha256": "40afd1a111c6fa768095ae6530dfecb1d3d5c2ef93766e37dabb56cb2e0e8abb"
+        },
+        {
+          "file": "semantic.10.landscape-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "bcfef150bcbce824480eaaa0b60b6673627c8bdd92ade6a1a13002137bb40b06"
+        },
+        {
+          "file": "semantic.10.landscape-non32.json",
+          "bytes": 327,
+          "sha256": "7b19ad1403599f4b9f4cfe61452c487e13fb1f426c34685f84dc8c5a1391ccb7"
+        },
+        {
+          "file": "semantic.11.portrait-non32.class_map.bin",
+          "bytes": 9380,
+          "sha256": "09f9c5d0c382ad4b12f7317941f956bb5a6f643c42d4271a246554113f0449ac"
+        },
+        {
+          "file": "semantic.11.portrait-non32.images.bin",
+          "bytes": 7035,
+          "sha256": "f1c2d699b0bf766158e32272a9309bda5bc3729f63fc72029968434ba12503d4"
+        },
+        {
+          "file": "semantic.11.portrait-non32.json",
+          "bytes": 325,
+          "sha256": "c3b92b1a5fd08debd04cd0eb515a27e6b54392691ef457b72737be3c131afbcc"
+        },
+        {
+          "file": "semantic.12.white-square-non32.class_map.bin",
+          "bytes": 1643524,
+          "sha256": "f3a87b49a96436485c1e4b427407581aa324414a9bb373197583fae83d9b644d"
+        },
+        {
+          "file": "semantic.12.white-square-non32.images.bin",
+          "bytes": 1232643,
+          "sha256": "792c8ccfb16f63a3b6f5d6aecad728bc6a0c1fbbe78ff56824f2836f71bb4215"
+        },
+        {
+          "file": "semantic.12.white-square-non32.json",
+          "bytes": 337,
+          "sha256": "b4ba07b0a7cf0ac800a59c9ef0e7a1a007ca48b55fac10659b47cff528444fdb"
+        },
+        {
+          "file": "semantic.13.noise-non32.class_map.bin",
+          "bytes": 527364,
+          "sha256": "db51a3409b0f9a3bfb8ec774d1d553e1ce3de7b512347e8c9ca1d69b10dbf21f"
+        },
+        {
+          "file": "semantic.13.noise-non32.images.bin",
+          "bytes": 395523,
+          "sha256": "0935a86f57e63277efb9812b3af92acc4d04843debd576fc65a3a97126b76e3e"
+        },
+        {
+          "file": "semantic.13.noise-non32.json",
+          "bytes": 323,
+          "sha256": "c89ad5060b5103b4dffd858de2d425a17b4aab1df86ab40672029f1e60d18fcf"
+        },
+        {
+          "file": "pytorch/classify.10.landscape-non32.class_ids.bin",
+          "bytes": 20,
+          "sha256": "97d7e041a549b0ed8d32ecf224c234386be19e525307b983a1c721348f196109"
+        },
+        {
+          "file": "pytorch/classify.10.landscape-non32.json",
+          "bytes": 753,
+          "sha256": "a0fb3fcf5c6e46e3bf358ed489e3989f8798342e7a323535b9baababc8fbcce6"
+        },
+        {
+          "file": "pytorch/classify.10.landscape-non32.scores.bin",
+          "bytes": 20,
+          "sha256": "9f5df55b88667177beb5c25947ec70b123d0295fcf740a5c156c83beddb3ee92"
+        },
+        {
+          "file": "pytorch/classify.10.landscape-non32.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "pytorch/classify.11.portrait-non32.class_ids.bin",
+          "bytes": 20,
+          "sha256": "1efbedc629138a071babd6e3eb4b42389053ae4ff02647441fc4ac66ecb002ff"
+        },
+        {
+          "file": "pytorch/classify.11.portrait-non32.json",
+          "bytes": 749,
+          "sha256": "24d52b15bdcff39d66b99d752257ded5f9cdac0dda16303f53a72a8e13c2b0a4"
+        },
+        {
+          "file": "pytorch/classify.11.portrait-non32.scores.bin",
+          "bytes": 20,
+          "sha256": "b7d54ecda4ace243d9ebb759923eb9fb21107dc93e3ef2d031e0e6b82c855032"
+        },
+        {
+          "file": "pytorch/classify.11.portrait-non32.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "pytorch/classify.12.white-square-non32.class_ids.bin",
+          "bytes": 20,
+          "sha256": "917fde150ad3a11066c1c8d51e21f7efefed5073c8913e4bab29cab352d9c07a"
+        },
+        {
+          "file": "pytorch/classify.12.white-square-non32.json",
+          "bytes": 767,
+          "sha256": "c40d95a94c4e0c4573a05c3d20ee80f49a242bce8341c55337d60b49ac40fb02"
+        },
+        {
+          "file": "pytorch/classify.12.white-square-non32.scores.bin",
+          "bytes": 20,
+          "sha256": "12b1869952336fccd7f6b49e9ca378f50311702841d142db4284d53932697d47"
+        },
+        {
+          "file": "pytorch/classify.12.white-square-non32.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "pytorch/classify.13.noise-non32.class_ids.bin",
+          "bytes": 20,
+          "sha256": "7f10d11697bf14bbe56f1a7c027ce19c321f4bd63494ac9e1c5e0aa6ce909e63"
+        },
+        {
+          "file": "pytorch/classify.13.noise-non32.json",
+          "bytes": 739,
+          "sha256": "cbf53dfcd23b6f9cd18f88b48e113e6505ff416f5749477077caf94702aa266d"
+        },
+        {
+          "file": "pytorch/classify.13.noise-non32.scores.bin",
+          "bytes": 20,
+          "sha256": "f3f481c3a06c914dde90d88684127d1ff436b1bbd9113b93cfe76a85b96a6170"
+        },
+        {
+          "file": "pytorch/classify.13.noise-non32.topk_count.bin",
+          "bytes": 4,
+          "sha256": "2594b6a92ebfb1c3312deb7d01c015fb95e9fbe9bd7bc6b527af07813ec7b910"
+        },
+        {
+          "file": "pytorch/depth.10.landscape-non32.depth_map.bin",
+          "bytes": 9380,
+          "sha256": "f0429d17ccc6040c54eb8ef6462bb6b62fea7cc7d7916b7c71fab02c1ee024fd"
+        },
+        {
+          "file": "pytorch/depth.10.landscape-non32.json",
+          "bytes": 463,
+          "sha256": "f63a4cb6587401d1c4e6a25c2cbe6f210b0c8fe4a27ee02de42ef60193f0ba2f"
+        },
+        {
+          "file": "pytorch/depth.11.portrait-non32.depth_map.bin",
+          "bytes": 9380,
+          "sha256": "75cf676e247b77f6531e5d0a94665c3dbe26cf1537897d611d502bbfc9bb7406"
+        },
+        {
+          "file": "pytorch/depth.11.portrait-non32.json",
+          "bytes": 461,
+          "sha256": "18933d60d13e5a60b053a5ac1f60f2352f596ece068f58a266ecbca558c83904"
+        },
+        {
+          "file": "pytorch/depth.12.white-square-non32.depth_map.bin",
+          "bytes": 1643524,
+          "sha256": "7dea8b8ee3648f3b8f84b329104d6f5a0490badd7ffa5bc03808805c084fe1d4"
+        },
+        {
+          "file": "pytorch/depth.12.white-square-non32.json",
+          "bytes": 473,
+          "sha256": "713e1e71e7e366888aecc9db96ffbda06fdd3727a0c68ef8bfbd2377a8da9ffb"
+        },
+        {
+          "file": "pytorch/depth.13.noise-non32.depth_map.bin",
+          "bytes": 527364,
+          "sha256": "0851e3ce5efbbaf5493a9a4aed27e9edcaf91c4c99b3116cd68de52f8019b84c"
+        },
+        {
+          "file": "pytorch/depth.13.noise-non32.json",
+          "bytes": 459,
+          "sha256": "7bedc750a2ca8b41e56193212a3f697bd89f1c65f00a00735f00651ec78f0630"
+        },
+        {
+          "file": "pytorch/detect.10.landscape-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "bc3724aea66e3da3922de9b427b2624fdab8358a17a86e46c3a2c530c11cb821"
+        },
+        {
+          "file": "pytorch/detect.10.landscape-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c21e07f5243352eb4a87897502aaaa352c93c33fcd57066cf84eb7595859cddb"
+        },
+        {
+          "file": "pytorch/detect.10.landscape-non32.json",
+          "bytes": 916,
+          "sha256": "aab5c3b8e419f2ac0c8bae7587c7f718166a47c3330fd90fdb96c54f549da30f"
+        },
+        {
+          "file": "pytorch/detect.10.landscape-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "67abdd721024f0ff4e0b3f4c2fc13bc5bad42d0b7851d456d88d203d15aaa450"
+        },
+        {
+          "file": "pytorch/detect.10.landscape-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "e7e4a8b340d828f40217df96299f467b58dcf47f2d4d5269b306c86fbc55737d"
+        },
+        {
+          "file": "pytorch/detect.11.portrait-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "ae02d79349a6175e75b7fc6509e71199c052299aa5523da512e9d00172b6ec26"
+        },
+        {
+          "file": "pytorch/detect.11.portrait-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "731792a08be2d8022dc4696b98f4f08fbbfdd157e548748865773b7d4cea2a83"
+        },
+        {
+          "file": "pytorch/detect.11.portrait-non32.json",
+          "bytes": 911,
+          "sha256": "c91fd41d96a5272a8b3049bf71347023e0d0bc42f31f9a8a7515119247027a9c"
+        },
+        {
+          "file": "pytorch/detect.11.portrait-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "67abdd721024f0ff4e0b3f4c2fc13bc5bad42d0b7851d456d88d203d15aaa450"
+        },
+        {
+          "file": "pytorch/detect.11.portrait-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "a56d5ceaf0ebe663e56738a5eaa278a188d61f90fee5c1145339c8d2190a92ad"
+        },
+        {
+          "file": "pytorch/detect.12.white-square-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/detect.12.white-square-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/detect.12.white-square-non32.json",
+          "bytes": 933,
+          "sha256": "afe0597e67bee4bfb9632efeed11d97d8bfbe29be596b5c85071337d5feb29b5"
+        },
+        {
+          "file": "pytorch/detect.12.white-square-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/detect.12.white-square-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/detect.13.noise-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/detect.13.noise-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/detect.13.noise-non32.json",
+          "bytes": 898,
+          "sha256": "6b9351222cc420e31018f2debdc65722e6146ebaeed44933455d551f857eed46"
+        },
+        {
+          "file": "pytorch/detect.13.noise-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/detect.13.noise-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/obb.10.landscape-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "de776d234f9e2b917f6f29bbfa9b07a6ab607241e50903039d358b57a4b95daf"
+        },
+        {
+          "file": "pytorch/obb.10.landscape-non32.json",
+          "bytes": 909,
+          "sha256": "839011713197a3a6bba9d71585b4ce4059354cd405e0d7ace4f12a9dffbceb72"
+        },
+        {
+          "file": "pytorch/obb.10.landscape-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178"
+        },
+        {
+          "file": "pytorch/obb.10.landscape-non32.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2de1f8abcd077b9073431ad04c81e2ec10a75690c2020f5ecfbfce6070c5c64f"
+        },
+        {
+          "file": "pytorch/obb.10.landscape-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "4e051ae6b03ded6772a61b1b0a097cd4332ffa365a7e0604bb40187dd8aa43fc"
+        },
+        {
+          "file": "pytorch/obb.11.portrait-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/obb.11.portrait-non32.json",
+          "bytes": 904,
+          "sha256": "580f0121cae60fbb673ea1f22c79a28d404771c63b6cbbd1d7be916314ecb079"
+        },
+        {
+          "file": "pytorch/obb.11.portrait-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/obb.11.portrait-non32.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+        },
+        {
+          "file": "pytorch/obb.11.portrait-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/obb.12.white-square-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/obb.12.white-square-non32.json",
+          "bytes": 926,
+          "sha256": "b4543720ef837709bcc3051b4cfe638f1c9917f6b57427a8c015b7791dcf7b23"
+        },
+        {
+          "file": "pytorch/obb.12.white-square-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/obb.12.white-square-non32.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+        },
+        {
+          "file": "pytorch/obb.12.white-square-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/obb.13.noise-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/obb.13.noise-non32.json",
+          "bytes": 891,
+          "sha256": "61ad22d1f2ebbdcb589e428f88d86966a45e2ecff87157a75e4d9f2e9502084c"
+        },
+        {
+          "file": "pytorch/obb.13.noise-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/obb.13.noise-non32.obb_boxes.bin",
+          "bytes": 2000,
+          "sha256": "2da42fb1d7bd8524e83d5a1e332bad697c8769ba430770a19bec630eb8ffcaa8"
+        },
+        {
+          "file": "pytorch/obb.13.noise-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/pose.10.landscape-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/pose.10.landscape-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/pose.10.landscape-non32.json",
+          "bytes": 1082,
+          "sha256": "32afafc6ab193d20a1150d96402ab08df5ad7475e8558a4d0d35e262e5b5b034"
+        },
+        {
+          "file": "pytorch/pose.10.landscape-non32.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pytorch/pose.10.landscape-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/pose.10.landscape-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/pose.11.portrait-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/pose.11.portrait-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/pose.11.portrait-non32.json",
+          "bytes": 1076,
+          "sha256": "9ff1c969f76cae22267b0dd7e2cbe63fd6a0ebfd6ef8babc6fbbeb1263df813d"
+        },
+        {
+          "file": "pytorch/pose.11.portrait-non32.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pytorch/pose.11.portrait-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/pose.11.portrait-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/pose.12.white-square-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/pose.12.white-square-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/pose.12.white-square-non32.json",
+          "bytes": 1102,
+          "sha256": "a69c103ad378e2fcdde61f83f924bcca9db29acebecd0d52a23a2fd43040fc4f"
+        },
+        {
+          "file": "pytorch/pose.12.white-square-non32.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pytorch/pose.12.white-square-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/pose.12.white-square-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/pose.13.noise-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/pose.13.noise-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/pose.13.noise-non32.json",
+          "bytes": 1060,
+          "sha256": "02d86ee32ab6dc827b08edf9465ef5d314b548a90a7c217324c3580856046748"
+        },
+        {
+          "file": "pytorch/pose.13.noise-non32.keypoints.bin",
+          "bytes": 20400,
+          "sha256": "75b1c361876946bbfa16fc8674e31fbef18a4abafb478f89c8299e66a90b1654"
+        },
+        {
+          "file": "pytorch/pose.13.noise-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/pose.13.noise-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/segment.10.landscape-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "9642755815c681380c8c3bf6a5028e04b093e25298e60e3f6ab5f287c689604a"
+        },
+        {
+          "file": "pytorch/segment.10.landscape-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "d7956a81d5f49118e3969fb65aeca8636ef054fa0bd9236be3950ca47b46a8e4"
+        },
+        {
+          "file": "pytorch/segment.10.landscape-non32.json",
+          "bytes": 1091,
+          "sha256": "cd373d4174e7232876bf4632ac0f7c973ed34ac054f4a67a0c53f2cc39c29812"
+        },
+        {
+          "file": "pytorch/segment.10.landscape-non32.masks.bin",
+          "bytes": 234500,
+          "sha256": "7c7df0feb1eef6f9a8fe1d7a058814497691f3a865e017d2d8ffa181001eee1e"
+        },
+        {
+          "file": "pytorch/segment.10.landscape-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "9d9f290527a6be626a8f5985b26e19b237b44872b03631811df4416fc1713178"
+        },
+        {
+          "file": "pytorch/segment.10.landscape-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "86773806ef7c69fee8bac031f0f2a4af720b83c929b0846f0a35b9122353b1d4"
+        },
+        {
+          "file": "pytorch/segment.11.portrait-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/segment.11.portrait-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/segment.11.portrait-non32.json",
+          "bytes": 1085,
+          "sha256": "28766bae7f01aa0046e2b055c521bf1d5da5aceab72a378f415d98085a384a78"
+        },
+        {
+          "file": "pytorch/segment.11.portrait-non32.masks.bin",
+          "bytes": 234500,
+          "sha256": "838af955a80a2f292e6bf4dc88dc4596e9108fd541a0414e9037b2fb9503cf98"
+        },
+        {
+          "file": "pytorch/segment.11.portrait-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/segment.11.portrait-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/segment.12.white-square-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/segment.12.white-square-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/segment.12.white-square-non32.json",
+          "bytes": 1113,
+          "sha256": "cd699eb56190bd80a682ad23147982e398e4782e4c2884b7aa0d44fb593493a3"
+        },
+        {
+          "file": "pytorch/segment.12.white-square-non32.masks.bin",
+          "bytes": 41088100,
+          "sha256": "21a122caa4f864d939da2d9e449d29bd5b494298bf30f3a8d9942342ec430f21"
+        },
+        {
+          "file": "pytorch/segment.12.white-square-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/segment.12.white-square-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/segment.13.noise-non32.boxes.bin",
+          "bytes": 1600,
+          "sha256": "e61f41d57db208c5f92a35c4ce7198570924a3fc87eeba83441fceee5d6a2865"
+        },
+        {
+          "file": "pytorch/segment.13.noise-non32.class_ids.bin",
+          "bytes": 400,
+          "sha256": "c323c96b39b5155a4788a606c6fc05571befd551e693af4ec6b7f369cc42a834"
+        },
+        {
+          "file": "pytorch/segment.13.noise-non32.json",
+          "bytes": 1071,
+          "sha256": "253dc081903edee0856f4d0311e42a85b0348d472d85a9068ee036401749a7c7"
+        },
+        {
+          "file": "pytorch/segment.13.noise-non32.masks.bin",
+          "bytes": 13184100,
+          "sha256": "dcd9f67ff362944655c1d1621433deb40c6778a776d5c5ce1e6bd888d803a0d3"
+        },
+        {
+          "file": "pytorch/segment.13.noise-non32.num_detections.bin",
+          "bytes": 4,
+          "sha256": "df3f619804a92fdb4057192dc43dd748ea778adc52bc498ce80524c014b81119"
+        },
+        {
+          "file": "pytorch/segment.13.noise-non32.scores.bin",
+          "bytes": 400,
+          "sha256": "7a12e561363385e9dfeeab326368731c030ed4b374e7f5897ac819159d2884c5"
+        },
+        {
+          "file": "pytorch/semantic.10.landscape-non32.class_map.bin",
+          "bytes": 9380,
+          "sha256": "40afd1a111c6fa768095ae6530dfecb1d3d5c2ef93766e37dabb56cb2e0e8abb"
+        },
+        {
+          "file": "pytorch/semantic.10.landscape-non32.json",
+          "bytes": 467,
+          "sha256": "57ae89ac954f0c6e115d72980ee4f17885f672d8f44ae30364da4edd89e44233"
+        },
+        {
+          "file": "pytorch/semantic.11.portrait-non32.class_map.bin",
+          "bytes": 9380,
+          "sha256": "09f9c5d0c382ad4b12f7317941f956bb5a6f643c42d4271a246554113f0449ac"
+        },
+        {
+          "file": "pytorch/semantic.11.portrait-non32.json",
+          "bytes": 465,
+          "sha256": "7221889e6e004efd0a88e66873348a5ce32c1c0ec14b202ecfd9b40c11b2397e"
+        },
+        {
+          "file": "pytorch/semantic.12.white-square-non32.class_map.bin",
+          "bytes": 1643524,
+          "sha256": "f3a87b49a96436485c1e4b427407581aa324414a9bb373197583fae83d9b644d"
+        },
+        {
+          "file": "pytorch/semantic.12.white-square-non32.json",
+          "bytes": 477,
+          "sha256": "0a382a4345171b5dd5ac306867c5ca536a258c302878f6057cdbc0a9bf4bf348"
+        },
+        {
+          "file": "pytorch/semantic.13.noise-non32.class_map.bin",
+          "bytes": 527364,
+          "sha256": "db51a3409b0f9a3bfb8ec774d1d553e1ce3de7b512347e8c9ca1d69b10dbf21f"
+        },
+        {
+          "file": "pytorch/semantic.13.noise-non32.json",
+          "bytes": 463,
+          "sha256": "52fbc7380a36ddcd81cbe01d46a13f6d722d5eca6e8016d03100820810b12607"
+        }
+      ]
+    }
+  ],
+  "upstreamManifest": "yolo26-upstream-preflight.json",
+  "onnxReports": "yolo26-export",
+  "profilePtManifest": "yolo26-input-matrix/profile-matrix-direct-pt.json",
+  "extendedPtManifest": "yolo26-input-matrix/extended-input-matrix-direct-pt.json",
+  "releaseGatesPromoted": false
+}

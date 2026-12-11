@@ -1,0 +1,43 @@
+name: v4.0.1 release readiness evidence
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Stable package version bound to this source commit
+        required: true
+        default: 4.0.1
+        type: string
+
+permissions:
+  contents: read
+
+jobs:
+  prepare-readiness:
+    runs-on: windows-latest
+    steps:
+      - name: Checkout release source
+        uses: actions/checkout@v6
+
+      - name: Export and verify frozen release evidence
+        shell: pwsh
+        env:
+          CANDIDATE_VERSION: ${{ inputs.version }}
+          SOURCE_COMMIT: ${{ github.sha }}
+        run: |
+          ./eng/Export-Yolo26ReleaseReadinessArtifact.ps1 `
+            -CandidateVersion $env:CANDIDATE_VERSION `
+            -ExpectedCommit $env:SOURCE_COMMIT
+          ./eng/Test-Yolo26ReleaseReadiness.ps1 `
+            -RepositoryRoot "$PWD/artifacts/v401-release-readiness" `
+            -EvidencePath release-readiness.json `
+            -ExpectedVersion $env:CANDIDATE_VERSION `
+            -ExpectedCommit $env:SOURCE_COMMIT
+
+      - name: Upload reviewed 4.0.1 release evidence
+        uses: actions/upload-artifact@v7
+        with:
+          name: v4.0.1-release-readiness
+          path: artifacts/v401-release-readiness/**
+          if-no-files-found: error
+          retention-days: 30

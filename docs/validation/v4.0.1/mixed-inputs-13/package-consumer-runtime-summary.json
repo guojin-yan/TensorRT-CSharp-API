@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T07:36:49.026577+00:00",
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.13",
+  "core": [
+    "mixed-eight-HostDevice-shape-cases",
+    "combined-input-budget-boundary-and-recovery",
+    "context-memory-stream-rejection",
+    "blocked-GPU-concurrent-Dispose",
+    "original-dynamic-NonZero-1000-runs",
+    "original-numeric-and-typed-pinned-zero-temporary-allocation"
+  ],
+  "toolsStrictBudgetCases": 12,
+  "resultValidationFailures": 128,
+  "resultRecoveries": 128,
+  "blockedGpuConcurrentDisposePassed": true,
+  "matchingPackageDllBytesChecked": 9,
+  "startupLoaderSetupExplicit": true,
+  "sourceProjectReferences": false,
+  "officialSevenTaskAccuracyRerun": false,
+  "linuxCurrentCandidateRun": false,
+  "secondPhysicalDevice": "pending-user-confirmed-unavailable"
+}

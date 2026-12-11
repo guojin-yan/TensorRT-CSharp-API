@@ -1,0 +1,1467 @@
+{
+  "schemaVersion": 1,
+  "candidate": "4.0.1-dev.20261209.10",
+  "status": "passed",
+  "warningCount": 0,
+  "errorCount": 0,
+  "buildLogSha256": "9b4ba86590bd86d8d0021e9bddc09f6b8a8cfa8fe2dd601da18e5fb034877877",
+  "buildLastLines": [
+    "  Classification -> E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\artifacts\\bin\\Classification\\release\\Classification.dll",
+    "  JYPPX.TensorRtSharp.ApplicationTools -> E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\artifacts\\bin\\JYPPX.TensorRtSharp.ApplicationTools\\release\\JYPPX.TensorRtSharp.ApplicationTools.dll",
+    "  OnnxToEngine -> E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\artifacts\\bin\\OnnxToEngine\\release\\OnnxToEngine.dll",
+    "  YoloVision -> E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\artifacts\\bin\\YoloVision\\release\\YoloVision.dll",
+    "  JYPPX.ProjectQuality.Tests -> E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\artifacts\\bin\\JYPPX.ProjectQuality.Tests\\release\\JYPPX.ProjectQuality.Tests.dll",
+    "",
+    "已成功生成。",
+    "    0 个警告",
+    "    0 个错误",
+    "",
+    "已用时间 00:00:44.53"
+  ],
+  "testAssemblySha256": "f167ae97e82e80226bfa5e24e23f5430611f8590935e4961380caf82e3ff9b83",
+  "currentTestSourceHashes": [
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/RuntimeChecks.cs",
+      "sha256": "4cf5b37be987403be39346e15ca6adff201d16fc627a68aff4c73e7db03764d4"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/JYPPX.ProjectQuality.Tests.csproj",
+      "sha256": "4ed4574dc9245c1c4ecff21fbd50451a966dd365450192a0e5a2f95a65679fdd"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/AlgorithmSnapshotDesignGateTests.cs",
+      "sha256": "1e916bf280ff69f483ffd88f8d7201aa284aca759b7086bb10f88586d20800e5"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/AllocatorInterfaceInfoDesignGateTests.cs",
+      "sha256": "5bfee42c9f2898a5af3517b26fa550da1965377d7da0c90d61561d66bf3dedf3"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/AllocatorOwnerDryRunTests.cs",
+      "sha256": "69d040336f588ede519ea503e3adfb61cb346ea8774821fa31052f2d53c6c080"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/AllocatorOwnerLedgerSafetyGateTests.cs",
+      "sha256": "ec1367c5b4eeed068321dd56306ea0600a00d2f37bc127cbe479b89f8828f190"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ApplicationPublicPackageConsumptionTests.cs",
+      "sha256": "ec0117bb4e6e948ba0556491b83e290c20f4cd5bc48b1e47a20eede0e5010a1e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/BoundedLatencyHistogramTests.cs",
+      "sha256": "348dca47c3f9545d492bf5afbb89d2dbd0b7da262639b88a5a89deca89dab176"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/BridgeCallbackRuntimeEvidenceSummaryTests.cs",
+      "sha256": "06fdcc130f343de4503fd69c424ec5961fdbb17477e979b3f8fe9a8ac1780407"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/BridgePackageConsumerTests.cs",
+      "sha256": "bab1d729ff10a81b11b473e2f376a699c5cfd9cd31ade2e10e0490a63f74f7a6"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/BridgePackageRuntimeConsumerShortPathTests.cs",
+      "sha256": "ab11cacda317b5b7d916fb3d253a68476a97136b7c4b0f066aceaa03a0b1ec7e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/BuilderConfigScalarControlsTests.cs",
+      "sha256": "4f1a09d0ac32abde29443695e015eabf434e3d2785fc7cd475ffddeb5f0df89c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/BuilderFlagVersionMappingTests.cs",
+      "sha256": "8b9a22a36d341c8931b3b639474bf4b3249b9880de2b63b78de2fda9569554db"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CalibratorMetadataDesignGateTests.cs",
+      "sha256": "25ce4b0759a431f7fd158fd9569cb57af11f6a5215785ba7aa173bf31b5c4b6b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CallbackAllocatorBoundaryTests.cs",
+      "sha256": "c9e5497f08bb3a2d6c635edeafdcf15b3948d9146de89881e86b216c3c0b54c2"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CallbackAllocatorReadinessSnapshotTests.cs",
+      "sha256": "59afef6fec1ee150de6ae53c6b6ea38b4d81a9791a23235da209c0419ab62244"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CallbackLifecycleSampleTests.cs",
+      "sha256": "4d1e4097784ff10d4ef828786abdb4b49b9da1124eb3c50af9a0ff8a709ed819"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ClassificationLocalPackageConsumerTests.cs",
+      "sha256": "39fc7f48dc6008032ab16cbe422469e158f3f1be96b506246cb7c6d5863fdefb"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ClassificationResNet18RealModelTests.cs",
+      "sha256": "328ccb2f82d6d758ed7bc90927400d4639a00f8a406c47352dfee52d7334e93a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ClassificationRuntimeArtifactTests.cs",
+      "sha256": "91c702d37e35cecf3371dedd7d0a747172bf249779984a6524da5687463efce8"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CleanExternalConsumerSmokeInputTests.cs",
+      "sha256": "e7f3a6b5b240afd04eb54fabe84663e1de15898166e528625e8437daca20a0f8"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CleanPublicPackageConsumerProofGapReportTests.cs",
+      "sha256": "c0d97b3dc626c3fd30865bc86376330c358f12958f78670374da73392dbf691e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CompatibleHostSourceRuntimeTests.cs",
+      "sha256": "513698c808443685aac7a51ec010a3da2ed5980f7ba88f3b91af365de88e6ad3"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CrossTaskReferenceProvenanceTests.cs",
+      "sha256": "e820a8bab924a78558cc7700803e7254bc729862c77cf4907dd3de455aa16dad"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaAtomicCapabilitiesBoundaryTests.cs",
+      "sha256": "97c49356f884c9697c4522c704c2471c8ce60c87d846d1f88e70d4e7997db801"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaChildGraphUpdateAndLogsUpliftTests.cs",
+      "sha256": "9c6df56a56bed2e69391d0e394d95cd8962761ea27fe8ec38118c78ec53279f4"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaChooseDeviceBoundaryTests.cs",
+      "sha256": "ff23b672b7ac9e1245fbea3df7939fa5e95a00559305d4a860fa6bd366757b0d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaConditionalGraphUpliftTests.cs",
+      "sha256": "e0be58280f0a0080719b72daf15f7d782c32bffa9ae6d1650fee85e7b07fc373"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaDeferredCandidateSafetyAuditTests.cs",
+      "sha256": "f3083064a1233d11f8920281ba0f55d8a54669b80397d8428fd189975740320b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaDeviceInitializationLocalSmokeClassificationTests.cs",
+      "sha256": "00cb83bc1cfb93df477dbb3f1b408e8eaab5dda582e74544e6f53296ba9f58ff"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaDeviceInitializationProofRunnerTests.cs",
+      "sha256": "18d39a746398ccb0c9ec218560094c1e5330cb908ed29a45d3a2ba0c09ad52be"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaDevResourceSnapshotUpliftTests.cs",
+      "sha256": "2973a0802bc92e89cd6c629429a5d8ffb4f73423edbd34a0a0e7b53b5ea952a5"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaGraphBorrowedHandleSafetyGateTests.cs",
+      "sha256": "9385a891b08f598c55880afa9e9ee3d4aa4128c8d2003f05bebdd920b1c4cced"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaGraphDebugDotBoundaryTests.cs",
+      "sha256": "f046abb35805c32c86c412a278d98f6b9c4c37b32549cdbb6db3e740d9c67035"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaGraphEdgeDataBoundaryTests.cs",
+      "sha256": "f31d8c5eae552b60bc4c1081c0b05c157e0181a5e54c1d4eb80ba46528bf9b3b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaGraphEventNodeBoundaryTests.cs",
+      "sha256": "4fb3b9934f85f320089636bcfe6daff2869ec68ea0a80e0b224685341c314662"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaGraphKernelAttributeBoundaryTests.cs",
+      "sha256": "6322161f974e5133ddafb1ddd17ecd9ec2b382343880aaa8ea98a9cb38941cb4"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaGraphMemcpy1DBoundaryTests.cs",
+      "sha256": "6316c69af2799cf770875cd277f41c54652d88415a8d5e79ea4aa01e158dbeb0"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaGraphMemoryAllocationOwnerSafeUpliftTests.cs",
+      "sha256": "c2c71ec1d0cd9d8fea75708c073e0ca9cfc90f09aa3a72cf9c0d40011659be91"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaGraphNodeIdentityBoundaryTests.cs",
+      "sha256": "b916fd2808861a39613998a1ed0635d1e61186de5d7bdf0363e97e07fd910e22"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaGraphNodeParamsBoundaryTests.cs",
+      "sha256": "ea27621a8b0894c5a476b71037dd18138dda9457d6a6712dd38c09e01f2d114b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaGraphSnapshotBoundaryTests.cs",
+      "sha256": "c35852339719efb3de7722f7361f66054fdd26cf13a636ce1270d21dcce54018"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaInitDeviceBoundaryTests.cs",
+      "sha256": "e667c4c2d01f992e4d18fb0200218e0580ace6df55250fea40c12ddfaa53cb7f"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaIpcExportTokenUpliftTests.cs",
+      "sha256": "aa16fce4c62f1518b29c20a6ed9d11359b689fa654308ad25563cb98972bc17a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaIpcImportOwnerSafeTests.cs",
+      "sha256": "f3268c0c6211367f1a7ca95ad6408f641ed21ceb8260b0acbf2945ece09a3bc6"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaKernelLibraryMetadataUpliftTests.cs",
+      "sha256": "cbc879907250cdca037adabd3bb80cb0deb60b0a0a385ff8e723457da0945216"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaKernelLibrarySymbolAndAttributeUpliftTests.cs",
+      "sha256": "0d9d91378c71f80add0fbf6f27e6a92c18c37a800340a32d99d0e8f1a8f8b817"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaManagedMemoryBatchOwnerSafeUpliftTests.cs",
+      "sha256": "70d12ac975d1565d29d31b0e0871d46922b9a97b16e4a5fcdc2d67b5412ffa26"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaManagedMemoryLocationV2UpliftTests.cs",
+      "sha256": "92842c52953197e294ab3f75f1768b29936bb69a1c4c6dd36e5e41a5a28d526d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaMemoryRangeAdviceBoundaryTests.cs",
+      "sha256": "ac794a4dbc6ff1970c46cf4e1af305b378a9023606a5e1b6671cbee831fcec49"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaMemoryRangeAttributeBoundaryTests.cs",
+      "sha256": "b1a38b5b23fddb93cfdd7e86a290d15f136e877229fb6e0c09f198656900cd00"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaOwnerScopedGraphDiagnosticsUpliftTests.cs",
+      "sha256": "dccfa5b73c130ca45c30e3386347feb9a66b344e7457f85e61286ebf2c0316ad"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaPrimaryExecutionContextOwnerSafeUpliftTests.cs",
+      "sha256": "299cfde42dd7a79b6717fb7445b0380469a0c122ae291b7fe51c9eaf4d309ce9"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaRuntimeCompilationOwnerTests.cs",
+      "sha256": "65fa99b33d9a953746c02ff7c51d87bac404866a366226b0e12a7d612aa4831e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaRuntimeCompilationRoadmapTests.cs",
+      "sha256": "4926bff5117af4192bb427ce5a3247e3ed1bb5fc2db71562d19d6a9a88eb219b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaSetValidDevicesBoundaryTests.cs",
+      "sha256": "ecb28a9bf1ab047bff3175a5550622231c55d8f6bf99d02005332444b05ae265"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaStreamCaptureToGraphUpliftTests.cs",
+      "sha256": "dd95203ea732d25c8ec756af4fb44af3266c3a3b9c5019a4793303e9ff784afd"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaStreamCaptureVariantsUpliftTests.cs",
+      "sha256": "d09d154e73a4b4adf7409a79b936e9e611cfb34b2341248df2666fd06c5478d2"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CudaTextureSurfaceObjectUpliftTests.cs",
+      "sha256": "febcf9279f2b52adca09e6160e88e7fb745794b43eb97d73dbdba6741653630e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/CurrentHeadPackageDryRunPreflightTests.cs",
+      "sha256": "ebe71f6855aff7a8ec68ac24dc7a32fe8750c2dc2b3778d04ba4e323c07bc9c9"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerAttachBridgeVTableBatchTests.cs",
+      "sha256": "89e4b2568e87443efc762d72ccc50895403beda5183c67cdc7cc65d74ac347b5"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerAttachDetachDesignGateTests.cs",
+      "sha256": "409bc5e9c170d5b6b1e86920e9af7a5afd0a402ea8c4f325dfb5e2a69c33c24a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerAttachVTableSafetyGateTests.cs",
+      "sha256": "09222f5ece1bd72096f028a89e870e776016321c604e264ffc987cc34af966c8"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerBorrowedDebugTensorMetadataRuntimeGateTests.cs",
+      "sha256": "0cd6c66d183f883e6e25cb92a130829838711fc7d0de14434868a6a8ad62fab6"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerBorrowedTensorSafetyGateTests.cs",
+      "sha256": "9fcb8a22ddc5c6f688df7bdca2e6df140dbae4caf162ad60af9ce97fa91d4c27"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerCallbackOwnerDesignTests.cs",
+      "sha256": "bf2695c8370b7c25fcbb8a861788b55350f639e4283ffd3807329421cdc4c7da"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerCallbackProofGapReportTests.cs",
+      "sha256": "9f0590ab569abdec0a82bac134babb5b6f1c5d1d4666776348f3f71b05f5e49f"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerLocalPackageConsumerTests.cs",
+      "sha256": "09d0e6fd5156fe6c5197ded81dee1652cb12d5eb284730a3f4347c537c78af2e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerLocalPackageRuntimeConsumerTests.cs",
+      "sha256": "ff8dc9820b218772916fcf074c33231cf00ebd370ac857cc478289bdcbafc167"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeAttachEntryDesignGateTests.cs",
+      "sha256": "328dbfd9b96cbf87208e136d4a3157cd04c7ba716408af38ad7a61cb98d1018d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeAttachEntryMinimalSafetyTests.cs",
+      "sha256": "db0d1e2fe7713086f568cab49c18b6ef3d6b49a64f9c43d72428664c0a96b438"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeAttachEntryRuntimeScaffoldTests.cs",
+      "sha256": "a30358bf17254692ec0dfda7be86a0773c0b29d35604f770d0c9448e5de10404"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeAttachNoThrowPreflightTests.cs",
+      "sha256": "14dcde8a1f4120ba13229ca23d8a58ede6e5f506decefb9c87a6db1f56eac351"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeDetachBeforeReleaseDesignGateTests.cs",
+      "sha256": "49d069bb101a1c63a719a42b62e5e83ef5789fae085ac00b464b1a3e9a4e5a0f"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeNoThrowDestructorTests.cs",
+      "sha256": "f16cca9bdb815cfbd75cb2fc90e3e895ebf15e6fac02cb5b733b3a1639272c45"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeNoThrowVTableDesignGateTests.cs",
+      "sha256": "25fb9f6fd6e8c3feea804e5f7dfc2311345441c431c93b2f9fbbede59d7eec8a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeOwnerAddressDesignGateTests.cs",
+      "sha256": "3c08b1763018b440d167b0c4b3b1ca05ff2d8a13966cab849491ddcde4ba8d5b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeOwnerLifecycleDryRunTests.cs",
+      "sha256": "fec17e29d174fc672ccffce699c4a23ef2d7302efd3a92bc6dab983544a63dca"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeOwnerLifecycleGateTests.cs",
+      "sha256": "dfc009b5503eaf1dea9547eefbb6e36417a9d0d3d1339daddaf9905998fcff2d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeOwnerNonCopyableStorageTests.cs",
+      "sha256": "f63cf46f5006e1be66dde5590ca50698a6d69889c869026781c3240e06080bf1"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeOwnerStableIdentityTests.cs",
+      "sha256": "5c9e9c4a52a1ade900a8572bba18213d4cd400b15e86364386856c6e28879048"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeOwnerVTableInstallExperimentTests.cs",
+      "sha256": "5e97958c383cc29d5a11288354d608d6dd5056fc83aa954703efa8e2cdc39d4a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNativeVTableInstallPreflightTests.cs",
+      "sha256": "35dc984950b23153647eea01192dc35beed3dd4778b8d8c9ac41f62df45d27f3"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerNoThrowVTableCallbackStubTests.cs",
+      "sha256": "e429da30cd4f7b0344ecf242874aafaebae4eea262114680ae7d02e40f81fd30"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerProcessDebugTensorCallbackTrampolineTests.cs",
+      "sha256": "45943c24100dcc8bd01237794b23a414e05a6f139abcfb2aea898198bf80a347"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerRealCallbackRuntimeProofPreflightBatchTests.cs",
+      "sha256": "b306c0702a69056f881010a8c65ce48ce3e1d87e0afb21facab77842fbc650de"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerRealCallbackRuntimeProofTests.cs",
+      "sha256": "b58a486f34dbbcce700ca6123a3b2b94db8a66aab06afd0d67279fb0db2d6d3b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerRealNonNullAttachRuntimeSmokeTests.cs",
+      "sha256": "e20340554f66d53bacc4587e65191087be6cdc49586e08b6328d873e692cd4e4"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerRealRuntimeOwnerTests.cs",
+      "sha256": "024f5bb1186f380fefa45f4b240a9a142495644c8b96643872e5662cf65954a4"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerRuntimeProofPrecheckTests.cs",
+      "sha256": "cad0152190fc909a08f9a3f8c2180dbc968c2b524094a6a9176bace8be0a910c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredBoundaryRiskTierGateTests.cs",
+      "sha256": "820ce304c7cddb35eb8e895aac0c1d12df19fad87eeaa22308666cdd1244837d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredBTier41To45ProofClosureTests.cs",
+      "sha256": "9869ba13acfb1f2ad85c203a608e555383213ccab2309c707ae1d06a7f5d3a01"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredBTier46To50ProofClosureTests.cs",
+      "sha256": "ac2c2c39ec46e6aa109376df6e7e7fa79e4732c76bc3d6298d81c004df3dfc22"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredBTierAliasProofClosureTests.cs",
+      "sha256": "5e0a71003fd51dd23ff73363c1a0cd09b3fe141d0ea65ec7bcb8aa37cd931e4f"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredBTierProofClosureTests.cs",
+      "sha256": "ba1a2f432e8ca5454b7901d5816048757190d2f6c47fa22975adcfd68b0d8542"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredBTierWorkItemProofClosureLedgerTests.cs",
+      "sha256": "fac840d9e92e1f27bb749351456114d1f4dd4e12b1d62c805830b0326c9132cd"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredCompatibilityDiagnosticsProofTests.cs",
+      "sha256": "5ca233e8d2baab254abcd885aaa82945c5dfae9ddeae92c31902b33e95bf186b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredNextReadonlyCandidateListWorkQueueTests.cs",
+      "sha256": "d3b0b0d58ebbf12e86f4e50cee503ad53c8e5de48723f0bf5e26de4b55180acd"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredProfilerInterfaceProofClosureTests.cs",
+      "sha256": "9000047cc5ccb02ae8adfa0dfac2897be60afa802a83832c971aaa58d91ada63"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredReadonlyCandidateEvidenceAuditTests.cs",
+      "sha256": "6cbfa95b766ced49728abd39a3a612310392824415d016517eae13b04dfe1046"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredReadonlyCandidateImplementationEvidenceTests.cs",
+      "sha256": "2b33109c90712274208d5cb2b1e3b0bf9300f7d8dd4c36040c456ab7e1d781f3"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredReadonlyCandidateListTests.cs",
+      "sha256": "5485ac9e966f680903b1061d3e1dfba350c93915c7f1d80336b0e276f42c35bf"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredReadonlyDesignGateCandidateTests.cs",
+      "sha256": "b02f278f5c11cb2f5ccfba3c8676c705030f77b394d6d52409cd6b1ce355076c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DeferredReadonlyUpliftBatchTests.cs",
+      "sha256": "7136be854050d9aea59ac017250082f61940942629730a4b4e6ebfe8e0f2c586"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DemoModelInventoryTests.cs",
+      "sha256": "d2492419664840bc597f83a6796155812ac186915a7569872e0032fdd69c608f"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DimensionExpressionSnapshotDesignGateTests.cs",
+      "sha256": "edc60847a77aecd6da7b127cab4139f84125b2835c170ee17882c8a9297e6b7b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DocumentationPortabilityTests.cs",
+      "sha256": "c1d69eba66660014fe1c33479564ca429018321cdd7a42e6c3ea915d239ef2ec"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DualPackagePublishPreflightMatrixTests.cs",
+      "sha256": "871c2a5aa0ecc0b568b5749cb1e9d22e06615f330a7d8491a10a2c5fe5b2099f"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputFaultInjectionRuntimeTests.cs",
+      "sha256": "0c019eaeb1322503b29d6f456f33e8f7b74ae05ff427c46169a1edbcc8f38f66"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputNativeRuntimeTests.cs",
+      "sha256": "dca0d1985eaee8e30036650ce1625121218cd9f0a3522f263619e8e8d38edfb0"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputSessionValidationTests.cs",
+      "sha256": "3a2ab23a4d24ee0c7dd87504ac11e441e077a9feded0f5bf91b3d9a7bd695c0c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/EngineAndRnnReadonlyDiagnosticsTests.cs",
+      "sha256": "fbbc414768b6451310952e9682317abb565b7f8f9ab2e3a006460125317a749d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/EngineArtifactCacheTests.cs",
+      "sha256": "3be840ee8660f8e9f9b45ce9985062ea88b3c842ef65533b8d2345fb7dc197eb"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/EngineBuilderReadonlyCandidateImplementationEvidenceTests.cs",
+      "sha256": "c4a85408fbe5017e4af57653d3c3625c381413ffc3c18c547aa94e1b7294c8cd"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/EngineeringAndArticleCatalogTests.cs",
+      "sha256": "b48d5a0b03ea962ede5452e118a30636924e8985dc9ad41665dd40364c102cc7"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ErrorRecorderDiagnosticsDesignGateTests.cs",
+      "sha256": "1dbfac2dba56b0c96c6765d52346dbb278f85497c9341366475f177555c2bb05"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ErrorRecorderSnapshotSummaryTests.cs",
+      "sha256": "f38f3d0f39878d611ec7a3bfb82775dfdf365361c8f31be55df90fb33316023a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/EvidenceLadderAndArticleMatrixTests.cs",
+      "sha256": "f4384aa29655ef7de4eb0bc0c4a9e00157b2e876919193f9e61ca88913674e58"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ExecutionContextAuxiliaryStreamParityTests.cs",
+      "sha256": "faa247e14c9d611d1ea9c845c1ebf16807bc31ad3d27e958fe44f8d7b3d9a8ff"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ExecutionContextDeviceMemoryOwnerTests.cs",
+      "sha256": "4874333023b8ec68e6d3cb27b8d6fc386abd2823175f0477f57bf6d7ee508fbf"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ExecutionContextErrorBufferCopyTests.cs",
+      "sha256": "092cf1ed7e780cf1293881bc6ded7a18537e10da69262a1f3d7775c107cf824f"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ExecutionContextReadonlyControlsTests.cs",
+      "sha256": "fbdea1c6086bf88466efc9352331821387c5d79a359f1da3f44c9afbe46f0f0a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ExternalCleanConsumerExecutionResultTests.cs",
+      "sha256": "999b55896bd829b80521334d0f6f8649a9cc98ae4309b02ff634ed624f3144de"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ExternalCleanConsumerExecutionWorkspaceContractTests.cs",
+      "sha256": "7990275d171b8dead419838ba837fc9f81cdc89675f55cbb770855bfc52225ba"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ExternalCleanConsumerOwnerCommandPackTests.cs",
+      "sha256": "5c9c3c982a78c738ccee34381d7bd4b21fc58b0b086690d14c22e694ce140b55"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ExternalVendorRuntimePackagePolicyTests.cs",
+      "sha256": "a9a9a63cc7a2716df0452d4825e8539eed3f8f00e0b5fbda7a1f9d427134f656"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/FinalOwnerExecutionEvidencePackAndCiHashReviewTests.cs",
+      "sha256": "2439c29ba0f56733f2f8218b1598a59502f9c712e505b95a69c11b8364c7c4a0"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/FinalOwnerExecutionRealInputStrictPreflightTests.cs",
+      "sha256": "39d0268e87524108866042dc31ef24a342f4a75d289aacf1480013cca56659e9"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/FinalPrepublishReadinessSnapshotTests.cs",
+      "sha256": "768cc1a917734ab53591b868ee0380a6e2e9d40aa11da3782e20780cf99730db"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/GpuAllocatorLocalPackageConsumerTests.cs",
+      "sha256": "981c6d28f3ef3e82a1b939db23b9090501dd003ab1c5802c3c46319e87af9894"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/GpuAllocatorRealRuntimeOwnerTests.cs",
+      "sha256": "58dc7860817f181f1541877684df09de79299af2efb9606220b278a0bb0b8060"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/InferenceBindingSizeFallbackTests.cs",
+      "sha256": "1697742c2b51b4d4b443d6952bd6707143f0395857cab0b9eafab27b0126e021"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/InferenceBindingsTechnicalArticleTests.cs",
+      "sha256": "c9e84bc3febe9eb8631ced254aa75dd68f68ab8b0322bf4abda0a9652c15cd28"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/InstallationArticleBatchEvidenceTests.cs",
+      "sha256": "da1cb0e40a57382d81ff9e5a2d4167742063a67c781820bf873baae37dd3b605"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/InterfaceCoverageAliasTests.cs",
+      "sha256": "bfa9340181f68201524923b0b28ebb454cf7b50ff4e5e17c8fabd01ceb38c774"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/InterfaceCoverageReleaseMatrixTests.cs",
+      "sha256": "75b2a572c8dfbbb7c2195d77828011daad83bc00819f09cf160ce28d64a19b56"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/LegacyParserReadonlyDiagnosticsUpliftTests.cs",
+      "sha256": "40decde5f78e0c80de21a37a1d152f3cdd69f6dbc48952ad5cf8d72da3da6a2d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/LoggerFinderMetadataDesignGateTests.cs",
+      "sha256": "3ce527d2a7aec7455fb4efdd441a9f04d8a6d76544933fa43e6496024278d4a1"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/LoggerLocalPackageConsumerTests.cs",
+      "sha256": "2b47efa89ffb3d30b35f4590b8864788ec47624356be2aeef59e2cbe535f4632"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedAllocatorLedgerOutputPrecheckSourceLayoutTests.cs",
+      "sha256": "12f8d0e9dfd612af7f6d3a92482763c88cc30625f89d6b9dccad22ad89f291de"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedBuilderExecutionFeatureLayoutTests.cs",
+      "sha256": "9283c58ba78b494ee3de1f191862452d53a9239f829b8f2bda2b575f5a522869"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedCalibratorRnnDesignGateResultSourceLayoutTests.cs",
+      "sha256": "d39c11ca9eaeeb9f14da0332b26dec1f55bc65669fd215bbc1cd07d989d54e31"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedCallbackAllocatorReadinessSourceLayoutTests.cs",
+      "sha256": "8f975a6b9376a6bb14a1ce086f2278ce91a6eeb9b348aa431adcce57d6061cd8"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedCallbackMetadataDesignGateSourceLayoutTests.cs",
+      "sha256": "4024cf7a68f163bb41b675ad350a1d40956da0268c133f47145d1ba25279d425"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedCallbackOwnerClosureLayoutTests.cs",
+      "sha256": "587a55dd8f10c29de436c01ca0992eb53d98294fae56345dbf11891e208b739d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedCallbackPrecheckAllocatorLayoutTests.cs",
+      "sha256": "2697fa0878e96a070dba223df4c89d760b60c01ee2944b289103741c37664495"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedCudaArrayPitchedLayoutTests.cs",
+      "sha256": "06d98a9fcc851f5d229e9672210de8001cf1d574438c6a42b940bd78492b1463"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedCudaDeviceFlagsLayoutTests.cs",
+      "sha256": "cd1edb4cb3cde8405cedc6a63fbdef9ee1fbc1932ded6e80b811ab78f7b7888c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedCudaGraphMemoryFeatureLayoutTests.cs",
+      "sha256": "a3510ac293aab4ce50ec3c55047356e09a4b999bc65e4cf9bbf5075713ee2436"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedCudaStreamMemoryPoolLayoutTests.cs",
+      "sha256": "a103ef15820f886ad9a245e92804b8420dfedf6d841e4ef04c8561dab0d0e95e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerAttachBridgeInFlightSourceLayoutTests.cs",
+      "sha256": "4aedb719334eaaf2dfd0a027ad4a56622e01077d98c91387bbc2aa9e761c7dfc"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerAttachDetachExceptionStatusSourceLayoutTests.cs",
+      "sha256": "8f750bb045294ccf4370b45cc3539d1747c52b35fd87c3c2d033b9d5a379c422"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerAttachPreflightStableIdentitySourceLayoutTests.cs",
+      "sha256": "8ebd671f5a18937ffa00cabd5e8d56bb071a65c86b9ac788221557d893055cfe"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerLifecycleGateCallbackStubSourceLayoutTests.cs",
+      "sha256": "509e30126572d44d784f4ff5dc3f67c1c0289d39d92d0b27c3deec5dc358de9c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerLifecycleTrampolineSourceLayoutTests.cs",
+      "sha256": "f7cb2255e32024baeed1287b4d56d016e2240caaf45d92ec682cb92b72b9a897"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerNativeOwnerBorrowedTensorSourceLayoutTests.cs",
+      "sha256": "089c65eca5f01151c37fea0fafc302028efa2b719b3298bf920bb371213ce09d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerNoThrowVTableDestructorSourceLayoutTests.cs",
+      "sha256": "f3293ec5df20b8ebb7662fe84d712a48480d61707645d06b430a9383bb669f60"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerNoThrowVTableMinimalSafetySourceLayoutTests.cs",
+      "sha256": "a6538a405a77f555ba150b04fb88215bb473f7a09a00aad94a96af5bb00f2c54"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerProofGapAttachEntrySourceLayoutTests.cs",
+      "sha256": "798fd9638c575bf75a23af933511af211f99f95a9609d7ac1301d2ae1ef94a77"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerRuntimeAttemptAttachSmokeSourceLayoutTests.cs",
+      "sha256": "1c0fd2785bd5a6daa1c6ba9901a237144fa2bdc990d48a5013e78760e541d136"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerRuntimeProofMetadataGateSourceLayoutTests.cs",
+      "sha256": "78d328e29137e7968680a82b6b13f3994121643bb5804386f4a8222f5dd69a6f"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerRuntimeScaffoldVTableSafetySourceLayoutTests.cs",
+      "sha256": "d118e0f1ef7a9f402072f90062957e983a8e2f0d81176eeac1c2ef1e57e488ab"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerVTableExperimentOwnerAddressSourceLayoutTests.cs",
+      "sha256": "df6d61148a2ce4bc09418832b06e91db0897d718a167bd99e535ff001bddb6fe"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDebugListenerVTablePreflightDetachGateSourceLayoutTests.cs",
+      "sha256": "0ea0d5669eb2e7dad88df7e805bf0c2204d9f9f184c2401b0376e919f8c9a0a7"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDependencyRuntimeProbeSourceLayoutTests.cs",
+      "sha256": "6eb3e8c9e1902f4e6b55d7e08965b39e96e90fc1db047219b6463794c7012566"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDeploymentSnapshotSummarySourceLayoutTests.cs",
+      "sha256": "001b543a154304454b56b011e4ec090af826879926a3d71a1ac619faeea45bc4"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedDimensionPluginDesignGateResultSourceLayoutTests.cs",
+      "sha256": "25dee3ef8600d8519819a72b26d1854d8416362e6bae05d7d59db365189065e1"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedEngineParserFeatureLayoutTests.cs",
+      "sha256": "1e1e55edf5ac5fb471529823d1e449e84ac79e362c9114757fd118e7f9b63f86"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedEnvironmentPluginInventoryLayoutTests.cs",
+      "sha256": "f757b4cbfd116397e015dd921a26d9162f09264546a53c39b13475f36fdebc38"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedLegacyParserPluginV2SourceLayoutTests.cs",
+      "sha256": "7e7e227982ee9462c956de12a3dc8de03bca08c464311467864622d91fb8baed"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedLoggerCallbackBoundaryTests.cs",
+      "sha256": "2df09d648cc1c5bd1d6b0570508131fbf5d9d0e2f582d35881793448dc18072e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedMnistRuntimeParserLayoutTests.cs",
+      "sha256": "893d21e4801209611e8c62fe5ea1134837de671ba7960b9fafdef99e205ade33"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedMonitoringCallbackSourceLayoutTests.cs",
+      "sha256": "77c853375475acda506d81c1e019fdacb9b8683ce2284ae5ef3c54c0daef4d1b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedMonitoringErrorRecorderLoggerFinderSourceLayoutTests.cs",
+      "sha256": "e4d6e0821fb31e16c7e1b05117198231cc2b9173d430ff43d6f8f1e69a2d9dbc"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedMonitoringProgressDesignGateSourceLayoutTests.cs",
+      "sha256": "b2d2853833b2b4644d136613a7c7467388ab7e32ce385238433765866a7d3774"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedNamespaceRootPolicyTests.cs",
+      "sha256": "7cdfca0b6c7f0218c9d6f9d57e160494a15c7a209dfccc538c2975cc9c4aa819"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedOnnxConfigModelSupportSourceLayoutTests.cs",
+      "sha256": "5f359f2569825e6576528fd01117c0c6f6165da502de9e30175b7385c8325f2d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedOnnxEngineArtifactDiagnosticsLayoutTests.cs",
+      "sha256": "94dcc9b31c52b1eae76a83da6d4c86bfa33c680124b3041cd9650191092f53b7"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedOnnxEngineBuildLayoutTests.cs",
+      "sha256": "86d9952af00c407abfee722ce9367322c0e821521bc211d8f861fac7711c5a9a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedOnnxParserDiagnosticSummarySourceLayoutTests.cs",
+      "sha256": "8b1c270a4dfef5c2ff494ea68b1af63d28c0560207cce860f9abc78b4b48a9d3"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedOutputAllocatorOwnershipAttachDetachSourceLayoutTests.cs",
+      "sha256": "c4c1fdba9335ddd6bb7f6604668ee3a9645d80e721d326bf18526f3b0717df72"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedOutputAllocatorSourceLayoutTests.cs",
+      "sha256": "da9426b4138fab9529d09836c3cab1928846cb7ffecc6866fd6777f038b2954f"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedPackageTests.cs",
+      "sha256": "20b84850d140b390742aa9dd51a2e871a08af8bfe518638c708e6bd664ebee7d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedParserRefitterInferenceFeatureLayoutTests.cs",
+      "sha256": "b750f6ac886b80f006e03ba9f5e811278b5813b71c2d9b46a235454ebf18afd5"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedProfilerCallbackBoundaryTests.cs",
+      "sha256": "fffd232dbd9970d4fc0c9fed9bc21dec45e57d1f9db3fc7dbd9ef463e5dbe96a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedProgressMonitorBoundaryTests.cs",
+      "sha256": "81bfaa79870bc769d97804912abb509b7459c59be87ecca396dcfff053d4a74f"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedRuntimeDeserializationDiagnosticsSourceLayoutTests.cs",
+      "sha256": "368e9dca25eb829b1b4b5b0043dfce2a8c5857b16d021424a283b3038006d8cc"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedRuntimeDiagnosticEngineSummarySourceLayoutTests.cs",
+      "sha256": "a0d3ff144880840e9c44044c83710f00fa000afa16777b90d20c797830b68f6c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedRuntimeRefitterDiagnosticSummarySourceLayoutTests.cs",
+      "sha256": "e982cbf8523ce2c7ae4a926bc7c158cec9f8d4809cfd6762fc90de793b9e9067"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedRuntimeSerializationConfigSummarySourceLayoutTests.cs",
+      "sha256": "7fbb41a9c0caabb5b2bb315322226e468e44e5d2969cc247d4970df542514f69"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedSourceModuleLayoutTests.cs",
+      "sha256": "fec6b71922e559c249583a46b133fad6da11fecff5573b5659e73eaadc21a848"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedTensorRtEnumModuleLayoutTests.cs",
+      "sha256": "6015d622a38d7150091abda5ea4979344c98acb482482f11ff15b3225fce9833"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedTrtexecDeploymentBuildPolicyLayoutTests.cs",
+      "sha256": "278bf6ead37b8af3e0398c3c999decdd0d5a12f9e9974910598399563d59bb7c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedWrapperFeatureLayoutTests.cs",
+      "sha256": "65d9fe557084d7f8e57095f429119652fa5c6647598534d6c54ddd486d692215"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/MnistOnnxRuntimeTests.cs",
+      "sha256": "32457db9c67b88c27e571f2073edc8140e6fcc0afe317de69fd7ee2ac9fa0c68"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/MnistVisualizationWriterTests.cs",
+      "sha256": "9fc7cacaef4401f0eead840be4578b42eb0b0c39982b20d7a0f25035599ec4ea"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/MultiStreamTechnicalArticleTests.cs",
+      "sha256": "8901f4b8b6a60d71e2986f3e651411e73cf0ec8190baf6c33f1bfcc4653e9798"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/NativeBridgePathResolverTests.cs",
+      "sha256": "035578c49a2e90c677fb2d856faacc27b30bba80634ae79fb32df8ed93ad9c28"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/NativeVendorBoundaryGuardTests.cs",
+      "sha256": "85b2acd3629b4d47eb082863ebb70cfca2dce981b8988b4c5474b189f323c397"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/NextReadonlySafetyGateCandidateTests.cs",
+      "sha256": "2494fa1e70bc58e38afdc32ec37881676e5e940f7f6429036bf0ec4e84e229c1"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/NuGetPackageBrandingTests.cs",
+      "sha256": "7b254aa083b15e6860492a869890c966e632134827e75d5e509b7195ea72597c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OnnxBuildAndRunSampleTests.cs",
+      "sha256": "a6b010586c9ae7a054a9f9fff8017809803fdd5e11f3b206b29792448f999f33"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OnnxConfigLifecycleCoverageConvergenceTests.cs",
+      "sha256": "96166639d343602d49fc443ad45afca524ec46fe720be6d2c5765f45496b2ca0"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OnnxConfigScalarControlsTests.cs",
+      "sha256": "05c5e376d4eef2e74ec7a70b12db3c4cdd97fb14f5bcb538da62349891a91bde"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OnnxConfigSnapshotSummaryTests.cs",
+      "sha256": "a5143208df14879272e2fb0bc46aa53f635b399fd9b1f4e626ae2e94a586728a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OnnxModelBufferLifecycleTests.cs",
+      "sha256": "e0fe22057b934384f3f5dda6d3038daac1b3a2ccab83b702c8ba917ff2d7095a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OnnxParserLayerOutputMetadataUpliftTests.cs",
+      "sha256": "0abb3a5ebaaa9156c224a574ed180fc75f9591f91e8618810bfe42e5e6407da3"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OnnxParserManagedInputTests.cs",
+      "sha256": "dedb46a9e76e4799cb6ce3d1e490f99d411cb1130064683547da912a456d8b80"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OnnxToEngineMnistRuntimeEvidenceTests.cs",
+      "sha256": "87e1850a22c1d51a501a3968fed062c7607f3e980b2390c7b89083156e9c956e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OnnxToEngineTrtexecLikeTests.cs",
+      "sha256": "5bc7bb1107ac0fb34111b372ed47f47892e4321f9e56d769490f225380bb3a1b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OutputAllocatorAttachDetachDesignGateTests.cs",
+      "sha256": "22878bcf241b67958c0cb35c6ee36769543bfe1a755d7aa4f9d08d5142929dfe"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OutputAllocatorCallbackOwnerDesignTests.cs",
+      "sha256": "eb80ebf714328725a98ed9e90d539c8f070c73d3e0ef30333713a992d5dcbb99"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OutputAllocatorLocalPackageConsumerTests.cs",
+      "sha256": "e92c784dc5deeb2450105c36b1cc0a790db0d6419865508ec44ecfe99f3aaaf1"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OutputAllocatorRealRuntimeOwnerTests.cs",
+      "sha256": "80d0b5eba7c1ffab064fcf69b6545ed384c2a339e60741c2920d45699ddc46a3"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OutputAllocatorRuntimeGateTests.cs",
+      "sha256": "bc452b058ae6e8b70bd3668b1798a77751d50c25689f015345bae88aa56ec1c7"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OutputAllocatorRuntimeProofPrecheckTests.cs",
+      "sha256": "38fa0e99d43c7efe84fb431f70a5de65944c214d1ecf2566d4ae45a99e11ca48"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OutputBufferOwnershipSafetyGateTests.cs",
+      "sha256": "305da9af7b9f111398816d03fade131aa0195d815f9a49cc5a4727c4e7c93288"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OwnerAuthorizedPublishCommandPlanTests.cs",
+      "sha256": "7791705e4773aa11e7671f8f60b3cc43cbdde410d3c52d75681447b5ee4499bf"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OwnerPostPublishAcceptanceAndDownloadVerificationTests.cs",
+      "sha256": "c8aaff2234fd500bad07b2ab028c88a052d4a9bb813a8ddfcdd01f99ff0951df"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OwnerPostPublishProofValidatorTests.cs",
+      "sha256": "d7fc722fd86f21da4a3828abd0ec1f16dcc8f7fed37dafc2e9f6b81e2d71bac2"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OwnerPostPublishRealInputCandidateTests.cs",
+      "sha256": "458e4444a9ccfd7099068ec0d9956deadf3b10dfa1a62166b8f91e13005188b1"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OwnerPublicPublishExecutionResultCandidateTests.cs",
+      "sha256": "df0295859c955bdd5a83c29a442d192c006269a712b3c48da201c9bafa95e996"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OwnerPublishAuthorizationInputTests.cs",
+      "sha256": "08ae81cb084da860e9c6f5502e71493573b83c8159c8661e33fbc5bf65b54eb1"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OwnerPublishExecutionResultInputTests.cs",
+      "sha256": "5f5511b2cd7fb23be7664bd2e0ca321d57289cc70c042e030736de6140739510"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OwnerRealProofImportAuditBundleTests.cs",
+      "sha256": "2033cbd62617553d23c415e82f000e8822db3dbe36eba4fab63d21b2cf746ba4"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OwnerRealProofStagingWorkspaceContractTests.cs",
+      "sha256": "00590d24208e81c463a44f4afc96b446c6ba163682e861cfe00bd4cb202385dc"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OwnerRealProofStagingWorkspaceImportTests.cs",
+      "sha256": "c3565bdc5b90a25c85238dc88b304f75af9359bffd0f867873dc61df1e96cbb8"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OwnerScopedVersionedInterfaceMetadataUpliftTests.cs",
+      "sha256": "1da88ec3e22edd2c297725184cd93a47c63eb0280b49a91ba0bef0754baf74e9"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OwnerStagingArticleAndYoloVisionAdmissionTests.cs",
+      "sha256": "b44e0dd5fe082982ed6bf98b98b158152439f3a1ebde8bc821e15cefa081ebf7"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PackageConsumerRuntimeProofOwnerInputImportTests.cs",
+      "sha256": "5456642361142049f85933ea9b2eeea3e707fa5ceaad409889ae4b8499167905"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PackageConsumerRuntimeProofOwnerInputSchemaTests.cs",
+      "sha256": "67809f0d1ae601d91ac8fd496e545200d9ff3fbe91fb410bdd4ac2918fa4db82"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PackageConsumerSmokeEvidenceTests.cs",
+      "sha256": "124b3ebdf24c9e5701b4ff4fcc8b9d04a4a5bedeb0354e5f5c9a1f39884b2a48"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PackageDryRunDispatchAndReadinessMatrixTests.cs",
+      "sha256": "2d49d9cb1e0f7eecffb71607ca4dc9cd50a3b473c6474ceece7b071487fa6f38"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ParserRefitterBoundaryTests.cs",
+      "sha256": "1ae3417118ae22d660a2701bf849a36971d0a43efbd8f2950f195a15c6635daa"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PluginCreatorApiLanguageReadonlyTests.cs",
+      "sha256": "cdbba566404eacf9b7fbf1c7c5547caa3513b64235d9693d335b35a8a8de38e7"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PluginCreatorV3MetadataDesignGateTests.cs",
+      "sha256": "07e2f256041966056cb6923d42e6529a1a739e290bf2670bf39e08a1a11da9d2"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PluginInventorySourceOnlySmokeTests.cs",
+      "sha256": "b8a0481e0baa2911b236e200b8db89db420ec5c5215aca1d0d23675296c0bdd4"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PluginLayerOwnerScopedFormatSerializationUpliftTests.cs",
+      "sha256": "2f94780892ab7611ce5b374923b96f61d7bae0cb566c09d867ba03c61fe1e189"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PluginRegistryInventoryTests.cs",
+      "sha256": "59823dd5e2a41cf5d422e4eeea02ac4397b683d93333b7ea67f1a1cd2f7996f3"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PluginV2LayerCapabilityReadonlyUpliftTests.cs",
+      "sha256": "ee49ec872a1cb5a7f1377b374375fb7168fe8ad754719e9785316858c2a5f189"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PluginV2LayerMetadataReadonlyUpliftTests.cs",
+      "sha256": "0dd5e1ed8aed9390052b5df67c32107f56a7b4bbdbd571a3aca3729337eea3de"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PluginV3LayerMetadataReadonlyUpliftTests.cs",
+      "sha256": "e41f74b90206515963ecaa0310ee7700fef9ffd0dc98c232ef7bde565f54943b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PostPublishProofInputTests.cs",
+      "sha256": "dce228e903d9d4f4ce4a7a6ab16bd9a079426385ad04a8aca5793259960177ff"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PostPublishProofValidatorBridgeAndReleaseCloseFinalBridgeTests.cs",
+      "sha256": "deb719b55e943cb51516301130f0c08423866c0d486ffacef280f5bd2fb1a8f9"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PowerShellHost.cs",
+      "sha256": "5c159cd24c242594d081c88c4cec7f3746864a25b05482fddb7c12f6f88ec931"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ProfilerLocalPackageConsumerTests.cs",
+      "sha256": "99b5c6c681a029847e92c91cba43092a2f3ff19785dda991b014b9d023dafe14"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ProgressMonitorLocalPackageConsumerTests.cs",
+      "sha256": "a2df472439a61596fa9612b2e040575c10fe3956f3450457c61690e806182231"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ProjectCompletionReviewTests.cs",
+      "sha256": "b15f577d330fc6f74d49777c6d0b0dc5972d93bb903a48901f5d7869ebc4b13e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ProjectQualityAssemblyInfo.cs",
+      "sha256": "d1ceb5c8ed112f1f984f73379c9b61a0598459e0cf2a6a29d80f947a59fac00d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ProjectQualityShardRunnerTests.cs",
+      "sha256": "283905145e91840b8cb8fb3430122ba322f73cb3766563a4a833bf87e6c87aa2"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PublicApiDocumentationClosureTests.cs",
+      "sha256": "537549aaff5a59d391c9d227880541fbb31cc54705615427724c7c5fd0c86152"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PublicApiHandleExposureAuditTests.cs",
+      "sha256": "13d31dd48d27fd8d79e0ee9a84209daafbe5a2a1e0195ebdb5ed9535afd6a05e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PublicationCanonicalPathTests.cs",
+      "sha256": "52c4951f5b10915b137f77d7d006eca34a9a3443f813c0ec9849d7a87c5b2ab2"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PublicationLicenseReadinessTests.cs",
+      "sha256": "1e01aab1c4cacaba15fdb2bd89d5eb9d34d87b93d8825577c73806795c5895ef"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PublicMaterialFinalScanTests.cs",
+      "sha256": "d6b0774afab27194033cdfeedf25d528de91854e55c102171fea7b209b94c8e4"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PublicPackageArticleMigrationTests.cs",
+      "sha256": "df74a7d5a6d51bb4dd90a0ec667e3b75c873a4807fe03fc3d1586489424d9c11"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PublicPackageDownloadProofInputTests.cs",
+      "sha256": "d88d3b88bdbfdf1aa860d25f568ac60468759ca472c874b1742f487d2e64a968"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PublicProofClaimBoundaryAuditTests.cs",
+      "sha256": "d9c0b61ca269ed91d65b7079b22e693e8871092398cdb977425a798d2ab022b4"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PublicReleaseBridgePackageConsumerValidationTests.cs",
+      "sha256": "c79672ca27d98ae57f069c76eb5ab4e6282c14a76fd931b13d287f862bd369eb"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PublishingPublicArticleTests.cs",
+      "sha256": "5db68d45ce85fcecda2f258475a65e4fe8d56682abc9f03b4954a1cc2d61a3ee"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PublishingRoadmapDocsTests.cs",
+      "sha256": "360c0943b7291322d47e631cfc4f355293ff5a15ce6e0d0282c072e429f7855e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReadonlyDiagnosticsCandidateImplementationEvidenceTests.cs",
+      "sha256": "baa81c1db8fc915429017aa9aa28d87b9ce66adf76b04837e4ba270ae39ce521"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReadonlySummaryEvidenceMatrixTests.cs",
+      "sha256": "9b2aba62b6fa569e4cad525a0bc96b3690c51380f441dd3e7cd4963af999d59e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RealOwnerProofContractsAndConvergenceTests.cs",
+      "sha256": "0ecddbc7dd51a5ad41d22bed02f5df7e0cf38ead6121e07b50e96e808fcd62e2"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RefittedPlanSampleTests.cs",
+      "sha256": "8bb718688250b06a36bad0ba6ee16804a0f93124c5c7d6fbb1e908e0e2aba275"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RefitterEngineInspectorDiagnosticsTests.cs",
+      "sha256": "05e9b6dde9515089e63ff03238fba8284786200b6b39ecb12556e19fa33d1361"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseAutomationTests.cs",
+      "sha256": "8f97cac4a0a03c47456a89ab62aafd706b43336d3a815b4611f2893a8ef7de3b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseCandidateArticleBodyQualityTests.cs",
+      "sha256": "8749cfdcf08ff1293bc89133a9bc82bce7d43bc722f2ed995e19b9a7df922919"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseCandidateFreezeManifestTests.cs",
+      "sha256": "ea485ffba71683cba5847b2c6b2cadca5b2b93353716784f7e59078c0bbd1166"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseCandidatePackageConsumerClosureTests.cs",
+      "sha256": "a52dd8f9e6d670829798e2c3b88aa247724e4aa2ac66ce9d98c87a816974a076"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseCandidatePackageInventoryTests.cs",
+      "sha256": "9383a5dd64833e824f6bc12833e8e92a1b030ddf4063bcd127d085746b0c3346"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseCandidateReadinessTests.cs",
+      "sha256": "d75d9140af0d6e726e5763f7bee9e336e0b80b3dd6c5670510e75d52b92dc399"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseCandidateSmokeScaffoldTests.cs",
+      "sha256": "c94237ba3dcfce8fa8c0659adc8e4b101719f426e92fcf26de5ef6c01442c03a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseCloseCurrentBlockersTests.cs",
+      "sha256": "c8e8f32fe4f0a87024522f5ae8f70693b7ed8fc93d9ccab02f3fb24c2a21a6f2"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseEvidenceClassificationAuditTests.cs",
+      "sha256": "1a4f9ad805e124013e9838628254f0b261e1855b9d4c5ca68811340503722504"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseEvidenceClosureIndexTests.cs",
+      "sha256": "de0139a544ec146765904b41707660de8b23ae3c2e7f0e93ac4fe8155a228dbc"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseProofSampleArticleClosureTests.cs",
+      "sha256": "78adc5f7d0cf4ec33df168c93ce29852dbb52da7c4dbcad70d16e77090c9bb45"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseQualityGateWorkflowTests.cs",
+      "sha256": "a2582badd446874b0c1f1b4d99a8daf7279744e2a0971187ba857b5b766ceb27"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseReadinessSamplesAndApplicationsTests.cs",
+      "sha256": "02976c6fb269a2fdf6d77e060eb1da50e7c103dd7708787bc2812eb5847847c1"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ReleaseReadinessSmokeClosureTests.cs",
+      "sha256": "76834554b822051a1fbf92b2c07a429faf72e7ffc67d40aa9c433be9f70e4e75"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RepositoryPaths.cs",
+      "sha256": "6285d39239157b363e051529e191bd85328e16b8e5b05fd933f6a15595a7887a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RepositorySourceReader.cs",
+      "sha256": "0c1e64dfbb2e1ecea9b58a2c02d8c54d34e18fc85b8812c2b7a4dc840f4fd377"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RnnV2BorrowedStateDesignGateTests.cs",
+      "sha256": "367402d7a0fa7c1158a4000f7f9cc34b66bf24664f6073f4869240250d3d5115"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RuntimeAliasAndCuda13SearchUpliftTests.cs",
+      "sha256": "5a08aa9e16314663a7e59708c8ff48c4a878ed2c26a7d19fbaed6ae0f50b8ce3"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RuntimeDeserializationBoundaryPrecheckTests.cs",
+      "sha256": "19fb7ab3cc87a34a9283d3e32001f76ea4790c292e7d5c9854fb28bca1607cff"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RuntimeDeserializationDeferredBoundaryAuditTests.cs",
+      "sha256": "4213b73cbed1dcfadb07870362d1f10127a5ba7762dfe5149101e86107568fe8"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RuntimeManifestTests.cs",
+      "sha256": "347e556787de56b4ec7dfdefc7aa60ac252d93a0baa8f5326405df028b870b31"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RuntimePackageReadinessTests.cs",
+      "sha256": "348490e3b1bb6c568d81db7cdd84527a4385d0ceba380b761285213eee5e81a4"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RuntimePackageSmokeCommandTemplateTests.cs",
+      "sha256": "0d1c03b2029f882f49e0a129d86f2849501259f8214ac26b22d7bf4105c4459b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RuntimeSerializationOnnxSupportTests.cs",
+      "sha256": "33ca27a5ac56f98d7e837b7cc72124c9cdd9f82ffd5c3475ed3c3c353f9698c5"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RuntimeSerializationPluginPathsTests.cs",
+      "sha256": "58855d718031cd884cdd0f4fb8372b5aaa2c5d55fa87a149f7e68c8e1078cb3d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RuntimeSerializationStreamIoTests.cs",
+      "sha256": "efecfdc727c261afb476a3ec39a6bddd762ab949204079f23dfd18484ab9660f"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/SafeLifecycleShapeSerializationMetadataUpliftTests.cs",
+      "sha256": "100922d32af525a0b3200fe716830731143768d18a052a50c0b92ba3c6c8eb17"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/SampleLayoutTests.cs",
+      "sha256": "8f686e8a5e98db9cba8dddd0d36ece61c0e3d8e5a53fe1c9e4dbabc949844aea"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/SampleSupportMultiInputReferenceContractTests.cs",
+      "sha256": "cde90e4fdac76894852b793e05fa558ce17df500ec4888ec61373a1104f8bf95"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/SourceBuildArticleBatchEvidenceTests.cs",
+      "sha256": "64ba73a00e8fe32dd630f6a6ff27530640f1003e2cd17587d0b3934a85c91c06"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/SourceBuildCmakeWindowsGuideTests.cs",
+      "sha256": "397a19aff21380a4c853f82c462a90f34b5bd30f594788a41b3a5521ec724501"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/StreamIoInterfaceInfoDesignGateTests.cs",
+      "sha256": "e36fab242e8a3f00987e48a3e468d83a85cdea761f9e2008e99807fc6bfdc244"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/StreamReaderLocalPackageConsumerTests.cs",
+      "sha256": "bdc26066482d787c78c9bdacd0c0d8b8f04ba9d874863d9a23445f35d684362c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/StrictValidatorCommandRunbookTests.cs",
+      "sha256": "42a7e0da72034ecfbacc3cf5de5ba552f710f4b01ac1efb5b85d71b24576ec5c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/SynchronousInferenceAndGlobalRegistryControlUpliftTests.cs",
+      "sha256": "eacdc3e500dcefca4773e58bc2ec7bceda77117d900710792a2dc4024e7c30e7"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TechnicalArticleCampaignSecondBatchBodyTests.cs",
+      "sha256": "ab13ea7981119b6dc3f1067b6ff9c044c4309858319398357e1799701ac226af"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TechnicalArticleRoadmapTests.cs",
+      "sha256": "616561896c6cfc0880a3602279d67d52216510e27ae6a051daa7574826fbaa17"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecApplicationTests.cs",
+      "sha256": "5bcb41cc2c6512d84788a16a792cab9f5a2d924c6b332e5f7a56b0d75be43110"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecBindingMetadataTests.cs",
+      "sha256": "4b30fecd452af5d69dc3b14afa99ea6efd3fbef9af4a7fef52f6b30e81305514"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecBoundedBenchmarkSchedulerTests.cs",
+      "sha256": "d982209734ee3cef92393e915616bbd64abfeb3b1952b069ff52a7500e3e34f8"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecCurrentRuntimeEvidenceTests.cs",
+      "sha256": "67520270a0f3959f2763eba7d4dbba32a7c0701805c1bfd3d37e964d86752c41"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecGuiCliParityChecklistTests.cs",
+      "sha256": "95ac0deae514dd968a50363b32892c8ca5bcbbd645fd77cd58c6356b87ecaa2d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecLayerInfoArtifactTests.cs",
+      "sha256": "80e96596c1e76a3425c69b5e5a2c75053e05a26d1ab8ffc57dd1097fa837ee9a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecMnistOnnxRuntimeReferenceEvidenceTests.cs",
+      "sha256": "7cb4072f49587f544f4aa29633b4d0203b75445717a02ed3deab71b021f8a2f5"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecMnistReferenceEvidenceTests.cs",
+      "sha256": "cdf7fb33220c5a9fce4f0566f744f54d92f06529bdeb1c1f6ac6f39d45b6023e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecMnistReferenceNegativeRuntimeEvidenceTests.cs",
+      "sha256": "85b46bec4a2c17aa5ad65eb192d53498d627ce5dd432667c0730db8906f3460c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecMultiInputReferenceContractTests.cs",
+      "sha256": "a7227f6b018a57b33936b8e730e94380484b585e2071f1f7a89bb7e89b92ab53"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecMultiOutputArtifactContractTests.cs",
+      "sha256": "2cad11c42eff7301d64f727b693efec10502f63e3a767e7f4e43a4df085cadd3"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecParityDocumentationTests.cs",
+      "sha256": "f65cc6ef7f9e1bcf8e3db20c8ee3ff06e107367dbd75f613c71f1f6451f47fd7"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecParityMatrixArtifactTests.cs",
+      "sha256": "e3cf45e9e3bdd83522cc95bddd6f92c3b6917ce63f4ff74b113e3ecec99076c8"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecReleaseCandidateGapTests.cs",
+      "sha256": "542604735656581e2e4e8279a321ed32fa796554197bed86b49430fa1a969435"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecReportSchemaTests.cs",
+      "sha256": "1d3fd4e1f13679bffafb75ecff3bb68de42de5c6e183c1312925ff8571a9917d"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtExecReportValidatorTests.cs",
+      "sha256": "6df83b17c84359df956d886caab9cb5d4d9514864d74b8e258737ae36a9def45"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TensorRtNativeAbiSurfaceParityTests.cs",
+      "sha256": "c96e45fe18e73bb1135c390bdd383729ce143085a2c67bfe6eb19718a0c20689"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ToolCapabilityJsonSurfaceTests.cs",
+      "sha256": "ba550bd5dd1817c4bbcc164e39a1e376deb8925c1886b827407d676d894ba89a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Trt10VsTrt11BridgeRuntimeDiagnosticDiffTests.cs",
+      "sha256": "4735b4af81787a06a434ed9d026fce4f0e8f79064528810a7363440b4602a9ad"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Trt11CompatibleHostRuntimeProofTests.cs",
+      "sha256": "3e665c6162d127a592dc7547bcab52904019bd65a827221e896291c6df04f935"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Trt11CudaRuntimePreflightOwnerActionTests.cs",
+      "sha256": "15530b82fbbc4a508da340e3656fb7196201ac0b859fad3e523120d906b50a9a"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Trt11OnnxParserBuilderConfigAttachmentUpliftTests.cs",
+      "sha256": "dc5c002a14a465b778be930d81c7a6695a9574136bcd6343dbbad2e408ab3f06"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Trt11RuntimeCreateDiagnosticSnapshotTests.cs",
+      "sha256": "f6c483d3db2702645e3505e3ccacb0d74e55029df09555a95d61cff7a367c6c0"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Trt11RuntimeDllResolutionReportTests.cs",
+      "sha256": "98c442f38bdd746bc29dd1e82f9282231d3882c38f9843b8ada31764d4e239d9"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Trt11RuntimeSmokeRootCauseReportTests.cs",
+      "sha256": "bee4d06c6fceb051b510151f617192b36dedc522b8fba309a3ad845c5b2cc3d7"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Trt11VersionCompatibleRefitEvidenceTests.cs",
+      "sha256": "92cb70f67d8646799294f71f17ca375e465837163a99fdad8e7d2aeec0dc1fa7"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Trt8CapabilityRegistryAndLegacySetterUpliftTests.cs",
+      "sha256": "fe34aed6eb3d941431823e54a3b9f3bb277102c319330a022af7f4ee0eb72b41"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Trt8WindowsOnnxParserSehBoundaryTests.cs",
+      "sha256": "c01309df95fec768e3b391dbdc0ec0b6a778dd36dfd1540447512f5cb490b275"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TrtexecBuildPolicyTests.cs",
+      "sha256": "ac3739bb8ad701e82113555b8691f6f2777686e7107ecbe8f7e2344cb66d68c8"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TrtexecEnginePackagingPolicyTests.cs",
+      "sha256": "1ff81122689156ad5022e14efcc3f29a291a8c08ba69eaefb29ad9c529576b79"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TrtexecOnnxRefitLifecycleTests.cs",
+      "sha256": "3b539b351a92820d368832cfedbcf06fc2153c1b556fdb113db6f51f0a425c11"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TrtexecRefittedPlanPackageConsumerTests.cs",
+      "sha256": "9e2f175846ceb204d09c2c93c3deda863367438a95daf923c5068c3cdeddc2ea"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TrtexecRefittedPlanPersistenceTests.cs",
+      "sha256": "78181285004a8d2552fa9f8335441235673ac11c8ceafd62638287e4b83fd470"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TrtSafeDeferredUpliftTests.cs",
+      "sha256": "7da8bccbebfa71f304dfbc7b84225c4545fb3be87775852c5dcc06922241e944"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TypedTensorIoValidationTests.cs",
+      "sha256": "9d982a92227212831fce46c87f2a6c44fbaf7943f5e220301fcc610f2db2d271"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/UpdatedObjectiveRoadmapTests.cs",
+      "sha256": "1edffb934f42ed874fc804420e45dc844dfbab67cc32d6c330630f57f5ad848b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/UserFacingReadmeLocalizationTests.cs",
+      "sha256": "9921f94b0d58766316f0b396d2f4f8351f649ea6d7f64d254086265870c263eb"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/VendorRuntimeAssetMaterializationTests.cs",
+      "sha256": "0904b959c8cce7ff71c5fde2166657865e55bfd7c5d5b322e4c7b6c097c33828"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/VersionedInterfaceApiLanguageReadonlyUpliftTests.cs",
+      "sha256": "5289c00c07bb960d00610657171f980545d8764e913f3d4fa67ac9c00a74e136"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/WindowsBridgePackageMatrixTests.cs",
+      "sha256": "0f8082493224d1b904ee37df5e7ff04831b40085e94316ac55f73f654bf9f7a7"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Yolo26CacheFingerprintTests.cs",
+      "sha256": "d480dfe3c7f092cd25538bc2717643c343b83dba6ad92dac4f2f18f4fc187540"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Yolo26OnnxInspectorTests.cs",
+      "sha256": "3074179420f57359deb3939291d58a901a3dbae4dde5e351877ab1a154f4cced"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Yolo26ReleaseReadinessTests.cs",
+      "sha256": "eb7c70447ce5c3e5116db04a2e3802716e4e37cc87a7da5218ad7f6396069b60"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Yolo26ResultValidationTests.cs",
+      "sha256": "e9c4070550f4077da36c00e961d1a8ee50eb0069d35440dd95f44e9c26a294e1"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/YoloVisionAssetLicenseApprovalTests.cs",
+      "sha256": "5f0c1bcb70b21b50582e756ea635c551736e7407dfe956235764216e89e76f78"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/YoloVisionDocumentationMatrixTests.cs",
+      "sha256": "154ebbb4f9e0755702c5d00081006cab5b52d1c081cb8bd8f88d1bd6f941a958"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/YoloVisionLocalPackageConsumerTests.cs",
+      "sha256": "73da12b83163e5d619d3aff84e5564a2540ba96db6ee0b33f5622e22e8a49b73"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/YoloVisionManagedPackagePublicationTests.cs",
+      "sha256": "c31258cd185745a6c31f2af89a73b766870d595500cb7eb3436d17149f5c293b"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/YoloVisionManagedPipelineTests.cs",
+      "sha256": "09b535fdd15a3c4dcd4234d78fd653396973d71542ade4530a15f7caa4216269"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/YoloVisionOutputReportValidatorTests.cs",
+      "sha256": "5f8d403d025694ad0ddecfaefee22a0306e56a7c54b24d6152b4155029889248"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/YoloVisionOutputSchemaTests.cs",
+      "sha256": "4e1fedb2108c2f42fd27cd5718d2fb0503be14580d7e5f18867c6bcebf268e90"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/YoloVisionOwnerAssetEvidenceExampleTests.cs",
+      "sha256": "edcd18ab4a6d489475f0c2b93d3e0e778d619d928cb272e8335474f58b727ceb"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/YoloVisionOwnerAssetEvidenceTests.cs",
+      "sha256": "38ffd88c61f14f6bc8a946b9505a0d9cc2bb06802429c50a36f29a83574944ee"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/YoloVisionRealAssetCandidatePackTests.cs",
+      "sha256": "ef704aeb35d8b4b1db8c1fe2a715ee558b61c4c227524adf403f73bce13f82cd"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/YoloVisionRealAssetCandidateValidatorTests.cs",
+      "sha256": "42d601f31484182d3e4f69354c96ca66cce3407ac2921b20607376217cda6ed6"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/YoloVisionReferenceAssetAcquisitionTests.cs",
+      "sha256": "2255f9f070105333dcd9be5d64ee3aae3af620527ef82156bef7a6bf89be7c15"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/YoloVisionSemanticSegmentationTests.cs",
+      "sha256": "eb7a53e52c337803d05d82ea2ff1718140f172e3f5b80b99d163264c22ff0b1e"
+    }
+  ],
+  "sourceManifestMoment": "After successful full suite; no test source edits made by this task during execution",
+  "allBuildAndPackagePathsOnE": true,
+  "originalArchiveSourceOnCReadOnly": true
+}

@@ -1,0 +1,46 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T08:38:15.324947+00:00",
+  "status": "passed",
+  "sdk": "TensorRT10.11.0.33/CUDA12.9.41",
+  "productionTestSeparatelyCompiled": true,
+  "sourceFiles": [
+    {
+      "path": "native/manifests/tensorrt/v10/trt10-host-shape-input.manifest.json",
+      "sha256": "b843c4a56a26c32dca306c8defefdecff6eaf13c059493b27b02dbd1cb37cba1"
+    },
+    {
+      "path": "native/src/tensorrt/v10/modules/parser/host_shape_inputs.inc",
+      "sha256": "e4e8225b07bcfa226eaf85ab907c0220ffc399ab6c42e446d17062dc87105505"
+    },
+    {
+      "path": "native/include/jyppx/tensorrt/trt10.h",
+      "sha256": "86a73e7961dc29787d826abab2b665710b26d6963cbfd8b0449d465b35233c1f"
+    },
+    {
+      "path": "native/src/tensorrt/v10/api.cpp",
+      "sha256": "e6b16d6445d807048f671fe2b5a00ec48ed4127d4b1403f0ae31293e44f427fa"
+    },
+    {
+      "path": "native/generated/bridge_entrypoints.g.h",
+      "sha256": "254fa65949c176c8194a6923de3218f310f71e44c83ff8764831b650c6dd6d53"
+    },
+    {
+      "path": "native/generated/bridge_api_catalog.g.h",
+      "sha256": "4f82e5f605d5d2f1893558cb2a674a1d648011373d6ef7b3deb862f4d1b072e2"
+    }
+  ],
+  "buildLogs": [
+    {
+      "name": "native-final-build.log",
+      "sha256": "c2e60c95b8d5b41584b3f5002f6659721d5853ba4125777f2288b9b4b37c241f",
+      "msvcWarnings": 118
+    },
+    {
+      "name": "native-test-build.log",
+      "sha256": "48b34b85003722073bce14839f758f38fa8ce1a6d09e8e3cadb0198f7bc3cb8d",
+      "msvcWarnings": 266
+    }
+  ],
+  "vendorMissingConfigurationsNotExecuted": true
+}

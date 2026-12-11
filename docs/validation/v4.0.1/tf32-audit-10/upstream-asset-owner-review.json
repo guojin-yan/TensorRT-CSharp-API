@@ -1,0 +1,92 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T13:01:10.523355+00:00",
+  "candidate": "4.0.1-dev.20261209.10",
+  "status": "additional-review-waived-by-user",
+  "requiredGate": "GATE-LICENSE-AND-REDISTRIBUTION-REVIEW",
+  "upstream": {
+    "owner": "ultralytics",
+    "repository": "https://github.com/ultralytics/ultralytics",
+    "version": "8.4.120",
+    "tagObject": "f61c4cddb86b52ab46e885f707400744cd679226",
+    "commit": "b103ba8d0944bfd8de69bfded9778ac5daadd956",
+    "snapshotDate": "2026-08-14"
+  },
+  "models": [
+    {
+      "task": "detect",
+      "model": "yolo26n.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt",
+      "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef"
+    },
+    {
+      "task": "segment",
+      "model": "yolo26n-seg.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.pt",
+      "sha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f"
+    },
+    {
+      "task": "semantic",
+      "model": "yolo26n-sem.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-sem.pt",
+      "sha256": "f3f293cca764de1f93044030d8d5612de9c5ffbf37c9c8ea1b69418b73038999"
+    },
+    {
+      "task": "depth",
+      "model": "yolo26n-depth.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-depth.pt",
+      "sha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9"
+    },
+    {
+      "task": "classify",
+      "model": "yolo26n-cls.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-cls.pt",
+      "sha256": "0dd6f8dbc448870ac98a3cbb7156f923f7ce21fed3755d4019169ffffd279e81"
+    },
+    {
+      "task": "pose",
+      "model": "yolo26n-pose.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-pose.pt",
+      "sha256": "eb3bb8268828aeaf515cec23a4bfafd793944a86fe9af94ba7823609c14522a9"
+    },
+    {
+      "task": "obb",
+      "model": "yolo26n-obb.pt",
+      "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+      "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-obb.pt",
+      "sha256": "6f51c78197aacda4a33be77294065a9001675fb893f56227a179731b53dbd2b0"
+    }
+  ],
+  "upstreamRecordedTerms": "AGPL-3.0 / Ultralytics commercial licensing; review pending",
+  "packageLicenseCheck": "package-license-readiness.json",
+  "packagePayloadCheck": "package-provenance-audit.json",
+  "sourceLicenseOwnerPolicy": "pack/publication-license-policy.json",
+  "technicalFacts": [
+    "Four local nupkg declarations match the already selected Apache-2.0 project policy",
+    "Core and Tools contain no upstream model, image, ONNX, Engine or NVIDIA vendor runtime payload",
+    "Ultralytics/PyTorch/ONNX/ORT are development-side reference/export dependencies; runtime consumers use TensorRT/CUDA",
+    "Model, image and ONNX use/redistribution rights remain distinct from the project package license"
+  ],
+  "authorizationForPublicRelease": false,
+  "userDecision": {
+    "instruction": "无需评审",
+    "source": "Direct user reply in this task on 2026-12-09 (Asia/Shanghai)",
+    "effect": "Do not require an additional manual asset-license review in this development task",
+    "reviewPerformed": false,
+    "formalPublicationAuthorized": false
+  },
+  "additionalOwnerReviewRequiredForThisTask": false,
+  "technicalReviewTopicsPrepared": [
+    "Review the pinned upstream code/model terms for the intended development, export and deployment use",
+    "Review reference-image use and any proposed distribution of derived ONNX/reference assets",
+    "Record reviewer, date, scope, decision and required notices or restrictions"
+  ],
+  "reviewApprovalClaimed": false,
+  "planningGateSkeletonChanged": false
+}

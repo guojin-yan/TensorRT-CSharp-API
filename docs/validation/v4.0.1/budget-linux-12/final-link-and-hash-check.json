@@ -1,0 +1,42 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T06:23:23.435280+00:00",
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.12",
+  "sourceCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "scope": "Current four completion indices and current product manifest only; historical manifests retain historical source hashes. Local link existence does not claim a fresh DocFX render or official accuracy run.",
+  "completionIndexFiles": [
+    "docs/validation/v4.0.1/completion-audit/plan-requirements-evidence-map.json",
+    "docs/validation/v4.0.1/completion-audit/risk-decision-evidence-map.json",
+    "docs/validation/v4.0.1/completion-audit/current-requirements-audit.json",
+    "docs/validation/v4.0.1/completion-audit/yolo26-release-gate-summary.json"
+  ],
+  "sha256ReferencesChecked": 332,
+  "uniqueReferencedPaths": 113,
+  "allCurrentIndexReferencesMatch": true,
+  "currentProductSourceFilesChecked": 940,
+  "currentNativeSha256": "e63833dd52d4520d63ad11d28a9af1bcf12f2640d6f98f284888f4e315af2252",
+  "protectedUserCopiesChecked": 6,
+  "checkedDocuments": [
+    "docs/validation/v4.0.1/README.md",
+    "docs/validation/v4.0.1/budget-linux-12/README.md",
+    "docs/releases/4.0.1-unreleased.md"
+  ],
+  "localMarkdownLinksChecked": 46,
+  "allLocalLinksExist": true,
+  "planningAndCurrentGateCounts": [
+    24,
+    24
+  ],
+  "pendingGateCount": 24,
+  "artifactAndDocsSnapshotByteIdentical": true,
+  "releaseReadiness": "rejected",
+  "temporaryRootAbsolute": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp",
+  "remainingTaskTemporaryEntries": [],
+  "sourceGeneratedDirectories": [],
+  "gitDiffCheckExitCode": 0,
+  "gitTrackedChanged": 94,
+  "gitUntrackedEntries": 71,
+  "newBuildsOrDownloadsPerformed": false,
+  "errors": []
+}

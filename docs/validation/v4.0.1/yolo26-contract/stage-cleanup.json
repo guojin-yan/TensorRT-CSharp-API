@@ -1,0 +1,22 @@
+{
+  "recordedAtUtc": "2026-12-08T08:35:40.2401703+00:00",
+  "nativeBridgeSha256": "31032c6765ccdaa233395f5345475371e8c05fa1dcc49dfcb65cbf5f68a9f4d0",
+  "protectedCopyCount": 6,
+  "protectedCopiesUnchanged": true,
+  "completedDirectoriesRemoved": [
+    "uv-cache",
+    "engines",
+    "first-import-generated-config",
+    "managed-contract",
+    "managed-cache",
+    "managed-builder",
+    "cache-processes"
+  ],
+  "activeTemporaryRoot": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208",
+  "activeUse": [
+    "Windows FP16: engines/venv/onnx/cases",
+    "Linux GPU setup: linux and labelled Docker container",
+    "candidate/application follow-up: consumer caches and package feeds"
+  ],
+  "releaseGatesPromoted": false
+}

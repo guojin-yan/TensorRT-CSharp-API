@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "metadataUrl": "https://builds.dotnet.microsoft.com/dotnet/release-metadata/8.0/releases.json",
+  "metadataSha256": "3d181532c3645faec0f0309c0ed39c9bc9bb3093e08240903cc6885a936a0990",
+  "sdkVersion": "8.0.428",
+  "runtimeVersion": "8.0.34",
+  "url": "https://builds.dotnet.microsoft.com/dotnet/Sdk/8.0.428/dotnet-sdk-8.0.428-linux-x64.tar.gz",
+  "sha512": "33212bb99a2bf003973d41106c7e8fe94208a12958ff601d4a476be379403c85a7dc9183a6ec64dfb44ded7102965be09f35add1758e68e9251bae7891d7b7bf",
+  "sdkArchive": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7\\linux\\sdk.tar.gz",
+  "temporaryDrive": "E:",
+  "baseImage": "0e0a0fc6d18f",
+  "containerRootReadOnly": true,
+  "containerNetwork": "none",
+  "scope": "Pure managed candidate-package cache/fingerprint/ONNX Inspector tests; no Linux GPU claim",
+  "actualSha512": "33212bb99a2bf003973d41106c7e8fe94208a12958ff601d4a476be379403c85a7dc9183a6ec64dfb44ded7102965be09f35add1758e68e9251bae7891d7b7bf",
+  "archiveBytes": 217266728
+}

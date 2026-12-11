@@ -1,0 +1,84 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T09:57:20.578271+00:00",
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "passed": 186,
+  "failed": 0,
+  "skipped": 0,
+  "gpuAndFaultOptInsActuallyEnabled": true,
+  "productReference": "Exact candidate15 Core/Tools packages; no product ProjectReference; separately built test native override only",
+  "testProjectSource": "<Project Sdk=\"Microsoft.NET.Sdk\">\n  <PropertyGroup>\n    <TargetFramework>net8.0</TargetFramework>\n    <AssemblyName>JYPPX.ProjectQuality.Tests</AssemblyName>\n    <IsPackable>false</IsPackable>\n    <Nullable>enable</Nullable>\n    <ImplicitUsings>enable</ImplicitUsings>\n    <UseSharedCompilation>false</UseSharedCompilation>\n    <EnableDefaultCompileItems>false</EnableDefaultCompileItems>\n  </PropertyGroup>\n  <ItemGroup>\n    <PackageReference Include=\"Microsoft.NET.Test.Sdk\" Version=\"17.14.1\" />\n    <PackageReference Include=\"xunit\" Version=\"2.6.2\" />\n    <PackageReference Include=\"xunit.runner.visualstudio\" Version=\"2.5.4\" />\n    <PackageReference Include=\"JYPPX.TensorRT.CSharp.API\" Version=\"[4.0.1-dev.20261210.15]\" />\n    <PackageReference Include=\"JYPPX.TensorRT.CSharp.API.Tools\" Version=\"[4.0.1-dev.20261210.15]\" />\n  </ItemGroup>\n  <ItemGroup>\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\DynamicOutputFaultInjectionRuntimeTests.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\DynamicOutputNativeRuntimeTests.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\DynamicOutputSessionValidationTests.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\ManagedParserRefitterInferenceFeatureLayoutTests.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\OutputAllocatorRealRuntimeOwnerTests.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\PublicApiHandleExposureAuditTests.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\TypedTensorIoValidationTests.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\Yolo26CacheFingerprintTests.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\Yolo26OnnxInspectorTests.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\Yolo26ResultValidationTests.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\RepositoryPaths.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\RuntimeChecks.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\TensorIoSmokeRunner\\HostShapeChecks.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tools-controls-15\\focused-tests\\AssemblyInfo.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\ManagedOnnxEngineBuildLayoutTests.cs\" />\n    <Compile Include=\"E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\ManagedOnnxEngineArtifactDiagnosticsLayoutTests.cs\" />\n  </ItemGroup>\n</Project>",
+  "additionalServiceLayoutTestsIncluded": true,
+  "sourceFiles": [
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputFaultInjectionRuntimeTests.cs",
+      "sha256": "ce7ddf7670f753dcb36cb501ed7506753108bd822d5e9a00a52661102342cc25"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputNativeRuntimeTests.cs",
+      "sha256": "8bca1a01f78ba8788fe9a8c19dedab0d271bb248640e1b54834b73693a8cdaef"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DynamicOutputSessionValidationTests.cs",
+      "sha256": "3a2ab23a4d24ee0c7dd87504ac11e441e077a9feded0f5bf91b3d9a7bd695c0c"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedParserRefitterInferenceFeatureLayoutTests.cs",
+      "sha256": "b750f6ac886b80f006e03ba9f5e811278b5813b71c2d9b46a235454ebf18afd5"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/OutputAllocatorRealRuntimeOwnerTests.cs",
+      "sha256": "80d0b5eba7c1ffab064fcf69b6545ed384c2a339e60741c2920d45699ddc46a3"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/PublicApiHandleExposureAuditTests.cs",
+      "sha256": "13d31dd48d27fd8d79e0ee9a84209daafbe5a2a1e0195ebdb5ed9535afd6a05e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/TypedTensorIoValidationTests.cs",
+      "sha256": "9d982a92227212831fce46c87f2a6c44fbaf7943f5e220301fcc610f2db2d271"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Yolo26CacheFingerprintTests.cs",
+      "sha256": "d480dfe3c7f092cd25538bc2717643c343b83dba6ad92dac4f2f18f4fc187540"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Yolo26OnnxInspectorTests.cs",
+      "sha256": "860acdcdec8764baaf43a90babfdbcbea6cfe3e2e4c91a191d519dbd4ef135f4"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Yolo26ResultValidationTests.cs",
+      "sha256": "1202d2e9297fdaf0f56dad24cdd5c8c431116c8db57481d58f3491b0287c5775"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/RepositoryPaths.cs",
+      "sha256": "6285d39239157b363e051529e191bd85328e16b8e5b05fd933f6a15595a7887a"
+    },
+    {
+      "path": "smoke/Yolo26BuildSmokeRunner/RuntimeChecks.cs",
+      "sha256": "4cf5b37be987403be39346e15ca6adff201d16fc627a68aff4c73e7db03764d4"
+    },
+    {
+      "path": "smoke/TensorIoSmokeRunner/HostShapeChecks.cs",
+      "sha256": "9f1f193cc5666556eee78789d9f6d40c45bc510ab7236d1724e0eaa40fb0724c"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tools-controls-15\\focused-tests\\AssemblyInfo.cs",
+      "sha256": "d75c1598b1fc9292f754e5c3737645ac86257452180d7c49e4ea31b1718b1af7"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedOnnxEngineBuildLayoutTests.cs",
+      "sha256": "bbbc77878db12648ee3657691b977f6d2f75c9e8df9fa8c0f427e40d2b8fb458"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedOnnxEngineArtifactDiagnosticsLayoutTests.cs",
+      "sha256": "94dcc9b31c52b1eae76a83da6d4c86bfa33c680124b3041cd9650191092f53b7"
+    }
+  ],
+  "beforeLayoutSnapshotUpdate": {
+    "path": "docs/validation/v4.0.1/tools-controls-15/focused-quality-before-layout-update.trx",
+    "sha256": "e0573ad1298a89e4bf2071f667d21564d128613103c96f7d86c04f1d24382620"
+  },
+  "layoutSnapshotUpdateReason": "The existing whole-source recomposition snapshot needed updating for the reviewed Profile callback extension; 185 other checks already passed. No product change or assertion removal was used."
+}

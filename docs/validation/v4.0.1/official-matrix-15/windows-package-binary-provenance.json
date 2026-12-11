@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "checks": [
+    {
+      "binary": "JYPPX.Shared.dll",
+      "sha256": "6617e7a7ac40a940d9194ac9b408ceb189ff59c7ba70f7c2f9caa53e3505c1bc",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "exactPackageBytes": true
+    },
+    {
+      "binary": "JYPPX.CudaSharp.dll",
+      "sha256": "7c9022f14b680d1c8af3cf9171531867f75881837e502f33f821abce399e2179",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "exactPackageBytes": true
+    },
+    {
+      "binary": "JYPPX.TensorRtSharp.dll",
+      "sha256": "dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "exactPackageBytes": true
+    },
+    {
+      "binary": "JYPPX.TensorRtSharp.Tools.dll",
+      "sha256": "bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551",
+      "package": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261210.15.nupkg",
+      "exactPackageBytes": true
+    },
+    {
+      "binary": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "sha256": "e3af11fcebf506cc069eb26866199120e6f9c580167e31c0ef4e9c62c70b609c",
+      "package": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1-dev.20261210.15.nupkg",
+      "exactPackageBytes": true
+    }
+  ],
+  "onlyProjectOwnedNativeBinaryPackaged": true,
+  "vendorBinariesPackaged": false
+}

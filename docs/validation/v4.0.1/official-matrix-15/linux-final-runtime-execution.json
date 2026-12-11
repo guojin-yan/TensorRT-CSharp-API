@@ -1,0 +1,63 @@
+{
+  "gpu": [
+    "NVIDIA GeForce RTX 3060 Laptop GPU, 576.02, 6144 MiB"
+  ],
+  "network": "none",
+  "logDriver": "none",
+  "formalGatesPromoted": false,
+  "status": "passed",
+  "readOnlyRoot": true,
+  "newLargeDataDrive": "E",
+  "productNativeOverride": false,
+  "exitCode": 0,
+  "schemaVersion": 1,
+  "finishedAtUtc": "2026-12-10T13:05:51.9350412+00:00",
+  "containerId": "682b64ff223d1aa593fc373e2a7289ac3a9a779616c7809f56d7c1899026af0c",
+  "previouslyVerifiedExactPackageCacheReused": true,
+  "containerName": "jyppx-v40115-final-runtime",
+  "owner": "48f40ef27f8c48e1be021ade71c59f6b",
+  "metadataWritableLayerBytes": 94208,
+  "actualDistro": [
+    "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"",
+    "NAME=\"Ubuntu\"",
+    "VERSION_ID=\"22.04\"",
+    "VERSION=\"22.04.5 LTS (Jammy Jellyfish)\"",
+    "VERSION_CODENAME=jammy",
+    "ID=ubuntu",
+    "ID_LIKE=debian",
+    "HOME_URL=\"https://www.ubuntu.com/\"",
+    "SUPPORT_URL=\"https://help.ubuntu.com/\"",
+    "BUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"",
+    "PRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"",
+    "UBUNTU_CODENAME=jammy"
+  ],
+  "startedAtUtc": "2026-12-10T12:51:51.9778110+00:00",
+  "freshEmptyCacheRestoreClaimed": false,
+  "candidate": "4.0.1-dev.20261210.15",
+  "mounts": [
+    {
+      "Type": "bind",
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15",
+      "Destination": "/work",
+      "Mode": "",
+      "RW": true,
+      "Propagation": "rprivate"
+    },
+    {
+      "Type": "bind",
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\official-matrix-15",
+      "Destination": "/evidence",
+      "Mode": "",
+      "RW": true,
+      "Propagation": "rprivate"
+    },
+    {
+      "Type": "bind",
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0",
+      "Destination": "/repo",
+      "Mode": "",
+      "RW": false,
+      "Propagation": "rprivate"
+    }
+  ]
+}

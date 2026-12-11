@@ -1,0 +1,157 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-08T10:31:53.0345369+00:00",
+  "status": "passed",
+  "scope": "real TensorRT FP32 engine and timing cache",
+  "platform": "Microsoft Windows 10.0.26300",
+  "temporary": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\real-cache-validation\\matrix",
+  "checks": [
+    {
+      "name": "contention-observations",
+      "buildCount": 1,
+      "workerCount": 4,
+      "workers": [
+        {
+          "CacheHit": true,
+          "CacheKey": "34e696be26ed1c1d05513f53fc47cd7149a68616e857e48369476b2acef7325b",
+          "EngineSha256": "84e7e6dba6983d6f9c17b7134590464eac535e251f5aaff75a729f08dfc03d92"
+        },
+        {
+          "CacheHit": true,
+          "CacheKey": "34e696be26ed1c1d05513f53fc47cd7149a68616e857e48369476b2acef7325b",
+          "EngineSha256": "84e7e6dba6983d6f9c17b7134590464eac535e251f5aaff75a729f08dfc03d92"
+        },
+        {
+          "CacheHit": false,
+          "CacheKey": "34e696be26ed1c1d05513f53fc47cd7149a68616e857e48369476b2acef7325b",
+          "EngineSha256": "84e7e6dba6983d6f9c17b7134590464eac535e251f5aaff75a729f08dfc03d92"
+        },
+        {
+          "CacheHit": true,
+          "CacheKey": "34e696be26ed1c1d05513f53fc47cd7149a68616e857e48369476b2acef7325b",
+          "EngineSha256": "84e7e6dba6983d6f9c17b7134590464eac535e251f5aaff75a729f08dfc03d92"
+        }
+      ]
+    },
+    {
+      "name": "four-process-real-build-single-publication",
+      "passed": true
+    },
+    {
+      "name": "reference",
+      "result": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              810
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9999997752649906,
+              "maximumScoreError": 9.5367431640625E-07,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "shape": [
+              359,
+              641
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9999992842853614,
+              "maximumScoreError": 1.1324882507324219E-06,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      }
+    },
+    {
+      "name": "verified-reload-host-device-reference",
+      "passed": true
+    },
+    {
+      "name": "corrupt-engine-readonly-rejected-without-write",
+      "passed": true
+    },
+    {
+      "name": "corrupt-engine-readwrite-rebuilt",
+      "passed": true
+    },
+    {
+      "name": "explicit-rebuild",
+      "passed": true
+    },
+    {
+      "name": "profile-change-invalidates-key",
+      "passed": true
+    },
+    {
+      "name": "workspace-change-invalidates-key",
+      "passed": true
+    },
+    {
+      "name": "precision-change-invalidates-key",
+      "passed": true
+    },
+    {
+      "name": "tf32-change-invalidates-key",
+      "passed": true
+    },
+    {
+      "name": "optimization-change-invalidates-key",
+      "passed": true
+    },
+    {
+      "name": "model-bytes-change-invalidates-key",
+      "passed": true
+    },
+    {
+      "name": "timing-input-hash-mismatch",
+      "passed": true
+    },
+    {
+      "name": "timing-environment-mismatch",
+      "passed": true
+    },
+    {
+      "name": "timing-import-build-evidence",
+      "CacheKey": "39d4a8c0208a17220b713e820d28cd881076f034b5744dc2278f9c6ff20526f9",
+      "timing": {
+        "InputRequested": true,
+        "InputApplied": true,
+        "InputPath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\real-cache-validation\\matrix\\engine-cache\\.39d4a8c0208a17220b713e820d28cd881076f034b5744dc2278f9c6ff20526f9.build-01f69764b80e426f84908095e9b1530f\\timing.input",
+        "InputLengthBytes": 464928,
+        "InputSha256": "dc5eac188d325d06565e4c6f3cabd971f805e9d8f9f88cc2aa69987a3d56a07e",
+        "OutputRequested": true,
+        "OutputWritten": true,
+        "OutputPath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\real-cache-validation\\matrix\\engine-cache\\.39d4a8c0208a17220b713e820d28cd881076f034b5744dc2278f9c6ff20526f9.build-01f69764b80e426f84908095e9b1530f\\timing.cache",
+        "OutputLengthBytes": 515845,
+        "OutputSha256": "33b4a0bd5519f09ace24bd795dc93dd16dfa84c9ddeee12d0d92faf329862d69",
+        "State": "imported-and-exported",
+        "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+      },
+      "manifest": {
+        "environmentFingerprint": "43959d13def16bd5050597c93d1ba3716c8f3e3f44ad91f13f9cdbe0b4954f6c",
+        "ignoreMismatch": false,
+        "inputSha256": "dc5eac188d325d06565e4c6f3cabd971f805e9d8f9f88cc2aa69987a3d56a07e",
+        "outputSha256": "33b4a0bd5519f09ace24bd795dc93dd16dfa84c9ddeee12d0d92faf329862d69",
+        "schemaVersion": 1
+      }
+    },
+    {
+      "name": "real-timing-import-export-and-profile-build",
+      "passed": true
+    }
+  ],
+  "failure": null,
+  "canPromoteReleaseGate": false
+}

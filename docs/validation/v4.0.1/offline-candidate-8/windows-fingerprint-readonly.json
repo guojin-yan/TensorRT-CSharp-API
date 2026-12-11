@@ -1,0 +1,81 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T10:01:51.8918364+00:00",
+  "status": "passed",
+  "mode": "fingerprint-readonly",
+  "precision": "fp32",
+  "processId": 35880,
+  "platform": "Microsoft Windows 10.0.26300",
+  "runtime": ".NET 8.0.31",
+  "networkInterfaces": [
+    {
+      "Name": "\u4EE5\u592A\u7F51",
+      "type": "Ethernet",
+      "addresses": [
+        "fe80::2d47:394:2c04:4b33%5",
+        "169.254.29.246"
+      ]
+    },
+    {
+      "Name": "\u672C\u5730\u8FDE\u63A5* 1",
+      "type": "Wireless80211",
+      "addresses": [
+        "fe80::9402:faac:1df1:8364%17",
+        "169.254.163.98"
+      ]
+    },
+    {
+      "Name": "\u672C\u5730\u8FDE\u63A5* 2",
+      "type": "Wireless80211",
+      "addresses": [
+        "fe80::f8c3:1e8a:8b15:8743%11",
+        "169.254.214.177"
+      ]
+    },
+    {
+      "Name": "WLAN",
+      "type": "Wireless80211",
+      "addresses": [
+        "fe80::e072:f8ed:260b:9475%3",
+        "192.168.0.105"
+      ]
+    },
+    {
+      "Name": "\u84DD\u7259\u7F51\u7EDC\u8FDE\u63A5",
+      "type": "Ethernet",
+      "addresses": [
+        "fe80::fb75:45c8:19d5:efbb%12",
+        "169.254.224.74"
+      ]
+    },
+    {
+      "Name": "Loopback Pseudo-Interface 1",
+      "type": "Loopback",
+      "addresses": [
+        "::1",
+        "127.0.0.1"
+      ]
+    },
+    {
+      "Name": "vEthernet (WSL (Hyper-V firewall))",
+      "type": "Ethernet",
+      "addresses": [
+        "fe80::224c:fac2:97d6:3845%34",
+        "172.31.208.1"
+      ]
+    }
+  ],
+  "coreAssemblySha256": "736299d89cb452f866283ed424d7ddb600528e930c06f954d5eccbbbdcccb0c6",
+  "toolsAssemblySha256": "1bd69064d2cacd553f1a33e76f71a12c622ff8d41885db006e9ed617908e0a5a",
+  "onnxSha256": "1a5f6d642d9fa53c2d526e59a4ddf073236385e0148a46ce752ff974c3986189",
+  "releaseGatesPromoted": false,
+  "diagnostic": {
+    "stage": "EngineCacheValidation",
+    "Code": "EngineCacheIncompatible",
+    "Message": "Read-only key lock is missing.",
+    "expectedCode": "EngineCacheIncompatible",
+    "readOnlyCacheUnchanged": true,
+    "containsInputPayload": false,
+    "nextAction": "Use a matching model, Profile, precision and runtime fingerprint, or rebuild for this configuration."
+  }
+}

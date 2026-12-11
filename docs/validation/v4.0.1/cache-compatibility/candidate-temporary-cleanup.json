@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T07:44:55.2946339+00:00",
+  "status": "passed",
+  "temporary": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-20261209-6",
+  "owner": "TensorRtSharp401-cache-compatibility-20261209-6",
+  "absolutePathAndOwnershipChecked": true,
+  "reparsePoints": 0,
+  "activeTaskValidationProcesses": 0,
+  "fileCount": 8983,
+  "bytesRemoved": 2536781458,
+  "removed": true,
+  "evidenceOutsideTemporaryRoot": true,
+  "knownOldOutputsRemoved": 100,
+  "oldOutputBytesRemoved": 865031713,
+  "allOutputPathsOnDrive": "E:",
+  "remainingBatch": "Only the separate full-quality batch remains active; its cleanup is tracked separately"
+}

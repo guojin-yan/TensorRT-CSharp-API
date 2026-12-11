@@ -1,0 +1,33 @@
+{
+  "startedAtUtc": "2026-12-10T11:54:23.9536019+00:00",
+  "explicitVendorDllDirectorySetup": true,
+  "reports": [
+    {
+      "sha256": "3a45e993acdd5b65a5092602758364dd3a8a646ffd204c71ce12c244b263969c",
+      "precision": "fp32",
+      "exitCode": 0,
+      "status": "passed",
+      "completedTasks": 7
+    },
+    {
+      "sha256": "5554811db45ee937847551e9ae82ae452160e893a6d7b3dab1447a75d003dd95",
+      "precision": "fp16",
+      "exitCode": 0,
+      "status": "passed",
+      "completedTasks": 7
+    }
+  ],
+  "schemaVersion": 1,
+  "bareLoaderStartupQualified": false,
+  "precisions": [
+    "fp32",
+    "fp16"
+  ],
+  "tf32Enabled": false,
+  "candidate": "4.0.1-dev.20261210.15",
+  "finishedAtUtc": "2026-12-10T12:07:59.2991849+00:00",
+  "formalGatesPromoted": false,
+  "productNativeOverride": false,
+  "projectReferences": false,
+  "status": "passed"
+}

@@ -1,0 +1,9 @@
+{
+  "recordedAtUtc": "2026-12-09T00:08:36.3430427+00:00",
+  "removed": [
+    "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\managed-mixed-engines",
+    "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\managed-soak"
+  ],
+  "longTestReportPreserved": true,
+  "activePackageEngineCacheRetainedForNextMatrix": true
+}

@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-10T13:39:51.953398+00:00",
+  "candidate": "4.0.1-dev.20261210.15",
+  "docfxVersion": "2.78.5",
+  "siteBuildExitCode": 0,
+  "warnings": 0,
+  "errors": 0,
+  "warningsAsErrors": true,
+  "requiredSiteFiles": [
+    "releases/4.0.1-unreleased.html",
+    "validation/v4.0.1/official-matrix-15/README.html",
+    "validation/v4.0.1/official-matrix-15/final-runtime-summary.json",
+    "validation/v4.0.1/official-matrix-15/recorded-user-waiver-tests.trx",
+    "api/JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Session.html",
+    "articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.html",
+    "articles/en/04-api/api-008-v401-tensors-and-yolo26.html",
+    "eng/Test-V401PublicApiCompatibility.ps1"
+  ],
+  "sourceFiles": [
+    {
+      "path": "docs/releases/4.0.1-unreleased.md",
+      "sha256": "b7c61bf42eb22df51ae4cd3ba9b5ff31d5393cb537bb8d4a82f60fc453c72a88"
+    },
+    {
+      "path": "docs/validation/v4.0.1/official-matrix-15/README.md",
+      "sha256": "5d8613fe596404a002aa5068aefe10c644c210e63958e1fee9f9040667349fca"
+    }
+  ],
+  "compiledXmlMetadataReusedAfterExactPackageValidation": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/documentation-summary.json",
+    "sha256": "53d28dbb641272fa550109b2afbfb20b959853925444eb2e158bc58d54704e2a"
+  },
+  "independentlyCompiledBilingualExamples": 22,
+  "examples": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/documentation-examples-summary.json",
+    "sha256": "17ff5e5029ae6ac02a169a7899e90a88b999f562c29428461ade8d0883540c3b"
+  },
+  "rawBuildLog": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/docfx-build-final.json",
+    "sha256": "4adbbfcc4d970d8a66ada129fa41891f535260dd2a8b69fde0d7a8a2ce457e1c"
+  },
+  "newSourceMetadataOrExamplesRecompilationClaimed": false,
+  "currentGateAndRetentionBookkeepingMayFollowSiteBuild": true,
+  "publiclyPublished": false,
+  "cleanup": "Owned E-drive staging/site retained because automatic approval rejected host deletion as blocked by policy"
+}

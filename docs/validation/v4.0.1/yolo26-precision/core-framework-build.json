@@ -1,0 +1,98 @@
+{
+  "recordedAtUtc": "2026-12-08T11:30:03.4480340+00:00",
+  "status": "passed",
+  "warnings": 0,
+  "errors": 0,
+  "frameworks": [
+    {
+      "framework": "release_net10.0",
+      "assemblySha256": "6f2ec0902906867b519c81d7fa1eb0b59bee6aa606dd1f2bb291d709039b0076",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    },
+    {
+      "framework": "release_net46",
+      "assemblySha256": "5ce1fe152f892c8a9b02a59e477fbf6bc1f7cb12972db89452a2fbce03c75c48",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "framework": "release_net461",
+      "assemblySha256": "27d168e8fc927aaf635497f2e1442234efde05aa7edc150dd57d4d43daf31807",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "framework": "release_net462",
+      "assemblySha256": "d7483192b2aeecddab719605b0cd28a21b5d13b66c37e797634ef2bff6dc204b",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "framework": "release_net47",
+      "assemblySha256": "e3fcae783279e98e20359b6b6cd15f15f3fc6df9c27e935d294fb60ec5813143",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "framework": "release_net471",
+      "assemblySha256": "761af02407784d0d1ad0a2fa811d1d27b5462f6bb8cfe042ae21f84a00049eb1",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "framework": "release_net472",
+      "assemblySha256": "d3d9be890fa188eaeaa47c0ea4fa0f1a8e7e9eddc0499e59a0c84a25dcb4a126",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "framework": "release_net48",
+      "assemblySha256": "590d5d04cf7d12a8caa94f8524041f3c7b4a32163ac4995dc3681f69660591c3",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "framework": "release_net481",
+      "assemblySha256": "db8033bdacde60735b18e3c0af3cf82d2074dc627a2667dc18b3125111477891",
+      "xmlSha256": "5b3fc96ea177b14316a4975316b6597c3001025e8c9b5498742174ab3238344c"
+    },
+    {
+      "framework": "release_net5.0",
+      "assemblySha256": "dadf2c4483b7b46e4d24b996ec6c48275beb6d84f3d537432663e033b54b08d6",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    },
+    {
+      "framework": "release_net6.0",
+      "assemblySha256": "82c547df3cfeffefd382e94a363c09226f1f9b07b793b2a2dffec7e3d60813ab",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    },
+    {
+      "framework": "release_net7.0",
+      "assemblySha256": "309a87591bd1f022b5ad7a230adfbc3301e23aacbe9b72d92369a30d81068a08",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    },
+    {
+      "framework": "release_net8.0",
+      "assemblySha256": "29a6592f64dfd0f780b246fac34015a91f5b134dc29b3ac892b0119edafb25ab",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    },
+    {
+      "framework": "release_net9.0",
+      "assemblySha256": "8cc29e5f865913fcde0303286623d7c027e90bc34e63c6650cf22a78f8a37b47",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    },
+    {
+      "framework": "release_netcoreapp3.1",
+      "assemblySha256": "49a916892317707e09332844952d8e0cca809b139840ee21ea2d5cac0c42be51",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a"
+    }
+  ],
+  "source": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp\\Layers\\TensorRtLayer.ConvolutionWeights.cs",
+      "sha256": "4074e1a7b3216e3e05590c7c32b79fa808b17bf531357919029bb6168ed86773"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp\\Internal\\Interop\\Layers\\NativeBridgeApi.ConvolutionWeights.cs",
+      "sha256": "5b991e0ee8dd32a26549fc16b8becb1b2050394e291ec9b1ace0878391338fd0"
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp\\Weights\\TensorRtWeights.cs",
+      "sha256": "1b0bbe116306357ff24ab3692ce4766e00925bdea8196a6b9dee2dfd53c8d649"
+    }
+  ],
+  "releaseGatesPromoted": false
+}

@@ -1,0 +1,52 @@
+{
+  "$schema": "../../bridge-api.schema.json",
+  "module": "tensorrt",
+  "versionLine": "10",
+  "apis": [
+    {
+      "id": "trt10-layer-input-has-tensor", "entryPoint": "jyppx_trt10_layer_input_has_tensor",
+      "returnType": "BridgeStatusCode", "ownership": "caller-owned-copied-snapshot", "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10",
+      "parameters": [
+        { "name": "layer", "type": "JYPPX_TensorRtLayer*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" },
+        { "name": "index", "type": "int32_t", "direction": "in" },
+        { "name": "out_has_tensor", "type": "int32_t*", "direction": "out" }
+      ]
+    },
+    {
+      "id": "trt10-layer-set-input", "entryPoint": "jyppx_trt10_layer_set_input",
+      "returnType": "BridgeStatusCode", "ownership": "caller-owned", "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10",
+      "parameters": [
+        { "name": "layer", "type": "JYPPX_TensorRtLayer*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" },
+        { "name": "index", "type": "int32_t", "direction": "in" },
+        { "name": "tensor", "type": "JYPPX_TensorRtTensor*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" }
+      ]
+    },
+    {
+      "id": "trt10-convolution-layer-copy-weights", "entryPoint": "jyppx_trt10_convolution_layer_copy_weights",
+      "returnType": "BridgeStatusCode", "ownership": "caller-owned-copied-snapshot", "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10",
+      "parameters": [
+        { "name": "layer", "type": "JYPPX_TensorRtLayer*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" },
+        { "name": "bias", "type": "int32_t", "direction": "in" },
+        { "name": "data_type", "type": "int32_t", "direction": "in" },
+        { "name": "destination", "type": "void*", "direction": "in" },
+        { "name": "element_count", "type": "size_t", "direction": "in" }
+      ]
+    },
+    {
+      "id": "trt10-convolution-layer-set-weights", "entryPoint": "jyppx_trt10_convolution_layer_set_weights",
+      "returnType": "BridgeStatusCode", "ownership": "layer-wrapper-owned-copy-until-dispose", "manualOverride": false,
+      "versionGuard": "JYPPX_TENSORRT_VERSION_MAJOR_NUM == 10",
+      "parameters": [
+        { "name": "layer", "type": "JYPPX_TensorRtLayer*", "direction": "in", "managedType": "SafeTensorRtObjectHandle", "moduleManagedType": "SafeTensorRtObjectHandle" },
+        { "name": "data_type", "type": "int32_t", "direction": "in" },
+        { "name": "kernel_values", "type": "const void*", "direction": "in" },
+        { "name": "kernel_count", "type": "size_t", "direction": "in" },
+        { "name": "bias_values", "type": "const void*", "direction": "in" },
+        { "name": "bias_count", "type": "size_t", "direction": "in" }
+      ]
+    }
+  ]
+}

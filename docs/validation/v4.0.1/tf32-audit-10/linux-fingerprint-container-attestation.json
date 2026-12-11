@@ -1,0 +1,25 @@
+{
+  "schemaVersion": 1,
+  "candidate": "4.0.1-dev.20261209.10",
+  "containerName": "/jyppx-v40110-fingerprint",
+  "imageId": "sha256:0e0a0fc6d18feda9db1590da249ac93e8d5abfea8f4c3c0c849ce512b5ef8982",
+  "network": "none",
+  "readOnlyRoot": true,
+  "logDriver": "none",
+  "bindMounts": [
+    {
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9",
+      "Destination": "/work",
+      "RW": true
+    },
+    {
+      "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\tf32-audit-10",
+      "Destination": "/evidence",
+      "RW": true
+    }
+  ],
+  "scriptSha256": "aec77952581fc1e0e82fe2261210313f3a0d47bb3b67c8c72f86ffda25fd5d76",
+  "exitCode": 0,
+  "containerRemoved": true,
+  "releaseGatesPromoted": false
+}

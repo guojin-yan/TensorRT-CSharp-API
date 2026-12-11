@@ -4,8 +4,10 @@ using System.Globalization;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Specifies benchmark, output-capture and numeric-reference options.</summary>
 public sealed class TrtexecLikeRuntimeOptions
 {
+    /// <summary>Creates trtexec like runtime options from the supplied values.</summary>
     public TrtexecLikeRuntimeOptions(
         bool noDataTransfers,
         bool useSpinWait,
@@ -82,6 +84,7 @@ public sealed class TrtexecLikeRuntimeOptions
         ReferenceInfinityPolicy = referenceInfinityPolicy;
     }
 
+    /// <summary>Gets the default option values.</summary>
     public static TrtexecLikeRuntimeOptions Default { get; } = new TrtexecLikeRuntimeOptions(
         false,
         false,
@@ -99,57 +102,80 @@ public sealed class TrtexecLikeRuntimeOptions
         string.Empty,
         string.Empty);
 
+    /// <summary>Gets no data transfers.</summary>
     public bool NoDataTransfers { get; }
 
+    /// <summary>Gets use spin wait.</summary>
     public bool UseSpinWait { get; }
 
+    /// <summary>Gets threads.</summary>
     public int? Threads { get; }
 
     /// <summary>Gets whether official boolean thread mode was requested. 获取是否请求了官方布尔线程模式。</summary>
     public bool UseThreads => Threads.HasValue;
 
+    /// <summary>Gets avg runs.</summary>
     public int? AvgRuns { get; }
 
+    /// <summary>Gets percentile.</summary>
     public float? Percentile { get; }
 
+    /// <summary>Gets sleep time milliseconds.</summary>
     public int? SleepTimeMilliseconds { get; }
 
+    /// <summary>Gets idle time milliseconds.</summary>
     public int? IdleTimeMilliseconds { get; }
 
+    /// <summary>Gets inf streams.</summary>
     public int? InfStreams { get; }
 
+    /// <summary>Gets load inputs.</summary>
     public string LoadInputs { get; }
 
+    /// <summary>Gets dump output.</summary>
     public bool DumpOutput { get; }
 
+    /// <summary>Gets dump raw bindings to file.</summary>
     public string DumpRawBindingsToFile { get; }
 
+    /// <summary>Gets export output path.</summary>
     public string ExportOutputPath { get; }
 
+    /// <summary>Gets export times path.</summary>
     public string ExportTimesPath { get; }
 
+    /// <summary>Gets export profile path.</summary>
     public string ExportProfilePath { get; }
 
+    /// <summary>Gets save profile path.</summary>
     public string SaveProfilePath { get; }
 
+    /// <summary>Gets reference outputs.</summary>
     public string ReferenceOutputs { get; }
 
+    /// <summary>Gets the configured absolute numeric-reference tolerance.</summary>
     public float ReferenceAbsoluteTolerance { get; }
 
+    /// <summary>Gets the configured relative numeric-reference tolerance.</summary>
     public float ReferenceRelativeTolerance { get; }
 
+    /// <summary>Gets the NaN handling policy for runtime references.</summary>
     public TrtexecLikeReferenceNaNPolicy ReferenceNaNPolicy { get; }
 
+    /// <summary>Gets the infinity handling policy for runtime references.</summary>
     public TrtexecLikeReferenceInfinityPolicy ReferenceInfinityPolicy { get; }
 
+    /// <summary>Gets whether configured runtime options request numeric-reference validation.</summary>
     public bool RequestsReferenceValidation => !string.IsNullOrWhiteSpace(ReferenceOutputs);
 
+    /// <summary>Gets whether configured runtime options request output capture.</summary>
     public bool RequestsOutputCapture =>
         DumpOutput ||
         !string.IsNullOrWhiteSpace(DumpRawBindingsToFile) ||
         !string.IsNullOrWhiteSpace(ExportOutputPath) ||
         RequestsReferenceValidation;
 
+    /// <summary>Gets whether copied runtime diagnostics are available.</summary>
     public bool HasRuntimeDiagnostics =>
         NoDataTransfers ||
         UseSpinWait ||
@@ -168,6 +194,7 @@ public sealed class TrtexecLikeRuntimeOptions
         !string.IsNullOrWhiteSpace(SaveProfilePath) ||
         RequestsReferenceValidation;
 
+    /// <summary>Formats the configured deployment controls as command arguments.</summary>
     public IReadOnlyList<string> ToArgumentSegments()
     {
         List<string> args = new List<string>();
@@ -197,6 +224,7 @@ public sealed class TrtexecLikeRuntimeOptions
         return args;
     }
 
+    /// <summary>Returns diagnostic text for the configured deployment controls.</summary>
     public IReadOnlyList<string> ToDiagnostics()
     {
         List<string> diagnostics = new List<string>();
@@ -292,14 +320,20 @@ public sealed class TrtexecLikeRuntimeOptions
     }
 }
 
+/// <summary>Specifies how reference comparisons handle NaN values.</summary>
 public enum TrtexecLikeReferenceNaNPolicy
 {
+    /// <summary>Rejects comparisons containing NaN.</summary>
     Reject = 0,
+    /// <summary>Treats paired NaN values as equal; finite values use numeric tolerances.</summary>
     Equal = 1
 }
 
+/// <summary>Specifies how reference comparisons handle infinity values.</summary>
 public enum TrtexecLikeReferenceInfinityPolicy
 {
+    /// <summary>Requires the same signed infinity on both sides.</summary>
     Exact = 0,
+    /// <summary>Rejects comparisons containing infinity.</summary>
     Reject = 1
 }

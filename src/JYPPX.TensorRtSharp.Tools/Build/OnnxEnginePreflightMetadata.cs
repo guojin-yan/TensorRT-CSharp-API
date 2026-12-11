@@ -9,8 +9,10 @@ using JYPPX.TensorRtSharp;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Records model file identity, operator summary and preflight observations.</summary>
 public sealed class OnnxEnginePreflightMetadata
 {
+    /// <summary>Creates onnx engine preflight metadata from the supplied values.</summary>
     public OnnxEnginePreflightMetadata(
         string kind,
         string path,
@@ -31,6 +33,7 @@ public sealed class OnnxEnginePreflightMetadata
         EvidenceBoundary = evidenceBoundary ?? string.Empty;
     }
 
+    /// <summary>Gets an empty record with no observed execution evidence.</summary>
     public static OnnxEnginePreflightMetadata Empty { get; } = new OnnxEnginePreflightMetadata(
         string.Empty,
         string.Empty,
@@ -41,22 +44,31 @@ public sealed class OnnxEnginePreflightMetadata
         string.Empty,
         string.Empty);
 
+    /// <summary>Gets kind.</summary>
     public string Kind { get; }
 
+    /// <summary>Gets path.</summary>
     public string Path { get; }
 
+    /// <summary>Gets exists.</summary>
     public bool Exists { get; }
 
+    /// <summary>Gets length bytes.</summary>
     public long LengthBytes { get; }
 
+    /// <summary>Gets sha256.</summary>
     public string Sha256 { get; }
 
+    /// <summary>Gets preflight state.</summary>
     public string PreflightState { get; }
 
+    /// <summary>Gets the evidence category assigned to this record.</summary>
     public string ProofClassification { get; }
 
+    /// <summary>Gets the limits on claims supported by these observations.</summary>
     public string EvidenceBoundary { get; }
 
+    /// <summary>Captures file identity and preflight metadata for a serialized engine.</summary>
     public static OnnxEnginePreflightMetadata FromExistingEngine(string enginePath)
     {
         string fullPath = string.IsNullOrWhiteSpace(enginePath) ? string.Empty : System.IO.Path.GetFullPath(enginePath);

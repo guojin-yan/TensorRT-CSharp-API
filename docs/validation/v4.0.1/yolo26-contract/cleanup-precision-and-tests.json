@@ -1,0 +1,75 @@
+{
+  "recordedAtUtc": "2026-12-08T09:47:14.6949541+00:00",
+  "ownerVerified": true,
+  "removed": [
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\managed-tests",
+      "fileCount": 430,
+      "bytes": 255478939.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\managed-app",
+      "fileCount": 171,
+      "bytes": 102314961.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\package-app",
+      "fileCount": 51,
+      "bytes": 65449578.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\app-packages",
+      "fileCount": 191,
+      "bytes": 258122633.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-consumer",
+      "fileCount": 35,
+      "bytes": 5933630.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\consumer-packages",
+      "fileCount": 111,
+      "bytes": 114112789.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\consumer-engines",
+      "fileCount": 70,
+      "bytes": 156231140.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\managed-engines",
+      "fileCount": 71,
+      "bytes": 153246675.0,
+      "removed": true
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\engines",
+      "fileCount": 14,
+      "bytes": 106954283.0,
+      "removed": true
+    }
+  ],
+  "protectedCopyCount": 6,
+  "protectedCopiesUnchanged": true,
+  "preservedActive": [
+    "linux",
+    "venv",
+    "models",
+    "upstream",
+    "onnx",
+    "cases",
+    "cases.raw",
+    "bridge-assets",
+    "tools-feed",
+    "managed-cache-matrix"
+  ],
+  "releaseGatesPromoted": false
+}

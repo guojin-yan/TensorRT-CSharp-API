@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "removed": true,
+  "container": "jyppx-v40112-prepare",
+  "labelVerified": true,
+  "owner": "4205a09685184ca5882b509f44e8ebe1",
+  "terminalStateChecked": true,
+  "unrelatedContainersPreserved": true
+}

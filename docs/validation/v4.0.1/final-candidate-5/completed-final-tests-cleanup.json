@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:40:25.0356214+00:00",
+  "ownerVerified": true,
+  "records": [
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\quality-final",
+      "removedFiles": 246,
+      "removedBytes": 234159052.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\consumer-core",
+      "removedFiles": 20,
+      "removedBytes": 5306678.0,
+      "removed": true
+    },
+    {
+      "absolutePath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\cache-matrix",
+      "removedFiles": 48,
+      "removedBytes": 84912095.0,
+      "removed": true
+    }
+  ],
+  "fullCpuSuiteAndFinalNativeReadbackAndDocFxComplete": true,
+  "onlyActiveToolsPerformanceOutputsRetained": true
+}

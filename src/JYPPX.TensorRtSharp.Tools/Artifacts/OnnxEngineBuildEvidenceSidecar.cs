@@ -5,8 +5,10 @@ using System.Text.Json;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Carries caller-provided model provenance alongside build evidence.</summary>
 public sealed class OnnxEngineBuildEvidenceSidecar
 {
+    /// <summary>Creates onnx engine build evidence sidecar from the supplied values.</summary>
     public OnnxEngineBuildEvidenceSidecar(
         string path,
         string modelSource,
@@ -31,32 +33,44 @@ public sealed class OnnxEngineBuildEvidenceSidecar
         Diagnostics = diagnostics ?? Array.Empty<string>();
     }
 
+    /// <summary>Gets path.</summary>
     public string Path { get; }
 
+    /// <summary>Gets model source.</summary>
     public string ModelSource { get; }
 
+    /// <summary>Gets model sha256.</summary>
     public string ModelSha256 { get; }
 
+    /// <summary>Gets model license.</summary>
     public string ModelLicense { get; }
 
+    /// <summary>Gets input asset name.</summary>
     public string InputAssetName { get; }
 
+    /// <summary>Gets input asset sha256.</summary>
     public string InputAssetSha256 { get; }
 
+    /// <summary>Gets stdout summary.</summary>
     public string StdoutSummary { get; }
 
+    /// <summary>Gets stderr summary.</summary>
     public string StderrSummary { get; }
 
+    /// <summary>Gets the evidence category assigned to this record.</summary>
     public string ProofClassification { get; }
 
+    /// <summary>Gets diagnostics.</summary>
     public IReadOnlyList<string> Diagnostics { get; }
 
+    /// <summary>Gets has model evidence.</summary>
     public bool HasModelEvidence =>
         !string.IsNullOrWhiteSpace(ModelSha256) ||
         !string.IsNullOrWhiteSpace(ModelLicense) ||
         !string.IsNullOrWhiteSpace(InputAssetName) ||
         !string.IsNullOrWhiteSpace(InputAssetSha256);
 
+    /// <summary>Creates model-evidence metadata using the supplied model source.</summary>
     public OnnxEngineBuildModelEvidence ToModelEvidence(string fallbackModelSource)
     {
         return new OnnxEngineBuildModelEvidence(
@@ -68,8 +82,10 @@ public sealed class OnnxEngineBuildEvidenceSidecar
     }
 }
 
+/// <summary>Reads optional model-provenance sidecars without treating them as runtime proof.</summary>
 public static class OnnxEngineBuildEvidenceSidecarReader
 {
+    /// <summary>Gets an empty record with no observed execution evidence.</summary>
     public static OnnxEngineBuildEvidenceSidecar Empty { get; } = new OnnxEngineBuildEvidenceSidecar(
         string.Empty,
         string.Empty,
@@ -82,6 +98,7 @@ public static class OnnxEngineBuildEvidenceSidecarReader
         string.Empty,
         Array.Empty<string>());
 
+    /// <summary>Reads the file into the documented typed representation.</summary>
     public static OnnxEngineBuildEvidenceSidecar Read(string sidecarPath)
     {
         if (string.IsNullOrWhiteSpace(sidecarPath))

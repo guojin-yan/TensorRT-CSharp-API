@@ -9,6 +9,7 @@ namespace JYPPX.TensorRtSharp.Tools;
 
 public static partial class OnnxEngineBuildDiagnostics
 {
+    /// <summary>Formats the observed build result as a Markdown report.</summary>
     public static string ToMarkdown(OnnxEngineBuildResult result)
     {
         OnnxEngineBuildOptionImplementationStatus optionImplementationStatus = CreateOptionImplementationStatus(result);

@@ -1,0 +1,36 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "model": {
+    "task": "segment",
+    "model": "yolo26n-seg.pt",
+    "releaseUrl": "https://github.com/ultralytics/assets/releases/tag/v8.4.0",
+    "downloadUrl": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n-seg.pt",
+    "sizeBytes": 6719965,
+    "sha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+    "githubAdvertisedSha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+    "downloadVerified": true,
+    "runtimeStatus": "pending",
+    "onnxContractStatus": "pending"
+  },
+  "sourcePackage": {
+    "filename": "ultralytics-8.4.120-py3-none-any.whl",
+    "url": "https://files.pythonhosted.org/packages/cd/d2/cdbb826de49f2c000808b9ed8d43dd779618f0e4387f5b06521db2c4033b/ultralytics-8.4.120-py3-none-any.whl",
+    "sha256": "d1872e5ee295c5cdbcdd1309199f2326b4d3c72a871af272bf6218e4d747ee72"
+  },
+  "modelFileSha256": "361fbfabab285c3237700b6bb91d7ecfa602cd945fffda8dbe1242829b71e73f",
+  "imageFiles": [
+    {
+      "path": "ultralytics/assets/bus.jpg",
+      "sha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "path": "ultralytics/assets/zidane.jpg",
+      "sha256": "16d73869e3267a7d4ed00de8e860833bd1657c1b252e94c0c348277adc7b6edb"
+    }
+  ],
+  "sourceWheelRemoved": true,
+  "onlySegmentWeightsDownloaded": true,
+  "pythonSourcesParsed": true,
+  "recordedAtUtc": "2026-12-09T14:08:32.332069+00:00"
+}

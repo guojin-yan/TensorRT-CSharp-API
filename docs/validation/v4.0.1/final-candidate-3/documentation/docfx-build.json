@@ -1,0 +1,11 @@
+{"severity":"info","message":"Searching built-in plugins in directory C:\\Users\\guoji\\.dotnet\\tools\\.store\\docfx\\2.78.5\\docfx\\2.78.5\\tools\\net10.0\\any\\...","date_time":"2026-12-09T01:42:55.1170823Z"}
+{"severity":"info","message":"Post processor ExtractSearchIndex loaded.","date_time":"2026-12-09T01:42:57.3102113Z"}
+{"severity":"info","message":"7 plug-in(s) loaded.","date_time":"2026-12-09T01:42:57.5404458Z"}
+{"severity":"info","message":"ExtractSearchIndex: UseMetadata = False, UseMetadataTitle = True","date_time":"2026-12-09T01:42:57.557037Z"}
+{"severity":"info","message":"Building 531 file(s) in ResourceDocumentProcessor(ValidateResourceMetadata)...","date_time":"2026-12-09T01:43:09.1983147Z"}
+{"severity":"info","message":"Building 2 file(s) in TocDocumentProcessor(BuildTocDocument)...","date_time":"2026-12-09T01:43:09.1985392Z"}
+{"severity":"info","message":"Building 458 file(s) in ConceptualDocumentProcessor(BuildConceptualDocument=>ValidateConceptualDocumentMetadata)...","date_time":"2026-12-09T01:43:09.198716Z"}
+{"severity":"info","message":"Building 581 file(s) in ManagedReferenceDocumentProcessor(BuildManagedReferenceDocument=>SplitClassPageToMemberLevel=>ValidateManagedReferenceDocumentMetadata=>ApplyOverwriteDocumentForMref=>FillReferenceInformation=>FillMetadata)...","date_time":"2026-12-09T01:43:09.1989425Z"}
+{"severity":"info","message":"Applying templates to 1572 model(s)...","date_time":"2026-12-09T01:43:15.606011Z"}
+{"severity":"info","message":"XRef map exported.","date_time":"2026-12-09T01:43:22.3087897Z"}
+{"severity":"info","message":"Extracting index data from 1039 html files","date_time":"2026-12-09T01:43:26.2131997Z"}

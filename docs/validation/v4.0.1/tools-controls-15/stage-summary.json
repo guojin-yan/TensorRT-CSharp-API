@@ -1,0 +1,139 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T09:57:20.578271+00:00",
+  "status": "windows-controls-passed-current-linux-and-official-matrix-pending",
+  "candidate": "4.0.1-dev.20261210.15",
+  "sourceCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "productFiles": 942,
+  "change": "Declared graph controls with bounded target-size values, shape-value Profiles, cache identity, Host/Device input integration and effective-control result validation",
+  "coreSourceUnchangedFromCandidate14": true,
+  "previousCoreApiEvidenceRetainedAtCandidate14": "15 frameworks / 45 assemblies; no API rebuild this round",
+  "verified": {
+    "schemaVersion": 1,
+    "recordedAtUtc": "2026-12-10T09:57:20.578271+00:00",
+    "status": "passed",
+    "candidate": "4.0.1-dev.20261210.15",
+    "platform": "Windows x64",
+    "scope": "Actual independent Core/Tools/Windows Bridge PackageReference consumers, empty caches and local feed only",
+    "controls": {
+      "syntheticTaskLayouts": 7,
+      "graphControlKinds": 5,
+      "gpuRuns": 81,
+      "preflightRejections": 128,
+      "graphResultViolationsAndRecovery": [
+        "score-threshold",
+        "requested-max-detections",
+        "top-k"
+      ],
+      "combinedInputExactBytes": 788,
+      "smallerInputBudgetRejectedBytes": 787,
+      "targetProfileCacheIdentityAndReloadVerified": true,
+      "hostAndBorrowedDeviceImages": true
+    },
+    "core": {
+      "hostShapeCases": 16,
+      "legacyAndV2ValueProfiles": true,
+      "namedAddSubMixedBothDirections": true,
+      "dynamicSteadyIterations": 1000,
+      "actualAllocatorCallbackCounts": {
+        "Synchronous": 0,
+        "Asynchronous": 1005,
+        "NondefaultAsyncStreams": 1005
+      },
+      "pinnedFloat32TemporaryAllocationRegression": "passed"
+    },
+    "strictBudgetCases": 12,
+    "resultValidationFailures": 128,
+    "resultRecoveries": 128,
+    "blockedGpuConcurrentDisposePassed": true,
+    "focusedQualityPassed": 186,
+    "matchingPackageBinaryChecks": 13,
+    "loaderDirectorySetupExplicit": true,
+    "bareLoaderStartupQualified": false,
+    "linuxCurrentCandidateRun": false,
+    "officialSevenTaskAccuracyRerun": false,
+    "secondPhysicalDevice": "waived-by-explicit-user-instruction-not-executed",
+    "formalGatesPromoted": false
+  },
+  "latestCompleteOfficialMatrix": "4.0.1-dev.20261209.10",
+  "latestLinuxTargetedCandidate": "4.0.1-dev.20261210.12",
+  "newUserDecisionRequired": false,
+  "externalPending": [],
+  "secondPhysicalDeviceWaiver": {
+    "path": "docs/validation/v4.0.1/completion-audit/second-device-user-waiver.json",
+    "sha256": "980e450eb7855e29165ccd65b785af3c9cfed67fdab90aa570a1d60477d48e5b"
+  },
+  "openLocalWork": [
+    "Run candidate15 mixed/Host-shape/control paths on Linux with independent packages",
+    "Rerun the final candidate official seven-task FP32/explicit-mixed-FP16 matrix on Windows/Linux",
+    "Complete current full ProjectQuality, DocFX/example and YoloVision package validation before release"
+  ],
+  "formalGatesPromoted": false,
+  "publicationAuthorized": false,
+  "cleanup": {
+    "schemaVersion": 1,
+    "recordedAtUtc": "2026-12-10T10:03:05.1095892+00:00",
+    "status": "passed",
+    "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tools-controls-15",
+    "owner": "86506ac67d86419b9321e74ce7a7fd65",
+    "removed": true,
+    "removedFiles": 9542,
+    "removedLogicalBytes": 2688260894,
+    "previousDevelopmentRoundsRemovedFiles": 160,
+    "previousDevelopmentRoundsRemovedLogicalBytes": 1590947,
+    "totalRemovedFiles": 9702,
+    "totalRemovedLogicalBytes": 2689851841,
+    "remainingTemporaryEntries": [],
+    "remainingGeneratedDirectories": [],
+    "allNewTaskArtifactsConfiguredOnE": true,
+    "absolutePathOwnerLinksProcessesChecked": true,
+    "originalEvidenceAndSixUserCopiesHashChecked": true,
+    "sharedCachesOrInstalledSdkDeleted": false,
+    "newTaskContainersCreated": false,
+    "taskContainersRemaining": [],
+    "packagesEnginesLogsLoaderAndBuildOutputsDeleted": true,
+    "formalGatesPromoted": false
+  },
+  "evidence": [
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/candidate15/candidate-build.json",
+      "sha256": "a66a39211c0a2579c74787e5b6a6f651f213b1b0258212733ab453798d6a572b"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/candidate15/windows-consumer-isolation.json",
+      "sha256": "a44bdd810c53f8c56c9851057a19719250aab4ec7fa9af4b35fea184c356b4e7"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/package-controls.json",
+      "sha256": "1377790aa890309eee6638e7da0633b5a6830b019cb807e9d94d7ed731bf2628"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/package-consumer-runtime-summary.json",
+      "sha256": "954fd34d21ee2897664ba207141a1a28892ec4648908edc658a0c0992171a399"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/package-binary-provenance.json",
+      "sha256": "b51e80ba65497a73402d20f76b3300ffb5b3522d169e0742d3dd039643b0d3d2"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/focused-quality-summary.json",
+      "sha256": "fcdc380a6024e67785186e61ddf79664e01aaed5f4a2fef96f2c43a726ff1199"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/core-source-continuity.json",
+      "sha256": "07c59b68f9b57f2a9ca0905516d083d334dab7ef4d965501e95ddd63ef1fa978"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/native-source-and-build.json",
+      "sha256": "d15fc97c9fefe26849677e16969d99dd2c3a0173bfc406d3b7fa6b4c7d36d165"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/final-preservation-audit.json",
+      "sha256": "bdf34975f902eab222c1bc4d2a338a0900428c09da182137aabb148f5b537f52"
+    },
+    {
+      "path": "docs/validation/v4.0.1/tools-controls-15/final-cleanup.json",
+      "sha256": "1609b263fcecdadfa6eeeb31a07631a2a675ce1379dcb5a17e912d32c8de7352"
+    }
+  ]
+}

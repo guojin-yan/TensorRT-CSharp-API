@@ -1,0 +1,523 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T13:04:17.2124982+00:00",
+  "status": "passed",
+  "task": "segment",
+  "iterations": 1000,
+  "completed": 1000,
+  "warmup": 32,
+  "shapeSequence": [
+    {
+      "fixture": "segment.00.min.json",
+      "shape": [
+        32,
+        32
+      ]
+    },
+    {
+      "fixture": "segment.01.opt.json",
+      "shape": [
+        640,
+        640
+      ]
+    },
+    {
+      "fixture": "segment.02.max.json",
+      "shape": [
+        2048,
+        2048
+      ]
+    },
+    {
+      "fixture": "segment.03.return-min.json",
+      "shape": [
+        32,
+        32
+      ]
+    },
+    {
+      "fixture": "segment.04.zero.json",
+      "shape": [
+        640,
+        640
+      ]
+    },
+    {
+      "fixture": "segment.10.landscape-non32.json",
+      "shape": [
+        35,
+        67
+      ]
+    },
+    {
+      "fixture": "segment.11.portrait-non32.json",
+      "shape": [
+        67,
+        35
+      ]
+    },
+    {
+      "fixture": "segment.12.white-square-non32.json",
+      "shape": [
+        641,
+        641
+      ]
+    },
+    {
+      "fixture": "segment.13.noise-non32.json",
+      "shape": [
+        257,
+        513
+      ]
+    }
+  ],
+  "publicSynchronousRun": true,
+  "referenceChecks": [
+    {
+      "fixture": "segment.00.min.json",
+      "validation": {
+        "onnxRuntime": {
+          "minimumBoxIoU": 1,
+          "maximumScoreError": 0,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "pytorch": {
+          "minimumBoxIoU": 1,
+          "maximumScoreError": 0,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "segment.01.opt.json",
+      "validation": {
+        "onnxRuntime": {
+          "minimumBoxIoU": 0.999999304717958,
+          "maximumScoreError": 2.384185791015625E-07,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "pytorch": {
+          "minimumBoxIoU": 0.9999993221184612,
+          "maximumScoreError": 2.980232238769531E-07,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "segment.02.max.json",
+      "validation": {
+        "onnxRuntime": {
+          "minimumBoxIoU": 0.9999994342615185,
+          "maximumScoreError": 2.384185791015625E-07,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "pytorch": {
+          "minimumBoxIoU": 0.999998774234099,
+          "maximumScoreError": 3.5762786865234375E-07,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "segment.03.return-min.json",
+      "validation": {
+        "onnxRuntime": {
+          "minimumBoxIoU": 1,
+          "maximumScoreError": 0,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "pytorch": {
+          "minimumBoxIoU": 1,
+          "maximumScoreError": 0,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "segment.04.zero.json",
+      "validation": {
+        "onnxRuntime": {
+          "minimumBoxIoU": 1,
+          "maximumScoreError": 0,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "pytorch": {
+          "minimumBoxIoU": 1,
+          "maximumScoreError": 0,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "segment.10.landscape-non32.json",
+      "validation": {
+        "onnxRuntime": {
+          "minimumBoxIoU": 0.9999995400813577,
+          "maximumScoreError": 2.9802322387695312E-06,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "pytorch": {
+          "minimumBoxIoU": 0.9999985282614279,
+          "maximumScoreError": 2.205371856689453E-06,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "segment.11.portrait-non32.json",
+      "validation": {
+        "onnxRuntime": {
+          "minimumBoxIoU": 1,
+          "maximumScoreError": 0,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "pytorch": {
+          "minimumBoxIoU": 1,
+          "maximumScoreError": 0,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "segment.12.white-square-non32.json",
+      "validation": {
+        "onnxRuntime": {
+          "minimumBoxIoU": 1,
+          "maximumScoreError": 0,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "pytorch": {
+          "minimumBoxIoU": 1,
+          "maximumScoreError": 0,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    },
+    {
+      "fixture": "segment.13.noise-non32.json",
+      "validation": {
+        "onnxRuntime": {
+          "minimumBoxIoU": 1,
+          "maximumScoreError": 0,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "pytorch": {
+          "minimumBoxIoU": 1,
+          "maximumScoreError": 0,
+          "taskError": 0,
+          "maximumKeypointConfidenceError": null,
+          "minimumMaskIoU": 1
+        },
+        "directPytorchComparison": true
+      }
+    }
+  ],
+  "CacheKey": "aa5bdee283dbf7d13e404fc42161abdc0c41343f78850264caee9f7598101e37",
+  "EngineSha256": "da82d2379f66b3ecb4066494dd6a7bb858260d5fc57468793790bc735e13d719",
+  "canonicalIdentity": "{\u0022contractSha256\u0022:\u0022e612482086ab270e1d55bf24566ee7f60e5d63a3e0228b4a2982b83da50388a1\u0022,\u0022controls\u0022:[],\u0022environment\u0022:{\u0022architecture\u0022:\u0022X64\u0022,\u0022bridgeAbiVersion\u0022:1,\u0022builderOptimizationLevel\u0022:3,\u0022coreAssemblySha256\u0022:\u0022dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a\u0022,\u0022coreVersion\u0022:\u00224.0.1-dev.20261210.15\u0022,\u0022cudaDriver\u0022:12090,\u0022cudaRuntime\u0022:12090,\u0022cudaVersion\u0022:\u00224.0.1-dev.20261210.15\u0022,\u0022fp16ConvolutionLayers\u0022:[],\u0022fp16LayerSelection\u0022:\u0022none\u0022,\u0022gpu\u0022:{\u0022Major\u0022:8,\u0022Minor\u0022:6,\u0022Name\u0022:\u0022NVIDIA GeForce RTX 3060 Laptop GPU\u0022,\u0022TotalGlobalMemory\u0022:6441926656},\u0022nativeBridgeSha256\u0022:\u00221120a68530705c166278fa51cc8aa2c8022506afae977cdcc872f2f14a5dffd7\u0022,\u0022os\u0022:\u0022Ubuntu 22.04.5 LTS\u0022,\u0022plugins\u0022:[],\u0022precision\u0022:\u0022fp32\u0022,\u0022precisionPolicy\u0022:{\u0022nvidiaTf32Override\u0022:null,\u0022schemaVersion\u0022:1,\u0022tf32Allowed\u0022:false},\u0022tacticSources\u0022:\u0022TensorRT-default\u0022,\u0022tensorRt\u0022:{\u0022apiLine\u0022:\u0022TensorRt10\u0022,\u0022build\u0022:33,\u0022inferLibVersion\u0022:101100,\u0022major\u0022:10,\u0022minor\u0022:11,\u0022onnxParserVersion\u0022:100,\u0022patch\u0022:0},\u0022tf32\u0022:false,\u0022toolsAssemblySha256\u0022:\u0022bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551\u0022,\u0022toolsVersion\u0022:\u00224.0.1-dev.20261210.15\u0022,\u0022workspaceBytes\u0022:536870912},\u0022onnxSha256\u0022:\u00224fb70d7132af5699846b842a04841669333b83c69626d6711dbb100e09bc6968\u0022,\u0022profile\u0022:{\u0022max\u0022:[1,2048,2048,3],\u0022min\u0022:[1,32,32,3],\u0022opt\u0022:[1,640,640,3]},\u0022schemaVersion\u0022:3,\u0022timingCacheInputSha256\u0022:\u0022\u0022}",
+  "hostRunMeanMilliseconds": 116.42425740000003,
+  "hostRunMaximumMilliseconds": 1598.0517,
+  "quantiles": [
+    {
+      "probability": 0.5,
+      "exactMilliseconds": 38.0679,
+      "interval": {
+        "LowerMilliseconds": 36.72272767557238,
+        "UpperMilliseconds": 38.191636782595275,
+        "Rank": 500
+      }
+    },
+    {
+      "probability": 0.9,
+      "exactMilliseconds": 677.4901,
+      "interval": {
+        "LowerMilliseconds": 668.962911207751,
+        "UpperMilliseconds": 695.721427656061,
+        "Rank": 900
+      }
+    },
+    {
+      "probability": 0.95,
+      "exactMilliseconds": 696.536,
+      "interval": {
+        "LowerMilliseconds": 695.721427656061,
+        "UpperMilliseconds": 723.5502847623035,
+        "Rank": 950
+      }
+    },
+    {
+      "probability": 0.99,
+      "exactMilliseconds": 728.9133,
+      "interval": {
+        "LowerMilliseconds": 723.5502847623035,
+        "UpperMilliseconds": 752.4922961527956,
+        "Rank": 990
+      }
+    }
+  ],
+  "histogramBuckets": 512,
+  "managedBytesInRun": 63679716920,
+  "peakLiveOutputBytes": 419435359,
+  "nativeOutputAllocationEvents": 7,
+  "loadedModelFileRemovedBeforeSession": true,
+  "repeatedSummaryExports": 10,
+  "releasedOutputSnapshots": {
+    "num_detections": {
+      "Line": 10,
+      "OwnerId": 1,
+      "InvocationCount": 2082,
+      "NotifyShapeCount": 1041,
+      "ReallocateOutputCount": 1041,
+      "FailureCount": 0,
+      "InFlightCallbackCount": 0,
+      "MaxInFlightCallbackCount": 1,
+      "AttachCount": 1,
+      "DetachCount": 1,
+      "AllocationCount": 1,
+      "ReuseCount": 1040,
+      "ReleaseCount": 1,
+      "LiveAllocationCount": 0,
+      "LiveAllocationBytes": 0,
+      "PeakLiveAllocationBytes": 515,
+      "LastRequestedSize": 0,
+      "LastAlignment": 0,
+      "LastStatus": 0,
+      "IsAttached": false,
+      "LastCallbackSucceeded": true,
+      "LastAllocationSucceeded": true,
+      "LastHadCurrentMemory": false,
+      "LastHadStream": false,
+      "LastCallbackKind": 1,
+      "TensorName": "num_detections",
+      "ShapeDimensions": [
+        1
+      ],
+      "Diagnostic": "Native output allocator detached after CUDA work completed and released all owned allocations.",
+      "NativePointerExposed": false,
+      "RealCallbackRuntime": true,
+      "RuntimeEvidenceKind": "local-tensorrt-output-allocator-runtime"
+    },
+    "boxes": {
+      "Line": 10,
+      "OwnerId": 2,
+      "InvocationCount": 2082,
+      "NotifyShapeCount": 1041,
+      "ReallocateOutputCount": 1041,
+      "FailureCount": 0,
+      "InFlightCallbackCount": 0,
+      "MaxInFlightCallbackCount": 1,
+      "AttachCount": 1,
+      "DetachCount": 1,
+      "AllocationCount": 1,
+      "ReuseCount": 1040,
+      "ReleaseCount": 1,
+      "LiveAllocationCount": 0,
+      "LiveAllocationBytes": 0,
+      "PeakLiveAllocationBytes": 2111,
+      "LastRequestedSize": 0,
+      "LastAlignment": 0,
+      "LastStatus": 0,
+      "IsAttached": false,
+      "LastCallbackSucceeded": true,
+      "LastAllocationSucceeded": true,
+      "LastHadCurrentMemory": false,
+      "LastHadStream": false,
+      "LastCallbackKind": 1,
+      "TensorName": "boxes",
+      "ShapeDimensions": [
+        1,
+        100,
+        4
+      ],
+      "Diagnostic": "Native output allocator detached after CUDA work completed and released all owned allocations.",
+      "NativePointerExposed": false,
+      "RealCallbackRuntime": true,
+      "RuntimeEvidenceKind": "local-tensorrt-output-allocator-runtime"
+    },
+    "scores": {
+      "Line": 10,
+      "OwnerId": 3,
+      "InvocationCount": 2082,
+      "NotifyShapeCount": 1041,
+      "ReallocateOutputCount": 1041,
+      "FailureCount": 0,
+      "InFlightCallbackCount": 0,
+      "MaxInFlightCallbackCount": 1,
+      "AttachCount": 1,
+      "DetachCount": 1,
+      "AllocationCount": 1,
+      "ReuseCount": 1040,
+      "ReleaseCount": 1,
+      "LiveAllocationCount": 0,
+      "LiveAllocationBytes": 0,
+      "PeakLiveAllocationBytes": 911,
+      "LastRequestedSize": 0,
+      "LastAlignment": 0,
+      "LastStatus": 0,
+      "IsAttached": false,
+      "LastCallbackSucceeded": true,
+      "LastAllocationSucceeded": true,
+      "LastHadCurrentMemory": false,
+      "LastHadStream": false,
+      "LastCallbackKind": 1,
+      "TensorName": "scores",
+      "ShapeDimensions": [
+        1,
+        100
+      ],
+      "Diagnostic": "Native output allocator detached after CUDA work completed and released all owned allocations.",
+      "NativePointerExposed": false,
+      "RealCallbackRuntime": true,
+      "RuntimeEvidenceKind": "local-tensorrt-output-allocator-runtime"
+    },
+    "class_ids": {
+      "Line": 10,
+      "OwnerId": 4,
+      "InvocationCount": 2082,
+      "NotifyShapeCount": 1041,
+      "ReallocateOutputCount": 1041,
+      "FailureCount": 0,
+      "InFlightCallbackCount": 0,
+      "MaxInFlightCallbackCount": 1,
+      "AttachCount": 1,
+      "DetachCount": 1,
+      "AllocationCount": 1,
+      "ReuseCount": 1040,
+      "ReleaseCount": 1,
+      "LiveAllocationCount": 0,
+      "LiveAllocationBytes": 0,
+      "PeakLiveAllocationBytes": 911,
+      "LastRequestedSize": 0,
+      "LastAlignment": 0,
+      "LastStatus": 0,
+      "IsAttached": false,
+      "LastCallbackSucceeded": true,
+      "LastAllocationSucceeded": true,
+      "LastHadCurrentMemory": false,
+      "LastHadStream": false,
+      "LastCallbackKind": 1,
+      "TensorName": "class_ids",
+      "ShapeDimensions": [
+        1,
+        100
+      ],
+      "Diagnostic": "Native output allocator detached after CUDA work completed and released all owned allocations.",
+      "NativePointerExposed": false,
+      "RealCallbackRuntime": true,
+      "RuntimeEvidenceKind": "local-tensorrt-output-allocator-runtime"
+    },
+    "masks": {
+      "Line": 10,
+      "OwnerId": 5,
+      "InvocationCount": 2082,
+      "NotifyShapeCount": 1041,
+      "ReallocateOutputCount": 1041,
+      "FailureCount": 0,
+      "InFlightCallbackCount": 0,
+      "MaxInFlightCallbackCount": 1,
+      "AttachCount": 1,
+      "DetachCount": 1,
+      "AllocationCount": 3,
+      "ReuseCount": 1038,
+      "ReleaseCount": 3,
+      "LiveAllocationCount": 0,
+      "LiveAllocationBytes": 0,
+      "PeakLiveAllocationBytes": 460391422,
+      "LastRequestedSize": 0,
+      "LastAlignment": 0,
+      "LastStatus": 0,
+      "IsAttached": false,
+      "LastCallbackSucceeded": true,
+      "LastAllocationSucceeded": true,
+      "LastHadCurrentMemory": false,
+      "LastHadStream": false,
+      "LastCallbackKind": 1,
+      "TensorName": "masks",
+      "ShapeDimensions": [
+        1,
+        100,
+        32,
+        32
+      ],
+      "Diagnostic": "Native output allocator detached after CUDA work completed and released all owned allocations.",
+      "NativePointerExposed": false,
+      "RealCallbackRuntime": true,
+      "RuntimeEvidenceKind": "local-tensorrt-output-allocator-runtime"
+    }
+  },
+  "allocatorCallbacks": {
+    "num_detections": {
+      "Synchronous": 0,
+      "Asynchronous": 1041,
+      "NondefaultAsyncStreams": 1041
+    },
+    "boxes": {
+      "Synchronous": 0,
+      "Asynchronous": 1041,
+      "NondefaultAsyncStreams": 1041
+    },
+    "scores": {
+      "Synchronous": 0,
+      "Asynchronous": 1041,
+      "NondefaultAsyncStreams": 1041
+    },
+    "class_ids": {
+      "Synchronous": 0,
+      "Asynchronous": 1041,
+      "NondefaultAsyncStreams": 1041
+    },
+    "masks": {
+      "Synchronous": 0,
+      "Asynchronous": 1041,
+      "NondefaultAsyncStreams": 1041
+    }
+  },
+  "retainedResultsIndependent": true,
+  "initialWorkingSetBytes": 472604672,
+  "finalWorkingSetBytes": 2709274624,
+  "counterScope": "Native output allocators only; vendor Context/Engine allocations are not included. Host timing covers public Run including readback/materialization; per-stage CUDA events are in the separate explicit-buffer soak.",
+  "failure": null,
+  "releaseGatesPromoted": false
+}

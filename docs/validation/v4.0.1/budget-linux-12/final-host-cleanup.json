@@ -1,0 +1,14 @@
+{
+  "recordedAtUtc": "2026-12-10T04:50:16.5839491+00:00",
+  "archivesAlreadyCleanedAfterExtraction": true,
+  "status": "passed",
+  "schemaVersion": 1,
+  "allNeededManagedPackageInputsNowConsumedAndRemoved": true,
+  "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-linux-12",
+  "owner": "4205a09685184ca5882b509f44e8ebe1",
+  "logicalBytesReclaimedThisStep": 6403218301.0,
+  "userFilesAndOtherTaskContainersUntouched": true,
+  "allStructuredEvidencePreserved": true,
+  "removed": true,
+  "taskRootsRemaining": []
+}

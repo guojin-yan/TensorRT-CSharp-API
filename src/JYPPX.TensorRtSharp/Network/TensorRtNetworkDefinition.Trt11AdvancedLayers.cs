@@ -5,8 +5,8 @@ namespace JYPPX.TensorRtSharp;
 public sealed partial class TensorRtNetworkDefinition
 {
     /// <summary>
-    /// Adds a TensorRT 11 cast layer that converts a tensor to another data type.
-    /// 添加 TensorRT 11 Cast 层，用于把张量转换为另一个数据类型。
+    /// Adds a TensorRT 10 or TensorRT 11 cast layer that converts a tensor to another data type.
+    /// 添加 TensorRT 10 或 TensorRT 11 Cast 层，用于把张量转换为另一个数据类型。
     /// </summary>
     /// <param name="input">Input tensor to cast. / 需要转换的输入张量。</param>
     /// <param name="toType">Destination TensorRT data type. / 目标 TensorRT 数据类型。</param>

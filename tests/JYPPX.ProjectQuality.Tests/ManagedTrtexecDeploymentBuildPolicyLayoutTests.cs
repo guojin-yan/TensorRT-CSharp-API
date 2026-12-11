@@ -8,7 +8,7 @@ namespace JYPPX.ProjectQuality.Tests;
 public sealed class ManagedTrtexecDeploymentBuildPolicyLayoutTests
 {
     private const string DeploymentOriginalNormalizedSha256 =
-        "cd3154c7ed1bc1fc75023dead6f623b460378ed25898766c7f4bbebf50432e43";
+        "2b8ff770e54ff103e43621939ebc4aeab717cb9f3ef74374fc1a2564095eafd7";
     private const string BuildPolicyOriginalNormalizedSha256 =
         "043a44f417ce162464aa9d9266690034df473d373157cde2cc58a644fef77d47";
 

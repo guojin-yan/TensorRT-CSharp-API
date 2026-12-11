@@ -1,0 +1,451 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T10:36:18.2705011+00:00",
+  "candidateVersion": "4.0.1-dev.20261209.8",
+  "status": "wp9-and-documentation-passed-tf32-accuracy-failed",
+  "goalStatus": "active",
+  "productSourceFiles": 940,
+  "productSourceMatchesCandidate": true,
+  "runtimeCodeUnchangedSinceCandidate7": true,
+  "sourceDeltaFromCandidate7": [
+    {
+      "path": "README.md",
+      "sha256": "ef3903c714d610b7717d889d93e0489ed6735976e746132f29796b1dc806d4fc"
+    }
+  ],
+  "verificationChanges": [
+    "One-process official-model offline/cache smoke worker with strict unchanged reference thresholds",
+    "Scoped --tasks option for direct PyTorch raw references; default remains all seven tasks",
+    "Pre-create owned task-local Ultralytics/Matplotlib config roots before upstream imports; post-runtime pure-Python artifact-placement checks passed"
+  ],
+  "packageValidation": {
+    "coreTargetFrameworks": 15,
+    "toolsTargetFramework": "net8.0",
+    "readmesMatchTheirActualCsprojSources": true,
+    "coreEmbedsUpdatedRootReadme": true,
+    "managedPackWarnings": 0,
+    "sourceProjectReferences": false
+  },
+  "documentation": {
+    "status": "passed",
+    "assemblies": 4,
+    "siteFileCount": 2105,
+    "temporarySiteRemoved": true,
+    "acceptanceNotesAddedAfterDocfxBuild": true,
+    "finalLocalLinksChecked": 23
+  },
+  "runtimeSummary": "runtime-summary.json",
+  "corePlatforms": [
+    "Windows",
+    "Linux"
+  ],
+  "officialDetectPlatforms": [
+    "Windows",
+    "Linux"
+  ],
+  "positiveProcessCohorts": 6,
+  "fixturesPerCohort": 9,
+  "pathsPerFixture": [
+    "Host",
+    "Device with borrowed Stream",
+    "padded rows"
+  ],
+  "references": [
+    "ONNX Runtime",
+    "direct pinned .pt"
+  ],
+  "linuxOffline": {
+    "actualOs": "Ubuntu 22.04.5 LTS",
+    "sdk": "8.0.428",
+    "runtime": "8.0.34",
+    "network": "none",
+    "interfaces": [
+      "lo"
+    ],
+    "corePackages": 2,
+    "toolsPackages": 3,
+    "onlyLocalSource": true,
+    "initialPackageCachesAbsent": true,
+    "readOnlyRoot": true,
+    "persistedTaskArtifacts": "E bind mounts",
+    "sameManagedDllsAsWindows": true,
+    "bridgePackageIdHasUbuntu2404Label": true,
+    "notAnUbuntu2404RuntimeClaim": true
+  },
+  "cacheRecovery": {
+    "readOnlyDiagnostics": 4,
+    "bothPlatformsCorruptReadWriteRebuild": "passed",
+    "retiredDirectoriesAfterRebuild": 0
+  },
+  "dependencyFaults": {
+    "status": "passed",
+    "codes": [
+      "NativeBridgeUnavailable",
+      "BridgeAbiMismatch",
+      "VendorRuntimeUnavailable"
+    ],
+    "copiedNegativeDeployments": true,
+    "separateFromPackageReferencePositiveProof": true
+  },
+  "tf32": {
+    "status": "failed-accuracy",
+    "task": "detect",
+    "failingFixture": "detect.01.opt.json",
+    "maximumScoreAbsoluteError": 0.002459287643432617,
+    "limit": 0.001,
+    "minimumBoxIoU": 0.9990982986748247,
+    "inspectorTf32TacticLayers": 71,
+    "independentCacheKey": true,
+    "allNineFixturesCompleted": false,
+    "defaultFp32DisablesTf32": true,
+    "noThresholdRelaxation": true,
+    "nextAction": "Resolve exposed Tf32 opt-in qualification/support boundary; do not declare it accepted"
+  },
+  "nativeWarnings": {
+    "windows": [
+      {
+        "code": "C4100",
+        "lines": 5
+      },
+      {
+        "code": "C4244",
+        "lines": 9
+      },
+      {
+        "code": "C4702",
+        "lines": 18
+      },
+      {
+        "code": "C4996",
+        "lines": 6
+      }
+    ],
+    "linuxCount": 375
+  },
+  "scopeBoundaries": [
+    "Full seven-task FP32/mixed-FP16 GPU evidence remains scoped to candidate .5",
+    "Full ProjectQuality remains scoped to .6; focused .7 cache package tests were not relabeled as .8",
+    "The .8 offline run is actual Ubuntu 22.04.5, with a clearly identified local development Bridge ID",
+    "Post-runtime Python changes affect config placement only and did not regenerate raw references or rerun GPU accuracy",
+    "Second physical GPU remains pending per explicit user reply; owner license review and official publication remain outstanding"
+  ],
+  "cleanup": {
+    "temporaryRootRemoved": true,
+    "temporaryParentRemoved": true,
+    "taskContainers": 0,
+    "repositoryBinObjDirectories": 0,
+    "auditedLinksRemoved": 182,
+    "generatedRootConfigRemoved": true,
+    "helperTemporaryRootRemoved": true,
+    "logicalByteCountIsNotPhysicalRecovery": true,
+    "deletedLogicalBytes": 15378868677.0,
+    "protectedCopies": 6,
+    "gitEntriesMatchStart": true,
+    "gitDiffCheckExit": 0
+  },
+  "protectedUserCopies": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-004-onnx-build-and-run - 副本.md",
+      "sha256": "39eb1417296e10d1a365d446f64657fb0eef486648e394fc8620ec2f49371915",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-005-refitted-plan - 副本.md",
+      "sha256": "c124c4dbdd66c62695ed896a229e1cb5d65e055a7f48b55a9e02ac97f9d0ce5d",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-006-cuda-runtime-compilation - 副本.md",
+      "sha256": "e4a12a0992370570db00b558dd65a2bde837a0c51db6c98cc695f25d6a0cf877",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-007-cuda-multistream - 副本.md",
+      "sha256": "5e3ed9f93fea3e241eb1c7b364e635efc197983c7ce1e315538a240785899fa3",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-008-callback-lifecycle - 副本.md",
+      "sha256": "927cd3f776ccba00d2840d245da43ec16e537b22fd5aa9effc85f597659ab4ac",
+      "unchanged": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\articles\\zh-cn\\02-samples\\smp-009-resnet18-classification - 副本.md",
+      "sha256": "4ac7484bcbb5e0bce9eeac25a16c81c1b8cb3c1287569e149e8c6f08ae17da68",
+      "unchanged": true
+    }
+  ],
+  "formalGatesPending": 24,
+  "canCreateReleaseTag": false,
+  "officialPackagesPublished": false,
+  "evidence": [
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/candidate-build.json",
+      "sha256": "7c7e514aed8bf45ffff4e5a56473d288841150a67822bee80ce0fa245fc81dfc"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/candidate-source-and-host-audit.json",
+      "sha256": "4e5bc6fb1c15b0d898b3f6a64d70360aeca144f7d9bcdb6c2d33eeca22abef98"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/completed-assets-cleanup-audit.json",
+      "sha256": "e92f6cdd8954b52c7c240231456b06d9055d47db6dc139278bc1f26327a5bbd1"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/completed-assets-cleanup-result.json",
+      "sha256": "f6b4d49be1806178599e5ac56d84cca608a695d35c71d1b349598fa5713eef9c"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/completed-build-cleanup-audit.json",
+      "sha256": "6a72c2e55b9bb215008613eeea116f3c0a1ac9477ca741dbdb7de2ec43c2ddd8"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/completed-build-cleanup-result.json",
+      "sha256": "286051e51cbeb8f1df05f0790222a50c99812372889c084351cabe2be995ca4a"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/completed-windows-cleanup-audit.json",
+      "sha256": "57c5e69c0e1fadac62c9c1c69a7c829bd03763deebbea5ca45f2b5c225d8c5b2"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/direct-pytorch-reference.json",
+      "sha256": "5d36482f374868419c79a00598708669b66b08005ae491307b67bd70fd1d6993"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/docfx-build.json",
+      "sha256": "5576755b6f7d79015e576a80195de43c6d4993b25bbcab0f5d08dcbd5b7ab066"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/docfx-metadata.json",
+      "sha256": "fe539d4175bfe013320e176030618e86d15a53b063b8720a2dea5b74c7bff1e5"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/documentation-and-cleanup.json",
+      "sha256": "e9b7810cffcdbbf76d95283e87ddaa4635554213858c7df88cc03eae121c80c1"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/embedded-readme-and-frameworks.json",
+      "sha256": "eb3b362830e143005e7ba171d26e2896c3f86b2b98ba8ced5b734868801006f5"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/final-cleanup-and-git-recheck.json",
+      "sha256": "1786422a96c489938dcc923c992b40d00c99f22648f84d463917cc084ccfc226"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/final-cleanup-audit.json",
+      "sha256": "bb43243f340f8f3fd71e3b112253b7092f3df713eb4ce2e6c06d46a759dcbce8"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/final-cleanup-pre-delete-recheck.json",
+      "sha256": "5d975af1fed85996be34d2dafe1a83160c3000d4ced36685e40168c5f51ebd27"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/final-documentation-link-check.json",
+      "sha256": "6e59d07c45fa2d92492b02e93dec9ef0992c6a9baad99f7841a33efd219beeb3"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/final-link-target-audit.json",
+      "sha256": "d306703115fc5b341713ccb09a414e76e73696f4745a1fa63dd142e1142ecca4"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/generated-config-cleanup-audit.json",
+      "sha256": "14dfa5db6317706bb66b80df7dbf85b423d7d70238cc7f7a7d3e9ea27d1e514d"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/generated-config-cleanup-result.json",
+      "sha256": "ee482634ed96f74c81ff391d1581a2a1e751a2da84cf4b3d10f4df90b2b267c8"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/helper-config-cleanup-audit.json",
+      "sha256": "dbdd94ee668ffe9530d82fcb1ac82aa81cbc8edc86a94a1a3680f41e3e01be46"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/helper-config-containment.json",
+      "sha256": "2d0e9fb0fd119fbb7a63d3ad9219313a55e073eea9636b59dcef30145c8cdec9"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/historical-candidate5-index.json",
+      "sha256": "0e34f50e9000910037bcf9027a5b2f957e01902d24d13d4ce8f79b96e6ea050d"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-build-assets.json",
+      "sha256": "4a3f28c893812c24bded6aa456cfb35b9e4df1235a7ce79b1f579bdf6013adc3"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-compiler-package-sha256.txt",
+      "sha256": "357938c7861d32c67457a7ea60025bc0465d7af3b6c7ab0dfb91ea91bf795aca"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-consumer-isolation.json",
+      "sha256": "6488344d5d383c351e58bd390eda2b76e729d7f168ff0fbcfc8d4b03e910d0dc"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-core-diagnostic-probe.json",
+      "sha256": "531baa4ec0a249250b2439a53be1bc9713c22e32a2066f3bad27a6b80eeae96f"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-core-numeric.json",
+      "sha256": "562c6d8007c27fc4b5fd64acec786005f223c802e3a73cdf803b9d3053b32b62"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-detect-fp32-cold.json",
+      "sha256": "889e6ed29323b751f3b81dbd9e25299fa6e20d4663171b1e4dcf3393b68791d7"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-detect-fp32-corrupt-readonly.json",
+      "sha256": "45c7bc4721af190b47c1c9a285aff81bf07b86a16ed93ccb5eb2db79cd1f73e0"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-detect-fp32-fingerprint-readonly.json",
+      "sha256": "e27ab71c7351d56498565b4d0f53540ccb5827187b7ddc992c4b1b082420f6d6"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-detect-fp32-hit.json",
+      "sha256": "bac9905a3ee5bf73ebf682a0e0f4daa02c56a035e9debd9f2c45f646f65a9114"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-detect-fp32-repair.json",
+      "sha256": "d52a9e547a3b5f2dba588c92184ff474f14e561df0d5939df8e202fe0f518dbb"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-diagnostic-abi-mismatch.json",
+      "sha256": "bc2ad73070b0d95e6487915e0316d7f56c8ac9f121adca7a8949d92d6bdf8f69"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-diagnostic-missing-bridge.json",
+      "sha256": "59e893162744fa19c3184713afc76dce0813b51b06fff7340511a5aa0f198a79"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-diagnostic-missing-vendor.json",
+      "sha256": "2d21b997a9687c7a9891886943ab4dc94a3d08291144ec76ba57e671c42e0161"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-native-build.json",
+      "sha256": "8efd1b6626c564ea84f40abb4ab43f1e9113e397a14a1cb463cd0dfa9f08b0e0"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-native-configure-first-failure.txt",
+      "sha256": "88a409784878b844cf2b25a3e23e5ad8c6303dc5ff60f304892ad59ae3f0724d"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-native-configure-second-failure.txt",
+      "sha256": "45d9aa697be79dfc1442b66a7d865cce9e109b1df5bca31f4b309dfb56585956"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-native-configure-third-failure.txt",
+      "sha256": "976604aa638e5625d20752e8104bf048acf733159315495d2f67a1910c6e2c93"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-negative-diagnostics-summary.json",
+      "sha256": "0fe4d0697d4237151c2372cf1f84968cadf399634e5627a4c21fab97f83e7810"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-negative-fixtures.json",
+      "sha256": "54819cf55113fcf1641f1a064a0d14efb31dac9f283d2e5300d8c2af0c716c7d"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-offline-container-attestation.json",
+      "sha256": "973c1886a061fbef86896aec5305b604606f71e36e23f31dba003bd4bf44bcb8"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-sdk.json",
+      "sha256": "6939e2d5fd94d2e2146d2f7336ea33eb733e0a4e9e5fda1ecb13a13ce8fbf51a"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-vendor-download.json",
+      "sha256": "7286fbded7def786ceb2a5bc3420f0defe66079d41bb32f352d5fa3d812dbe2a"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/official-assets.json",
+      "sha256": "55e3ac7b53bd10c89173975e98ddca30a25c4fdf51f34c6fc3986b3d6d8b89dc"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/README.md",
+      "sha256": "a746e805f3c45fbfa384d4a09ff607b55eb73d5b606654254944479c7219dcd3"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/runtime-summary.json",
+      "sha256": "dd9b2dc8c7214396d249122778cf944e38dc0d1ea0f1a0558334f955ebc89926"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/start-and-machine-gates.json",
+      "sha256": "d941779fabc68d815078a1367edc506125bb447fc0778ca61404e187854a9fec"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/temporary-parent-removal-audit.json",
+      "sha256": "adfdffd79a83b0e04e8e11c376c260f26f39c5b8f977b5707b4986f00eaea354"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/tf32-qualification-failure.json",
+      "sha256": "e31d3237a67de854a3347b89b873b7d3de594863fae52b565b7a18351972d544"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/windows-consumer-isolation.json",
+      "sha256": "abb9819233f9a409b4a1a0ab3c7d3a12e909cf9a383d4757ed1fa1ffd6a3d092"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/windows-core-diagnostic-probe.json",
+      "sha256": "d4275c48dd0f3e4a46120c2279af07c2457f11505c283ebe13479e5aa1c1ff22"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/windows-core-numeric.json",
+      "sha256": "4263836b9b2a6e6e56427f418a8c25386d1aa9049f2c885b36bd2474f3574fea"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/windows-corrupt-readonly.json",
+      "sha256": "1828d2308ce8c9366bc5b26ed30dc190244b5e48a5bec050f1344e2666ae3c6a"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/windows-corruption-fixture.json",
+      "sha256": "a5206e011b7023dc16d91fd011becaf9c98da49833e401efe22194fdcfe6ba8c"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/windows-detect-fp32-cold.json",
+      "sha256": "047d62b0bb43e00cb1b60fa86533d3dabd23becbf443af5ca1393c3034951e09"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/windows-detect-fp32-hit.json",
+      "sha256": "4d240985f8d6e83e618a5142ee5bf0e7ee1f9ac0ae883fb5f89ac1d7f908861b"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/windows-detect-tf32-cold.json",
+      "sha256": "5d9c3da10056a1dfdf96a9064b7f924d02a7c69dfd2f99d9895edb3c1b2f3e59"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/windows-fingerprint-readonly.json",
+      "sha256": "b17d43d05e447172c25af5e6ddbf38e96c439d7b4632497e0d46282e568a788b"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/windows-repair.json",
+      "sha256": "f7da552f2cfc461e5c2a559b069b2ecd98852b702d4be9dfbc0be35cd1a4a051"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/export/detect.contract.json",
+      "sha256": "a69387ff9af1d3341505d71636e5d9ddfb56e0266449fa1a697c0332bd131df0"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/export/detect.json",
+      "sha256": "98ee74cbf5999cc8d711f0c89896857ad6ff5739b9a4bfb9461b9970b2cb7f61"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/export/environment.json",
+      "sha256": "38583b15e952139ab6444220e4ebfd5974580e7e912908e9ce34f0c4f1765359"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/extended-reference/detect.contract.json",
+      "sha256": "a69387ff9af1d3341505d71636e5d9ddfb56e0266449fa1a697c0332bd131df0"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/extended-reference/detect.json",
+      "sha256": "0b559f255177b4b32ebf8328ae6084cf1a9d3618720020efdae40a81453e7368"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/profile-reference/detect.contract.json",
+      "sha256": "a69387ff9af1d3341505d71636e5d9ddfb56e0266449fa1a697c0332bd131df0"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/profile-reference/detect.json",
+      "sha256": "2522f0d93ffc22ae35848fc99ace4973ec71506aa5c11b8164d75c610734fc52"
+    }
+  ]
+}

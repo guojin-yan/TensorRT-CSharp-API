@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "candidateVersion": "4.0.1-dev.20261209.10",
+  "status": "passed",
+  "originalBridgeSha256": "32d4f6390d41c3c10b250ccc03dd5360e9ac10e04010ee10d7e193ac054bd4b2",
+  "cases": [
+    {
+      "case": "missing-bridge",
+      "status": "passed",
+      "code": "NativeBridgeUnavailable",
+      "stage": "BridgeLoad",
+      "report": "linux-diagnostic-missing-bridge.json",
+      "sha256": "c10c244bd06029476f1448fb40e8c362d8d40ea1d5120ec38c40f47d2b3625cc",
+      "copiedNegativeDeployment": true,
+      "isPackageConsumptionProof": false
+    },
+    {
+      "case": "abi-mismatch",
+      "status": "passed",
+      "code": "BridgeAbiMismatch",
+      "stage": "BridgeAbiCompatibility",
+      "report": "linux-diagnostic-abi-mismatch.json",
+      "sha256": "b20de2b3224c365fa736e5b7fc8df043e50d658c23370317d095d49aa3c19890",
+      "copiedNegativeDeployment": true,
+      "isPackageConsumptionProof": false
+    },
+    {
+      "case": "missing-vendor",
+      "status": "passed",
+      "code": "VendorRuntimeUnavailable",
+      "stage": "BridgeLoad",
+      "report": "linux-diagnostic-missing-vendor.json",
+      "sha256": "ce8821366e918bcde4a3350affe307f5291711cfbafaf69ce4facb7577cc3170",
+      "copiedNegativeDeployment": true,
+      "isPackageConsumptionProof": false
+    }
+  ],
+  "allNetwork": "none",
+  "readOnlyRoots": true,
+  "runtimeSdkOnlyMounted": true,
+  "vendorRuntimeMounted": false,
+  "allTaskContainersRemoved": true,
+  "releaseGatesPromoted": false
+}

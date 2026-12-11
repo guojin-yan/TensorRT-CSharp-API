@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T10:11:58.2497657+00:00",
+  "paths": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\downloads",
+      "removed": true,
+      "logicalBytes": 3384562896.0
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\apt",
+      "removed": true,
+      "logicalBytes": 149891548.0
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\linux\\vendor\\tensorrt_libs\\libnvinfer_builder_resource_win.so.10.11.0",
+      "removed": true,
+      "logicalBytes": 1791133216.0
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\venv",
+      "removed": true,
+      "logicalBytes": 1791542823.0
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\profile",
+      "removed": true,
+      "logicalBytes": 35310491.0
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\extended",
+      "removed": true,
+      "logicalBytes": 11990164.0
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\assets\\models",
+      "removed": true,
+      "logicalBytes": 5544453.0
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\assets\\upstream",
+      "removed": true,
+      "logicalBytes": 4308864.0
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\assets\\ultralytics-8.4.120-py3-none-any.whl",
+      "removed": true,
+      "logicalBytes": 1424205.0
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\assets\\onnx\\detect.native.onnx",
+      "removed": true,
+      "logicalBytes": 9903054.0
+    }
+  ],
+  "allRemoved": true,
+  "protectedUserCopiesUnchanged": true
+}

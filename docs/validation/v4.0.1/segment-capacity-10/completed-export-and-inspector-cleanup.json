@@ -1,0 +1,33 @@
+{
+  "schemaVersion": 1,
+  "reason": "Official model/native base graph/images and C#Inspector build completed; GPU capacity variants and compressed references retained",
+  "allRemoved": true,
+  "targets": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-segment-capacity-10\\onnx",
+      "files": 2,
+      "logicalBytes": 22371607.0,
+      "removed": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-segment-capacity-10\\models",
+      "files": 1,
+      "logicalBytes": 6719965.0,
+      "removed": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-segment-capacity-10\\upstream",
+      "files": 2,
+      "logicalBytes": 187846.0,
+      "removed": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-segment-capacity-10\\inspector",
+      "files": 53,
+      "logicalBytes": 27400377.0,
+      "removed": true
+    }
+  ],
+  "logicalBytes": 56679795.0,
+  "referenceAndSourceHashesPreserved": true
+}

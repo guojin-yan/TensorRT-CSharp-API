@@ -1,0 +1,40 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "Compiled net8 Core/CUDA/Shared/Tools XML and local DocFX site",
+  "assemblies": [
+    {
+      "name": "JYPPX.Shared",
+      "directory": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\documentation-assemblies\\bin\\JYPPX.Shared\\release_net8.0",
+      "dllSha256": "a903614e5cccd9560ec0225c9097b48b76dd7fedd0298f2d1f6c1bc003bc922d",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4",
+      "documentedMembers": 95
+    },
+    {
+      "name": "JYPPX.CudaSharp",
+      "directory": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\documentation-assemblies\\bin\\JYPPX.CudaSharp\\release_net8.0",
+      "dllSha256": "e05a4376d828f6c61e65d8dc0aa380a6e2cfe1824ce8571ef6b2466600f471ab",
+      "xmlSha256": "b652b9665f4384ded891dc9ed54bfcbd7ed691122d778fa958392d7a045b683f",
+      "documentedMembers": 1591
+    },
+    {
+      "name": "JYPPX.TensorRtSharp",
+      "directory": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\documentation-assemblies\\bin\\JYPPX.TensorRtSharp\\release_net8.0",
+      "dllSha256": "736299d89cb452f866283ed424d7ddb600528e930c06f954d5eccbbbdcccb0c6",
+      "xmlSha256": "7a79056dc9135b1be13346e92a2f8480d709ba226e2be516f5901ad320a8989a",
+      "documentedMembers": 5187
+    },
+    {
+      "name": "JYPPX.TensorRtSharp.Tools",
+      "directory": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\documentation-assemblies\\bin\\JYPPX.TensorRtSharp.Tools\\release",
+      "dllSha256": "1bd69064d2cacd553f1a33e76f71a12c622ff8d41885db006e9ed617908e0a5a",
+      "xmlSha256": "cbaae724ef66bd0a4f4de45fc6a7d7c82a03c6d7ccf169c7d48ab9f1a3aeffb1",
+      "documentedMembers": 913
+    }
+  ],
+  "published": false,
+  "releaseGatesPromoted": false,
+  "siteFileCount": 2105,
+  "temporaryDirectoryRemoved": true,
+  "recordedAtUtc": "2026-12-09T09:50:16.1153517+00:00"
+}

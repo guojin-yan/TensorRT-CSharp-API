@@ -1,0 +1,32 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <IncludeBuildOutput>false</IncludeBuildOutput>
+    <IsPackable>true</IsPackable>
+    <PackageId>JYPPX.TensorRT.CSharp.API.Tools</PackageId>
+    <Title>JYPPX.TensorRT.CSharp.API.Tools</Title>
+    <Description>Optional ONNX build/cache tools and full-graph YOLO26 sessions for the TensorRT/CUDA core library.</Description>
+    <PackageReadmeFile>README.md</PackageReadmeFile>
+    <IncludeSymbols>true</IncludeSymbols>
+    <SymbolPackageFormat>snupkg</SymbolPackageFormat>
+    <NoWarn>$(NoWarn);NU5128</NoWarn>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="JYPPX.TensorRT.CSharp.API" Version="[$(Version)]" />
+    <ProjectReference Include="../../src/JYPPX.TensorRtSharp.Tools/JYPPX.TensorRtSharp.Tools.csproj"
+                      ReferenceOutputAssembly="false" PrivateAssets="all" />
+    <None Include="README.md" Pack="true" PackagePath="/" />
+  </ItemGroup>
+  <Target Name="CollectToolsPackageAssembly" BeforeTargets="_GetPackageFiles">
+    <MSBuild Projects="../../src/JYPPX.TensorRtSharp.Tools/JYPPX.TensorRtSharp.Tools.csproj"
+             Targets="Build;GetTargetPath" Properties="Configuration=$(Configuration)">
+      <Output TaskParameter="TargetOutputs" ItemName="_ToolsPackageOutput" />
+    </MSBuild>
+    <ItemGroup>
+      <_ToolsPackageAssembly Include="@(_ToolsPackageOutput->Distinct())" Condition="'%(_ToolsPackageOutput.Extension)' == '.dll'" />
+      <None Include="@(_ToolsPackageAssembly)" Pack="true" PackagePath="lib/net8.0/" />
+      <None Include="@(_ToolsPackageAssembly->'%(RootDir)%(Directory)%(Filename).xml')" Pack="true" PackagePath="lib/net8.0/" />
+      <None Include="@(_ToolsPackageAssembly->'%(RootDir)%(Directory)%(Filename).pdb')" Pack="true" PackagePath="lib/net8.0/" />
+    </ItemGroup>
+  </Target>
+</Project>

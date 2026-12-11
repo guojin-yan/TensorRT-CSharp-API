@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T09:05:43.4620778+00:00",
+  "version": "4.0.1-dev.20261209.7",
+  "sourceFiles": 940,
+  "productSourceMatchesSnapshot": true,
+  "hostFiles": [
+    {
+      "path": "CacheInitializationFixture.cs",
+      "sha256": "4a48b3c1d5831bc067209718fab9a1acf085ee447795d0bf70fee970187099aa"
+    },
+    {
+      "path": "CacheInitializationOrderChecks.cs",
+      "sha256": "a00d83741e8ed5185c3eab53a4ccd4cba13e61197fafca527dbc8c9009e86dfa"
+    },
+    {
+      "path": "CacheMatrix.cs",
+      "sha256": "4b3af50add7e668b6ef609af9aedf3e86a69a69ff25e1f0033c05d464b5572b4"
+    },
+    {
+      "path": "ClassificationPrecisionSweep.cs",
+      "sha256": "fedda1ff98e99de0527d2e06211796d7bcd782aded600acead294ca53191c970"
+    },
+    {
+      "path": "PerformanceMatrix.cs",
+      "sha256": "d1afc1006b49edbbc95d657d087e129c6837993d978ce8aea9317652938906ad"
+    },
+    {
+      "path": "Program.cs",
+      "sha256": "bda1cae0c4e4e11f256dfcc956f57cda741a8e2c1c4a0f55e2b4958cb69f9076"
+    },
+    {
+      "path": "PublicSessionSoak.cs",
+      "sha256": "0a49f51824a22803cea16b81950fef960757d42704b00ebb5ef140a932819e60"
+    },
+    {
+      "path": "RuntimeChecks.cs",
+      "sha256": "1f8eda544c7f798984c773a96e334b23ca3b3dd9dc4107ca38617ca7f8bc1eca"
+    },
+    {
+      "path": "RuntimeSoak.cs",
+      "sha256": "0c32f3b45a0120aadd3fc45147989355e63df10bb565286271117cdc835c7542"
+    },
+    {
+      "path": "SessionLifecycleChecks.cs",
+      "sha256": "04b4516c92bc8899391ade8624a1ddcc88cc5931eb0192c11181d3c9a2c4187a"
+    },
+    {
+      "path": "TaskPrecisionSweep.cs",
+      "sha256": "0c48e49f5b4cdcf76963c3d4d74851f62a5c5fbb60180b9d1de8c74197daee97"
+    }
+  ],
+  "nativeBridgeSha256": "9d11c7a9a50293c037fda973c4443dac506c63709395d1e78ab4c22a43802891",
+  "windowsStaticProjectSha256": "91f203d39d285cd4c52a7796e54d024ba6d88b5fe7a8de2710ab5cf16760c0aa",
+  "linuxStaticProjectSha256": "08515d4b719c2c8dd07a09e070b08a91fc8810032259c0fc1892eda0c423ae10",
+  "windowsStaticProjectReferences": 0,
+  "corePackWarnings": 0,
+  "toolsPackWarnings": 0,
+  "nativeWarningFamilies": [
+    {
+      "code": "C4100",
+      "lines": 5
+    },
+    {
+      "code": "C4244",
+      "lines": 9
+    },
+    {
+      "code": "C4702",
+      "lines": 18
+    },
+    {
+      "code": "C4996",
+      "lines": 6
+    }
+  ],
+  "releaseGatesPromoted": false
+}

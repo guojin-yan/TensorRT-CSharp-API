@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:39:24.3750113+00:00",
+  "scope": "Final benchmark host compiled from smoke sources against exact DLLs previously restored through isolated .5 PackageReferences; only test-host executable replaced",
+  "noProductAssemblyRecompiled": true,
+  "noPackageConsumerClaimForThisHostBuild": true,
+  "reason": "All disposable feeds and caches had already been removed; compile test code against retained audited consumer outputs",
+  "windowsHostSha256": "dce2d2558ff9b23abcdf4dd483df34a5feead0b5feee3562cb41cf3890b273d8",
+  "linuxHostSha256": "442e6b936554bd736cdb96b9198cc260926010febfa3d05f0e3b5a9ed743a43c",
+  "sourceFiles": [
+    {
+      "file": "CacheMatrix.cs",
+      "sha256": "4b3af50add7e668b6ef609af9aedf3e86a69a69ff25e1f0033c05d464b5572b4"
+    },
+    {
+      "file": "ClassificationPrecisionSweep.cs",
+      "sha256": "fedda1ff98e99de0527d2e06211796d7bcd782aded600acead294ca53191c970"
+    },
+    {
+      "file": "PerformanceMatrix.cs",
+      "sha256": "d1afc1006b49edbbc95d657d087e129c6837993d978ce8aea9317652938906ad"
+    },
+    {
+      "file": "Program.cs",
+      "sha256": "f13845c5bbc77b624eba78242d761cce5f464e74e840a1e5968f419b904d5693"
+    },
+    {
+      "file": "PublicSessionSoak.cs",
+      "sha256": "0a49f51824a22803cea16b81950fef960757d42704b00ebb5ef140a932819e60"
+    },
+    {
+      "file": "RuntimeChecks.cs",
+      "sha256": "1f8eda544c7f798984c773a96e334b23ca3b3dd9dc4107ca38617ca7f8bc1eca"
+    },
+    {
+      "file": "RuntimeSoak.cs",
+      "sha256": "0c32f3b45a0120aadd3fc45147989355e63df10bb565286271117cdc835c7542"
+    },
+    {
+      "file": "SessionLifecycleChecks.cs",
+      "sha256": "04b4516c92bc8899391ade8624a1ddcc88cc5931eb0192c11181d3c9a2c4187a"
+    },
+    {
+      "file": "TaskPrecisionSweep.cs",
+      "sha256": "0c48e49f5b4cdcf76963c3d4d74851f62a5c5fbb60180b9d1de8c74197daee97"
+    }
+  ],
+  "releaseGatesPromoted": false
+}

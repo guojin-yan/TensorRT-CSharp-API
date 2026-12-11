@@ -1,0 +1,101 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "version": "4.0.1-dev.20261209.5",
+  "recordedAtUtc": "2026-12-09T06:30:44.3574393+00:00",
+  "scope": "PackageReference YoloVision actual OpenCV file decode to UInt8 Tools path; seven tasks",
+  "tasks": [
+    {
+      "task": "detect",
+      "status": "passed",
+      "imageFormat": "binary PPM RGB lossless",
+      "sourcePixelsSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "fileSha256": "4ec317d617a5a11a14107d038bf99d5dd97e61f134241731c0860f28025385c6",
+      "outputJsonSha256": "000f497323f4d9d73b89c2e35654f2daca74701c97dd43b9f0501e0498c41d74",
+      "svgSha256": "11b0df0a90f236b609b126cc295b05ab584cf4bb301b8c1ed789c91ca69976aa",
+      "sameToolsPayloadAsRawInput": true,
+      "cacheHit": true,
+      "hostModelSemantics": false,
+      "additionalNms": false
+    },
+    {
+      "task": "classify",
+      "status": "passed",
+      "imageFormat": "binary PPM RGB lossless",
+      "sourcePixelsSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "fileSha256": "4ec317d617a5a11a14107d038bf99d5dd97e61f134241731c0860f28025385c6",
+      "outputJsonSha256": "153dff4558d8f448f4987947275bd9be5ce37692d8409161a0b9c0ac1e47fc42",
+      "svgSha256": "e61c0a09c9ec4430f6ba513335a0cb7dabfbf128165ef94cdd52ee8fc854a27a",
+      "sameToolsPayloadAsRawInput": true,
+      "cacheHit": true,
+      "hostModelSemantics": false,
+      "additionalNms": false
+    },
+    {
+      "task": "semantic",
+      "status": "passed",
+      "imageFormat": "binary PPM RGB lossless",
+      "sourcePixelsSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "fileSha256": "4ec317d617a5a11a14107d038bf99d5dd97e61f134241731c0860f28025385c6",
+      "outputJsonSha256": "86e5d0b79a2a815f6e0bd8d3f1e06d9282032b72ee31069483c5848f97452a79",
+      "svgSha256": "a9758e492da6024bc1bf09900f98ba0d381762ef0cbe74df2ab35e388a5a7f10",
+      "sameToolsPayloadAsRawInput": true,
+      "cacheHit": true,
+      "hostModelSemantics": false,
+      "additionalNms": false
+    },
+    {
+      "task": "depth",
+      "status": "passed",
+      "imageFormat": "binary PPM RGB lossless",
+      "sourcePixelsSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "fileSha256": "4ec317d617a5a11a14107d038bf99d5dd97e61f134241731c0860f28025385c6",
+      "outputJsonSha256": "fa6ece522afccd9fce86784c39eaa1d788bad63d9a34a55ef6a3bc03a56ca73a",
+      "svgSha256": "50fb8fc78c2e72ca43454f83a223f926591cd07a3f8923fa1a8386d5e15e9520",
+      "sameToolsPayloadAsRawInput": true,
+      "cacheHit": true,
+      "hostModelSemantics": false,
+      "additionalNms": false
+    },
+    {
+      "task": "pose",
+      "status": "passed",
+      "imageFormat": "binary PPM RGB lossless",
+      "sourcePixelsSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "fileSha256": "4ec317d617a5a11a14107d038bf99d5dd97e61f134241731c0860f28025385c6",
+      "outputJsonSha256": "b33122a80d6987ac19ed32616e8b7b6e561a7bd45d79687ca3389693c1a8e315",
+      "svgSha256": "c11efe4c32b187c335a55d5e182ed06afad96b4506171843351880ac99e598b3",
+      "sameToolsPayloadAsRawInput": true,
+      "cacheHit": true,
+      "hostModelSemantics": false,
+      "additionalNms": false
+    },
+    {
+      "task": "obb",
+      "status": "passed",
+      "imageFormat": "binary PPM RGB lossless",
+      "sourcePixelsSha256": "6a959800780f2d5d8c45dffb0a67c66fb491b57881682694650535010bee8989",
+      "fileSha256": "6f10d49cd40e14d554d0aee385adfd99e15b526ecc5a68c4acaa93f820aed5c5",
+      "outputJsonSha256": "b42e4acd20d633e8fb52ac35b4939b5f90f4bb31fe44621d242b7d39b5f29f9f",
+      "svgSha256": "42c31a1ba69e6cda98bd2a950065e7dbb8d718a85639cf2182b68f0b8eceef35",
+      "sameToolsPayloadAsRawInput": true,
+      "cacheHit": true,
+      "hostModelSemantics": false,
+      "additionalNms": false
+    },
+    {
+      "task": "segment",
+      "status": "passed",
+      "imageFormat": "binary PPM RGB lossless",
+      "sourcePixelsSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "fileSha256": "4ec317d617a5a11a14107d038bf99d5dd97e61f134241731c0860f28025385c6",
+      "outputJsonSha256": "643e4c9ad3bc49a9160e7e9bde37e9b0ee8f1795410d1d9b7e086cbc45a7e572",
+      "svgSha256": "3bd6bb5f1bbefaf1552453275b99f1ea928eb33d80dd9e531b110020eda5badc",
+      "sameToolsPayloadAsRawInput": true,
+      "cacheHit": true,
+      "hostModelSemantics": false,
+      "additionalNms": false
+    }
+  ],
+  "releaseGatesPromoted": false
+}

@@ -1,0 +1,37 @@
+-- The C compiler identification is unknown
+-- The CXX compiler identification is unknown
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - failed
+-- Check for working C compiler: /work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcc-11
+-- Check for working C compiler: /work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcc-11 - broken
+CMake Error at /work/linux/cmake/share/cmake-3.31/Modules/CMakeTestCCompiler.cmake:67 (message):
+  The C compiler
+
+    "/work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcc-11"
+
+  is not able to compile a simple test program.
+
+  It fails with the following output:
+
+    Change Dir: '/work/linux/native/CMakeFiles/CMakeScratch/TryCompile-18MiNf'
+    
+    Run Build Command(s): /work/linux/cmake/bin/cmake -E env VERBOSE=1 /work/linux/toolchain/usr/bin/make -f Makefile cmTC_f180b/fast
+    /work/linux/toolchain/usr/bin/make  -f CMakeFiles/cmTC_f180b.dir/build.make CMakeFiles/cmTC_f180b.dir/build
+    make[1]: Entering directory '/work/linux/native/CMakeFiles/CMakeScratch/TryCompile-18MiNf'
+    Building C object CMakeFiles/cmTC_f180b.dir/testCCompiler.c.o
+    /work/linux/toolchain/usr/bin/x86_64-linux-gnu-gcc-11   --sysroot=/work/linux/toolchain -B/work/linux/toolchain/usr/bin/ -B/work/linux/toolchain/usr/lib/gcc/x86_64-linux-gnu/11/  -o CMakeFiles/cmTC_f180b.dir/testCCompiler.c.o -c /work/linux/native/CMakeFiles/CMakeScratch/TryCompile-18MiNf/testCCompiler.c
+    /work/linux/toolchain/usr/bin/x86_64-linux-gnu-as: error while loading shared libraries: libopcodes-2.38-system.so: cannot open shared object file: No such file or directory
+    make[1]: *** [CMakeFiles/cmTC_f180b.dir/build.make:81: CMakeFiles/cmTC_f180b.dir/testCCompiler.c.o] Error 1
+    make[1]: Leaving directory '/work/linux/native/CMakeFiles/CMakeScratch/TryCompile-18MiNf'
+    make: *** [Makefile:134: cmTC_f180b/fast] Error 2
+    
+    
+
+  
+
+  CMake will not be able to correctly generate this project.
+Call Stack (most recent call first):
+  CMakeLists.txt:3 (project)
+
+
+-- Configuring incomplete, errors occurred!

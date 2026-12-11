@@ -232,13 +232,24 @@
     "nativeBridgeSha256": "8669fa8799767d874994cd35424ef3edf079315aa1e6633e7e86b7676f2effc5"
   },
   "currentMaintenanceValidation": {
-    "validatedUtcDate": "2026-08-12",
+    "validatedUtcDate": "2026-12-10",
     "validationScope": "source-layout-and-build-help-validation",
-    "currentBuilderConfigurationSha256": "ae86dbc71709b5eb5f883230015a5b4d5e034ff59ccdeb709d67eed5faeca00c",
+    "currentBuilderConfigurationSha256": "d80a8b76960d899aa20a46b84a3576113de3ed2c6105f9c6e17fd15e90972006",
     "currentDiagnosticsSha256": "e28cb8a0b85063e7a68b15f08502b3581a97d373683c173b41572018275247a5",
     "buildAndHelpPassed": true,
     "gpuRuntimeScenarioRerun": false,
-    "historicalRuntimeEvidenceRetained": true
+    "historicalRuntimeEvidenceRetained": true,
+    "previousValidation": {
+      "validatedUtcDate": "2026-08-12",
+      "validationScope": "source-layout-and-build-help-validation",
+      "currentBuilderConfigurationSha256": "ae86dbc71709b5eb5f883230015a5b4d5e034ff59ccdeb709d67eed5faeca00c",
+      "currentDiagnosticsSha256": "e28cb8a0b85063e7a68b15f08502b3581a97d373683c173b41572018275247a5",
+      "buildAndHelpPassed": true,
+      "gpuRuntimeScenarioRerun": false,
+      "historicalRuntimeEvidenceRetained": true
+    },
+    "validationEvidence": "docs/validation/v4.0.1/controls-linux-15/historical-precision-source-maintenance-build-help.json",
+    "boundary": "Only maintenance source hashes, current build and console help were refreshed. Original applicationAssets, engine inspection, assets, reference comparison, measured runtime and proofBoundary remain unchanged."
   },
   "proofBoundary": {
     "tensorRtExecRuntimeExecution": true,

@@ -1,0 +1,16 @@
+{
+  "recordedAtUtc": "2026-12-09T00:08:35.1053974+00:00",
+  "reportSha256": "64bee3f0d7c194a0455274019e33830974d2f73f6174fe93305745eed8b4ddb7",
+  "consumerLibraries": [
+    "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261208.2",
+    "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261208.2",
+    "JYPPX.TensorRT.CSharp.API.Tools/4.0.1-dev.20261208.2"
+  ],
+  "consumerAssemblySha256": "6cc4832ee43d86f729d776d96192d82d885b33c9727c44328b494ac147c21cf5",
+  "coreAssemblySha256": "6df22ae21dca53fc4a5f2a3adf7021cf67ad02803a099974b0ae6cedb4076d1a",
+  "toolsAssemblySha256": "2bff7fac8aa7bd96282c69c75e7ede8d3c98936fc5064bc509c17b8f639b6213",
+  "sourceHostSha256": "a3c169c4abb023a6d9e9c671adeacfe8d88061a17c87ea58f944c235404b5a20",
+  "scope": "10k explicit buffer reuse long test, numerical dynamic L and fixed visual; separate reference validation before visual long test",
+  "pending": "Public Session sustained-run and comprehensive native resource counters remain separate",
+  "releaseGatesPromoted": false
+}

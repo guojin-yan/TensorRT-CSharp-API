@@ -1,0 +1,144 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T11:55:03.272036+00:00",
+  "status": "passed-validation-cleanup-policy-blocked",
+  "candidate": "4.0.1-dev.20261210.15",
+  "scope": "Current Linux independent packages plus complete Windows source quality and exact-package bilingual documentation; official-model accuracy matrix is a separate ongoing stage",
+  "runtime": {
+    "platform": "Ubuntu22.04.5 x64 WSL GPU",
+    "matchingWindowsManagedAssemblies": 4,
+    "sourceFilesUnchanged": 942,
+    "nativeSourceFilesUnchanged": 425,
+    "coreNumericPinnedMixedAndHostShapePassed": true,
+    "sameDeviceForeignContextAndBorrowedMemoryStreamPassed": true,
+    "actualAsyncAllocatorAndBlockedGpuDisposePassed": true,
+    "dynamicSteadyIterations": 1000,
+    "nondefaultStreamAsyncCallbacks": 1005,
+    "syntheticControlGpuRuns": 81,
+    "preflightRejections": 128,
+    "strictBudgetCases": 12,
+    "resultValidationFailures": 128,
+    "resultRecoveries": 128,
+    "focusedTestsPassed": 186,
+    "focusedTestsFailed": 0,
+    "focusedTestsSkipped": 0,
+    "exactConsumedBinaryChecks": 13
+  },
+  "fullSourceQuality": {
+    "total": 2402,
+    "passed": 2396,
+    "failed": 0,
+    "skipped": 6,
+    "sameSixOptInsSeparatelyPassedOnLinux": true
+  },
+  "documentation": {
+    "exactPackageDllXmlPairs": 4,
+    "compiledBilingualExamples": 22,
+    "docfxMetadataWarnings": 0,
+    "docfxSiteWarnings": 0,
+    "historicalEngineeringLinkResolvedInsideSite": true
+  },
+  "secondPhysicalDevice": {
+    "schemaVersion": 1,
+    "recordedAtUtc": "2026-12-10T09:33:46.245Z",
+    "status": "waived-by-explicit-user-instruction",
+    "instruction": "\u76ee\u524d\u8fd9\u4e2a\u7b2c\u4e8c\u5757GPU\u6d4b\u8bd5\u6761\u4ef6\u6ca1\u6709\uff0c\u5c31\u5148\u4e0d\u7ba1\u4e86\uff0c\u653e\u884c\u8fd9\u4e00\u5757\uff0c\u505a\u597d\u8bb0\u5f55",
+    "authorizedBy": "human-user-in-this-chat",
+    "scope": "Negative affinity tests using allocations or Streams from a second physical CUDA device",
+    "reason": "Only one physical CUDA GPU is available; no second-device test environment is available.",
+    "testExecuted": false,
+    "testPassed": false,
+    "releaseBlocking": false,
+    "appliesTo": [
+      "WP1",
+      "R-015",
+      "GATE-EXECUTION-COMPLETION-DEVICE-AFFINITY (second-physical-device subcase only)"
+    ],
+    "retainedRequirements": [
+      "Same-device foreign CUDA context rejection",
+      "Caller-owned Device memory and Stream ownership through completion",
+      "Synchronous Run and retryable Dispose lifecycle validation"
+    ],
+    "otherReleaseGatesPromoted": false,
+    "formalPublicationAuthorized": false,
+    "historicalPendingRecordsSuperseded": true
+  },
+  "historicalStageEvidenceChecked": 1237,
+  "mutableCurrentIndexesExcluded": 4,
+  "protectedUserCopiesChecked": 6,
+  "cleanup": {
+    "status": "blocked-by-execution-policy",
+    "ownedContainersRemoved": true,
+    "completedDependencyArchivesRemovedBeforePolicyBlock": true,
+    "retainedLogicalBytesAtSnapshot": 13280305247,
+    "allRetainedRootsOnEDrive": true,
+    "alternateDeletionBypassUsed": false,
+    "nextStageOfficialAssetsStillInUse": true
+  },
+  "remainingLocal": [
+    "Current official seven-task Windows/Linux FP32 and explicit mixed-FP16 runtime matrix",
+    "Current YoloVision independent package runtime validation"
+  ],
+  "qualificationLimitations": [
+    "Optional TF32 has historical fixed-threshold failures and remains unqualified",
+    "Ubuntu22.04 private Bridge proof does not cover Ubuntu24.04 or other TensorRT versions",
+    "Windows host deletion policy refused already-authorized cleanup; retained E-drive files are not claimed removed"
+  ],
+  "evidence": [
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/package-consumer-runtime-summary.json",
+      "sha256": "4bf0bc45527a7fe462cad45920b011818ccbf97f0f6d16a603a1dbaac1ba1dc4"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/focused-quality-summary.json",
+      "sha256": "d8b1ae2b3ca939105f374cddba69eb648a3d90dfa679128ec8bf2fce7b9f494e"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/package-binary-provenance.json",
+      "sha256": "9b53f177ef5cdbdd2c243b501d5a0a0e1076f81f933a6b23898f8f0b3f3b1ca0"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/managed-binary-reproduction.json",
+      "sha256": "07f2715008259640f836969d062c2013d814e2157cbfc9184b910288177b12aa"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/native-source-and-build.json",
+      "sha256": "1c23b3ea8a01fa4c4706e01dde9b3ef246ae31f749b666c335f4d5c48954adb1"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/product-source-continuity.json",
+      "sha256": "5daed2b348db90d4e4fc11fe8839e7a5967c194ed74d77e37d1b47af0c3c3641"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/full-project-quality-summary.json",
+      "sha256": "5ce5557e3af7b42c220bc64cba47a77b12560548f18e9bb584b67c42771d1a70"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/documentation-summary.json",
+      "sha256": "53d28dbb641272fa550109b2afbfb20b959853925444eb2e158bc58d54704e2a"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/documentation-examples-summary.json",
+      "sha256": "17ff5e5029ae6ac02a169a7899e90a88b999f562c29428461ade8d0883540c3b"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/historical-precision-source-maintenance.json",
+      "sha256": "c15438fb68857f0a2dd374587d3b3d80d224bebccf676b3b38abe39e60bea462"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/owned-container-cleanup.json",
+      "sha256": "94bb35a64e202419166bc5f7c7186f0b71b0a9cea20bd60a6a06fa36d1f7e982"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/reproduction-script-sources.json",
+      "sha256": "14d1bf23fc80c42b2b9592ed3d2db16d05b0cd781c652b13d0f6aae4cf602690"
+    },
+    {
+      "path": "docs/validation/v4.0.1/controls-linux-15/host-retention-after-controls-and-quality.json",
+      "sha256": "a28a22d34e8a5f9e761d3b63eb3bd6adf86ba09eff2578e06cdda65faf9a3973"
+    }
+  ],
+  "formalGatesPromoted": false,
+  "tagCreated": false,
+  "formalPackagesUploaded": false
+}

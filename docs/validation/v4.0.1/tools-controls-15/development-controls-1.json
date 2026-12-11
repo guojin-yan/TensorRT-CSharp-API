@@ -1,0 +1,152 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T09:40:39.0077736+00:00",
+  "status": "failed",
+  "scope": "Synthetic seven-task graph-declared control I/O, not official YOLO accuracy",
+  "gpuRuns": 12,
+  "preflightRejections": 22,
+  "records": [
+    {
+      "task": "detect",
+      "status": "passed",
+      "CacheKey": "69a9b03f64e01f50ac916b82fbc7050861ac265a5ce814f5f661dcd00bb916c3",
+      "controlIdentity": [
+        {
+          "dtype": "INT32",
+          "maximum": [
+            12,
+            16
+          ],
+          "minimum": [
+            4,
+            6
+          ],
+          "name": "target_size",
+          "optimum": [
+            8,
+            8
+          ]
+        },
+        {
+          "dtype": "FLOAT",
+          "maximum": [
+            1
+          ],
+          "minimum": [
+            0
+          ],
+          "name": "score_threshold",
+          "optimum": [
+            0.25
+          ]
+        },
+        {
+          "dtype": "INT32",
+          "maximum": [
+            3
+          ],
+          "minimum": [
+            1
+          ],
+          "name": "requested_max_detections",
+          "optimum": [
+            3
+          ]
+        }
+      ],
+      "cacheMissAndHit": true,
+      "invalidBeforeEnqueue": 22,
+      "cases": [
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": 6,
+            "TargetHeight": 4,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "options": {
+            "TargetWidth": 16,
+            "TargetHeight": 12,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": null,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 4,
+          "height": 4,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": 0.75,
+            "RequestedMaxDetections": 3,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 12,
+          "height": 8,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": 0.99,
+            "RequestedMaxDetections": 1,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        },
+        {
+          "width": 16,
+          "height": 16,
+          "options": {
+            "TargetWidth": null,
+            "TargetHeight": null,
+            "ScoreThreshold": null,
+            "RequestedMaxDetections": 1,
+            "MaskThreshold": null,
+            "TopK": null
+          },
+          "hostAndDevice": "passed"
+        }
+      ],
+      "outputsReleased": true,
+      "callerResourcesAlive": true
+    },
+    {
+      "check": "changed-target-value-profile-cache-identity",
+      "status": "passed",
+      "first": "69a9b03f64e01f50ac916b82fbc7050861ac265a5ce814f5f661dcd00bb916c3",
+      "changed": "432a94c12d05636afb6364c700a9eb114302105621b0d7188e43a35607d40ede"
+    }
+  ],
+  "failure": "System.InvalidOperationException: ONNX parser errors: 1\r\n#0 code=8 line=324 file=ModelImporter.cpp node=byte_mask-node op=Cast: Assertion failed: legalUINT8: TensorRT does not support UINT8 types for intermediate tensors. For UINT8 quantization, the kIMPORT_UINT8_QUANTIZATION flag must be set. (DLA version \u003E= 3.16 only)\r\n   at JYPPX.TensorRtSharp.Tools.OnnxEngineBuildService.ExecuteCore(OnnxEngineBuildOptions options, Action\u00601 validateParsedNetwork, Action\u00601 configureProfile) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Build\\OnnxEngineBuildService.cs:line 307\r\n   at JYPPX.TensorRtSharp.Tools.OnnxEngineBuildService.ExecuteValidated(OnnxEngineBuildOptions options, Action\u00601 validateParsedNetwork, Action\u00601 configureProfile) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Build\\OnnxEngineBuildService.cs:line 61\r\n   at JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26EngineBuilder.\u003C\u003Ec__DisplayClass0_0.\u003CBuild\u003Eb__1(String directory) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Models\\Yolo26\\Build\\Yolo26EngineBuilder.cs:line 193\r\n   at JYPPX.TensorRtSharp.Tools.EngineArtifactCache.GetOrBuild(String key, Action\u00601 build, CancellationToken cancellationToken) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Core\\Cache\\EngineArtifactCache.cs:line 123\r\n   at JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26EngineBuilder.Build(String onnxPath, Yolo26EngineBuildOptions options) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Models\\Yolo26\\Build\\Yolo26EngineBuilder.cs:line 169\r\n   at ControlInputChecks.Run(String[] args) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\ControlInputChecks.cs:line 26",
+  "officialModelAccuracyClaimed": false,
+  "canPromoteReleaseGate": false
+}

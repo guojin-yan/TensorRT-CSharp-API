@@ -1,0 +1,185 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T10:20:51.4380643+00:00",
+  "candidateVersion": "4.0.1-dev.20261209.8",
+  "status": "fp32-runtime-and-wp9-passed-tf32-accuracy-failed",
+  "core": [
+    {
+      "platform": "windows",
+      "status": "passed",
+      "toolsDependency": false,
+      "pinnedTemporaryAllocations": 0,
+      "shapeSequence": [
+        1,
+        2,
+        8,
+        1
+      ],
+      "allElementsExact": true,
+      "report": "windows-core-numeric.json",
+      "sha256": "4263836b9b2a6e6e56427f418a8c25386d1aa9049f2c885b36bd2474f3574fea"
+    },
+    {
+      "platform": "linux",
+      "status": "passed",
+      "toolsDependency": false,
+      "pinnedTemporaryAllocations": 0,
+      "shapeSequence": [
+        1,
+        2,
+        8,
+        1
+      ],
+      "allElementsExact": true,
+      "report": "linux-core-numeric.json",
+      "sha256": "562c6d8007c27fc4b5fd64acec786005f223c802e3a73cdf803b9d3053b32b62"
+    }
+  ],
+  "officialDetectCohorts": [
+    {
+      "platform": "windows",
+      "mode": "cold",
+      "status": "passed",
+      "cacheHit": false,
+      "cacheReason": "miss",
+      "processId": 35756,
+      "cacheKey": "50d15a929782c724a2f16563e66fe324d3ed4c483387ff55b90c79566ee021cf",
+      "engineSha256": "46bc817e76b32ee3638b177485d3432c5bebe9e59302fbfe2e9ea5e84dced458",
+      "coreAssemblySha256": "736299d89cb452f866283ed424d7ddb600528e930c06f954d5eccbbbdcccb0c6",
+      "toolsAssemblySha256": "1bd69064d2cacd553f1a33e76f71a12c622ff8d41885db006e9ed617908e0a5a",
+      "imageFixtures": 9,
+      "positiveHostDevicePaddedExecutions": 27,
+      "directOrtAndPtReferences": true,
+      "retiredDirectories": 0,
+      "report": "windows-detect-fp32-cold.json",
+      "sha256": "047d62b0bb43e00cb1b60fa86533d3dabd23becbf443af5ca1393c3034951e09"
+    },
+    {
+      "platform": "windows",
+      "mode": "hit",
+      "status": "passed",
+      "cacheHit": true,
+      "cacheReason": "verified-hit",
+      "processId": 25816,
+      "cacheKey": "50d15a929782c724a2f16563e66fe324d3ed4c483387ff55b90c79566ee021cf",
+      "engineSha256": "46bc817e76b32ee3638b177485d3432c5bebe9e59302fbfe2e9ea5e84dced458",
+      "coreAssemblySha256": "736299d89cb452f866283ed424d7ddb600528e930c06f954d5eccbbbdcccb0c6",
+      "toolsAssemblySha256": "1bd69064d2cacd553f1a33e76f71a12c622ff8d41885db006e9ed617908e0a5a",
+      "imageFixtures": 9,
+      "positiveHostDevicePaddedExecutions": 27,
+      "directOrtAndPtReferences": true,
+      "retiredDirectories": 0,
+      "report": "windows-detect-fp32-hit.json",
+      "sha256": "4d240985f8d6e83e618a5142ee5bf0e7ee1f9ac0ae883fb5f89ac1d7f908861b"
+    },
+    {
+      "platform": "windows",
+      "mode": "repair",
+      "status": "passed",
+      "cacheHit": false,
+      "cacheReason": "corrupt-entry-rebuilt",
+      "processId": 32676,
+      "cacheKey": "50d15a929782c724a2f16563e66fe324d3ed4c483387ff55b90c79566ee021cf",
+      "engineSha256": "dac5fc7cdf4b5fd8bbaa8bef6476e5d1c351bf66f8c8b1c322ea20fca85106ad",
+      "coreAssemblySha256": "736299d89cb452f866283ed424d7ddb600528e930c06f954d5eccbbbdcccb0c6",
+      "toolsAssemblySha256": "1bd69064d2cacd553f1a33e76f71a12c622ff8d41885db006e9ed617908e0a5a",
+      "imageFixtures": 9,
+      "positiveHostDevicePaddedExecutions": 27,
+      "directOrtAndPtReferences": true,
+      "retiredDirectories": 0,
+      "report": "windows-repair.json",
+      "sha256": "f7da552f2cfc461e5c2a559b069b2ecd98852b702d4be9dfbc0be35cd1a4a051"
+    },
+    {
+      "platform": "linux",
+      "mode": "cold",
+      "status": "passed",
+      "cacheHit": false,
+      "cacheReason": "miss",
+      "processId": 260,
+      "cacheKey": "4f1e167e68f492b5983c8677eb110487076ace784fadd123756f796cfe9492e2",
+      "engineSha256": "9480d626e4eeab5bd8412c744a30a9413cb7c2d594be7d8cfdb60bc18a044c29",
+      "coreAssemblySha256": "736299d89cb452f866283ed424d7ddb600528e930c06f954d5eccbbbdcccb0c6",
+      "toolsAssemblySha256": "1bd69064d2cacd553f1a33e76f71a12c622ff8d41885db006e9ed617908e0a5a",
+      "imageFixtures": 9,
+      "positiveHostDevicePaddedExecutions": 27,
+      "directOrtAndPtReferences": true,
+      "retiredDirectories": 0,
+      "report": "linux-detect-fp32-cold.json",
+      "sha256": "889e6ed29323b751f3b81dbd9e25299fa6e20d4663171b1e4dcf3393b68791d7"
+    },
+    {
+      "platform": "linux",
+      "mode": "hit",
+      "status": "passed",
+      "cacheHit": true,
+      "cacheReason": "verified-hit",
+      "processId": 310,
+      "cacheKey": "4f1e167e68f492b5983c8677eb110487076ace784fadd123756f796cfe9492e2",
+      "engineSha256": "9480d626e4eeab5bd8412c744a30a9413cb7c2d594be7d8cfdb60bc18a044c29",
+      "coreAssemblySha256": "736299d89cb452f866283ed424d7ddb600528e930c06f954d5eccbbbdcccb0c6",
+      "toolsAssemblySha256": "1bd69064d2cacd553f1a33e76f71a12c622ff8d41885db006e9ed617908e0a5a",
+      "imageFixtures": 9,
+      "positiveHostDevicePaddedExecutions": 27,
+      "directOrtAndPtReferences": true,
+      "retiredDirectories": 0,
+      "report": "linux-detect-fp32-hit.json",
+      "sha256": "bac9905a3ee5bf73ebf682a0e0f4daa02c56a035e9debd9f2c45f646f65a9114"
+    },
+    {
+      "platform": "linux",
+      "mode": "repair",
+      "status": "passed",
+      "cacheHit": false,
+      "cacheReason": "corrupt-entry-rebuilt",
+      "processId": 352,
+      "cacheKey": "4f1e167e68f492b5983c8677eb110487076ace784fadd123756f796cfe9492e2",
+      "engineSha256": "55b789d06c63803fab15d567ea00c11896b12c174e01c22ce981908fdc899ee7",
+      "coreAssemblySha256": "736299d89cb452f866283ed424d7ddb600528e930c06f954d5eccbbbdcccb0c6",
+      "toolsAssemblySha256": "1bd69064d2cacd553f1a33e76f71a12c622ff8d41885db006e9ed617908e0a5a",
+      "imageFixtures": 9,
+      "positiveHostDevicePaddedExecutions": 27,
+      "directOrtAndPtReferences": true,
+      "retiredDirectories": 0,
+      "report": "linux-detect-fp32-repair.json",
+      "sha256": "d52a9e547a3b5f2dba588c92184ff474f14e561df0d5939df8e202fe0f518dbb"
+    }
+  ],
+  "readonlyDiagnostics": [
+    {
+      "report": "windows-fingerprint-readonly.json",
+      "code": "EngineCacheIncompatible",
+      "stage": "EngineCacheValidation",
+      "cacheUnchanged": true,
+      "sha256": "b17d43d05e447172c25af5e6ddbf38e96c439d7b4632497e0d46282e568a788b"
+    },
+    {
+      "report": "windows-corrupt-readonly.json",
+      "code": "EngineCacheCorrupted",
+      "stage": "EngineCacheValidation",
+      "cacheUnchanged": true,
+      "sha256": "1828d2308ce8c9366bc5b26ed30dc190244b5e48a5bec050f1344e2666ae3c6a"
+    },
+    {
+      "report": "linux-detect-fp32-fingerprint-readonly.json",
+      "code": "EngineCacheIncompatible",
+      "stage": "EngineCacheValidation",
+      "cacheUnchanged": true,
+      "sha256": "e27ab71c7351d56498565b4d0f53540ccb5827187b7ddc992c4b1b082420f6d6"
+    },
+    {
+      "report": "linux-detect-fp32-corrupt-readonly.json",
+      "code": "EngineCacheCorrupted",
+      "stage": "EngineCacheValidation",
+      "cacheUnchanged": true,
+      "sha256": "45c7bc4721af190b47c1c9a285aff81bf07b86a16ed93ccb5eb2db79cd1f73e0"
+    }
+  ],
+  "dependencyFaultReport": "linux-negative-diagnostics-summary.json",
+  "tf32QualificationReport": "tf32-qualification-failure.json",
+  "linuxNetwork": "none, lo only",
+  "linuxActualOs": "Ubuntu 22.04.5 LTS",
+  "noSevenTaskRerunClaim": true,
+  "noFullProjectQualityRerunClaim": true,
+  "releaseGatesPromoted": false
+}

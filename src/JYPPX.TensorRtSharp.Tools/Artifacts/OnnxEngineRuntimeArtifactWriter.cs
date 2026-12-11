@@ -10,6 +10,7 @@ using System.Text.Json.Serialization;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Writes requested runtime artifacts and their diagnostic summaries.</summary>
 public static partial class OnnxEngineRuntimeArtifactWriter
 {
     private static readonly JsonSerializerOptions JsonOptions = new JsonSerializerOptions
@@ -18,6 +19,7 @@ public static partial class OnnxEngineRuntimeArtifactWriter
         NumberHandling = JsonNumberHandling.AllowNamedFloatingPointLiterals
     };
 
+    /// <summary>Writes only the artifacts requested by the supplied options.</summary>
     public static void WriteArtifacts(OnnxEngineBuildResult result, OnnxEngineRuntimeArtifactData? data = null)
     {
         if (result == null)

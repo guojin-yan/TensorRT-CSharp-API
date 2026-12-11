@@ -1,0 +1,14 @@
+[
+  {
+    "url": "https://files.pythonhosted.org/packages/cd/d2/cdbb826de49f2c000808b9ed8d43dd779618f0e4387f5b06521db2c4033b/ultralytics-8.4.120-py3-none-any.whl",
+    "file": "assets\\ultralytics-8.4.120-py3-none-any.whl",
+    "sha256": "d1872e5ee295c5cdbcdd1309199f2326b4d3c72a871af272bf6218e4d747ee72",
+    "sizeBytes": 1424205
+  },
+  {
+    "url": "https://github.com/ultralytics/assets/releases/download/v8.4.0/yolo26n.pt",
+    "file": "assets\\models\\yolo26n.pt",
+    "sha256": "9b09cc8bf347f0fc8a5f7657480587f25db09b34bf33b0652110fb03a8ad4fef",
+    "sizeBytes": 5544453
+  }
+]

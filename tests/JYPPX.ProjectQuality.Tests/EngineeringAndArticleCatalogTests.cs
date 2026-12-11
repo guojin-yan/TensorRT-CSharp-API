@@ -41,7 +41,7 @@ public sealed class EngineeringAndArticleCatalogTests
         int markdownCount = Directory.GetFiles(
             Path.Combine(RepositoryPaths.Root, "docs", "articles", "zh-cn"),
             "*.md",
-            SearchOption.AllDirectories).Length;
+            SearchOption.AllDirectories).Count(path => !Path.GetFileName(path).Contains("副本", StringComparison.Ordinal));
         Assert.Contains($"盘点到 {markdownCount} 个 Markdown 文件", articleReadme, StringComparison.Ordinal);
         Assert.Contains($"严格目录 {articles.Length}/{articles.Length} 通过", articleReadme, StringComparison.Ordinal);
         foreach (JsonElement article in articles)

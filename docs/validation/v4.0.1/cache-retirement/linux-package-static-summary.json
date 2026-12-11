@@ -1,0 +1,44 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T09:09:13.8929481+00:00",
+  "version": "4.0.1-dev.20261209.7",
+  "scope": "Pure managed actual-package cache/fingerprint/ONNX Inspector tests; no native/GPU/Yolo model execution",
+  "status": "passed",
+  "total": 67,
+  "passed": 67,
+  "failed": 0,
+  "skipped": 0,
+  "os": "Ubuntu 22.04 from existing immutable image",
+  "sdk": "8.0.428",
+  "runtime": "8.0.34",
+  "globalizationInvariant": true,
+  "testHostLocaleWarningLines": 65,
+  "warningBoundary": "NETSDK1188 locale resources in Microsoft.TestPlatform under invariant globalization; product package build warnings recorded separately",
+  "rootReadOnly": true,
+  "network": "none",
+  "containerWritableLayerBytes": 20480,
+  "storageBoundary": "SDK/packages/build outputs on E: bind mounts; /tmp and /root IPC in bounded RAM; small Docker mount-point metadata removed with the task container",
+  "managedFiles": [
+    {
+      "name": "JYPPX.CudaSharp.dll",
+      "sha256": "7a090f46f0f1d5a973502bc4327eda57cb7b9c718c4fd0cc90bbb021f241b9a9"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.dll",
+      "sha256": "8f847478ae6c9e958e18c7303771fce208be968ff1880fbded99a0f34354ef57"
+    },
+    {
+      "name": "JYPPX.Shared.dll",
+      "sha256": "18cfdf6e6dc039f8e340fcb26b00560ee458f51608fd5f320e7064c9c72c64bd"
+    },
+    {
+      "name": "JYPPX.TensorRtSharp.dll",
+      "sha256": "44810f2babfadbbd45cb065a2f2985c7f95c2e1d3b216cb6fc4cbbfc6f1e6555"
+    },
+    {
+      "name": "JYPPX.TensorRtSharp.Tools.dll",
+      "sha256": "90c2ed28e46c2f04a8a14c0066d09530a5515d83ea9f57617acc308a0c8559d2"
+    }
+  ],
+  "nativeBridgeLoaded": false
+}

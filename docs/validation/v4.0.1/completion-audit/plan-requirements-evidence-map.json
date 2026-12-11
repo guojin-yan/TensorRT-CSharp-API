@@ -1,0 +1,906 @@
+{
+  "schemaVersion": 1,
+  "status": "current-candidate-prerelease-technical-evidence-qualified-with-user-exceptions-cleanup-policy-blocked",
+  "recordedAtUtc": "2026-12-11T02:23:47.710863+00:00",
+  "sourcePlan": "ReleasePlan/V4.0.1Plan/README.md and referenced documents",
+  "scope": "Requirement-by-requirement reconciliation; no machine release gate promotion",
+  "requirements": [
+    {
+      "id": "WP0-L1",
+      "requirement": "Pinned seven task self-contained UInt8 E2E ONNX, checker/ORT/PT and repeat export",
+      "assessment": "proved-current-fresh-exports-and-repeat",
+      "scope": "Seven freshly exported complete official n graphs passed checker/ORT/direct PT references; second independent process/root exports are byte-identical, including fresh CPU opt outputs.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/yolo26-export/yolo26-export-compatibility-matrix.json",
+          "sha256": "1a0b0316a73d6c4824b4ffffe6120380d00510c2bcaa12b841c6435570d4b07f"
+        },
+        {
+          "path": "docs/validation/v4.0.1/yolo26-export/two-fresh-exports.json",
+          "sha256": "b31c3b7bbdce6f8ebce910486c350ff0400590b17af0065aedf84aa5feaeb8e7"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/reference-provenance-audit.json",
+          "sha256": "9c60f8f931ecb9b464af50c998611b79c300fdf6cb3a74ed7485d47ad3ec4fb1"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/reference-provenance-audit.json",
+          "sha256": "fbb974444b13ced772007040ad534b14d9ef0f5d8714ed8e0e07d6c428c185c5"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/two-fresh-exports.json",
+          "sha256": "2ca7fcb0544780cd2f20f4b375c55f698c0c31fe2e811ae11312e4dc65c45843"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP1-IO",
+      "requirement": "Named dynamic Float32 Add/Sub, UInt8/Int32 typed I/O and no intermediate pinned arrays",
+      "assessment": "proved-current-windows-and-linux",
+      "scope": "Candidate15 exact Core packages passed on Windows and actual Ubuntu22.04.5: named dynamic Add/Sub, Host/Device/mixed both directions, 16 Host-shape legacy/V2 cases and zero pinned-copy temporary managed bytes.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/windows-core-numeric.json",
+          "sha256": "65aa15c8556b805df9fc6dfb7246fd07a02a338ba826c275868ee4efdae54934"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/linux-core-numeric.json",
+          "sha256": "ae2bb91da8ac2cd32e7edc129ba12194bd673468cc238d1bbd6ef1e82cadf0a5"
+        },
+        {
+          "path": "docs/validation/v4.0.1/pinned-float32-before.json",
+          "sha256": "730319c951e4670895e8cb43bb5db3d2d0eb9119e088b3d6fc18d8e3956b963b"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/candidate12/package-core-numeric.json",
+          "sha256": "4814b534fc32013ee379f3ad6bc523818abc7a5eafdb0432e5a0039773ad3332"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/candidate12/package-core-dynamic.json",
+          "sha256": "1de7faac35489403238491ebec0ec7ac1d9a477857f80fd691da589e60c4111b"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/core-numeric.json",
+          "sha256": "5e3e4459e7407013c8568201fd60487b73d6718013482c24ffb4ed8235a30454"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/core-dynamic.json",
+          "sha256": "dcdbbdb4f8ec95510e86a1a339ff40c41c75530dd028af01721026a662115c29"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/consumer-isolation-and-binary-provenance.json",
+          "sha256": "b822a8338b660e38c70d740f541f72b630af0b3ed8af36d40c59acf521fc2a14"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/package-core-mixed.json",
+          "sha256": "5189ee9f1bd102e2b6357511ba5e55e293cce209ece57330c4d89d3b0cfe3cc3"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/package-core-numeric.json",
+          "sha256": "1ccfa939224b0f8622d9b0083d2b99b8ed4a74750bbf71afdd0af15353d8bbd9"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/package-core-dynamic.json",
+          "sha256": "fc2a867a8322cadf12b1401b5ca9783a7a79fac979d1e080df408a163aa49e97"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/package-core-host-shapes.json",
+          "sha256": "2f97e021e30e31eb0474854acaccbe9c8bc5a01281b17e47101cdff61f460ed1"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/package-core-mixed.json",
+          "sha256": "5189ee9f1bd102e2b6357511ba5e55e293cce209ece57330c4d89d3b0cfe3cc3"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/package-core-numeric.json",
+          "sha256": "1d9880c800a7d63141352beac34d0080d55ccf59fc28b5d0080623ef7ededefe"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-core-numeric.json",
+          "sha256": "771abb65049e3d19433f2a93d23c9169ba5ec5e35c48631035ccc50b891ab42a"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-core-mixed.json",
+          "sha256": "5189ee9f1bd102e2b6357511ba5e55e293cce209ece57330c4d89d3b0cfe3cc3"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-core-host-shapes.json",
+          "sha256": "2f97e021e30e31eb0474854acaccbe9c8bc5a01281b17e47101cdff61f460ed1"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/core-numeric.json",
+          "sha256": "1ebf5a253a40cbc46a42225d2a2397a16e1d11c908c6ad651aa7e2a230a6c674"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/core-mixed.json",
+          "sha256": "2a1188a5768525d8bd370efb405c12e75b9ac3dc46fd9952808fe22485a8ecfd"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/core-host-shapes.json",
+          "sha256": "7b7cb7ebbf16987eb2367db40372e5a675b88e26d8e972cf26dc932695e46619"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/package-binary-provenance.json",
+          "sha256": "9b53f177ef5cdbdd2c243b501d5a0a0e1076f81f933a6b23898f8f0b3f3b1ca0"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP1-LIFETIME",
+      "requirement": "Dynamic owned output allocation and asynchronous callbacks, caller Device/Stream, context, budgets, native fault recovery",
+      "assessment": "proved-current-platform-subcases-with-second-device-waiver",
+      "scope": "Candidate15 actual Windows/Linux borrowed Device/Stream, same-device foreign context, blocked GPU completion/Dispose, real nondefault Stream allocator callbacks and CUDA API-boundary fault tests passed. Second physical device is user-waived, not executed or passed.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/windows-core-dynamic.json",
+          "sha256": "8bb5e0063b267f935265af50d0b61a6e6c712878d4cdbb41385e1c2c56aef90a"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/candidate5-core-dynamic.json",
+          "sha256": "5c772620c36da55e1f5f4b2ade97f028b87a546bad67c3e32ef258cc781aacc6"
+        },
+        {
+          "path": "docs/validation/v4.0.1/output-faults/dynamic-output-faults.json",
+          "sha256": "c2ec058ecb03ed8ce1059249e9eec2a459e0f60143da46e8d5a126a0ce12f3fa"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/historical-source-continuity.json",
+          "sha256": "9d03a7ec286e748ac31c288bf63dbfc6b12ffc707ccfb7ac4e93dff93df903ee"
+        },
+        {
+          "path": "docs/validation/v4.0.1/result-failure-10/stage-summary.json",
+          "sha256": "75ac7a90dce79bb36f0cf9b20443c782e867b06fac87b7c260f77c1c7bf40fdf"
+        },
+        {
+          "path": "docs/validation/v4.0.1/result-failure-10/bounded-exit-convergence/process-repeat.json",
+          "sha256": "f12f4d737da3620f2b1d9d8e7dbd5c974d3515a694e535cdf12f85ed71c87ad7"
+        },
+        {
+          "path": "docs/validation/v4.0.1/result-failure-10/process-repeat.json",
+          "sha256": "682c81bbfa86715b68eda2d43bca8eb8d5c0d6fa81576139b3a196896cb06d69"
+        },
+        {
+          "path": "docs/validation/v4.0.1/result-failure-10/process-sample-policy-verification.json",
+          "sha256": "eaacb8fcb9ed768820a8b7fc87b218dfdf5cec5d0bb53ba3ba884d0a63bf9249"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/stage-summary.json",
+          "sha256": "5b85e25899a7a8177c27ab4a91590d3c495d2f60442f441af97d076d8b7c13c4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/after-budget-diagnostics.json",
+          "sha256": "7091e039c2a4e9c66df9223f00bb74e6dc0b42d1fd5500f8daf024f1b0f7815e"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/focused-quality-summary.json",
+          "sha256": "e2245c88a4c49b20da41b71d5759d3e2ed4eacefab81acd54efceceef9d0ddb1"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/candidate12/package-consumer-runtime-summary.json",
+          "sha256": "e3d6f86d6448cb1e9d0bfd825b8b7cfb1bedf963fb879c4b3c700f05ec915ea9"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/stage-summary.json",
+          "sha256": "c68cb577499c389d9c75d867b5f2e631579fea9ec815dad73646eae0d4ebc800"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/budget-diagnostics.json",
+          "sha256": "17f999240f2c96e361c23166eb7a09896d5615cb4dc40b8ab502a57de7628116"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/result-validation-recovery.json",
+          "sha256": "abda4cc15a8b0abf74cb827c32664f523ca379f169462b42ae6c5f8a184f4097"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/focused-quality-summary.json",
+          "sha256": "46bb5fdd4f337d0218166e0eb90c4341c6cf748be99bbf6d7e6c95f0d6b0f701"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/package-core-mixed.json",
+          "sha256": "5189ee9f1bd102e2b6357511ba5e55e293cce209ece57330c4d89d3b0cfe3cc3"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/focused-quality-summary.json",
+          "sha256": "b5df9d2c538ecbba0a6e5b0e86aab73903a0c53cc2bb5e20dfbc07199ea9141f"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/focused-quality-summary.json",
+          "sha256": "5d176524b3d453ab185237d63ea7d00c655dc97e555b623e1e17dfd7e915796c"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/package-core-dynamic.json",
+          "sha256": "8975c5a12b81a276ddd0ff34af305e296756cc363a742a5a7233e18028ad4ef5"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-core-dynamic.json",
+          "sha256": "848e652b51cbe15b5c1c31e91709cae55deea85336efaa60cf2433d71fc73c38"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/focused-quality-summary.json",
+          "sha256": "fcdc380a6024e67785186e61ddf79664e01aaed5f4a2fef96f2c43a726ff1199"
+        },
+        {
+          "path": "docs/validation/v4.0.1/completion-audit/second-device-user-waiver.json",
+          "sha256": "980e450eb7855e29165ccd65b785af3c9cfed67fdab90aa570a1d60477d48e5b"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/core-dynamic.json",
+          "sha256": "d9e125348be630f5eb7eee6ccbbb70f32acbd3f771c1e4eb1318b7035fe0275f"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/focused-quality-summary.json",
+          "sha256": "d8b1ae2b3ca939105f374cddba69eb648a3d90dfa679128ec8bf2fce7b9f494e"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/result-validation-recovery.json",
+          "sha256": "66aa671afd55410b74ae8258737b874425b69073cba62c50d4923c7d2ebd256b"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP2-CONTRACT",
+      "requirement": "Bounded protobuf Inspector, canonical JSON/hash, graph/contract checks and negative resources/plugins",
+      "assessment": "proved-current-synthetic-controls-both-platforms",
+      "scope": "Candidate15 bounded controls, defaults/value Profiles, combined input budgets, canonical schema and effective results passed on both platforms: 81 actual GPU runs and 128 preflight rejections each across seven synthetic layouts. Official accuracy remains separate.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/windows-package-static.trx",
+          "sha256": "9b1a7ef7233fd5a720a07b98efe64935952bbadd2e6f781c1d5b8e26d83cab2f"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/linux-package-static.trx",
+          "sha256": "c84e15ee286b76fa8b98bc9ff8459c52f40c0fd436acbbadf52e42656ba4ec44"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/project-quality-final.trx",
+          "sha256": "717d312949d811f7ee9d781a90dae9756e6670b6a8bc1106e8a78098cad91dc2"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/declared-control-gap.json",
+          "sha256": "89a20ef1de5876797c6bbf3f7c12a3f47344053c18acdc31b4e1f88032053845"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-controls.json",
+          "sha256": "1377790aa890309eee6638e7da0633b5a6830b019cb807e9d94d7ed731bf2628"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/focused-quality-summary.json",
+          "sha256": "fcdc380a6024e67785186e61ddf79664e01aaed5f4a2fef96f2c43a726ff1199"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/controls.json",
+          "sha256": "7bbf2c22ce8c15b3a10bc3390197b369d5f6f541c8c11d3d5ab92061850720ef"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/budget-diagnostics.json",
+          "sha256": "98221f836fceb0f0f41f54f0a37c0d281a2a34b1d611c7b2a2453d7f384ad852"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/focused-quality-summary.json",
+          "sha256": "d8b1ae2b3ca939105f374cddba69eb648a3d90dfa679128ec8bf2fce7b9f494e"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP2-CACHE",
+      "requirement": "Atomic verified Engine cache and independent Timing cache, same-key process locks, interrupted publication and corrupt recovery",
+      "assessment": "proved-current-exact-packages-both-platforms",
+      "scope": "Candidate15 exact Windows/Linux packages passed 15 real cache checks each: four-process single publication, corruption/read-only/rebuild, key invalidation and real timing import/export. Current unit suite also covers interrupted staging and recovery; original crash/retirement evidence retains its recorded versions.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/windows-real-cache-matrix.json",
+          "sha256": "20d6d1e97d0d700a761b52a012cd24754c926e40fb005d7d666ffd2a39ea09bc"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/candidate5-real-cache-matrix.json",
+          "sha256": "6253d5b244eeb4c531c4185264411f1de75135ba913430a47212cd6439bb96fb"
+        },
+        {
+          "path": "docs/validation/v4.0.1/cache-retirement/stage-summary.json",
+          "sha256": "4fa7dc593b70fcdb504a27ce07ad15dea13a460e6da2350afdb33117cb8dede4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/linux-runtime-and-cache-summary.json",
+          "sha256": "407d4b3191b034bbf6e6195af2c51c57d7999c8546a93c2c4492ccb102812084"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/windows-override-cache-summary.json",
+          "sha256": "ddfb38e2e1f069eea227f1bd96a7f0025930e0251320f237e9db3b0cceface2d"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-controls.json",
+          "sha256": "1377790aa890309eee6638e7da0633b5a6830b019cb807e9d94d7ed731bf2628"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/controls.json",
+          "sha256": "7bbf2c22ce8c15b3a10bc3390197b369d5f6f541c8c11d3d5ab92061850720ef"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/windows-real-cache-matrix.json",
+          "sha256": "c2c025cd2bf3bd60610cd10aa935997133dfb47590b68ea9b381a370fd7de298"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/linux-real-cache-matrix.json",
+          "sha256": "cffd84e8658dc46c8841b8d324b5e754a2f730f8d6cdd9bd43e08e66240f9454"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/final-runtime-summary.json",
+          "sha256": "579c3329af1729724145fa709e7093bce848584d9ec775f3c40d2880fc0d670e"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP3-PRECISION",
+      "requirement": "Seven n task FP32-noTF32/mixed FP16 on both platforms; independent TF32 audit",
+      "assessment": "proved-current-required-matrix-optional-tf32-unqualified",
+      "scope": "Candidate15 Windows/Ubuntu22.04.5 official FP32-no-TF32 and explicit mixed-FP16 matrix passed252/252 fixed ORT/directPT cases; Host/Device/padded paths match. 28 raw Inspector artifacts retain actual Half/Float layers; optional TF32 remains unqualified.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/precision-matrix-summary.json",
+          "sha256": "a85c0d990deaf6dd9b340e9e2c360fc24e5568c1cb97897c2a9aefeaa7877bd6"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/precision-matrix-summary.json",
+          "sha256": "56196e501c8440e211778c6fe755c9d43a7dbb88c9e2edec60cb1eb14ac94e1f"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/reference-provenance-audit.json",
+          "sha256": "fbb974444b13ced772007040ad534b14d9ef0f5d8714ed8e0e07d6c428c185c5"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP3-CONTROLS",
+      "requirement": "Contract-declared target_size, score_threshold, requested_max_detections, mask_threshold and top_k execute inside the graph",
+      "assessment": "implemented-and-proved-current-synthetic-both-platforms",
+      "scope": "Five graph-declared controls passed Host and caller-owned Device image paths, Profile reload/cache identity and score/count/TopK result rejection/recovery on actual Windows/Linux packages. Synthetic layouts are not official-model accuracy proof.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/declared-control-gap.json",
+          "sha256": "89a20ef1de5876797c6bbf3f7c12a3f47344053c18acdc31b4e1f88032053845"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/stage-summary.json",
+          "sha256": "1de06fff1def5d0bab24f587ac89451c0d38da23d1d6803998595c119767e523"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/declared-controls-remaining.json",
+          "sha256": "666298ab0b55deac29e4c141ba7cd60cb012d56a06243c80013ab32517a6471e"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/stage-summary.json",
+          "sha256": "092910bdda9c7e3c50845210b2461fb09c001979dcb69ef9ce1b46c7b3349041"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-controls.json",
+          "sha256": "1377790aa890309eee6638e7da0633b5a6830b019cb807e9d94d7ed731bf2628"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-consumer-runtime-summary.json",
+          "sha256": "954fd34d21ee2897664ba207141a1a28892ec4648908edc658a0c0992171a399"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/controls.json",
+          "sha256": "7bbf2c22ce8c15b3a10bc3390197b369d5f6f541c8c11d3d5ab92061850720ef"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/package-consumer-runtime-summary.json",
+          "sha256": "4bf0bc45527a7fe462cad45920b011818ccbf97f0f6d16a603a1dbaac1ba1dc4"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP4-MIGRATION",
+      "requirement": "YoloVision seven tasks with actual file decode and source result identity",
+      "assessment": "proved-current-independent-package-application",
+      "scope": "Current exact-package YoloVision passed28 real GPU runs: seven tasks x two precisions x raw/actual OpenCV PNG;14pairs exact, fixed ORT/directPT thresholds, cache hits, synchronous completion and SVG checks passed.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/yolovision-seven-runtime.json",
+          "sha256": "f6b224259234ddeb8d3a3971cbd385d29a27f17a0ea89c0182ec714ee1fb6272"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/yolovision-seven-image-decoding.json",
+          "sha256": "d5a24974eb9277163c2e473fc6e839d12481d4ea8e30ae083a8da3fb60d4df4a"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/historical-source-continuity.json",
+          "sha256": "9d03a7ec286e748ac31c288bf63dbfc6b12ffc707ccfb7ac4e93dff93df903ee"
+        },
+        {
+          "path": "docs/validation/v4.0.1/api-baseline-10/seven-task-documentation-examples.json",
+          "sha256": "7d5fbc4626c3781aff99fc46271d2accaea9ee98a1a9d82f3edced34b3ae2410"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/yolovision-seven-runtime.json",
+          "sha256": "8a5bcd76211cee58181d8b8f2d44ee580c41dbc90193682e9811e89f5824c3f6"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/yolovision-package-binary-provenance.json",
+          "sha256": "60a995ae56e7ae16a3bfa40fb8622b4f71c75530a038efdcda8ec8faef1918f3"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/yolovision-cli-preflight.json",
+          "sha256": "7d4bcfee98941b71974ae1bd5df806fac2e4eea6529d8082385d96ac4d160336"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP5-PACKAGE",
+      "requirement": "Independent Core/Tools packages, exact dependency, TFMs/XML/symbols/README, empty-cache consumers",
+      "assessment": "proved-current-local-packages-both-platforms-not-public",
+      "scope": "Candidate15 current Core/Tools DLL bytes reproduced on Windows and Linux; actual independent empty-cache local-feed Core/Tools/Bridge consumers passed on both platforms, with 13 binary/package byte matches each. Linux Bridge is private Ubuntu22.04, not Ubuntu24.04. No formal upload or Tag.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/candidate-build.json",
+          "sha256": "a262c4a49e94d3835735df6318be7cdbf378ab464ddbca87549698d10b5d4786"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/package-provenance-audit.json",
+          "sha256": "ca790cecc7df1fed1a96ac7770ba814dd575f653f011ca1bde08a0377899141b"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/windows-consumer-isolation.json",
+          "sha256": "0c3b9ce7747f80f4f29edb11336e397cc3fcb4eb8ae88c857e99d91c05881ba4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/linux-runtime-and-cache-summary.json",
+          "sha256": "407d4b3191b034bbf6e6195af2c51c57d7999c8546a93c2c4492ccb102812084"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/candidate12/package-payload-audit.json",
+          "sha256": "408f4421cdd065f214c1bca1d758bc4cba6f14cdde2a47ca6b941ec9ca10118a"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/candidate12/package-consumer-runtime-summary.json",
+          "sha256": "e3d6f86d6448cb1e9d0bfd825b8b7cfb1bedf963fb879c4b3c700f05ec915ea9"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/consumer-isolation-and-binary-provenance.json",
+          "sha256": "b822a8338b660e38c70d740f541f72b630af0b3ed8af36d40c59acf521fc2a14"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/package-consumer-runtime-summary.json",
+          "sha256": "8e9d6635c500ed11c672a4c8605267af439c070a3cb34864912f01b77d27dc02"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/package-consumer-runtime-summary.json",
+          "sha256": "7cb46968bd2f586b70cf5984cca9106ffd106f7549ae97fb37326a36bbc84b35"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/package-binary-provenance.json",
+          "sha256": "1e99d3db68ca6c66fc3f67f51b697cff579cba51056a93c9132c533b3a65f608"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/candidate13/candidate-build.json",
+          "sha256": "4a430e6003ffc05aee7ef44db60ccc2740cc7bb241c2c0e25ba0dd7880b45ea2"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/package-consumer-runtime-summary.json",
+          "sha256": "ad50852988e6c2153573c90cf78dc803bc956b0808d3884b081292f5a373f2cd"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/package-binary-provenance.json",
+          "sha256": "f5490dbe1b0c9d30a79a38f40d6055c83bda9d5bdfee30a66a483f876dd4a336"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/candidate14/candidate-build.json",
+          "sha256": "8566ad1feb4cc779c6194e5a14d5d28950a5d50232dab02ef18b6181c45bb617"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-binary-provenance.json",
+          "sha256": "b51e80ba65497a73402d20f76b3300ffb5b3522d169e0742d3dd039643b0d3d2"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-consumer-runtime-summary.json",
+          "sha256": "954fd34d21ee2897664ba207141a1a28892ec4648908edc658a0c0992171a399"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/managed-binary-reproduction.json",
+          "sha256": "07f2715008259640f836969d062c2013d814e2157cbfc9184b910288177b12aa"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/package-binary-provenance.json",
+          "sha256": "9b53f177ef5cdbdd2c243b501d5a0a0e1076f81f933a6b23898f8f0b3f3b1ca0"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/private-linux-bridge-package.json",
+          "sha256": "41873cddc39d6d90e4860cfa580169d3e74f4aa1e120973611d2465baab0ae41"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP6-SCALE",
+      "requirement": "s/m/l contract and Parser plus x Build/Serialize/Reload across seven tasks",
+      "assessment": "proved-original-scale-runs",
+      "scope": "Scale evidence retained as original graphs/parser run; n accuracy qualification does not imply s/m/l/x accuracy",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/yolo26-scale-preflight/retry/scale-runtime-and-cleanup.json",
+          "sha256": "f11c99898be1685bb5575bfa4eac8d28d3672d8529ae934a935e547615581c41"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/historical-source-continuity.json",
+          "sha256": "9d03a7ec286e748ac31c288bf63dbfc6b12ffc707ccfb7ac4e93dff93df903ee"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/current-scope-assessment.json",
+          "sha256": "6a5bb65aa96bc18d5465cd37286af697b1f41848d5bdf731dfc1cfbfb27f3104"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP6-API",
+      "requirement": "4.0.0 public API baseline and safe compatible additions",
+      "assessment": "proved-candidate14-api-with-candidate15-source-continuity",
+      "scope": "Actual4.0.0 API comparison15TFM/45assemblies retained atcandidate14.Candidate15has833identicalCore/builddefinition source files;no repeated API build claimed.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/api-baseline-10/public-api-compatibility.json",
+          "sha256": "5a79c9f5dbb9690647d87298820a20a1e982abdba3d071d4b0ba81e413d9a318"
+        },
+        {
+          "path": "docs/validation/v4.0.1/api-baseline-10/validation-script-final-check.json",
+          "sha256": "ab0dad35bf9d0308e744b42fa211a7533ce7071644173e49cb93b15f54cfebb2"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/api-compat/public-api-compatibility.json",
+          "sha256": "d473c995b6fd100df9ff6f5e88ea5c11e97d81c238f78564e3d9639680d3e313"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/candidate12/source-continuity-from11.json",
+          "sha256": "49ddf074f6e061c59b25f4c790fd27ab3dd271e75e01868d1beb60c46f7a960d"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/api/public-api-compatibility.json",
+          "sha256": "efaf55786e2fedc4a862f85f9c02b9a88bf5858af02bd099e3628018bb3d268f"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/api/public-api-compatibility.json",
+          "sha256": "ecc8be6bf6ac44c41248214733406882b4396fa73e2bc6ac5988b94b0f5f2ccf"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/core-source-continuity.json",
+          "sha256": "07c59b68f9b57f2a9ca0905516d083d334dab7ef4d965501e95ddd63ef1fa978"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP6-DOCS",
+      "requirement": "Bilingual public docs, seven task sections, migration and release notes",
+      "assessment": "proved-current-final-docfx-and-exact-package-examples",
+      "scope": "Exact candidate15 DLL/XML and22 bilingual package examples passed; final DocFX site refreshed current release/validation pages with zero warnings/errors. Updated recorded-user-waiver metadata verifier passed18 tests.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/api-baseline-10/documentation-and-cleanup.json",
+          "sha256": "cb07666e1de2fe526a77b8e2edcdb78da64719802434e9cd9d7ae215c34f0ba9"
+        },
+        {
+          "path": "docs/validation/v4.0.1/api-baseline-10/seven-task-documentation-examples.json",
+          "sha256": "7d5fbc4626c3781aff99fc46271d2accaea9ee98a1a9d82f3edced34b3ae2410"
+        },
+        {
+          "path": "docs/validation/v4.0.1/api-baseline-10/documentation-link-check.json",
+          "sha256": "8ce52191282009aeccae6ae538e81b13d7fb32097f6b91dbb122acbb42ef127e"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/candidate12/package-payload-audit.json",
+          "sha256": "408f4421cdd065f214c1bca1d758bc4cba6f14cdde2a47ca6b941ec9ca10118a"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/documentation-summary.json",
+          "sha256": "53d28dbb641272fa550109b2afbfb20b959853925444eb2e158bc58d54704e2a"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/documentation-examples-summary.json",
+          "sha256": "17ff5e5029ae6ac02a169a7899e90a88b999f562c29428461ade8d0883540c3b"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/full-project-quality-summary.json",
+          "sha256": "5ce5557e3af7b42c220bc64cba47a77b12560548f18e9bb584b67c42771d1a70"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/documentation-final-summary.json",
+          "sha256": "5f6d7191a8c19c49d550128e6c4d118ffdef5344d1ce3e24593bfb6027dc1ba5"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/recorded-user-waiver-tests.trx",
+          "sha256": "46b167969c23b12b1b7ca522340d5780c8c832e7d4f1b5e30826b50145ef9936"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP7",
+      "requirement": "Typed transfer reuse and allocation report tensor-io-reuse.json",
+      "assessment": "proved-runtime-with-report-version-boundary",
+      "scope": "Original named report plus later core-only package measurements; whole inference still allocates managed wrappers",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/tensor-io-reuse.json",
+          "sha256": "46dc910ff59d1fad43d8b7d300e137103dada7061cf4bfbb215efa485462bc61"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/windows-core-numeric.json",
+          "sha256": "65aa15c8556b805df9fc6dfb7246fd07a02a338ba826c275868ee4efdae54934"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/linux-core-numeric.json",
+          "sha256": "ae2bb91da8ac2cd32e7edc129ba12194bd673468cc238d1bbd6ef1e82cadf0a5"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/windows-explicit-buffer-soak.json",
+          "sha256": "1cdbc4a18d4059e69255f6f3176afbea0187d2fc167965edb5be162a3f326810"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-core-numeric.json",
+          "sha256": "771abb65049e3d19433f2a93d23c9169ba5ec5e35c48631035ccc50b891ab42a"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP8",
+      "requirement": "Bounded long runtime quantiles/resource counters, separated CUDA timing and digest reuse",
+      "assessment": "proved-current-two-platform-long-runs-and-timing",
+      "scope": "Candidate15 Windows/Linux each passed four public Session1000-iteration shape-switching soaks and two explicit-buffer10000-iteration workloads;28 seven-task/precision performance cells separate H2D/execution/D2H/materialization/host timing and report P50/P90/P99. Owned outputs/transfers are zero after Dispose; vendor whole-GPU leak freedom is not inferred.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/runtime-soak.json",
+          "sha256": "64bee3f0d7c194a0455274019e33830974d2f73f6174fe93305745eed8b4ddb7"
+        },
+        {
+          "path": "docs/validation/v4.0.1/runtime-soak-provenance.json",
+          "sha256": "0ddbe795780e29f283c2c8af47f083e542633310cb5f334a7c63703222150ccc"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/windows-explicit-buffer-soak.json",
+          "sha256": "1cdbc4a18d4059e69255f6f3176afbea0187d2fc167965edb5be162a3f326810"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/candidate5-explicit-buffer-soak.json",
+          "sha256": "65875cc79d653fbbac5a0ffa1677a3d6183e08d5976edd49299e03c21d85d399"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/performance-matrices-complete.json",
+          "sha256": "bd34682ee25567f05991a0b7da7aa7d15bbcd33fe6b95bcb3b16570cb7eec702"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/final-runtime-summary.json",
+          "sha256": "579c3329af1729724145fa709e7093bce848584d9ec775f3c40d2880fc0d670e"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "WP9",
+      "requirement": "Offline two consumers, cold independent hit, corruption/fingerprint/dependency diagnostics",
+      "assessment": "proved-current-recorded-linux-and-windows-environments",
+      "scope": "Candidate15 Linux independent consumers ran with network none, read-only root/repository, single local feed and empty caches; Windows uses explicitly configured installed-vendor DLL directories. No bare Windows loader startup, other distro or public-package qualification inferred.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/offline-consumer-diagnostics.json",
+          "sha256": "4c641b2105279bd13a3e0b24daa8916bee825e0e412992afd0b69c10726a3539"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/linux-runtime-and-cache-summary.json",
+          "sha256": "407d4b3191b034bbf6e6195af2c51c57d7999c8546a93c2c4492ccb102812084"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-consumer-runtime-summary.json",
+          "sha256": "954fd34d21ee2897664ba207141a1a28892ec4648908edc658a0c0992171a399"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-binary-provenance.json",
+          "sha256": "b51e80ba65497a73402d20f76b3300ffb5b3522d169e0742d3dd039643b0d3d2"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/gpu-container-attestation.json",
+          "sha256": "fcccd8b9bfb4d445aba7bd631964d00c76c2c7072a1fdb4d869473c191d96c32"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/package-consumer-runtime-summary.json",
+          "sha256": "4bf0bc45527a7fe462cad45920b011818ccbf97f0f6d16a603a1dbaac1ba1dc4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/package-binary-provenance.json",
+          "sha256": "9b53f177ef5cdbdd2c243b501d5a0a0e1076f81f933a6b23898f8f0b3f3b1ca0"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "R005-CAPACITY",
+      "requirement": "Segment M50/100/300, three H/W, output bytes, memory and D2H P99",
+      "assessment": "proved-explicit-resource-policy",
+      "scope": "Official50/100at32/640/2048;300at32/640with separately identified1280max profile; default300x2048inspector rejection; source-side native measurements supplement C#package/Session proof",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/stage-summary.json",
+          "sha256": "c967fe70d668808804604a8c8d18b3a8e71ebc710d66170f92b75685cbcd1801"
+        },
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/csharp-inspector-capacity.json",
+          "sha256": "d43d6b239d684972e0fc297bdabd664a69c3d11eb667abf8eec767c0dfcaea4e"
+        },
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/native-runtime-summary.json",
+          "sha256": "d41b5df79f964bbca1127b1393026ac119c27a117c79c4ccd2a5af252ef520e5"
+        },
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/final-preservation-audit.json",
+          "sha256": "22f9cc15ef73fe3a2b508c741a3db79bd0566156e8d2cb8f1b2269958287ed15"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "R010-LICENSE",
+      "requirement": "Upstream asset review and payload declaration",
+      "assessment": "user-exception-recorded",
+      "scope": "User explicitly said 无需评审; no further manual review required for this task; upstream terms and payload exclusions unchanged",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/upstream-asset-owner-review.json",
+          "sha256": "49b1b7d4eb57032c5b05bf85bca6f5a947d0600f0e0540208efe08b69837f8e1"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/package-license-readiness.json",
+          "sha256": "43026f89b80b55574f9ed2066b1dc7ada87fdc7fb43d2843d67b94bfeefd1729"
+        }
+      ],
+      "remaining": []
+    },
+    {
+      "id": "CLEANUP",
+      "requirement": "Task paths/ownership checked, disposable files cleaned, six user copies preserved",
+      "assessment": "consolidated-for-explicit-user-manual-deletion",
+      "scope": "Both owned temporary roots were moved on E into the single verified delete bundle requested by the user. Regular file counts, bytes and link inventory match the previous snapshot; original paths are absent. Product/native source and six user copies are unchanged. User will delete the bundle.",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/final-source-git-and-preservation-audit.json",
+          "sha256": "0ffc5ebfdbd055aa1cde63b64c752103c84f49b71be5d26a520aeb61880ea6f4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/api-baseline-10/supplement-preservation-audit.json",
+          "sha256": "4ec1d95016815a63e4a071203984d5bcb8b4e4aff899a42d3cd75da37f9e9149"
+        },
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/final-preservation-audit.json",
+          "sha256": "22f9cc15ef73fe3a2b508c741a3db79bd0566156e8d2cb8f1b2269958287ed15"
+        },
+        {
+          "path": "docs/validation/v4.0.1/result-failure-10/final-cleanup.json",
+          "sha256": "9391f73bd166af7d49dd49d000df774aaa86f748e25fc65c2d3ca4e95c281030"
+        },
+        {
+          "path": "docs/validation/v4.0.1/result-failure-10/final-guard-tests-cleanup.json",
+          "sha256": "6bbbd1c2a2e2a4dda53b3b2f4bcc7301b098d709f7d46d3f68521690e1ec6370"
+        },
+        {
+          "path": "docs/validation/v4.0.1/result-failure-10/final-preservation-audit.json",
+          "sha256": "a8cd0d04f1b6231e4a21361033626d97e28c92fe960002e4304cda8631caff02"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/final-windows-cleanup.json",
+          "sha256": "1061bbe7675260bbc617b2b44fcdbfe382cc79b9cc91563d21cd5190513c97db"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/final-preservation-audit.json",
+          "sha256": "1e9579bb67940a3f8095208b81e6f585e3274a0ea3cfe6ff64cb0e67b057389d"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/final-host-cleanup.json",
+          "sha256": "cacc13f42d999a49794e13ae9a802ec235a8fdad7fcc0246cbd4078c7519f16f"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/final-container-and-link-cleanup.json",
+          "sha256": "0acfe9c43efc1b308af30d9e706935ecebe22b461a265d7b83b333ec97dffa24"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/final-preservation-audit.json",
+          "sha256": "67b24c1c84ac70beadb2b1033afc6c1b5e45c49e4e8158a56b36a0f1e89c110d"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/final-cleanup.json",
+          "sha256": "9f99ebdd0bc16edf136d9e3a6df0daa57d0d4fe17eadde95ce633413708b03fb"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/final-preservation-audit.json",
+          "sha256": "e04fc6ea8830a8f046643255a85ff8bbb98f1bc4282bdd56f988e7af13663d98"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/final-preservation-audit.json",
+          "sha256": "f34da30551fabd1260b0cee4e86f79568ef3af3c9d020e6c1d1ffa2179016413"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/final-cleanup.json",
+          "sha256": "8c273e240b3ef40b149e8e4849585e50be41960e35d69ae3f83d12699e137b80"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/final-cleanup.json",
+          "sha256": "1609b263fcecdadfa6eeeb31a07631a2a675ce1379dcb5a17e912d32c8de7352"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/final-preservation-audit.json",
+          "sha256": "bdf34975f902eab222c1bc4d2a338a0900428c09da182137aabb148f5b537f52"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/owned-container-cleanup.json",
+          "sha256": "94bb35a64e202419166bc5f7c7186f0b71b0a9cea20bd60a6a06fa36d1f7e982"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/host-retention-after-controls-and-quality.json",
+          "sha256": "a28a22d34e8a5f9e761d3b63eb3bd6adf86ba09eff2578e06cdda65faf9a3973"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/linux-container-cleanup.json",
+          "sha256": "9ff36d4e795868583d29812cf1eb0476d1eacec23102767f5519b1ea41e16d7b"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/linux-final-runtime-container-cleanup.json",
+          "sha256": "9d5de7e4a90c444425190859feafee1edcddb247438f18c651b6b37e683fb5aa"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/final-cleanup.json",
+          "sha256": "8e4bc20aade758270e308b53f7f858ca5f64a3bdf265e0d2a7f89d15e5214b4b"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/final-host-retention-preflight.json",
+          "sha256": "d8310987d12d39cb0ee044a0d94b95ffa1249378e1259d9aced9a27a3eb3f24d"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/manual-delete-bundle.json",
+          "sha256": "38bc2fcb8d6acbdf6fca04b28e8a6e0e3700e3dfd96e7f74f224acf667ebac1c"
+        }
+      ],
+      "remaining": [
+        "Awaiting user manual deletion of E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15; 13263126473 logical bytes remain in v401-controls-linux-15 (64429 regular files; 150 link entries not followed). v401-tools-controls-15 and both original temporary paths are absent."
+      ]
+    }
+  ],
+  "preReleaseComplete": true,
+  "remainingExternal": [
+    "Awaiting user manual deletion of E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15; 13263126473 logical bytes remain in v401-controls-linux-15 (64429 regular files; 150 link entries not followed). v401-tools-controls-15 and both original temporary paths are absent."
+  ],
+  "activeLocalWork": [],
+  "postPublishScope": "Excluded until separate user authorization; not substituted by local feed runs",
+  "secondPhysicalDeviceWaiver": {
+    "path": "docs/validation/v4.0.1/completion-audit/second-device-user-waiver.json",
+    "sha256": "980e450eb7855e29165ccd65b785af3c9cfed67fdab90aa570a1d60477d48e5b"
+  },
+  "preReleaseCompletionMeaning": "Implementation and scoped technical validation; no Tag, formal upload or post-publish qualification.",
+  "cleanupPolicyBlocked": true,
+  "preReleaseImplementationAndScopedValidationComplete": true,
+  "allUserRequestedWorkComplete": false,
+  "finalBookkeepingAtUtc": "2026-12-11T09:29:59.759599+08:00",
+  "blockedAudit": {
+    "status": "same-external-cleanup-blocker-repeated-three-consecutive-goal-turns",
+    "condition": "Automatic approval refuses already-authorized deletion of verified task-owned E-drive temporary files",
+    "observations": 3,
+    "thresholdReached": true,
+    "lastRejectedAction": "Remove-Item -LiteralPath 'E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tools-controls-15' -Recurse -Force",
+    "alternateDeletionBypassUsed": false,
+    "validationAndPublicationStateUnchanged": true
+  },
+  "manualDeleteBundle": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/manual-delete-bundle.json",
+    "sha256": "38bc2fcb8d6acbdf6fca04b28e8a6e0e3700e3dfd96e7f74f224acf667ebac1c"
+  },
+  "manualDeleteBundleRecheck": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/manual-delete-bundle-recheck-20261211.json",
+    "sha256": "7b7ca99f15bf9a4f43bea885d5187d99784257164d48dd0b571c758333ba0557"
+  },
+  "lastResumedCheckAtUtc": "2026-12-11T03:30:08.2331417Z"
+}

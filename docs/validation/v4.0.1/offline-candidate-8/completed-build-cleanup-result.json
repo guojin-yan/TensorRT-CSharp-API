@@ -1,0 +1,39 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T09:59:02.5481169+00:00",
+  "paths": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\native",
+      "removed": true,
+      "logicalBytes": 23350773.0
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\candidate\\source",
+      "removed": true,
+      "logicalBytes": 319072757.0
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\candidate\\sdk-feed",
+      "removed": true,
+      "logicalBytes": 194183819.0
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\candidate\\packages",
+      "removed": true,
+      "logicalBytes": 1189213088.0
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\documentation-assemblies",
+      "removed": true,
+      "logicalBytes": 7148030.0
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-offline-8\\uv-cache",
+      "removed": true,
+      "logicalBytes": 1812166661.0
+    }
+  ],
+  "EFreeAfter": 38153203712,
+  "temporaryStorageStillInUse": "Only current consumers, vendor/toolchain prep and official model/cache runtime remain",
+  "note": "Concurrent downloads/extraction mean free-space delta is not an isolated physical recovery measurement"
+}

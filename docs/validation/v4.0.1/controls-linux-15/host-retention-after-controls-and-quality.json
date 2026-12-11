@@ -1,0 +1,615 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T11:54:13.491445+00:00",
+  "status": "cleanup-blocked-by-execution-policy",
+  "automaticApprovalRejected": true,
+  "statedReason": "blocked by policy",
+  "rejectedActions": [
+    "PowerShell Remove-Item -LiteralPath 'E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tools-controls-15' -Recurse -Force",
+    "PowerShell Remove-Item of the two owned 1024-byte curl range probes"
+  ],
+  "ownershipPreflightCompleted": true,
+  "userCleanupAuthorizationAlreadyPresent": true,
+  "permissionPromptRepeated": false,
+  "alternateDeletionUsedToBypassRejection": false,
+  "newLargeDataOnOtherDrives": false,
+  "ownedContainersRemoved": true,
+  "aptDebArchivesRemoved": true,
+  "fourVerifiedDependencyArchivesRemovedBeforePolicyBlock": true,
+  "totalRetainedLogicalBytes": 13280305247,
+  "roots": [
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15",
+      "owner": "48f40ef27f8c48e1be021ade71c59f6b",
+      "retained": true,
+      "fileCount": 56225,
+      "logicalBytes": 11561148757,
+      "linksNotFollowed": [
+        "sdk\\cuda\\lib64\\libcudart.so",
+        "sdk\\TensorRT-10.11.0\\lib\\libnvinfer.so",
+        "sdk\\TensorRT-10.11.0\\lib\\libnvinfer_plugin.so",
+        "sdk\\TensorRT-10.11.0\\lib\\libnvonnxparser.so",
+        "toolchain\\lib\\x86_64-linux-gnu\\libz.so.1",
+        "toolchain\\lib64\\ld-linux-x86-64.so.2",
+        "toolchain\\usr\\bin\\addr2line",
+        "toolchain\\usr\\bin\\ar",
+        "toolchain\\usr\\bin\\as",
+        "toolchain\\usr\\bin\\c++filt",
+        "toolchain\\usr\\bin\\cpp-11",
+        "toolchain\\usr\\bin\\dwp",
+        "toolchain\\usr\\bin\\elfedit",
+        "toolchain\\usr\\bin\\g++-11",
+        "toolchain\\usr\\bin\\gcc-11",
+        "toolchain\\usr\\bin\\gcc-ar-11",
+        "toolchain\\usr\\bin\\gcc-nm-11",
+        "toolchain\\usr\\bin\\gcc-ranlib-11",
+        "toolchain\\usr\\bin\\gcov-11",
+        "toolchain\\usr\\bin\\gcov-dump-11",
+        "toolchain\\usr\\bin\\gcov-tool-11",
+        "toolchain\\usr\\bin\\gmake",
+        "toolchain\\usr\\bin\\gold",
+        "toolchain\\usr\\bin\\gprof",
+        "toolchain\\usr\\bin\\ld",
+        "toolchain\\usr\\bin\\ld.bfd",
+        "toolchain\\usr\\bin\\ld.gold",
+        "toolchain\\usr\\bin\\lto-dump-11",
+        "toolchain\\usr\\bin\\nm",
+        "toolchain\\usr\\bin\\objcopy",
+        "toolchain\\usr\\bin\\objdump",
+        "toolchain\\usr\\bin\\ranlib",
+        "toolchain\\usr\\bin\\readelf",
+        "toolchain\\usr\\bin\\size",
+        "toolchain\\usr\\bin\\strings",
+        "toolchain\\usr\\bin\\strip",
+        "toolchain\\usr\\bin\\x86_64-linux-gnu-gold",
+        "toolchain\\usr\\bin\\x86_64-linux-gnu-ld",
+        "toolchain\\usr\\lib\\compat-ld\\ld",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libasan.so",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libatomic.so",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libcc1.so",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libgomp.so",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libitm.so",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\liblsan.so",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libquadmath.so",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libstdc++.so",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libtsan.so",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\libubsan.so",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcc1plugin.so",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcc1plugin.so.0",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcp1plugin.so",
+        "toolchain\\usr\\lib\\gcc\\x86_64-linux-gnu\\11\\plugin\\libcp1plugin.so.0",
+        "toolchain\\usr\\lib\\gold-ld\\ld",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libanl.so",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libasan.so.6",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libatomic.so.1",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libBrokenLocale.so",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libcc1.so.0",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libcrypt.so",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libctf-nobfd.so.0",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libctf.so.0",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libc_malloc_debug.so",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libgomp.so.1",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libicudata.so.70",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libicui18n.so.70",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libicuio.so.70",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libicutest.so.70",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libicutu.so.70",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libicuuc.so.70",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libisl.so.23",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libitm.so.1",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\liblsan.so.0",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libmpc.so.3",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libmpfr.so.6",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libmvec.so",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libnsl.so",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libnss_compat.so",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libnss_hesiod.so",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libquadmath.so.0",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libresolv.so",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libstdc++.so.6",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libthread_db.so",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libtirpc.so",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libtsan.so.0",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\libubsan.so.1",
+        "toolchain\\usr\\lib\\x86_64-linux-gnu\\pkgconfig\\libcrypt.pc",
+        "toolchain\\usr\\share\\doc\\g++-11",
+        "toolchain\\usr\\share\\doc\\gcc-11",
+        "toolchain\\usr\\share\\doc\\libasan6",
+        "toolchain\\usr\\share\\doc\\libbinutils",
+        "toolchain\\usr\\share\\doc\\libcrypt-dev",
+        "toolchain\\usr\\share\\doc\\libgcc-11-dev",
+        "toolchain\\usr\\share\\doc\\libstdc++-11-dev",
+        "toolchain\\usr\\share\\doc\\libtsan0",
+        "toolchain\\usr\\share\\doc\\binutils-x86-64-linux-gnu",
+        "toolchain\\usr\\share\\doc\\cpp-11",
+        "toolchain\\usr\\share\\doc\\libatomic1",
+        "toolchain\\usr\\share\\doc\\libcc1-0",
+        "toolchain\\usr\\share\\doc\\libctf0",
+        "toolchain\\usr\\share\\doc\\libgcc-s1",
+        "toolchain\\usr\\share\\doc\\libgomp1",
+        "toolchain\\usr\\share\\doc\\libitm1",
+        "toolchain\\usr\\share\\doc\\liblsan0",
+        "toolchain\\usr\\share\\doc\\libquadmath0",
+        "toolchain\\usr\\share\\doc\\libstdc++6",
+        "toolchain\\usr\\share\\doc\\libubsan1",
+        "toolchain\\usr\\share\\doc\\binutils\\changelog.Debian.gz",
+        "toolchain\\usr\\share\\doc\\libc-dev-bin\\changelog.Debian.gz",
+        "toolchain\\usr\\share\\doc\\libc6-dev\\changelog.Debian.gz",
+        "toolchain\\usr\\share\\doc\\libnsl-dev\\changelog.Debian.gz",
+        "toolchain\\usr\\share\\doc\\libtirpc-dev\\changelog.Debian.gz",
+        "toolchain\\usr\\share\\doc\\libtirpc-dev\\NEWS.Debian.gz",
+        "toolchain\\usr\\share\\man\\man1\\cpp-11.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\g++-11.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\gcc-11.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\gcc-ar-11.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\gcc-nm-11.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\gcc-ranlib-11.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\gcov-11.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\gcov-dump-11.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\gcov-tool-11.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\gmake.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\gold.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\ld.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\lto-dump-11.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-addr2line.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ar.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-as.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-c++filt.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-dwp.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-elfedit.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gold.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-gprof.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ld.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ld.bfd.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ld.gold.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-nm.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-objcopy.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-objdump.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-ranlib.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-readelf.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-size.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-strings.1.gz",
+        "toolchain\\usr\\share\\man\\man1\\x86_64-linux-gnu-strip.1.gz",
+        "toolchain\\usr\\share\\man\\man3\\crypt_gensalt_ra.3.gz",
+        "toolchain\\usr\\share\\man\\man3\\crypt_gensalt_rn.3.gz",
+        "toolchain\\usr\\share\\man\\man3\\crypt_r.3.gz",
+        "toolchain\\usr\\share\\man\\man3\\crypt_ra.3.gz",
+        "toolchain\\usr\\share\\man\\man3\\crypt_rn.3.gz"
+      ],
+      "groups": {
+        "acquire-linux-dependencies.py": {
+          "files": 1,
+          "bytes": 4566
+        },
+        "amend-first-quality-skip-count.py": {
+          "files": 1,
+          "bytes": 1190
+        },
+        "apt-download.log": {
+          "files": 1,
+          "bytes": 4395
+        },
+        "apt-update.log": {
+          "files": 1,
+          "bytes": 1629
+        },
+        "apt.conf": {
+          "files": 1,
+          "bytes": 289
+        },
+        "bridge-package.log": {
+          "files": 1,
+          "bytes": 1622
+        },
+        "build-focused.sh": {
+          "files": 1,
+          "bytes": 385
+        },
+        "build-native.sh": {
+          "files": 1,
+          "bytes": 2824
+        },
+        "build-official-windows-bridge.ps1": {
+          "files": 1,
+          "bytes": 4350
+        },
+        "compiler-packages.txt": {
+          "files": 1,
+          "bytes": 406
+        },
+        "compiler-probe": {
+          "files": 1,
+          "bytes": 15792
+        },
+        "compiler-probe.cpp": {
+          "files": 1,
+          "bytes": 22
+        },
+        "core-build.log": {
+          "files": 1,
+          "bytes": 143
+        },
+        "core-dynamic-runtime.log": {
+          "files": 1,
+          "bytes": 6843
+        },
+        "core-host-shapes-runtime.log": {
+          "files": 1,
+          "bytes": 3693
+        },
+        "core-mixed-runtime.log": {
+          "files": 1,
+          "bytes": 2381
+        },
+        "core-numeric-runtime.log": {
+          "files": 1,
+          "bytes": 4391
+        },
+        "core-restore.log": {
+          "files": 1,
+          "bytes": 100
+        },
+        "env.ps1": {
+          "files": 1,
+          "bytes": 1189
+        },
+        "export-current-official-assets.ps1": {
+          "files": 1,
+          "bytes": 462
+        },
+        "extract-sdk.py": {
+          "files": 1,
+          "bytes": 1786
+        },
+        "finalize-official-windows-bridge.ps1": {
+          "files": 1,
+          "bytes": 2933
+        },
+        "focused-build.log": {
+          "files": 1,
+          "bytes": 159
+        },
+        "focused-restore.log": {
+          "files": 1,
+          "bytes": 98
+        },
+        "focused-test.log": {
+          "files": 1,
+          "bytes": 627
+        },
+        "generate-current-profile-references.ps1": {
+          "files": 1,
+          "bytes": 1786
+        },
+        "linux-env.sh": {
+          "files": 1,
+          "bytes": 1116
+        },
+        "managed-core-reproduction.log": {
+          "files": 1,
+          "bytes": 9471
+        },
+        "managed-tools-reproduction.log": {
+          "files": 1,
+          "bytes": 2217
+        },
+        "native-hooks-build.log": {
+          "files": 1,
+          "bytes": 270336
+        },
+        "native-hooks-configure.log": {
+          "files": 1,
+          "bytes": 1548
+        },
+        "native-hooks-exports.txt": {
+          "files": 1,
+          "bytes": 217036
+        },
+        "native-production-build.log": {
+          "files": 1,
+          "bytes": 270336
+        },
+        "native-production-configure.log": {
+          "files": 1,
+          "bytes": 1553
+        },
+        "native-production-exports.txt": {
+          "files": 1,
+          "bytes": 216958
+        },
+        "NuGet.Config": {
+          "files": 1,
+          "bytes": 164
+        },
+        "official-env.ps1": {
+          "files": 1,
+          "bytes": 1138
+        },
+        "owner.txt": {
+          "files": 1,
+          "bytes": 34
+        },
+        "pack-and-build-consumers.sh": {
+          "files": 1,
+          "bytes": 2250
+        },
+        "prepare-apt.sh": {
+          "files": 1,
+          "bytes": 1380
+        },
+        "prepare-doc-examples.py": {
+          "files": 1,
+          "bytes": 2848
+        },
+        "prepare-doc-metadata.py": {
+          "files": 1,
+          "bytes": 2314
+        },
+        "prepare-inputs.py": {
+          "files": 1,
+          "bytes": 5850
+        },
+        "prepare-official-environment.ps1": {
+          "files": 1,
+          "bytes": 3424
+        },
+        "prepare-official-windows-consumer.ps1": {
+          "files": 1,
+          "bytes": 5019
+        },
+        "rebuild-and-check-quality-fixes.ps1": {
+          "files": 1,
+          "bytes": 1983
+        },
+        "rebuild-and-check-shard-fixes.ps1": {
+          "files": 1,
+          "bytes": 1264
+        },
+        "record-controls-quality-stage.py": {
+          "files": 1,
+          "bytes": 5996
+        },
+        "record-doc-examples.py": {
+          "files": 1,
+          "bytes": 2078
+        },
+        "record-doc-report.py": {
+          "files": 1,
+          "bytes": 3267
+        },
+        "record-final-quality.py": {
+          "files": 1,
+          "bytes": 4422
+        },
+        "record-first-quality.py": {
+          "files": 1,
+          "bytes": 2067
+        },
+        "record-host-retention.py": {
+          "files": 1,
+          "bytes": 2857
+        },
+        "record-package-provenance.py": {
+          "files": 1,
+          "bytes": 6122
+        },
+        "record-runtime-summary.py": {
+          "files": 1,
+          "bytes": 6288
+        },
+        "refresh-doc-site.ps1": {
+          "files": 1,
+          "bytes": 915
+        },
+        "reproduce-managed-packages.ps1": {
+          "files": 1,
+          "bytes": 2964
+        },
+        "run-consumers.sh": {
+          "files": 1,
+          "bytes": 1238
+        },
+        "run-current-windows-official-matrix.ps1": {
+          "files": 1,
+          "bytes": 2417
+        },
+        "run-focused.sh": {
+          "files": 1,
+          "bytes": 555
+        },
+        "run-full-quality-final.ps1": {
+          "files": 1,
+          "bytes": 2608
+        },
+        "run-full-quality.ps1": {
+          "files": 1,
+          "bytes": 2620
+        },
+        "run-maintenance-help.ps1": {
+          "files": 1,
+          "bytes": 2149
+        },
+        "sdk-curl.log": {
+          "files": 1,
+          "bytes": 51
+        },
+        "sdk-range-probe.bin": {
+          "files": 1,
+          "bytes": 1024
+        },
+        "supplement-test-feed.py": {
+          "files": 1,
+          "bytes": 1505
+        },
+        "tools-budget-runtime.log": {
+          "files": 1,
+          "bytes": 0
+        },
+        "tools-build.log": {
+          "files": 1,
+          "bytes": 144
+        },
+        "tools-controls-runtime.log": {
+          "files": 1,
+          "bytes": 146
+        },
+        "tools-recovery-runtime.log": {
+          "files": 1,
+          "bytes": 0
+        },
+        "tools-restore.log": {
+          "files": 1,
+          "bytes": 101
+        },
+        "trt-range-probe.bin": {
+          "files": 1,
+          "bytes": 1024
+        },
+        "update-maintenance-evidence.py": {
+          "files": 1,
+          "bytes": 3692
+        },
+        "apt": {
+          "files": 19,
+          "bytes": 83477454
+        },
+        "bridge-package": {
+          "files": 20,
+          "bytes": 46106
+        },
+        "consumers": {
+          "files": 91,
+          "bytes": 13926569
+        },
+        "cuda-cache-linux": {
+          "files": 213,
+          "bytes": 8199760
+        },
+        "doc-examples": {
+          "files": 133,
+          "bytes": 117272864
+        },
+        "documentation": {
+          "files": 9996,
+          "bytes": 466965773
+        },
+        "dotnet": {
+          "files": 4704,
+          "bytes": 591631151
+        },
+        "dotnet-home": {
+          "files": 3,
+          "bytes": 0
+        },
+        "dotnet-home-linux": {
+          "files": 4,
+          "bytes": 205
+        },
+        "downloads": {
+          "files": 1,
+          "bytes": 217266728
+        },
+        "feed": {
+          "files": 126,
+          "bytes": 129489202
+        },
+        "fixtures-budget": {
+          "files": 25,
+          "bytes": 165403
+        },
+        "fixtures-controls": {
+          "files": 133,
+          "bytes": 1340946
+        },
+        "fixtures-recovery": {
+          "files": 13,
+          "bytes": 111360
+        },
+        "focused-tests": {
+          "files": 112,
+          "bytes": 9599801
+        },
+        "full-quality": {
+          "files": 438,
+          "bytes": 253617264
+        },
+        "maintenance-help": {
+          "files": 59,
+          "bytes": 6513405
+        },
+        "native-hooks": {
+          "files": 59,
+          "bytes": 5443400
+        },
+        "native-production": {
+          "files": 59,
+          "bytes": 5442114
+        },
+        "nuget-scratch-linux": {
+          "files": 105,
+          "bytes": 0
+        },
+        "official": {
+          "files": 29045,
+          "bytes": 3941694527
+        },
+        "packages-core": {
+          "files": 101,
+          "bytes": 114220005
+        },
+        "packages-focused": {
+          "files": 3345,
+          "bytes": 499655475
+        },
+        "packages-tools": {
+          "files": 109,
+          "bytes": 115410929
+        },
+        "sdk": {
+          "files": 145,
+          "bytes": 4649926894
+        },
+        "temp": {
+          "files": 8,
+          "bytes": 11084
+        },
+        "toolchain": {
+          "files": 3276,
+          "bytes": 261203354
+        },
+        "tools": {
+          "files": 3799,
+          "bytes": 67367015
+        },
+        "uv-cache": {
+          "files": 11,
+          "bytes": 11419
+        }
+      }
+    },
+    {
+      "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tools-controls-15",
+      "owner": "48f40ef27f8c48e1be021ade71c59f6b",
+      "retained": true,
+      "fileCount": 4791,
+      "logicalBytes": 1719156490,
+      "linksNotFollowed": [],
+      "groups": {
+        "owner.txt": {
+          "files": 1,
+          "bytes": 34
+        },
+        "candidate15": {
+          "files": 4785,
+          "bytes": 1719148680
+        },
+        "quality-temp": {
+          "files": 5,
+          "bytes": 7776
+        }
+      }
+    }
+  ],
+  "note": "The Windows deletion policy rejection is distinct from runtime validation. These files are retained on E for the authorized cleanup once execution policy permits it. Do not remove source, evidence, original files or the six protected copies.",
+  "scope": "Snapshot after Linux controls and full quality; official-matrix assets in the same owned E root remain in active use"
+}

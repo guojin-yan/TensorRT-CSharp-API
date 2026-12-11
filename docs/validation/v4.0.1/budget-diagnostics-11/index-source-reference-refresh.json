@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "status": "stale-direct-current-source-references-found",
+  "mismatches": [
+    {
+      "source": "risk-decision-evidence-map.json",
+      "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDynamicOutputSession.cs",
+      "storedSha256": "4880c5af8c0c933222be31a2a58c354b88a43f02ff268da1be812011f3197884",
+      "currentSha256": "3c8b595950566c966bd6234fae85d23b13e6abf4bb554b7816cea190ba646140"
+    }
+  ],
+  "scope": "Mutable current indices need refreshed source hashes after diagnostic-only edits; historical reports must stay unchanged"
+}

@@ -1,0 +1,13 @@
+{
+  "trxSha256": "dd15477401a2df2ddb4fb431e0305789ca8b9dcdc9423e95f1202d5663c95ed5",
+  "schemaVersion": 1,
+  "total": 130,
+  "sourceTestSubsetExplicit": true,
+  "actualNativeAndFaultOptInsEnabled": true,
+  "status": "passed",
+  "failed": 0,
+  "logSha256": "eacda87ea744f5ca779b94f271e15702ad6059dd762c3e501df0b64938438c4a",
+  "passed": 130,
+  "testHostRepair": "Restored existing RuntimeChecks dependency and selected TargetFramework=net8.0 explicitly so package imports/adapters match the restored inner framework",
+  "skipped": 0
+}

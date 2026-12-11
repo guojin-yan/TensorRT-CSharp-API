@@ -1,0 +1,31 @@
+{
+  "checks": [
+    {
+      "report": "package-core-numeric.json",
+      "status": "passed",
+      "sha256": "4814b534fc32013ee379f3ad6bc523818abc7a5eafdb0432e5a0039773ad3332"
+    },
+    {
+      "report": "package-core-dynamic.json",
+      "status": "passed",
+      "sha256": "1de7faac35489403238491ebec0ec7ac1d9a477857f80fd691da589e60c4111b"
+    },
+    {
+      "report": "package-budget-diagnostics.json",
+      "status": "passed",
+      "sha256": "42a5de79043182144db12096879ed7fc90cc466376c88518e87d2619a5ccb0f6"
+    },
+    {
+      "report": "package-result-validation-recovery.json",
+      "status": "passed",
+      "sha256": "00613dfe42d70b117706c285e3765e6924adb41d7b5ce43e96c67434d67ee8e9"
+    }
+  ],
+  "version": "4.0.1-dev.20261210.12",
+  "scope": "Windows PackageReference consumers; Core-only numerical and dynamic outputs; Tools synthetic budget and result-failure lifecycle; not official seven-task accuracy",
+  "status": "passed",
+  "formalGatesPromoted": false,
+  "schemaVersion": 1,
+  "published": false,
+  "bridgeOverrideUnset": true
+}

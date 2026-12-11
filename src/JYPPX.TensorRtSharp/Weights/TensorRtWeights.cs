@@ -79,6 +79,18 @@ public sealed class TensorRtWeights
         return new TensorRtWeights(TensorRtDataType.Int32, bytes, values.Length);
     }
 
+    /// <summary>Creates Float16 weights from IEEE 754 binary16 bit patterns. 从 IEEE 754 binary16 位模式创建 Float16 权重。</summary>
+    /// <param name="values">Binary16 patterns, copied before return. 返回前复制的 binary16 位模式。</param>
+    /// <returns>An independent Half weights payload. 独立的 Half 权重负载。</returns>
+    public static TensorRtWeights FromHalfBitArray(ushort[] values)
+    {
+        if (values == null) throw new ArgumentNullException(nameof(values));
+        if (!BitConverter.IsLittleEndian) throw new PlatformNotSupportedException("Half weight bit patterns require little-endian storage.");
+        byte[] bytes = new byte[checked(values.Length * sizeof(ushort))];
+        Buffer.BlockCopy(values, 0, bytes, 0, bytes.Length);
+        return new TensorRtWeights(TensorRtDataType.Half, bytes, values.Length);
+    }
+
     /// <summary>
     /// Creates byte-backed weights from a managed byte array.
     /// 从托管字节数组创建 byte-backed weights。

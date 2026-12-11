@@ -45,6 +45,11 @@ internal static partial class NativeBridgeApi
 
     public static bool HasLayerInputTensor(TensorRtApiLine line, SafeTensorRtObjectHandle layer, int index)
     {
+        if (line == TensorRtApiLine.TensorRt10)
+        {
+            NativeStatus.ThrowIfFailed(NativeMethodsTensorRt.jyppx_trt10_layer_input_has_tensor(layer, index, out int value));
+            return value != 0;
+        }
         return GetLayerSlotBool(line, layer, index, nameof(HasLayerInputTensor), NativeMethodsTensorRt.jyppx_trt11_layer_input_has_tensor);
     }
 

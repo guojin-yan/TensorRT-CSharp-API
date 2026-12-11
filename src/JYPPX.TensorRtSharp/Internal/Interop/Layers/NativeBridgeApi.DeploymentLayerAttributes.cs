@@ -255,6 +255,11 @@ internal static partial class NativeBridgeApi
 
     public static void SetLayerInput(TensorRtApiLine line, SafeTensorRtObjectHandle layer, int index, SafeTensorRtObjectHandle tensor)
     {
+        if (line == TensorRtApiLine.TensorRt10)
+        {
+            NativeStatus.ThrowIfFailed(NativeMethodsTensorRt.jyppx_trt10_layer_set_input(layer, index, tensor));
+            return;
+        }
         EnsureTensorRt11DeploymentApi(line, nameof(SetLayerInput));
         BridgeStatusCode status = NativeMethodsTensorRt.jyppx_trt11_layer_set_input(layer, index, tensor);
         NativeStatus.ThrowIfFailed(status);

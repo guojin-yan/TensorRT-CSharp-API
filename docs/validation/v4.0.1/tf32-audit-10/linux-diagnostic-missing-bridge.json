@@ -1,0 +1,47 @@
+{
+  "schemaVersion": 1,
+  "status": "rejected",
+  "recordedAtUtc": "2026-12-09T11:56:02.2552464+00:00",
+  "os": "Ubuntu 22.04.5 LTS",
+  "runtime": ".NET 8.0.34",
+  "stage": "BridgeLoad",
+  "code": "NativeBridgeUnavailable",
+  "message": "Unable to load shared library \u0027jyppxtrtbridge\u0027 or one of its dependencies. In order to help diagnose loading problems, consider using a tool like strace. If you\u0027re using glibc, consider setting the LD_DEBUG environment variable: \n/fixtures/missing-bridge/runtimes/linux-x64/native/jyppxtrtbridge.so: cannot open shared object file: No such file or directory\n/sdk/shared/Microsoft.NETCore.App/8.0.34/jyppxtrtbridge.so: cannot open shared object file: No such file or directory\n/fixtures/missing-bridge/jyppxtrtbridge.so: cannot open shared object file: No such file or directory\n/fixtures/missing-bridge/runtimes/linux-x64/native/libjyppxtrtbridge.so: cannot open shared object file: No such file or directory\n/sdk/shared/Microsoft.NETCore.App/8.0.34/libjyppxtrtbridge.so: cannot open shared object file: No such file or directory\n/fixtures/missing-bridge/libjyppxtrtbridge.so: cannot open shared object file: No such file or directory\n/fixtures/missing-bridge/runtimes/linux-x64/native/jyppxtrtbridge: cannot open shared object file: No such file or directory\n/sdk/shared/Microsoft.NETCore.App/8.0.34/jyppxtrtbridge: cannot open shared object file: No such file or directory\n/fixtures/missing-bridge/jyppxtrtbridge: cannot open shared object file: No such file or directory\n/fixtures/missing-bridge/runtimes/linux-x64/native/libjyppxtrtbridge: cannot open shared object file: No such file or directory\n/sdk/shared/Microsoft.NETCore.App/8.0.34/libjyppxtrtbridge: cannot open shared object file: No such file or directory\n/fixtures/missing-bridge/libjyppxtrtbridge: cannot open shared object file: No such file or directory\n",
+  "nextAction": "Install the platform-matching Bridge package and inspect native loader dependencies and search paths.",
+  "expected": {
+    "tensorRt": "10.11",
+    "bridgeAbi": 1,
+    "vendorRuntimeBundled": false
+  },
+  "actual": {
+    "bridgeAbi": null,
+    "tensorRt": null,
+    "coreVersion": "4.0.1.0",
+    "coreSha256": "49a1522ae6fb16c3388754929660bc166dffefb7cd338a2ebadaf13476cd84b5"
+  },
+  "stages": null,
+  "bridgeCandidates": [
+    {
+      "Source": 0,
+      "Name": "libjyppxtrtbridge.so",
+      "Path": "/fixtures/missing-bridge/libjyppxtrtbridge.so",
+      "Exists": false,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    },
+    {
+      "Source": 0,
+      "Name": "libjyppxtrtbridge.so",
+      "Path": "/fixtures/missing-bridge/runtimes/linux-x64/native/libjyppxtrtbridge.so",
+      "Exists": false,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    }
+  ],
+  "loadedModules": [],
+  "dependencyDiagnostics": [],
+  "containsInputPayload": false,
+  "releaseGatesPromoted": false
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "Test host configuration; consumers are launched using dotnet DLL",
+  "initialFailure": "SDK native apphost payload missing; GPU never started",
+  "recovery": "UseAppHost=false for package consumers that are always launched with dotnet",
+  "containerNetworkInterfaces": [
+    "lo"
+  ],
+  "packageReferenceCountCore": 2,
+  "packageReferenceCountTools": 3,
+  "productPackagesChanged": false,
+  "releaseGatesPromoted": false
+}

@@ -1,0 +1,14 @@
+{
+  "recordedAtUtc": "2026-12-08T10:36:45.0062461+00:00",
+  "runtimeStatus": "passed",
+  "cleanupInitialFailure": "VBCSCompiler analyzer resource DLL was locked",
+  "compilerServerGracefullyStopped": true,
+  "parentTaskOwnerVerified": true,
+  "temporary": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\real-cache-validation",
+  "remainingFilesRemoved": 10,
+  "remainingBytesRemoved": 976130.0,
+  "removed": true,
+  "status": "passed",
+  "futureBuildUsesNoSharedCompiler": true,
+  "releaseGatesPromoted": false
+}

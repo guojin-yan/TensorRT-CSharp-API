@@ -1,0 +1,9 @@
+{
+  "status": "passed",
+  "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\interface-coverage\\cross-task-reference-provenance-matrix.json",
+  "actualTestGeneratedDate": "2026-12-09",
+  "restoredOriginalGeneratedDate": "2026-09-09",
+  "sha256": "d9ee6d389862a5afa955aae5a8a54bb649133f4b8f53df53e1a898352b866d23",
+  "onlyGeneratedDateChanged": true,
+  "restoredExactOriginalBytes": true
+}

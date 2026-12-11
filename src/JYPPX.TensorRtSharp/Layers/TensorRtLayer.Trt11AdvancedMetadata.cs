@@ -26,8 +26,8 @@ public sealed partial class TensorRtLayer
     }
 
     /// <summary>
-    /// Replaces or appends an input tensor on TensorRT 11 layers that support dynamic input slots.
-    /// 在支持动态输入槽位的 TensorRT 11 层上替换或追加输入张量。
+    /// Replaces an existing TensorRT 10 input, or replaces/appends a supported TensorRT 11 input slot.
+    /// 替换 TensorRT 10 既有输入，或替换/追加受支持的 TensorRT 11 输入槽位。
     /// </summary>
     /// <param name="index">Input index to replace, or the current input count to append. / 要替换的输入索引，或当前输入数量表示追加。</param>
     /// <param name="tensor">Tensor to assign. / 要设置的张量。</param>

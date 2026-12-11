@@ -1,0 +1,407 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "runnerSha256": "d410bb173ef3efd41d8c639ab79254e837d59af315a058b86db97afb6725449c",
+  "warmupReport": "..\\warmup.json",
+  "warmupReportSha256": "5a99b97f1c9fb2eb8cd30838a50434f8066759752ad22745ee35d0e5f66dc0bf",
+  "measuredProcessCount": 5,
+  "memoryScope": "whole-device nvidia-smi samples after independent process exit; includes other applications; not an exact allocator high-water mark",
+  "postExitGrowthLimitMiB": 64,
+  "sampleCountPerCheckpoint": 3,
+  "postExitSettleDeadlineSeconds": 30.0,
+  "postExitSampling": "Always retain the first three samples; an explicitly nonzero deadline additionally requires three consecutive samples within the same growth limit before that deadline",
+  "runs": [
+    {
+      "index": 0,
+      "processId": 7664,
+      "exitCode": 0,
+      "elapsedSeconds": 22.656000000002678,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "logBytes": 0,
+      "report": "process-0.json",
+      "reportSha256": "a3941572a19da1590b25b8fe4cbf21166b902749e3f9eb1413fd6eaa73711450",
+      "status": "passed",
+      "postExitGpuSamples": [
+        {
+          "timeUtc": "2026-12-10T01:06:47Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 632,
+          "totalMiB": 6144
+        },
+        {
+          "timeUtc": "2026-12-10T01:06:47Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 632,
+          "totalMiB": 6144
+        },
+        {
+          "timeUtc": "2026-12-10T01:06:47Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 632,
+          "totalMiB": 6144
+        }
+      ],
+      "postExitSampleGroups": [
+        [
+          {
+            "timeUtc": "2026-12-10T01:06:47Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 632,
+            "totalMiB": 6144
+          },
+          {
+            "timeUtc": "2026-12-10T01:06:47Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 632,
+            "totalMiB": 6144
+          },
+          {
+            "timeUtc": "2026-12-10T01:06:47Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 632,
+            "totalMiB": 6144
+          }
+        ]
+      ],
+      "postExitSamplingElapsedSeconds": 1.0469999999986612
+    },
+    {
+      "index": 1,
+      "processId": 15916,
+      "exitCode": 0,
+      "elapsedSeconds": 17.28099999999904,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "logBytes": 0,
+      "report": "process-1.json",
+      "reportSha256": "3c87f4d8b55adf4cc1c09a725b6114fc49e14c33c2adb9c56debe8104e6574e2",
+      "status": "passed",
+      "postExitGpuSamples": [
+        {
+          "timeUtc": "2026-12-10T01:07:05Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 629,
+          "totalMiB": 6144
+        },
+        {
+          "timeUtc": "2026-12-10T01:07:05Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 628,
+          "totalMiB": 6144
+        },
+        {
+          "timeUtc": "2026-12-10T01:07:06Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 628,
+          "totalMiB": 6144
+        }
+      ],
+      "postExitSampleGroups": [
+        [
+          {
+            "timeUtc": "2026-12-10T01:07:05Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 629,
+            "totalMiB": 6144
+          },
+          {
+            "timeUtc": "2026-12-10T01:07:05Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 628,
+            "totalMiB": 6144
+          },
+          {
+            "timeUtc": "2026-12-10T01:07:06Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 628,
+            "totalMiB": 6144
+          }
+        ]
+      ],
+      "postExitSamplingElapsedSeconds": 0.9059999999990396
+    },
+    {
+      "index": 2,
+      "processId": 27508,
+      "exitCode": 0,
+      "elapsedSeconds": 15.14100000000326,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "logBytes": 0,
+      "report": "process-2.json",
+      "reportSha256": "c3273b933b7e034bb8d4539529db0b937d82e7cd568c1ba087dcc2a32da8a9e5",
+      "status": "passed",
+      "postExitGpuSamples": [
+        {
+          "timeUtc": "2026-12-10T01:07:21Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 634,
+          "totalMiB": 6144
+        },
+        {
+          "timeUtc": "2026-12-10T01:07:21Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 634,
+          "totalMiB": 6144
+        },
+        {
+          "timeUtc": "2026-12-10T01:07:22Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 634,
+          "totalMiB": 6144
+        }
+      ],
+      "postExitSampleGroups": [
+        [
+          {
+            "timeUtc": "2026-12-10T01:07:21Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 634,
+            "totalMiB": 6144
+          },
+          {
+            "timeUtc": "2026-12-10T01:07:21Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 634,
+            "totalMiB": 6144
+          },
+          {
+            "timeUtc": "2026-12-10T01:07:22Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 634,
+            "totalMiB": 6144
+          }
+        ]
+      ],
+      "postExitSamplingElapsedSeconds": 0.8909999999996217
+    },
+    {
+      "index": 3,
+      "processId": 4568,
+      "exitCode": 0,
+      "elapsedSeconds": 14.687999999998283,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "logBytes": 0,
+      "report": "process-3.json",
+      "reportSha256": "655a82dd29b9a324286eaeff797431c70cc159d77d02740edba3c58d3ce0a23a",
+      "status": "passed",
+      "postExitGpuSamples": [
+        {
+          "timeUtc": "2026-12-10T01:07:37Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 683,
+          "totalMiB": 6144
+        },
+        {
+          "timeUtc": "2026-12-10T01:07:37Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 683,
+          "totalMiB": 6144
+        },
+        {
+          "timeUtc": "2026-12-10T01:07:37Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 655,
+          "totalMiB": 6144
+        }
+      ],
+      "postExitSampleGroups": [
+        [
+          {
+            "timeUtc": "2026-12-10T01:07:37Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 683,
+            "totalMiB": 6144
+          },
+          {
+            "timeUtc": "2026-12-10T01:07:37Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 683,
+            "totalMiB": 6144
+          },
+          {
+            "timeUtc": "2026-12-10T01:07:37Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 655,
+            "totalMiB": 6144
+          }
+        ]
+      ],
+      "postExitSamplingElapsedSeconds": 0.9060000000026776
+    },
+    {
+      "index": 4,
+      "processId": 7188,
+      "exitCode": 0,
+      "elapsedSeconds": 14.18699999999808,
+      "logSha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "logBytes": 0,
+      "report": "process-4.json",
+      "reportSha256": "10eaf2d2ed9463438b8dc38532e189ed3de8a819eff26ba58caea3f95f438631",
+      "status": "passed",
+      "postExitGpuSamples": [
+        {
+          "timeUtc": "2026-12-10T01:07:52Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 679,
+          "totalMiB": 6144
+        },
+        {
+          "timeUtc": "2026-12-10T01:07:52Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 679,
+          "totalMiB": 6144
+        },
+        {
+          "timeUtc": "2026-12-10T01:07:52Z",
+          "index": 0,
+          "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+          "usedMiB": 679,
+          "totalMiB": 6144
+        }
+      ],
+      "postExitSampleGroups": [
+        [
+          {
+            "timeUtc": "2026-12-10T01:07:52Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 679,
+            "totalMiB": 6144
+          },
+          {
+            "timeUtc": "2026-12-10T01:07:52Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 679,
+            "totalMiB": 6144
+          },
+          {
+            "timeUtc": "2026-12-10T01:07:52Z",
+            "index": 0,
+            "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+            "usedMiB": 679,
+            "totalMiB": 6144
+          }
+        ]
+      ],
+      "postExitSamplingElapsedSeconds": 0.9059999999990396
+    }
+  ],
+  "cleanup": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-result-failure-10\\process-repeat-bounded\\worker0",
+      "ownerVerified": true,
+      "links": 0,
+      "processExitedBeforeCleanup": true,
+      "files": 13,
+      "bytes": 111661,
+      "removed": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-result-failure-10\\process-repeat-bounded\\worker1",
+      "ownerVerified": true,
+      "links": 0,
+      "processExitedBeforeCleanup": true,
+      "files": 13,
+      "bytes": 111661,
+      "removed": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-result-failure-10\\process-repeat-bounded\\worker2",
+      "ownerVerified": true,
+      "links": 0,
+      "processExitedBeforeCleanup": true,
+      "files": 13,
+      "bytes": 111661,
+      "removed": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-result-failure-10\\process-repeat-bounded\\worker3",
+      "ownerVerified": true,
+      "links": 0,
+      "processExitedBeforeCleanup": true,
+      "files": 13,
+      "bytes": 111661,
+      "removed": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-result-failure-10\\process-repeat-bounded\\worker4",
+      "ownerVerified": true,
+      "links": 0,
+      "processExitedBeforeCleanup": true,
+      "files": 13,
+      "bytes": 111661,
+      "removed": true
+    }
+  ],
+  "releaseGatesPromoted": false,
+  "baselineAfterPriorWarmup": [
+    {
+      "timeUtc": "2026-12-10T01:06:23Z",
+      "index": 0,
+      "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+      "usedMiB": 711,
+      "totalMiB": 6144
+    },
+    {
+      "timeUtc": "2026-12-10T01:06:23Z",
+      "index": 0,
+      "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+      "usedMiB": 711,
+      "totalMiB": 6144
+    },
+    {
+      "timeUtc": "2026-12-10T01:06:24Z",
+      "index": 0,
+      "uuid": "GPU-34943fb3-11cd-dd8c-7dec-248781e47353",
+      "usedMiB": 711,
+      "totalMiB": 6144
+    }
+  ],
+  "postExitMemory": {
+    "referenceMiB": 711,
+    "processMiB": [
+      632,
+      628,
+      634,
+      655,
+      679
+    ],
+    "maxGrowthMiB": -32,
+    "withinPredeclaredLimit": true
+  },
+  "rootCleanup": {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-result-failure-10\\process-repeat-bounded",
+    "ownerVerified": true,
+    "links": 0,
+    "processExitedBeforeCleanup": true,
+    "files": 1,
+    "bytes": 67,
+    "removed": true
+  }
+}

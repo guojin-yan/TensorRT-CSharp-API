@@ -1,0 +1,43 @@
+{
+  "schemaVersion": 1,
+  "status": "reproduced",
+  "scope": "managed cache lifecycle; synthetic 1 MiB payload, no GPU correctness claim",
+  "builds": 5,
+  "observations": [
+    {
+      "rebuild": 0,
+      "retiredEntries": 0,
+      "retiredBytes": 0,
+      "CacheHit": false,
+      "Reason": "miss"
+    },
+    {
+      "rebuild": 1,
+      "retiredEntries": 1,
+      "retiredBytes": 1049053,
+      "CacheHit": false,
+      "Reason": "explicit-rebuild"
+    },
+    {
+      "rebuild": 2,
+      "retiredEntries": 2,
+      "retiredBytes": 2098106,
+      "CacheHit": false,
+      "Reason": "explicit-rebuild"
+    },
+    {
+      "rebuild": 3,
+      "retiredEntries": 3,
+      "retiredBytes": 3147159,
+      "CacheHit": false,
+      "Reason": "explicit-rebuild"
+    },
+    {
+      "rebuild": 4,
+      "retiredEntries": 4,
+      "retiredBytes": 4196212,
+      "CacheHit": false,
+      "Reason": "explicit-rebuild"
+    }
+  ]
+}

@@ -1,0 +1,14 @@
+{
+  "schemaVersion": 1,
+  "formalGatesPromoted": false,
+  "startedAtUtc": "2026-12-10T12:12:31.7248638+00:00",
+  "finishedAtUtc": "2026-12-10T12:31:23.6974748+00:00",
+  "exitCode": 0,
+  "status": "completed-awaiting-report-audit",
+  "candidate": "4.0.1-dev.20261210.15",
+  "containerId": "5a8a4c5db49bb0a25763b91ae0c86587527c57591c9f51d1e8887c49adece110",
+  "precisions": [
+    "fp32",
+    "fp16"
+  ]
+}

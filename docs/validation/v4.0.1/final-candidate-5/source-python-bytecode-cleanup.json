@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:26:29.4316820+00:00",
+  "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\eng\\yolo26\\__pycache__",
+  "ownershipScope": "New task-owned eng/yolo26 export helper cache; only generated pyc files",
+  "removedFiles": 4,
+  "removedBytes": 75735.0,
+  "removed": true
+}

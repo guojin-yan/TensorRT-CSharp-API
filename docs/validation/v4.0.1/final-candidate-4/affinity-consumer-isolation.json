@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "version": "4.0.1-dev.20261209.4",
+  "recordedAtUtc": "2026-12-09T04:06:57.3577634+00:00",
+  "root": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4\\consumer-tools-affinity",
+  "startedWithEmptyCache": true,
+  "projectReferences": false,
+  "libraries": [
+    "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261209.4",
+    "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261209.4",
+    "JYPPX.TensorRT.CSharp.API.Tools/4.0.1-dev.20261209.4"
+  ],
+  "sources": [
+    "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4\\feed"
+  ],
+  "lifecycleRunnerSha256": "04b4516c92bc8899391ade8624a1ddcc88cc5931eb0192c11181d3c9a2c4187a",
+  "runtimeValidated": false,
+  "releaseGatesPromoted": false
+}

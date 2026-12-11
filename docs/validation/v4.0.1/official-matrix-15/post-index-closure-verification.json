@@ -1,0 +1,32 @@
+{
+  "schemaVersion": 1,
+  "status": "passed-final-index-closure-cleanup-blocker-repeated-three-turns",
+  "recordedAtUtc": "2026-12-11T01:55:42.046233+00:00",
+  "referenceOccurrencesVerified": 823,
+  "gateMirrorMatches": true,
+  "gitDiffCheckPassed": true,
+  "currentStageNoStalePendingRuntimeOrDocsTasks": true,
+  "preReleasePassed": 21,
+  "preReleaseUserWaived": 1,
+  "publicationAuthorized": false,
+  "ownedContainersRemaining": 0,
+  "remainingTemporaryRoots": 2,
+  "retainedLogicalBytesAtLastInventory": 14982285793,
+  "priorNativeDeletionRejected": true,
+  "statedReason": "blocked by policy",
+  "alternateDeletionBypassUsed": false,
+  "goalStatus": "resumed-active",
+  "blockingCondition": "Automatic approval refuses already-authorized deletion of verified task-owned E-drive temporary files",
+  "blockingConditionObservedInConsecutiveGoalTurns": 1,
+  "blockedThresholdReached": false,
+  "remainingIndependentImplementationOrValidationWork": false,
+  "cleanupAttempts": 3,
+  "resumedAuditAttemptCount": 1,
+  "currentResumeDeletionAttempts": 2,
+  "currentResumeDeletionRejections": 2,
+  "perFileDeletionSuccessful": 0,
+  "cleanupEvidence": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/final-cleanup.json",
+    "sha256": "f50682406c7762f8fdb4b21ac7f15a5d31623a0d274f66d81bad8ec85c2fb4ad"
+  }
+}

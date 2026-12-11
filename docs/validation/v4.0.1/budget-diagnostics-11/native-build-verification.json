@@ -1,0 +1,27 @@
+{
+  "status": "passed",
+  "schemaVersion": 1,
+  "testFaultExportPresent": true,
+  "productionFaultExportAbsent": true,
+  "productionBridgeSha256": "96e118d4a979568c2bc8bf0589500a9e1535fac16e2e69e71b94f469382e0759",
+  "nativeBuildLogSha256": "a2007961077e18ca76054a4ac756d702491ce8c063a5c24b9c823147eb5a7a2b",
+  "productionBuildWarnings": [
+    {
+      "Name": "C4100",
+      "Count": 5
+    },
+    {
+      "Name": "C4127",
+      "Count": 228
+    },
+    {
+      "Name": "C4244",
+      "Count": 9
+    },
+    {
+      "Name": "C4702",
+      "Count": 18
+    }
+  ],
+  "testBridgeSha256": "51a91a508bcedb1a52ac4f3ca2bc1de922bfc9ad4b5f86d431eab8d4e944eca0"
+}

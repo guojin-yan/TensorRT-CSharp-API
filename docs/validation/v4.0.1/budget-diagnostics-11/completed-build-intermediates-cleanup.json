@@ -1,0 +1,74 @@
+[
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\native-before",
+    "ownerVerified": true,
+    "links": 0,
+    "processes": 0,
+    "files": 89,
+    "bytesReclaimed": 25116999.0,
+    "removed": true
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\test-hooks-runtime",
+    "ownerVerified": true,
+    "links": 0,
+    "processes": 0,
+    "files": 1,
+    "bytesReclaimed": 1212416.0,
+    "removed": true
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\focused-quality",
+    "ownerVerified": true,
+    "links": 0,
+    "processes": 0,
+    "files": 13,
+    "bytesReclaimed": 101494.0,
+    "removed": true
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\quality-managed",
+    "ownerVerified": true,
+    "links": 0,
+    "processes": 0,
+    "files": 228,
+    "bytesReclaimed": 44081413.0,
+    "removed": true
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\quality-packages",
+    "ownerVerified": true,
+    "links": 0,
+    "processes": 0,
+    "files": 3241,
+    "bytesReclaimed": 386823518.0,
+    "removed": true
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\source",
+    "ownerVerified": true,
+    "links": 0,
+    "processes": 0,
+    "files": 957,
+    "bytesReclaimed": 9595522.0,
+    "removed": true
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\managed",
+    "ownerVerified": true,
+    "links": 0,
+    "processes": 0,
+    "files": 148,
+    "bytesReclaimed": 39852629.0,
+    "removed": true
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\runtime-before",
+    "ownerVerified": true,
+    "links": 0,
+    "processes": 0,
+    "files": 1,
+    "bytesReclaimed": 1210368.0,
+    "removed": true
+  }
+]

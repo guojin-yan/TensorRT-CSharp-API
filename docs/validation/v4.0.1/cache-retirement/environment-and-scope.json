@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T08:43:53.9435676+00:00",
+  "temporary": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-cache-retirement-20261209-7",
+  "owner": "TensorRtSharp401-cache-retirement-20261209-7",
+  "sourceCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU, 6144 MiB, 576.02",
+  "outputDrive": "E:",
+  "secondDevice": "pending-single-gpu, user confirmed no second environment",
+  "releaseGatesPromoted": false
+}

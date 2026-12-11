@@ -1,0 +1,82 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "onnxSha256": "1d8a83467c52477126199bb8010fa11f8b124b43b814c215e9cbbacdc45845fd",
+  "hostShapeLocation": "Host",
+  "shapeInferenceInput": true,
+  "cases": [
+    {
+      "input": "Host-shape-Host-data",
+      "shape": [
+        1,
+        6
+      ],
+      "exact": true
+    },
+    {
+      "input": "Host-shape-Device-data",
+      "shape": [
+        1,
+        6
+      ],
+      "exact": true
+    },
+    {
+      "input": "Host-shape-Host-data",
+      "shape": [
+        2,
+        3
+      ],
+      "exact": true
+    },
+    {
+      "input": "Host-shape-Device-data",
+      "shape": [
+        2,
+        3
+      ],
+      "exact": true
+    },
+    {
+      "input": "Host-shape-Host-data",
+      "shape": [
+        3,
+        2
+      ],
+      "exact": true
+    },
+    {
+      "input": "Host-shape-Device-data",
+      "shape": [
+        3,
+        2
+      ],
+      "exact": true
+    },
+    {
+      "input": "Host-shape-Host-data",
+      "shape": [
+        1,
+        6
+      ],
+      "exact": true
+    },
+    {
+      "input": "Host-shape-Device-data",
+      "shape": [
+        1,
+        6
+      ],
+      "exact": true
+    }
+  ],
+  "profileValueRejections": 4,
+  "wrongInputLocationRejected": true,
+  "exactCombinedInputBudget": 32,
+  "smallerBudgetRejectedBeforeAllocation": true,
+  "preflightRejectionRecovery": true,
+  "retainedOutputIndependent": true,
+  "callerMemoryPreserved": true,
+  "outputLiveBytesAfterDispose": 0,
+  "scope": "Generic synthetic Reshape with real Parser/Builder/reload/GPU; not an official YOLO model or accuracy proof"
+}

@@ -1,0 +1,9 @@
+{
+  "ownedPrepareContainerRemoved": true,
+  "ownedGpuContainerRemoved": true,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-10T10:48:41.9151859+00:00",
+  "otherTaskContainersUntouched": true,
+  "schemaVersion": 1,
+  "hostTemporaryFilesDeletion": "blocked by automatic approval policy; separate evidence records retained paths"
+}

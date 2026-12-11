@@ -1,0 +1,229 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T09:09:27.846511+08:00",
+  "status": "passed-with-retained-initial-sampling-failure",
+  "productCandidate": "4.0.1-dev.20261209.10",
+  "productSourceUnchanged": true,
+  "platform": "Windows x64",
+  "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+  "driver": "576.02",
+  "cuda": "12.9",
+  "tensorRt": "10.11.0.33",
+  "managedTargetFramework": "net8.0",
+  "buildScope": "Current source-snapshot runner, matching production Bridge without test hooks; not a new NuGet consumer or official model accuracy matrix",
+  "graph": "CacheInitializationFixture image-dependent ReduceMean/Expand, synthetic Detect contract",
+  "actualError": {
+    "code": "OutputContractMismatch",
+    "message": "Box padding must be zero."
+  },
+  "rawGpuControl": {
+    "checkedBoxElementsPerRun": 400,
+    "imageValues": [
+      0,
+      1,
+      255
+    ],
+    "boxValues": [
+      0,
+      1,
+      255
+    ],
+    "count": 0
+  },
+  "finalMeasuredProcesses": 5,
+  "roundsPerProcess": 64,
+  "shapes": [
+    [
+      1,
+      32,
+      32,
+      3
+    ],
+    [
+      1,
+      64,
+      64,
+      3
+    ],
+    [
+      1,
+      128,
+      128,
+      3
+    ]
+  ],
+  "finalMeasuredHostFailures": 320,
+  "finalMeasuredDeviceFailures": 320,
+  "finalMeasuredValidRecoveries": 640,
+  "finalMeasuredBlockedGpuConcurrentDisposals": 5,
+  "outputAllocationCountsStableAfterWarmup": true,
+  "outputAllocatorFailureAndInflightCounts": 0,
+  "liveOutputBytesAndCountsAfterDispose": 0,
+  "callerMemoryAndStreamReusableAfterExceptionAndSessionDispose": true,
+  "retainedRawAndPublicResultsUnchanged": true,
+  "newSessionRecoveryPassed": true,
+  "postExitGpuMemory": {
+    "maxObservedSamplingElapsedSeconds": 1.0469999999986612,
+    "independentAllSamplesAndDeadlineVerification": "process-sample-policy-verification.json",
+    "allProcessesPassedFirstThreeSamples": true,
+    "scope": "whole-device nvidia-smi samples after independent process exit; includes other applications; not an exact allocator high-water mark",
+    "unchangedGrowthLimitMiB": 64,
+    "explicitBoundedDeadlineSeconds": 30,
+    "referenceMiB": 711,
+    "processMiB": [
+      632,
+      628,
+      634,
+      655,
+      679
+    ]
+  },
+  "initialSamplingFailure": {
+    "allFiveFunctionalWorkersPassed": true,
+    "report": "process-repeat.json",
+    "status": "failed",
+    "laterReturnedToBaseline": true,
+    "referenceMiB": 714,
+    "attribution": "Undetermined; no claim that another process caused the transient. Original failure retained, later pass is separate.",
+    "immediateSampleMiB": [
+      720,
+      700,
+      705,
+      4438,
+      5791
+    ]
+  },
+  "negativeControls": {
+    "status": "passed",
+    "count": 6,
+    "scope": "Growth threshold, all three samples, deadline, foreign owner/parent and parent cleanup preserving unverified worker"
+  },
+  "limitations": [
+    "Synthetic graph is lifecycle/error-path evidence only; not seven-task accuracy",
+    "Output ledger excludes TensorRT internal Engine/Context allocations",
+    "Whole-device post-exit samples include desktop applications and are not exact allocation high-water marks",
+    "No second physical CUDA GPU available; original pending retained",
+    "Historical soak/scale/migration and Linux lifecycle reports retain their original candidate scope"
+  ],
+  "evidence": [
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/build-verification.json",
+      "sha256": "0f232a1fce794e28ed6a6bdd0195753c79ec7839acc2867fa8f93927aaef3325"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/consumed-pilot-warmup-cleanup.json",
+      "sha256": "4e91ce4ad435e8d982a8a2a5c2c9c89a397995dfcef3c414a78de10e767556c7"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/executed-binaries.json",
+      "sha256": "88395acfe7aded831863ec1cac0ddaa1e05e4dd5202334163f4fe63771772fd2"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/final-cleanup-preflight.json",
+      "sha256": "4a15c2e40a2cb94608da1c79fa08d26c4bb9b5d31816ede5010df519403a4113"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/final-cleanup.json",
+      "sha256": "9391f73bd166af7d49dd49d000df774aaa86f748e25fc65c2d3ca4e95c281030"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/final-guard-tests-cleanup.json",
+      "sha256": "6bbbd1c2a2e2a4dda53b3b2f4bcc7301b098d709f7d46d3f68521690e1ec6370"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/immediate-sampling-investigation.json",
+      "sha256": "cd395a5758d59f9b48475302e0e3a63956f00a07e6e4bb7553248dcd769ba559"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/initial-runner-build.json",
+      "sha256": "17e9cb1b7fdc6097b1ea8dfd509cb95e40727e456f8ad1e3f1057173586ae8a7"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/native-intermediates-cleanup-preflight.json",
+      "sha256": "5624128857ead54016ecd76258e923e9aea7c5597f6d9cb1dad6852840f92119"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/native-intermediates-cleanup.json",
+      "sha256": "4c45e346198a79935dda1e9f4749e9bc907ad2dc9b222175cb5f597457411d5d"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/pilot-before-concurrent-dispose.json",
+      "sha256": "4eede1268e16b3a39c5a71babc7c2f7c4619c77294b441491cfc8ab54ca08c70"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/process-0.json",
+      "sha256": "afd0a46dd146cec97b51025d7b8e528694234e90148bb994527fd4e5c67f5e9a"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/process-1.json",
+      "sha256": "cd458990f8a3f421325dcd89f554ebca1b4f11c7708e8bdc4cb38a29f116a5b0"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/process-2.json",
+      "sha256": "d0d1471a45c69e75043860979c164cf971f2299bfe2c4fa519cc5300fcdac415"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/process-3.json",
+      "sha256": "fa0c762a72e053900f1eb80056efd405ecd1033255c9243b3d435e0ab7de1d47"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/process-4.json",
+      "sha256": "7890ae9309126f64dfa490bc3d18b8a5087a8fbd547c1b9ad827be8ae32892cd"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/process-driver-executed.json",
+      "sha256": "3c94f92d1c8fc2091abac9abc8d95be2251a588069e81332556fb7d8e3fb404e"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/process-repeat.json",
+      "sha256": "682c81bbfa86715b68eda2d43bca8eb8d5c0d6fa81576139b3a196896cb06d69"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/process-sample-policy-verification.json",
+      "sha256": "eaacb8fcb9ed768820a8b7fc87b218dfdf5cec5d0bb53ba3ba884d0a63bf9249"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/source-build-inputs.json",
+      "sha256": "a981b5480d36511e061f6e6154ae04f5e731bc722be770c541782f0bf2fd138e"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/start.json",
+      "sha256": "ffbf36d0da730a57b678c6ccf65fa98d7861614456d881546172942548d6ea11"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/validation-sources.json",
+      "sha256": "7c10b39c244192ed262cd47bf71ac8cddb8237d9be87c90f8835fab2224c83e5"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/warmup.json",
+      "sha256": "5a99b97f1c9fb2eb8cd30838a50434f8066759752ad22745ee35d0e5f66dc0bf"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/bounded-exit-convergence/process-0.json",
+      "sha256": "a3941572a19da1590b25b8fe4cbf21166b902749e3f9eb1413fd6eaa73711450"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/bounded-exit-convergence/process-1.json",
+      "sha256": "3c87f4d8b55adf4cc1c09a725b6114fc49e14c33c2adb9c56debe8104e6574e2"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/bounded-exit-convergence/process-2.json",
+      "sha256": "c3273b933b7e034bb8d4539529db0b937d82e7cd568c1ba087dcc2a32da8a9e5"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/bounded-exit-convergence/process-3.json",
+      "sha256": "655a82dd29b9a324286eaeff797431c70cc159d77d02740edba3c58d3ce0a23a"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/bounded-exit-convergence/process-4.json",
+      "sha256": "10eaf2d2ed9463438b8dc38532e189ed3de8a819eff26ba58caea3f95f438631"
+    },
+    {
+      "path": "docs/validation/v4.0.1/result-failure-10/bounded-exit-convergence/process-repeat.json",
+      "sha256": "f12f4d737da3620f2b1d9d8e7dbd5c974d3515a694e535cdf12f85ed71c87ad7"
+    }
+  ],
+  "cleanup": "All generated native/managed builds, models, engines, timing/cache, extracted packages and temporary logs removed from both E task roots after evidence retention; no task temporary directories remain",
+  "formalGatesPromoted": false,
+  "publicationAttempted": false
+}

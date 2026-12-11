@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "status": "rejected",
+  "recordedAtUtc": "2026-12-09T01:32:41.3568181+00:00",
+  "os": "Ubuntu 24.04.5 LTS",
+  "runtime": ".NET 8.0.31",
+  "stage": "BridgeAbiCompatibility",
+  "code": "BridgeAbiMismatch",
+  "message": "Expected Bridge ABI 1, actual 999",
+  "nextAction": "Install the Bridge built for the exact Core API and TensorRT line.",
+  "expected": {
+    "tensorRt": "10.11",
+    "bridgeAbi": 1,
+    "vendorRuntimeBundled": false
+  },
+  "actual": {
+    "bridgeAbi": 999,
+    "tensorRt": null,
+    "coreVersion": "4.0.1.0",
+    "coreSha256": "6df22ae21dca53fc4a5f2a3adf7021cf67ad02803a099974b0ae6cedb4076d1a"
+  },
+  "stages": null,
+  "bridgeCandidates": [
+    {
+      "Source": 0,
+      "Name": "libjyppxtrtbridge.so",
+      "Path": "/work/linux/deployment-probe-fixtures/abi-mismatch/libjyppxtrtbridge.so",
+      "Exists": false,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    },
+    {
+      "Source": 0,
+      "Name": "libjyppxtrtbridge.so",
+      "Path": "/work/linux/deployment-probe-fixtures/abi-mismatch/runtimes/linux-x64/native/libjyppxtrtbridge.so",
+      "Exists": true,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    }
+  ],
+  "loadedModules": [
+    {
+      "Source": 1,
+      "Name": "libicudata.so.74.2",
+      "Path": "/usr/lib/x86_64-linux-gnu/libicudata.so.74.2",
+      "Exists": true,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    },
+    {
+      "Source": 1,
+      "Name": "libjyppxtrtbridge.so",
+      "Path": "/work/linux/deployment-probe-fixtures/abi-mismatch/runtimes/linux-x64/native/libjyppxtrtbridge.so",
+      "Exists": true,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    }
+  ],
+  "dependencyDiagnostics": [],
+  "containsInputPayload": false,
+  "releaseGatesPromoted": false
+}

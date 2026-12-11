@@ -1,0 +1,230 @@
+{
+  "task": "depth",
+  "status": "ort-reference-passed",
+  "modelSha256": "befed1b8561d8b2eaa66274b070cdfc9c44853bda6d6d62a04759f9383af74e9",
+  "opset": 20,
+  "upstreamAutomaticOpset": 22,
+  "opsetSelectionReason": "TorchScript supported-symbolic ceiling 20",
+  "onnxSha256": "53b2088db152ffe78ef668ad03ff9b255a296c7d297f98f3bfee1ac0c7b4d01d",
+  "sizeBytes": 20756118,
+  "contractSha256": "dbedb09bdf9de989694d1d3fea6ac9b5c2dc4cee14890bbe0a7d8e1771ec8835",
+  "graphSignatureSha256": "ae7b8ff01b1b9e4aa789d4752e41111d70d8088eb3346d4b49d8df083586b196",
+  "operators": [
+    "ai.onnx::Add",
+    "ai.onnx::Cast",
+    "ai.onnx::Clip",
+    "ai.onnx::Concat",
+    "ai.onnx::Constant",
+    "ai.onnx::Conv",
+    "ai.onnx::ConvTranspose",
+    "ai.onnx::Div",
+    "ai.onnx::Exp",
+    "ai.onnx::Floor",
+    "ai.onnx::Gather",
+    "ai.onnx::GreaterOrEqual",
+    "ai.onnx::Identity",
+    "ai.onnx::Less",
+    "ai.onnx::MatMul",
+    "ai.onnx::Max",
+    "ai.onnx::MaxPool",
+    "ai.onnx::Min",
+    "ai.onnx::Mul",
+    "ai.onnx::Or",
+    "ai.onnx::Pad",
+    "ai.onnx::Pow",
+    "ai.onnx::Range",
+    "ai.onnx::ReduceMin",
+    "ai.onnx::Reshape",
+    "ai.onnx::Resize",
+    "ai.onnx::Round",
+    "ai.onnx::Shape",
+    "ai.onnx::Sigmoid",
+    "ai.onnx::Slice",
+    "ai.onnx::Softmax",
+    "ai.onnx::Split",
+    "ai.onnx::Squeeze",
+    "ai.onnx::Sub",
+    "ai.onnx::Transpose",
+    "ai.onnx::Where"
+  ],
+  "nodeCount": 592,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "depth_map",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        "source_height",
+        "source_width"
+      ],
+      "maximumElements": 4194304,
+      "maximumBytes": 16777216
+    }
+  ],
+  "onnxChecker": "passed",
+  "references": [
+    {
+      "case": "depth.00.min",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "decodedRgbSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "maximumAbsoluteMeters": 7.152557373046875e-07,
+          "maximumRelativeError": 1.965103137990809e-06,
+          "meanAbsoluteMeters": 1.7014099285006523e-07,
+          "rmseMeters": 2.1448340703500435e-07,
+          "absRel": 4.444530361524812e-07,
+          "p99AbsoluteMeters": 5.364418029785156e-07,
+          "p99RelativeError": 1.3902306363888783e-06
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": false,
+      "kind": "min",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "depth.01.opt",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "decodedRgbSha256": "62ec4285755ac0124bead2ac1484a6cdb4c031b240f3b94db1102ec52a1c34df",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "maximumAbsoluteMeters": 8.821487426757812e-05,
+          "maximumRelativeError": 1.211050221172627e-05,
+          "meanAbsoluteMeters": 3.0733638141100528e-06,
+          "rmseMeters": 4.580849690682953e-06,
+          "absRel": 5.326387508830521e-07,
+          "p99AbsoluteMeters": 1.621246337890625e-05,
+          "p99RelativeError": 1.782926688065345e-06
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": false,
+      "kind": "opt",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "depth.02.max",
+      "inputShape": [
+        1,
+        2048,
+        2048,
+        3
+      ],
+      "decodedRgbSha256": "11cc24abb62780724ab4e24b9d8be1d205850c0e29421e5db7cd28367d6e44b1",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "maximumAbsoluteMeters": 4.38690185546875e-05,
+          "maximumRelativeError": 3.1648082767787855e-06,
+          "meanAbsoluteMeters": 3.1059087177709443e-06,
+          "rmseMeters": 4.728678504761774e-06,
+          "absRel": 5.286441364660277e-07,
+          "p99AbsoluteMeters": 1.71661376953125e-05,
+          "p99RelativeError": 1.7554251598994597e-06
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": false,
+      "kind": "max",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "depth.03.return-min",
+      "inputShape": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "decodedRgbSha256": "ff7267762f1c864284a51b3c1d1b051e8cdf6253d0bb541999c119e006e51557",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "maximumAbsoluteMeters": 7.152557373046875e-07,
+          "maximumRelativeError": 1.965103137990809e-06,
+          "meanAbsoluteMeters": 1.7014099285006523e-07,
+          "rmseMeters": 2.1448340703500435e-07,
+          "absRel": 4.444530361524812e-07,
+          "p99AbsoluteMeters": 5.364418029785156e-07,
+          "p99RelativeError": 1.3902306363888783e-06
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": false,
+      "kind": "return-min",
+      "randomSeed": null,
+      "sourceFileSha256": "c02019c4979c191eb739ddd944445ef408dad5679acab6fd520ef9d434bfbc63"
+    },
+    {
+      "case": "depth.04.zero",
+      "inputShape": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "decodedRgbSha256": "3630e065eb7b4540fbab11dbfd2619e8500f211b9c404380a1867fdc44b77c0c",
+      "upstreamPt": {
+        "shapesAndDtypesMatch": true,
+        "allFinite": true,
+        "metrics": {
+          "maximumAbsoluteMeters": 3.2186508178710938e-06,
+          "maximumRelativeError": 2.8483148071245523e-06,
+          "meanAbsoluteMeters": 4.770926693709043e-07,
+          "rmseMeters": 6.075614464862156e-07,
+          "absRel": 4.559921933378064e-07,
+          "p99AbsoluteMeters": 1.6689300537109375e-06,
+          "p99RelativeError": 1.4883763697071117e-06
+        },
+        "passed": true
+      },
+      "actualDetectionCount": null,
+      "zeroImage": true,
+      "kind": "zero",
+      "randomSeed": null,
+      "sourceFileSha256": null
+    }
+  ],
+  "tensorrt": {
+    "status": "pending"
+  },
+  "operatorConclusion": "profile-reference-pending",
+  "inputMatrix": "min-opt-max-min-zero-opt",
+  "baselineReportSha256": "d59851581323c357d3ca2a9f2e47f9a257504b85a1052b54ef28f9bbcc9c1b76"
+}

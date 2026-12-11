@@ -1,0 +1,15 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T10:15:47.139Z",
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "verifiedSha256References": 929,
+  "uniqueReferencedFiles": 595,
+  "productFiles": 942,
+  "protectedUserCopies": 6,
+  "localDocumentationLinks": 58,
+  "gateMirrorMatches": true,
+  "secondPhysicalDevice": "user-waived-not-executed",
+  "formalGateStatuses": "24pending",
+  "temporaryRootRemoved": true
+}

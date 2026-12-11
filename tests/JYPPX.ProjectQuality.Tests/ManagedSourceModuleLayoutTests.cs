@@ -40,6 +40,7 @@ public sealed class ManagedSourceModuleLayoutTests
                 "NativeBridgeApi.AllocatorOwnerDryRun.cs",
                 "NativeBridgeApi.CallbackInterfaceInfo.cs",
                 "NativeBridgeApi.DebugListenerOwner.cs",
+                "NativeBridgeApi.DynamicOutputReadback.cs",
                 "NativeBridgeApi.ExecutionContextCallbackState.cs",
                 "NativeBridgeApi.GpuAllocatorOwner.cs",
                 "NativeBridgeApi.ManagedDiagnostics.cs",
@@ -90,7 +91,8 @@ public sealed class ManagedSourceModuleLayoutTests
                 "NativeBridgeApi.ExecutionContextDeploymentMetadata.cs",
                 "NativeBridgeApi.ExecutionContextDiagnostics.cs",
                 "NativeBridgeApi.ExecutionContextEngineMetadata.cs",
-                "NativeBridgeApi.ExecutionContextRuntimeControls.cs"
+                "NativeBridgeApi.ExecutionContextRuntimeControls.cs",
+                "NativeBridgeApi.HostShapeInput.cs"
             }
         },
         { "Inference", new[] { "NativeBridgeApi.SynchronousInference.cs" } },
@@ -102,6 +104,7 @@ public sealed class ManagedSourceModuleLayoutTests
                 "NativeBridgeApi.Activation.cs",
                 "NativeBridgeApi.Concatenation.cs",
                 "NativeBridgeApi.Convolution.cs",
+                "NativeBridgeApi.ConvolutionWeights.cs",
                 "NativeBridgeApi.Deconvolution.cs",
                 "NativeBridgeApi.DeploymentLayerAttributes.cs",
                 "NativeBridgeApi.Dims64LayerMetadata.cs",

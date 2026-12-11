@@ -1,0 +1,1877 @@
+{
+  "schemaVersion": 1,
+  "candidate": "4.0.1-dev.20261209.10",
+  "recordedAtUtc": "2026-12-09T12:44:50.149667+00:00",
+  "status": "fp32-and-explicit-mixed-fp16-passed-tf32-unqualified",
+  "matrices": [
+    {
+      "platform": "windows",
+      "precision": "fp32",
+      "status": "passed",
+      "tasks": [
+        {
+          "task": "detect",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "a439de393b180da280c25390390a6d4573ae4c8b5e9f54a358cdee868b21aadd",
+          "engineSha256": "8f1dc2d7d31917f80e82cc6a4d1b67df10e6a52e53ee3bfd04ae0c713467c2b7",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 348,
+          "integerOrOtherOutputLayers": 2,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "a8530e931d02bb71a0e261cadbba1bc2f0dc6b8b47fea5cb3ab628154baf49bb",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "segment",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "8b40fffa11c6520c4470f35fcbd04c06a2d766a920edf2f6dd988021149f966f",
+          "engineSha256": "9f2dc235151a2407fa07b719b0f0480259da1e28d5f38d2b5e13847f1db659da",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 370,
+          "integerOrOtherOutputLayers": 10,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "fb77643fff9474476e820f5f3f78b41bfd2b7ec302152537235d22892e5177d5",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "semantic",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "06408310bd300081fad87813bc865d7ae20945e2357fd550b13719a626304590",
+          "engineSha256": "2629a6ea0bcb06a3c33ea1cfbba92533250cd4a4c05201071f69be888b3c38c7",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 204,
+          "integerOrOtherOutputLayers": 4,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "41a586ee9984535bf6cf63027bd665b7d1a733ae3ab5d6047fca5deaf54897d2",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "depth",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "c609772f4c307d22107a42f673eeaa1802bea12bed2dd5073455e742a9e5d226",
+          "engineSha256": "7395d5bcfe9f0cdd3a601a4a2556f6f655dbb24e9de92e85762199d7b8dccdbd",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 273,
+          "integerOrOtherOutputLayers": 2,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "6210fa1a7846c4a84b2c46094c7fb9acb1e89c339ddd0e70fca472647702bc78",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "classify",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "672696128154f038db3ff497bbdf71022b3fbaa7c16162254931ec45278d56f8",
+          "engineSha256": "7a804b4c213936bdaaf9b4f86e9305061fa60187d8cedaeb4d3acbcc075e2363",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 141,
+          "integerOrOtherOutputLayers": 14,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "a0026022330f42bd4c0fb63c80fca54009732d539b1c7a1e216f001e7ac04249",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "pose",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "cd1c9c49fc7100c469e8cb5ee35e17fc8dbee743c6829a243972e6d0e391658c",
+          "engineSha256": "5dea5e456dc7b9cf8a1ec293747350a1ad975e0affed5d4f5c1b01c3d520128a",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 358,
+          "integerOrOtherOutputLayers": 3,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "2e3950e71aafc991e28d7040c78602c6908c423b5fd4c46511b65129b10d98ca",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "obb",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "1cb1eaf4868053b603cf30843f95b81f093325c015eccbf1863866105adfa7e1",
+          "engineSha256": "36bc91d0b6912f9b1fa11e6b011b385511123daaf0d8196f4db6ddebd698975b",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 378,
+          "integerOrOtherOutputLayers": 1,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "b8348ce51e76090e2d3a166e0c736be3e2c25a9ca6eebcdf77f14cc965431d02",
+          "hostDevicePaddedExact": true
+        }
+      ],
+      "cases": 63,
+      "passedCases": 63,
+      "report": "windows-fp32-seven.json",
+      "sha256": "e2e9aed3a7cf403ea2d41cf7a3107e7cca66b3c9397df8caa1ed7feaee8f8ae2",
+      "configuredTf32": false,
+      "fullFp16Claimed": false
+    },
+    {
+      "platform": "windows",
+      "precision": "tf32",
+      "status": "failed-accuracy",
+      "tasks": [
+        {
+          "task": "detect",
+          "status": "failed-accuracy",
+          "cases": 9,
+          "passedCases": 6,
+          "failedCases": [
+            {
+              "fixture": "detect.01.opt.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9995861665076127,
+                  "maximumScoreError": 0.003912687301635742,
+                  "taskError": 0,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9995861665076127; maximumScoreError=0.003912687301635742; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9995880163742443,
+                  "maximumScoreError": 0.0038931667804718018,
+                  "taskError": 0,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9995880163742443; maximumScoreError=0.0038931667804718018; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "detect.10.landscape-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9996090169004574,
+                  "maximumScoreError": 0.004211306571960449,
+                  "taskError": 0,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9996090169004574; maximumScoreError=0.004211306571960449; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9996081109433932,
+                  "maximumScoreError": 0.004222303628921509,
+                  "taskError": 0,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9996081109433932; maximumScoreError=0.004222303628921509; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "detect.11.portrait-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9997086796411254,
+                  "maximumScoreError": 0.0014944076538085938,
+                  "taskError": 0,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9997086796411254; maximumScoreError=0.0014944076538085938; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9997093662478633,
+                  "maximumScoreError": 0.00149458646774292,
+                  "taskError": 0,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9997093662478633; maximumScoreError=0.00149458646774292; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            }
+          ],
+          "cacheKey": "49a8162a5027761ff7703259fd7c9e74fac2cdf2af8de13d654898072daa60b6",
+          "engineSha256": "7b00d3a2f5686a1c8ddd426e81269bcda854f297ba15085a2124be54025e2b63",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 336,
+          "integerOrOtherOutputLayers": 2,
+          "namedTf32TacticLayers": 68,
+          "layerInfoSha256": "b637e5e6ab6373a14d589b61851fd7636623849b10dcc66f8e9af0054d07b353",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "segment",
+          "status": "failed-accuracy",
+          "cases": 9,
+          "passedCases": 8,
+          "failedCases": [
+            {
+              "fixture": "segment.10.landscape-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9993957582587812,
+                  "maximumScoreError": 0.00715714693069458,
+                  "taskError": 0.003386004514672636,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": 0.9966139954853274
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9993957582587812; maximumScoreError=0.00715714693069458; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9993951357111223,
+                  "maximumScoreError": 0.007157564163208008,
+                  "taskError": 0.003386004514672636,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": 0.9966139954853274
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9993951357111223; maximumScoreError=0.007157564163208008; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            }
+          ],
+          "cacheKey": "42a2b8b3fa6964c8f2cae54b81ecf60c54b4a3980683bbd07ed3e00d49f3c24b",
+          "engineSha256": "be653570b606fd6f74217af962dd609c1f284a120b9950d1c99283144b60256a",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 365,
+          "integerOrOtherOutputLayers": 10,
+          "namedTf32TacticLayers": 66,
+          "layerInfoSha256": "d7c1bdf7456e6213e2cd55171754a64f2a60cbd8ee9f8892787056a836388bc5",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "semantic",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "5f8e337efb879845fc65e71617d4438791f2e6953ee71e9ce534b0d9540895a8",
+          "engineSha256": "b5ec068e195b8af459439dc4194e80111ad437f4f75a8213d39045e812b221f9",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 192,
+          "integerOrOtherOutputLayers": 4,
+          "namedTf32TacticLayers": 51,
+          "layerInfoSha256": "24400a404f9d6e87e29f65c355ba6a2807ff7317a723743f847c215f8b8fb562",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "depth",
+          "status": "failed-accuracy",
+          "cases": 9,
+          "passedCases": 5,
+          "failedCases": [
+            {
+              "fixture": "depth.01.opt.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 409600,
+                  "maximumAbsoluteMeters": 0.010474205017089844,
+                  "maximumRelativeError": 0.0014664300856971019,
+                  "meanAbsoluteMeters": 0.001364066685200669,
+                  "rmseMeters": 0.0024209010873295854,
+                  "absRel": 0.00016465450247353053,
+                  "p99AbsoluteMeters": 0.008212089538574219,
+                  "p99RelativeError": 0.0006483150978467055
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 409600,
+                  "maximumAbsoluteMeters": 0.010455608367919922,
+                  "maximumRelativeError": 0.0014662262794475842,
+                  "meanAbsoluteMeters": 0.0013635665574111043,
+                  "rmseMeters": 0.002419922785880289,
+                  "absRel": 0.00016461578300271424,
+                  "p99AbsoluteMeters": 0.008210182189941406,
+                  "p99RelativeError": 0.0006482133211111292
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "depth.02.max.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 4194304,
+                  "maximumAbsoluteMeters": 0.012180328369140625,
+                  "maximumRelativeError": 0.0011311460349392327,
+                  "meanAbsoluteMeters": 0.0019606987675047094,
+                  "rmseMeters": 0.0033617944539571865,
+                  "absRel": 0.00022899911385095193,
+                  "p99AbsoluteMeters": 0.01004791259765625,
+                  "p99RelativeError": 0.0007728888147656041
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 4194304,
+                  "maximumAbsoluteMeters": 0.012170791625976562,
+                  "maximumRelativeError": 0.0011320844614193736,
+                  "meanAbsoluteMeters": 0.001961425834281272,
+                  "rmseMeters": 0.003362917656171914,
+                  "absRel": 0.00022907346121432272,
+                  "p99AbsoluteMeters": 0.010046958923339844,
+                  "p99RelativeError": 0.0007732304614507277
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "depth.11.portrait-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 2345,
+                  "maximumAbsoluteMeters": 0.005428194999694824,
+                  "maximumRelativeError": 0.004150962208224082,
+                  "meanAbsoluteMeters": 0.003576612167521072,
+                  "rmseMeters": 0.0036857807616594274,
+                  "absRel": 0.002961767609886658,
+                  "p99AbsoluteMeters": 0.005203604698181152,
+                  "p99RelativeError": 0.003978938992896244
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 2345,
+                  "maximumAbsoluteMeters": 0.005430817604064941,
+                  "maximumRelativeError": 0.004152601852306666,
+                  "meanAbsoluteMeters": 0.0035779685862282955,
+                  "rmseMeters": 0.0036871861667763647,
+                  "absRel": 0.0029628697577525546,
+                  "p99AbsoluteMeters": 0.0052068233489990234,
+                  "p99RelativeError": 0.003981095092445472
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "depth.12.white-square-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 410881,
+                  "maximumAbsoluteMeters": 0.04692840576171875,
+                  "maximumRelativeError": 0.0005593741920516847,
+                  "meanAbsoluteMeters": 0.011837109143236909,
+                  "rmseMeters": 0.012755488609761903,
+                  "absRel": 0.00013829728481300853,
+                  "p99AbsoluteMeters": 0.03345489501953125,
+                  "p99RelativeError": 0.00039190143661136127
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 410881,
+                  "maximumAbsoluteMeters": 0.0470123291015625,
+                  "maximumRelativeError": 0.0005603739755123303,
+                  "meanAbsoluteMeters": 0.011840852175840032,
+                  "rmseMeters": 0.012759577168861431,
+                  "absRel": 0.00013834098891132135,
+                  "p99AbsoluteMeters": 0.033447265625,
+                  "p99RelativeError": 0.00039195012791186807
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            }
+          ],
+          "cacheKey": "79d7933f61184a4436100eac00a8c2d24289b6cbfb3812b32e6a8ed187ad33dc",
+          "engineSha256": "b54ba0cdf4e29b9b4b70c3baab5a3e5b95f2366b7708be19a8ffcb2e81c4aa48",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 296,
+          "integerOrOtherOutputLayers": 2,
+          "namedTf32TacticLayers": 61,
+          "layerInfoSha256": "ce7eb5ac7b7f7008a3422da0e14bb889c48237fc814f57766c613e953bc18d48",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "classify",
+          "status": "failed-accuracy",
+          "cases": 9,
+          "passedCases": 3,
+          "failedCases": [
+            {
+              "fixture": "classify.00.min.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0036729574
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0036729574, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0036701262
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0036701262, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "classify.01.opt.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.005695373
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.005695373, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.005694777
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.005694777, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "classify.03.return-min.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0036729574
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0036729574, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0036701262
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0036701262, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "classify.04.zero.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.00168477
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.00168477, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0016844869
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0016844869, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "classify.10.landscape-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0020213649
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0020213649, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0020211115
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0020211115, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "classify.11.portrait-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0029554963
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0029554963, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0029553175
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0029553175, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            }
+          ],
+          "cacheKey": "691d247928b9d61e52c6d47c40908059c416ebd30d717ccf22fd2a23da96611f",
+          "engineSha256": "3663978cfb0f874beba6f26db2828f1fcd51fed5fbbd7092e9bf6e2a6c3fa883",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 141,
+          "integerOrOtherOutputLayers": 15,
+          "namedTf32TacticLayers": 32,
+          "layerInfoSha256": "03d5e649b09ee4de7b474d4238c7394a15698a36cda6b5a0831e1e82ffa82d50",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "pose",
+          "status": "failed-accuracy",
+          "cases": 9,
+          "passedCases": 8,
+          "failedCases": [
+            {
+              "fixture": "pose.02.max.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9996940171368671,
+                  "maximumScoreError": 0.0004024505615234375,
+                  "taskError": 0.11179934708843077,
+                  "maximumKeypointConfidenceError": 0.0011314451694488525,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Keypoint confidence differs: maximum=0.0011314451694488525"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9996943216284497,
+                  "maximumScoreError": 0.0004023909568786621,
+                  "taskError": 0.11195771063539296,
+                  "maximumKeypointConfidenceError": 0.0011328160762786865,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Keypoint confidence differs: maximum=0.0011328160762786865"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            }
+          ],
+          "cacheKey": "9e8cf4e9ad8b38299f6d4366897e15e8382fad0a80c070440c40fcf106355bd1",
+          "engineSha256": "64cb95790d7bf900c29aaf995240689431756d7c89d7e192773e28f84537d6b7",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 345,
+          "integerOrOtherOutputLayers": 3,
+          "namedTf32TacticLayers": 65,
+          "layerInfoSha256": "db4914ebbd13384bec2f7e6f23c4e1277a35905119289cb6218cd454bdd2761e",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "obb",
+          "status": "failed-accuracy",
+          "cases": 9,
+          "passedCases": 6,
+          "failedCases": [
+            {
+              "fixture": "obb.01.opt.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumCoordinatePixels": 497.36602783203125,
+                  "maximumAngleRadians": 0.8151124119758606,
+                  "maximumScoreError": 0.0025948286056518555,
+                  "minimumRotatedBoxIoU": 0
+                },
+                "failures": [
+                  "OBB final rotated IoU/angle/scores differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumCoordinatePixels": 497.36602783203125,
+                  "maximumAngleRadians": 0.8151121139526367,
+                  "maximumScoreError": 0.002594888210296631,
+                  "minimumRotatedBoxIoU": 0
+                },
+                "failures": [
+                  "OBB final rotated IoU/angle/scores differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "obb.02.max.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumCoordinatePixels": 1521.9970703125,
+                  "maximumAngleRadians": 0.9310400485992432,
+                  "maximumScoreError": 0.011315345764160156,
+                  "minimumRotatedBoxIoU": 0
+                },
+                "failures": [
+                  "OBB final rotated IoU/angle/scores differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumCoordinatePixels": 1521.9970703125,
+                  "maximumAngleRadians": 0.9310399889945984,
+                  "maximumScoreError": 0.01129770278930664,
+                  "minimumRotatedBoxIoU": 0
+                },
+                "failures": [
+                  "OBB final rotated IoU/angle/scores differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "obb.10.landscape-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumCoordinatePixels": 0.018970489501953125,
+                  "maximumAngleRadians": 0.00016164779663085938,
+                  "maximumScoreError": 0.01641586422920227,
+                  "minimumRotatedBoxIoU": 0.9978922087476774
+                },
+                "failures": [
+                  "OBB final rotated IoU/angle/scores differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumCoordinatePixels": 0.018962860107421875,
+                  "maximumAngleRadians": 0.0001614093780517578,
+                  "maximumScoreError": 0.016419172286987305,
+                  "minimumRotatedBoxIoU": 0.9978925655518286
+                },
+                "failures": [
+                  "OBB final rotated IoU/angle/scores differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            }
+          ],
+          "cacheKey": "0b0b32069d718b2c5ffa603dfbb33080da962d1a8349eb4b20333bb0c65c6ec0",
+          "engineSha256": "c7ba95f82b5ae102dc19e999bdcc7cf0ad434bb40b00bf43a0d3802264a6f230",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 336,
+          "integerOrOtherOutputLayers": 1,
+          "namedTf32TacticLayers": 77,
+          "layerInfoSha256": "537ba191cc086a1ebca048dde80c75d9b97ecb57176727390116711387b668a0",
+          "hostDevicePaddedExact": true
+        }
+      ],
+      "cases": 63,
+      "passedCases": 45,
+      "report": "windows-tf32-seven.json",
+      "sha256": "e51d29d10aeb6b8bfd5a2f7a2519939a7aa11faf29cc40c39ab0af2b72a10f1a",
+      "configuredTf32": true,
+      "fullFp16Claimed": false
+    },
+    {
+      "platform": "windows",
+      "precision": "fp16",
+      "status": "passed",
+      "tasks": [
+        {
+          "task": "detect",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "0aafbb6c8516b6b0c606962fae1f4c09446c0d92308ce1ae0a01b4a39f3f7005",
+          "engineSha256": "d159f41379d927acccfe3b2584aa0fbc9518946842f01c0a2a92a7a2af4cb8ac",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 214,
+          "integerOrOtherOutputLayers": 6,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "c2765954d70e5125d7c2d77598a3a2a7e0071264c501f35801fcd0835400c101",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "segment",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "9b953f774f2c327f90719b5d77618a1a4ac35941e9ac3cd1a2528e57b360fe01",
+          "engineSha256": "28b1206310a88708cd90ad89033565f6a4816bcc6ddfef86740c3e996132109b",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 252,
+          "integerOrOtherOutputLayers": 12,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "2ecf4c48e8a64bf5e24eb90c66361244c039e430e39b234ae9ade4d0083d7a7e",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "semantic",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "b57bada2b0c4541740ef68df8de3a7e0fb0ddfd33598636a0cba0b58338e2e66",
+          "engineSha256": "b9e7151cda83711b231cd15af07015f01043196b196ded4737ab9a32f82d897b",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 131,
+          "integerOrOtherOutputLayers": 8,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "55cf78c1bd0f95c9c3e13da1575d1c573db351a24a60a1a310ec5a828ce4ebf1",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "depth",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "0ce7b42d19f183dd5947ae26d38e68dcb21ca8895f2f2dd9a5622fc88d3ad024",
+          "engineSha256": "5d567c39ee38d302ba7f04eb98880e46a8237f42282a85603317ac957ae7b760",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 195,
+          "integerOrOtherOutputLayers": 6,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "f93b8240421a8de786b4d5bdafe055b0c6a67927d84ad50a2ac0e06658e64bc9",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "classify",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "f827940d39f7b4b6378468d83d22a8117092d329307dfb5326dfb899d1f9ffeb",
+          "engineSha256": "e71afddacd5671ecbab047d7cdd1770753275976e751176da91aefee17f56d48",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 92,
+          "integerOrOtherOutputLayers": 15,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "91b02779ba774eb9f1dc1546e6507c4e21cf2ec4de0424a7472ac9d7f28f9531",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "pose",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "e61e6023ba987f8e2d3dd47a56924094689096d48fc43331d2aa73978cf7d200",
+          "engineSha256": "d8ede1f00b59c0caa3ad35acb1141d6634b5da8726610d4bc2fd7f4b20850c01",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 227,
+          "integerOrOtherOutputLayers": 5,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "1921e345d57bd99629ab5327f5e3ba00b14f7cd9d27212cd9bb237a7f7370bf3",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "obb",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "4a58db67a5a35ec6abe224a819629169d78dad39bc6c2bad9f8b16e6b2ef6e4b",
+          "engineSha256": "619a7054e1f603b82dbd90c55197f02031f9aab87c09be40a349713d62d70094",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 231,
+          "integerOrOtherOutputLayers": 3,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "8c97e34c9fe1838187f49552dedbf8b167a755061d9060fa578af9d4ec19c22d",
+          "hostDevicePaddedExact": true
+        }
+      ],
+      "cases": 63,
+      "passedCases": 63,
+      "report": "windows-fp16-seven.json",
+      "sha256": "1e4469d7703b13b075df60371942d52e7041a360877700a0d7d0ef422da2cc85",
+      "configuredTf32": false,
+      "fullFp16Claimed": false
+    },
+    {
+      "platform": "linux",
+      "precision": "fp32",
+      "status": "passed",
+      "tasks": [
+        {
+          "task": "detect",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "6159c8973a6efca43e02d782da82168bd04180f68c71fede7b40e63d93489162",
+          "engineSha256": "d403a69c304a728eff11ef9ce3bcea13492f7627271a3739aa8a974b3e6c20c6",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 331,
+          "integerOrOtherOutputLayers": 2,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "f95a02f79dc3a2f4dac71cffe09de6eed664870570f032a317f001e358e75198",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "segment",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "a79563e13a84c48de724b16c8d699409fa93febbe0b255d0e390e85cdde204a3",
+          "engineSha256": "eb05492402ae780d2ee63bef441b50869f85a0f2d4b8b5a0e9cf97f31c1c31e4",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 420,
+          "integerOrOtherOutputLayers": 10,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "7d2c10208111a2f1516f5b6f22b3048e6dd3618d54930caa2b86d9e5ddac41d6",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "semantic",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "070e39cee0c9c766d427c5d7b8887c4ce294e78563d92a1d479887ab1c012d19",
+          "engineSha256": "7ed3fbac4fff08bea085955a617b4a34a1eda6aea745a4f7fdd8786ccaedff0f",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 206,
+          "integerOrOtherOutputLayers": 4,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "43720e1a8f441cceed1c0adfa8dccc4a60c6f2054bef558afffc1d4d834f0d3e",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "depth",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "bb8ff055f629f3e0c947328abedc43ee766e627812b6776e654aa27653fb8925",
+          "engineSha256": "73fece237d960fc2fe7b9b292cfba0893635a1399a0fccf8750348882b07a2c8",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 317,
+          "integerOrOtherOutputLayers": 2,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "26ca3b860aee407f35613c4cc62ca50148cb97724a33385f07cf32f29da158f7",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "classify",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "4a9a621bec8df8419d4c8cc466a73cbf61cc9b511201fe28eb317c3d1b2cca63",
+          "engineSha256": "a568f6d0f85bbb3b12d985eae216ca64905947280e29e1b70dcd04c656627989",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 154,
+          "integerOrOtherOutputLayers": 14,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "26ad6ac68d8d0c91c0118bb30dcb0191b79552b00519cbee2d5cdb556fb940bf",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "pose",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "2efe61f648cc0e4107745933fa0d3d6c6810430aa0d335ea1c8a7df56419f370",
+          "engineSha256": "45979dc0d674bb36170b5a323d9bc30054b52d11962e385e1aeee18b3891c1ca",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 350,
+          "integerOrOtherOutputLayers": 3,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "03bbd704b2cee6a6d6ddfe9b6abadd4eff4af6857a4d0e440b80e723648264d5",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "obb",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "b826b24914e11912d6382462f474842eb2442c800e6a3b6f846768f16fb06127",
+          "engineSha256": "6c26a0735e5dd078fd6a869b62a2fd74eefcf13fbef629b88f8b20f333874d56",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 355,
+          "integerOrOtherOutputLayers": 1,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "2c82fe30ff3204373628267b603e54d4ac53096ad6169c4792bbfc79c7f6695f",
+          "hostDevicePaddedExact": true
+        }
+      ],
+      "cases": 63,
+      "passedCases": 63,
+      "report": "linux-fp32-seven.json",
+      "sha256": "c8f6e41c7ced297ea45cc3f9f5de37904d578c33f23275ead1ed22d363177402",
+      "configuredTf32": false,
+      "fullFp16Claimed": false
+    },
+    {
+      "platform": "linux",
+      "precision": "tf32",
+      "status": "failed-accuracy",
+      "tasks": [
+        {
+          "task": "detect",
+          "status": "failed-accuracy",
+          "cases": 9,
+          "passedCases": 6,
+          "failedCases": [
+            {
+              "fixture": "detect.01.opt.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9993530957403501,
+                  "maximumScoreError": 0.001128464937210083,
+                  "taskError": 0,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9993530957403501; maximumScoreError=0.001128464937210083; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9993549453771409,
+                  "maximumScoreError": 0.0011479854583740234,
+                  "taskError": 0,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9993549453771409; maximumScoreError=0.0011479854583740234; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "detect.10.landscape-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.999843211336346,
+                  "maximumScoreError": 0.006233394145965576,
+                  "taskError": 0,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.999843211336346; maximumScoreError=0.006233394145965576; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9998413989662476,
+                  "maximumScoreError": 0.006244391202926636,
+                  "taskError": 0,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9998413989662476; maximumScoreError=0.006244391202926636; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "detect.11.portrait-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9996418304900123,
+                  "maximumScoreError": 0.0014839768409729004,
+                  "taskError": 0,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9996418304900123; maximumScoreError=0.0014839768409729004; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9996425170508377,
+                  "maximumScoreError": 0.0014841556549072266,
+                  "taskError": 0,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9996425170508377; maximumScoreError=0.0014841556549072266; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            }
+          ],
+          "cacheKey": "81dd0d7951176794ed74ceb798f688b19ebbfe3f6067b4d12eb43731d7efce08",
+          "engineSha256": "e5f78845583b2ed9882faeebe5355c7ab585caef5b7a4f6433b58fc9c0f59515",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 331,
+          "integerOrOtherOutputLayers": 2,
+          "namedTf32TacticLayers": 79,
+          "layerInfoSha256": "3bbad1e8edd3446a334722470109c97e8feb5b23a5c04bb0abd20e1aa6abb65d",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "segment",
+          "status": "failed-accuracy",
+          "cases": 9,
+          "passedCases": 8,
+          "failedCases": [
+            {
+              "fixture": "segment.10.landscape-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9993034424788488,
+                  "maximumScoreError": 0.003860950469970703,
+                  "taskError": 0.003386004514672636,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": 0.9966139954853274
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9993034424788488; maximumScoreError=0.003860950469970703; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9993033435051722,
+                  "maximumScoreError": 0.003861367702484131,
+                  "taskError": 0.003386004514672636,
+                  "maximumKeypointConfidenceError": null,
+                  "minimumMaskIoU": 0.9966139954853274
+                },
+                "failures": [
+                  "Detection numeric thresholds failed: minimumIoU=0.9993033435051722; maximumScoreError=0.003861367702484131; fp16=False"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            }
+          ],
+          "cacheKey": "c7c90c17896df55fe9da239d9051ef0ce778c6cb29539757153fcf6f6cc0ab77",
+          "engineSha256": "f079ed22c5f998ea53c931a1e75c5d192485160776267866821640d9e9dffcf6",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 371,
+          "integerOrOtherOutputLayers": 10,
+          "namedTf32TacticLayers": 57,
+          "layerInfoSha256": "1956a14cfdb2e5d6fb264faa5c063ea65ac9a5e7973978a87150a9a9a15eac47",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "semantic",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "d6c7fc4c05be77d55c75d0705c370ea8f1872aa330d9c86862a15a3413e0bf52",
+          "engineSha256": "dd95b685fb063220ddd155b3d2c9c63ddc99fafa634f032dccacea467ed59ef6",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 204,
+          "integerOrOtherOutputLayers": 4,
+          "namedTf32TacticLayers": 52,
+          "layerInfoSha256": "49378baed9f917b5d80d79bc3f5f04c63a21e440553dbbbf10ed2801edfcac75",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "depth",
+          "status": "failed-accuracy",
+          "cases": 9,
+          "passedCases": 5,
+          "failedCases": [
+            {
+              "fixture": "depth.01.opt.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 409600,
+                  "maximumAbsoluteMeters": 0.010341644287109375,
+                  "maximumRelativeError": 0.001307341607450352,
+                  "meanAbsoluteMeters": 0.0014646126673324034,
+                  "rmseMeters": 0.002456915456534467,
+                  "absRel": 0.00018692867681473536,
+                  "p99AbsoluteMeters": 0.008062362670898438,
+                  "p99RelativeError": 0.000674065004029078
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 409600,
+                  "maximumAbsoluteMeters": 0.010327339172363281,
+                  "maximumRelativeError": 0.0013074024652294822,
+                  "meanAbsoluteMeters": 0.0014642563881352543,
+                  "rmseMeters": 0.002455919823968031,
+                  "absRel": 0.0001869266235699651,
+                  "p99AbsoluteMeters": 0.008057594299316406,
+                  "p99RelativeError": 0.0006738134514402922
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "depth.02.max.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 4194304,
+                  "maximumAbsoluteMeters": 0.012439727783203125,
+                  "maximumRelativeError": 0.0011017601113843002,
+                  "meanAbsoluteMeters": 0.0020683013528923766,
+                  "rmseMeters": 0.0034384978217177815,
+                  "absRel": 0.0002509413912202716,
+                  "p99AbsoluteMeters": 0.0096435546875,
+                  "p99RelativeError": 0.0008082730456232468
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 4194304,
+                  "maximumAbsoluteMeters": 0.012442588806152344,
+                  "maximumRelativeError": 0.0011022030314962027,
+                  "meanAbsoluteMeters": 0.002069124291551816,
+                  "rmseMeters": 0.0034396975450788534,
+                  "absRel": 0.00025104612763372005,
+                  "p99AbsoluteMeters": 0.009644508361816406,
+                  "p99RelativeError": 0.0008087215336502129
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "depth.11.portrait-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 2345,
+                  "maximumAbsoluteMeters": 0.0055800676345825195,
+                  "maximumRelativeError": 0.004298829492161563,
+                  "meanAbsoluteMeters": 0.003601226039024304,
+                  "rmseMeters": 0.003711616633264801,
+                  "absRel": 0.00298286545513977,
+                  "p99AbsoluteMeters": 0.0053397417068481445,
+                  "p99RelativeError": 0.004035742155808155
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 2345,
+                  "maximumAbsoluteMeters": 0.005583763122558594,
+                  "maximumRelativeError": 0.004301664213230299,
+                  "meanAbsoluteMeters": 0.0036025824577315276,
+                  "rmseMeters": 0.003713018694806243,
+                  "absRel": 0.0029839675871965237,
+                  "p99AbsoluteMeters": 0.005341172218322754,
+                  "p99RelativeError": 0.004036718962499041
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "depth.12.white-square-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 410881,
+                  "maximumAbsoluteMeters": 0.0394287109375,
+                  "maximumRelativeError": 0.00047226356254504,
+                  "meanAbsoluteMeters": 0.008668345775979004,
+                  "rmseMeters": 0.009863850464636673,
+                  "absRel": 0.00010137636089610022,
+                  "p99AbsoluteMeters": 0.0295562744140625,
+                  "p99RelativeError": 0.00034602716771640223
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "validPixels": 410881,
+                  "maximumAbsoluteMeters": 0.03943634033203125,
+                  "maximumRelativeError": 0.000472354901648472,
+                  "meanAbsoluteMeters": 0.008672147187568759,
+                  "rmseMeters": 0.009867928472538917,
+                  "absRel": 0.00010142073988981443,
+                  "p99AbsoluteMeters": 0.02957916259765625,
+                  "p99RelativeError": 0.00034616536466371714
+                },
+                "failures": [
+                  "Metric depth error failed."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            }
+          ],
+          "cacheKey": "e48002f678ac6dcf9b66099c60b5b4980db2be121117326110885b577fb3cc79",
+          "engineSha256": "0f7a96050d22272b86d71582de99ee6c3dc72bac393c08b2540de3e9be694739",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 286,
+          "integerOrOtherOutputLayers": 2,
+          "namedTf32TacticLayers": 56,
+          "layerInfoSha256": "80dd72567349bcfd4c3a87ff914f9d2146a76eb028b7b5b99136e9e669aa37e7",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "classify",
+          "status": "failed-accuracy",
+          "cases": 9,
+          "passedCases": 4,
+          "failedCases": [
+            {
+              "fixture": "classify.00.min.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0028241277
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0028241277, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0028212965
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0028212965, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "classify.01.opt.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.006777197
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.006777197, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.006776601
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.006776601, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "classify.03.return-min.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0028241277
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0028241277, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0028212965
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0028212965, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "classify.10.landscape-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0020289049
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0020289049, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumScoreError": 0.0020286515
+                },
+                "failures": [
+                  "Classification scores differ: maximum=0.0020286515, limit=0.001."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "classify.11.portrait-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": null,
+                "failures": [
+                  "Classification IDs differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": null,
+                "failures": [
+                  "Classification IDs differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            }
+          ],
+          "cacheKey": "83bdcbc01c0a79b8fecfbf39ccf96c29b0bbf62049b09e5f8bfc6152a3ef6c1c",
+          "engineSha256": "f1dcb3a20bb5eb224b3a77991176816fb35b7fab9c93ddb5a184ab61dc2b372a",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 141,
+          "integerOrOtherOutputLayers": 15,
+          "namedTf32TacticLayers": 29,
+          "layerInfoSha256": "bb726fb204ede32bbe7dca3fae0f8b4cfa8d7b3cd528f1cabf400e4d63f7bfa2",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "pose",
+          "status": "failed-accuracy",
+          "cases": 9,
+          "passedCases": 7,
+          "failedCases": [
+            {
+              "fixture": "pose.01.opt.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9996976684101628,
+                  "maximumScoreError": 0.0002598762512207031,
+                  "taskError": 0.04738247128699488,
+                  "maximumKeypointConfidenceError": 0.0010062456130981445,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Keypoint confidence differs: maximum=0.0010062456130981445"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9996970350489014,
+                  "maximumScoreError": 0.00025981664657592773,
+                  "taskError": 0.04738914383369949,
+                  "maximumKeypointConfidenceError": 0.0010058283805847168,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Keypoint confidence differs: maximum=0.0010058283805847168"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "pose.02.max.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9998535809684215,
+                  "maximumScoreError": 0.00028383731842041016,
+                  "taskError": 0.12203930651754687,
+                  "maximumKeypointConfidenceError": 0.0010477304458618164,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Keypoint confidence differs: maximum=0.0010477304458618164"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "minimumBoxIoU": 0.9998525193754119,
+                  "maximumScoreError": 0.00028377771377563477,
+                  "taskError": 0.12222422243086692,
+                  "maximumKeypointConfidenceError": 0.0010491013526916504,
+                  "minimumMaskIoU": null
+                },
+                "failures": [
+                  "Keypoint confidence differs: maximum=0.0010491013526916504"
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            }
+          ],
+          "cacheKey": "6348d85a5138591ce194f4dade63799738eb3dcb16ef0fcfb9a82b079c5d43a7",
+          "engineSha256": "3905b62a7dc8f415e9dac6c7ed60dc0ce1007fc57eadebfd17dcde4bd13a6bb2",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 326,
+          "integerOrOtherOutputLayers": 3,
+          "namedTf32TacticLayers": 67,
+          "layerInfoSha256": "eb9e40daa93c17315d4a27f6f9daf757dd6d46e649e1192b9b659283eaf27fe3",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "obb",
+          "status": "failed-accuracy",
+          "cases": 9,
+          "passedCases": 6,
+          "failedCases": [
+            {
+              "fixture": "obb.01.opt.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumCoordinatePixels": 497.3675842285156,
+                  "maximumAngleRadians": 0.8150914311408997,
+                  "maximumScoreError": 0.0012698769569396973,
+                  "minimumRotatedBoxIoU": 0
+                },
+                "failures": [
+                  "OBB final rotated IoU/angle/scores differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumCoordinatePixels": 497.3675842285156,
+                  "maximumAngleRadians": 0.8150911331176758,
+                  "maximumScoreError": 0.0012699365615844727,
+                  "minimumRotatedBoxIoU": 0
+                },
+                "failures": [
+                  "OBB final rotated IoU/angle/scores differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "obb.02.max.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumCoordinatePixels": 1503.8978271484375,
+                  "maximumAngleRadians": 0.931015133857727,
+                  "maximumScoreError": 0.008466601371765137,
+                  "minimumRotatedBoxIoU": 0
+                },
+                "failures": [
+                  "OBB final rotated IoU/angle/scores differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumCoordinatePixels": 1503.8978271484375,
+                  "maximumAngleRadians": 0.9310150742530823,
+                  "maximumScoreError": 0.008448958396911621,
+                  "minimumRotatedBoxIoU": 0
+                },
+                "failures": [
+                  "OBB final rotated IoU/angle/scores differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            },
+            {
+              "fixture": "obb.10.landscape-non32.json",
+              "onnxRuntime": {
+                "passed": false,
+                "metrics": {
+                  "maximumCoordinatePixels": 0.01618194580078125,
+                  "maximumAngleRadians": 0.0001499652862548828,
+                  "maximumScoreError": 0.014748215675354004,
+                  "minimumRotatedBoxIoU": 0.9979670354615873
+                },
+                "failures": [
+                  "OBB final rotated IoU/angle/scores differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              },
+              "directPytorch": {
+                "passed": false,
+                "metrics": {
+                  "maximumCoordinatePixels": 0.01617431640625,
+                  "maximumAngleRadians": 0.00014972686767578125,
+                  "maximumScoreError": 0.014751523733139038,
+                  "minimumRotatedBoxIoU": 0.9979673816733918
+                },
+                "failures": [
+                  "OBB final rotated IoU/angle/scores differ."
+                ],
+                "thresholds": "fixed-fp32-no-tf32"
+              }
+            }
+          ],
+          "cacheKey": "078d653baab46e4c0a3ff718d700dfb9431d7a42da65aa6056342684cdbe4beb",
+          "engineSha256": "ec37621836889fefd0dd202b9420a29978bec19016ee2b460939851546e8770c",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 0,
+          "fp32OutputLayers": 344,
+          "integerOrOtherOutputLayers": 1,
+          "namedTf32TacticLayers": 77,
+          "layerInfoSha256": "de940ff71b2cd9408b61375dee65f1e8a79fde6103291a082f8829407740f101",
+          "hostDevicePaddedExact": true
+        }
+      ],
+      "cases": 63,
+      "passedCases": 45,
+      "report": "linux-tf32-seven.json",
+      "sha256": "6ac148517bd2a63a4bc00842ccd980b3b7edff7fa01e9836bc4da6db5997c961",
+      "configuredTf32": true,
+      "fullFp16Claimed": false
+    },
+    {
+      "platform": "linux",
+      "precision": "fp16",
+      "status": "passed",
+      "tasks": [
+        {
+          "task": "detect",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "a790d07fc5d616a4c3b794ad00971ff0f61ad68742bb3bc1a4d2e512f81b2f83",
+          "engineSha256": "ccb79e32cd754473f4ce84f2781c9a40a77dd9dc8f9832767ec6b8c097719e01",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 224,
+          "integerOrOtherOutputLayers": 6,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "fe10b580acc791a41c43311f217ec227df1254bba18a41ac631af04c678274b5",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "segment",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "35a020ac840501307a53dedd453268c49a351d939d9a3d99c65a4d6b8a3d32cf",
+          "engineSha256": "ec95e5c4740fc32472bc5fe71e0d83630a0a8db23a127ff7491767f0b9e46dbc",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 265,
+          "integerOrOtherOutputLayers": 12,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "40c804622167a104e2337a22ff8ec6ff86a6a91858e6f0b0029366b7077bab5f",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "semantic",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "c921f347677f112c43f7e580ceaa41e5d80f1eaa31df6b664e8128e9851ca4b2",
+          "engineSha256": "d7affd1bfd8d623c7c12a3861fdbb81f317e527ae4286506b78dd9e3fc9c5378",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 133,
+          "integerOrOtherOutputLayers": 8,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "e674745c627bce5be8f6acb02d7ac05b51de65c5ee7a47d5dbc0dc9acd15fa1a",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "depth",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "a3563c7c2c4f6d73de2835060cbf33b361fca31e30f225dafe598bd4bd5180a2",
+          "engineSha256": "6633a02de1500a456da76fc401626d749d2fca7ed6e40cfff2da5cce5c9c1d17",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 190,
+          "integerOrOtherOutputLayers": 6,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "12ab9eabc0554707da571c34817869368df8f439cce35927adfb32b64e54b46d",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "classify",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "be7d82d284e3430ac6eb27441e14acdf69ff181f94c82275754f855057f084d4",
+          "engineSha256": "dc32a92c57bd08921e70bb03a660021f0f60b64e7bf4332efb2c7396f24fa775",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 107,
+          "integerOrOtherOutputLayers": 16,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "01a1f039b3cff8eacd5834a11ed151f32308ae247b84b7c1405eeb04e470b652",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "pose",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "e0d591fcf6010d61b3f5d36ad66a18996d2d8a06c251d13ea3a0b2fe3530a47e",
+          "engineSha256": "f5ecabef5a7b6b4a1bc033299a1f56992cb33a5b5b0fbe2acdf34cac6082cf25",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 237,
+          "integerOrOtherOutputLayers": 5,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "86dd896e4a4dbeb0a2c2c0072162f284aadcce695f5b2b6d502966a5b2a142a6",
+          "hostDevicePaddedExact": true
+        },
+        {
+          "task": "obb",
+          "status": "passed",
+          "cases": 9,
+          "passedCases": 9,
+          "failedCases": [],
+          "cacheKey": "a6d8fe4678f9db09f0589c262e68de45537bdcd61c1c0b73cd353de2f4ac2ea5",
+          "engineSha256": "86f02c2f41ccb414b2d52bcf950eb6124e51f64c085176cfb261231e6e8dd47b",
+          "firstHit": false,
+          "secondHit": true,
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 235,
+          "integerOrOtherOutputLayers": 4,
+          "namedTf32TacticLayers": 0,
+          "layerInfoSha256": "fa1be0ade71fb0cf9e1210a59bc7b1749f94b185737847a9c16e81c3e2092347",
+          "hostDevicePaddedExact": true
+        }
+      ],
+      "cases": 63,
+      "passedCases": 63,
+      "report": "linux-fp16-seven.json",
+      "sha256": "8cf9e6e08ead2dbfbf44ef5816dbee1e5050ca44592feb0d8dbab61d709ced2f",
+      "configuredTf32": false,
+      "fullFp16Claimed": false
+    }
+  ],
+  "fp32OrMixedFp16Cases": 252,
+  "independentTf32Cases": 126,
+  "thresholdsUnchanged": true,
+  "interpretation": "Output tensor Float/Half dtype and named tactics are different observations; zero named TF32 tactics is not proof of absence, and Inspector does not expose accumulation precision. Build reports do not claim runtime accuracy; the separately linked runtime references establish their recorded result.",
+  "formalReleaseGatesPromoted": false
+}

@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "version": "4.0.1-dev.20261209.5",
+  "recordedAtUtc": "2026-12-09T05:31:35.4689022+00:00",
+  "total": 2359,
+  "passed": 2357,
+  "failed": 0,
+  "skipped": 2,
+  "skippedTests": [
+    "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.AllocationD2HCompletionAndDetachFailuresPreserveOwnershipUntilRetry",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.ReadbackRejectsOldGenerationsShortDestinationsAndReadsAfterDetach"
+  ],
+  "skippedCountSource": "Individual UnitTestResult outcomes, corroborated by total minus executed; VSTest counter notExecuted reports zero",
+  "trx": "project-quality-final.trx",
+  "trxSha256": "027194c0c187c649e20fd935a49d4bd52f5e57f344c4cda993e36d01b1aa4903",
+  "junction": {
+    "absolutePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\.codex-v401-quality-final5",
+    "target": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-5\\quality-final",
+    "ownerVerified": true,
+    "typeVerified": "Junction",
+    "linkRemoved": true,
+    "targetPreservedForFinalNativeReadback": true
+  },
+  "releaseGatesPromoted": false
+}

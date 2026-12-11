@@ -1,0 +1,14 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0</TargetFramework>
+    <ImplicitUsings>disable</ImplicitUsings>
+    <Nullable>enable</Nullable>
+    <CorePackageVersion Condition="'$(CorePackageVersion)' == ''">4.0.1-dev.20261207.1</CorePackageVersion>
+    <BridgePackageVersion Condition="'$(BridgePackageVersion)' == ''">4.0.0</BridgePackageVersion>
+  </PropertyGroup>
+  <ItemGroup>
+    <PackageReference Include="JYPPX.TensorRT.CSharp.API" Version="$(CorePackageVersion)" />
+    <PackageReference Include="JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge" Version="$(BridgePackageVersion)" />
+  </ItemGroup>
+</Project>

@@ -1,0 +1,100 @@
+[
+  {
+    "task": "detect",
+    "exitCode": 0,
+    "cacheHit": true,
+    "pipeline": "yolo26-contract-onnx",
+    "hostModelSemantics": false,
+    "additionalNms": false,
+    "outputSha256": "f38d5d985ea2f3d9355a7521200f48c777525878b28da261abd5e6763ca4dac6",
+    "svgSha256": "a0b416152e7a862180eb794fed065f3996d743c9a2fee76c637c8f26a0202b90",
+    "log": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=detect HostModelSemantics=False AdditionalNms=False",
+      "YoloVision SynchronousCompleted=True Result=C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\app-output\\detect.json"
+    ]
+  },
+  {
+    "task": "classify",
+    "exitCode": 0,
+    "cacheHit": true,
+    "pipeline": "yolo26-contract-onnx",
+    "hostModelSemantics": false,
+    "additionalNms": false,
+    "outputSha256": "8ddd8af65e39ed4319734d52f8312f12d4aca87ddab25458abacdd01c5df449a",
+    "svgSha256": "27a12e8c844509e88d67a678de1038875f575babe49c596167fd4ff82a1caacd",
+    "log": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=classify HostModelSemantics=False AdditionalNms=False",
+      "YoloVision SynchronousCompleted=True Result=C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\app-output\\classify.json"
+    ]
+  },
+  {
+    "task": "semantic",
+    "exitCode": 0,
+    "cacheHit": true,
+    "pipeline": "yolo26-contract-onnx",
+    "hostModelSemantics": false,
+    "additionalNms": false,
+    "outputSha256": "9a3e430a56c1c1ef7a00b694b4432c55c325397ca25332c339fd57c4ff539d90",
+    "svgSha256": "cc80aa09c264dfe07dc8f2d163f0084a909c1776b23a6c32fc928e016911c4dc",
+    "log": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=semantic HostModelSemantics=False AdditionalNms=False",
+      "YoloVision SynchronousCompleted=True Result=C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\app-output\\semantic.json"
+    ]
+  },
+  {
+    "task": "depth",
+    "exitCode": 0,
+    "cacheHit": true,
+    "pipeline": "yolo26-contract-onnx",
+    "hostModelSemantics": false,
+    "additionalNms": false,
+    "outputSha256": "7996a7661ef037b22b68923670d5657f442a0cbab8de041e9c1c530ce4e7490d",
+    "svgSha256": "f75bd0aa0b976348736477a4b0da0c90dc29e23367564478f05533c36fda4cc3",
+    "log": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=depth HostModelSemantics=False AdditionalNms=False",
+      "YoloVision SynchronousCompleted=True Result=C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\app-output\\depth.json"
+    ]
+  },
+  {
+    "task": "pose",
+    "exitCode": 0,
+    "cacheHit": true,
+    "pipeline": "yolo26-contract-onnx",
+    "hostModelSemantics": false,
+    "additionalNms": false,
+    "outputSha256": "b157fd7563624e4824883cb345be9131b7c89f77228a59e5db1afddc1689b0be",
+    "svgSha256": "00cc7d5d91a1b82f0893baf788c2dcb7ad81b46d7adf6c500273883c96d1ed5d",
+    "log": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=pose HostModelSemantics=False AdditionalNms=False",
+      "YoloVision SynchronousCompleted=True Result=C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\app-output\\pose.json"
+    ]
+  },
+  {
+    "task": "obb",
+    "exitCode": 0,
+    "cacheHit": true,
+    "pipeline": "yolo26-contract-onnx",
+    "hostModelSemantics": false,
+    "additionalNms": false,
+    "outputSha256": "e70f5ad03405e70c07d36672e009292c8587fe606c0a450bfe085aba17e2527d",
+    "svgSha256": "a4c26a5ea10fcb0058f2c8ba6ba6d4cd6a24d274e725e123594658ed2e55cefd",
+    "log": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=obb HostModelSemantics=False AdditionalNms=False",
+      "YoloVision SynchronousCompleted=True Result=C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\app-output\\obb.json"
+    ]
+  },
+  {
+    "task": "segment",
+    "exitCode": 0,
+    "cacheHit": true,
+    "pipeline": "yolo26-contract-onnx",
+    "hostModelSemantics": false,
+    "additionalNms": false,
+    "outputSha256": "da37f7c7d1bcc9a24600ec31032e50bc1d62b55f7d2ea2121fea0abe07c3c2c5",
+    "svgSha256": "44bec6a10408b20d7d2f921db60917219846090835e379ce3dc483dd099c47a2",
+    "log": [
+      "YoloVision Pipeline=yolo26-contract-onnx Task=segment HostModelSemantics=False AdditionalNms=False",
+      "YoloVision SynchronousCompleted=True Result=C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\app-output\\segment.json"
+    ]
+  }
+]

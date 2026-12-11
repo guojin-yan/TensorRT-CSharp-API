@@ -1,0 +1,256 @@
+{
+  "status": "failed",
+  "tasks": [
+    {
+      "task": "detect",
+      "passed": true,
+      "firstHit": true,
+      "secondHit": true,
+      "CacheKey": "e43880ec1ceb13a531698cbbc509d4451cf3ab075de8aeeafbdf54c50b3b96f8",
+      "EngineSha256": "b5356bdc330fb680759af5719db867ad5e9ea7c42c47bd7c81ce0f3118a2f37c",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              810
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9998487171911015,
+              "maximumScoreError": 5.918741226196289E-05,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "shape": [
+              359,
+              641
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9997886820787768,
+              "maximumScoreError": 0.0003846287727355957,
+              "taskError": 0
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "classify",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "68e01418c36995f5605c3d8416e315e58b7328f9f0386718e9cc5710ec3b1169",
+      "EngineSha256": "cf61edb83fa3178029ebcdc3344f85d25b44c4b94fd1c4f063271e018c502681",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              810
+            ],
+            "validation": {
+              "maximumScoreError": 0.0015785098
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "shape": [
+              359,
+              641
+            ],
+            "validation": {
+              "maximumScoreError": 0.00018197298
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "semantic",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "46df91ea4ff89e1d7a9cf6bcb94497ef37e60ad8204c50d99f4deef6cfcd0112",
+      "EngineSha256": "02efe36b08713e7f1698ea33da29c89f7b6a002e0276dd7dee7dc352e32e3c49",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              810
+            ],
+            "validation": {
+              "pixelAgreement": 0.9996262002743485
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "shape": [
+              359,
+              641
+            ],
+            "validation": {
+              "pixelAgreement": 0.9997088462925704
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "depth",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "78d07f8ed49705e87698576ebcdf97370ca8ca2d4034d65a3cb2620e6a1ab893",
+      "EngineSha256": "66e085de4d1d958a425462800febc4cf463b9ae9a554968e19c52280ba49f1e3",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              810
+            ],
+            "validation": {
+              "maximumAbsoluteMeters": 0.010150909423828125,
+              "maximumRelativeError": 0.002888989194616653,
+              "p99AbsoluteMeters": 0.007752895355224609,
+              "p99RelativeError": 0.001059947300479222
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "shape": [
+              359,
+              641
+            ],
+            "validation": {
+              "maximumAbsoluteMeters": 0.0017777681350708008,
+              "maximumRelativeError": 0.0009147658848531386,
+              "p99AbsoluteMeters": 0.0014920234680175781,
+              "p99RelativeError": 0.0006278413971059405
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "pose",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "3f2f19f2cba6a4837f5994c1d7558af5346fed6baee076e814dda791933bd889",
+      "EngineSha256": "88ad8f1647c22d5395578ce000ae89b4a719ef7bba40f301f84835d3cc3f21c7",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              810
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9994760089944861,
+              "maximumScoreError": 0.0012890100479125977,
+              "taskError": 0.10060743916884574
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          },
+          {
+            "shape": [
+              359,
+              641
+            ],
+            "validation": {
+              "minimumBoxIoU": 0.9998020005982563,
+              "maximumScoreError": 6.765127182006836E-05,
+              "taskError": 0.03059161551279959
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "obb",
+      "passed": true,
+      "firstHit": false,
+      "secondHit": true,
+      "CacheKey": "35371adb119aebaf791d231df41354596bcef3c83b627ce778bbb66730558492",
+      "EngineSha256": "027cae211a26f2e3ad72df5adb3e6d3a5fbab732cf54b437755e6f453863507a",
+      "RuntimeEligible": true,
+      "runtime": {
+        "status": "passed",
+        "cases": [
+          {
+            "shape": [
+              1080,
+              1920
+            ],
+            "validation": {
+              "maximumCoordinatePixels": 0.0687255859375,
+              "maximumAngleRadians": 1.245737075805664E-05,
+              "maximumScoreError": 1.245737075805664E-05,
+              "minimumRotatedBoxIoU": 0.9987357852282331
+            },
+            "hostDeviceExact": true,
+            "paddedRowsExact": true,
+            "negativeChecks": 4
+          }
+        ],
+        "previousResultsIndependent": true
+      },
+      "accuracyValidated": true
+    },
+    {
+      "task": "segment",
+      "passed": false,
+      "error": "System.InvalidOperationException: Detection numeric thresholds failed.\r\n   at RuntimeChecks.Require(Boolean value, String message) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\RuntimeChecks.cs:line 189\r\n   at RuntimeChecks.Validate(Yolo26Result result, JsonElement data, String root, Boolean fp16) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\RuntimeChecks.cs:line 124\r\n   at RuntimeChecks.Run(Yolo26EngineBuildResult built, String root, String task) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\RuntimeChecks.cs:line 24\r\n   at Program.\u003CMain\u003E$(String[] args) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\Program.cs:line 27"
+    }
+  ],
+  "canPromoteReleaseGate": false
+}

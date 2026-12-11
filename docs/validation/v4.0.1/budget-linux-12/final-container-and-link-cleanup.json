@@ -1,0 +1,14 @@
+{
+  "status": "passed",
+  "schemaVersion": 1,
+  "unrelatedContainersPreserved": [
+    "opencv51-dnn-classification-validation",
+    "opencv51-linux-producer-7cba98b"
+  ],
+  "container": "jyppx-v40112-gpu",
+  "owner": "4205a09685184ca5882b509f44e8ebe1",
+  "symlinksRemovedNonRecursively": 150,
+  "labelAndTerminalStateVerified": true,
+  "remainingTaskContainers": [],
+  "removed": true
+}

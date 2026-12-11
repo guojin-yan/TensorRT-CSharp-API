@@ -1,0 +1,18 @@
+[
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-result-failure-10\\worker00",
+    "ownerVerified": true,
+    "links": 0,
+    "processCompleted": true,
+    "bytesReclaimed": 111615.0,
+    "removed": true
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-result-failure-10\\warmup",
+    "ownerVerified": true,
+    "links": 0,
+    "processCompleted": true,
+    "bytesReclaimed": 111611.0,
+    "removed": true
+  }
+]

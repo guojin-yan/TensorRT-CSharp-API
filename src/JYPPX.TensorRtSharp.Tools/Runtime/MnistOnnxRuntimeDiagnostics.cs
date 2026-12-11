@@ -15,6 +15,7 @@ public static class MnistOnnxRuntimeDiagnostics
         WriteIndented = true
     };
 
+    /// <summary>Writes only the artifacts requested by the supplied options.</summary>
     public static void WriteArtifacts(
         MnistOnnxRuntimeResult result,
         MnistOnnxRuntimeOptions options,

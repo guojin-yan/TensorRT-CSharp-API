@@ -1,0 +1,13 @@
+{
+  "recordedAtUtc": "2026-12-08T10:11:08.7252609+00:00",
+  "testsPassed": 68,
+  "testsFailed": 0,
+  "testsSkipped": 0,
+  "trx": "release-entry-contract-cache-tests.trx",
+  "temporaryBuildPath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\managed-release-checks",
+  "buildFilesRemoved": 430,
+  "temporaryBuildRemoved": true,
+  "logRemoved": true,
+  "protectedCopiesUnchanged": true,
+  "releaseGatesPromoted": false
+}

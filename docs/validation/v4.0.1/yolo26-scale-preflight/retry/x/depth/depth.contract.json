@@ -1,0 +1,131 @@
+{
+  "name": "jyppx.yolo26.e2e",
+  "version": 1,
+  "task": "depth",
+  "modelScale": "x",
+  "classCount": 1,
+  "inputs": [
+    {
+      "name": "images",
+      "dtype": "UINT8",
+      "shape": [
+        1,
+        "source_height",
+        "source_width",
+        3
+      ]
+    }
+  ],
+  "outputs": [
+    {
+      "name": "depth_map",
+      "dtype": "FLOAT",
+      "shape": [
+        1,
+        "source_height",
+        "source_width"
+      ],
+      "maximumElements": 4194304,
+      "maximumBytes": 16777216
+    }
+  ],
+  "pixels": {
+    "layout": "NHWC",
+    "colorOrder": "RGB",
+    "range": [
+      0,
+      255
+    ],
+    "decoded": true
+  },
+  "preprocess": {
+    "type": "letterbox",
+    "targetHeight": 768,
+    "targetWidth": 768,
+    "interpolation": "bilinear",
+    "antialias": false,
+    "paddingValue": 114,
+    "rounding": "ties-to-even; letterbox half-padding minus/plus 0.1",
+    "mean": [
+      0,
+      0,
+      0
+    ],
+    "std": [
+      1,
+      1,
+      1
+    ],
+    "scale": "1/255"
+  },
+  "profile": {
+    "images": {
+      "min": [
+        1,
+        32,
+        32,
+        3
+      ],
+      "opt": [
+        1,
+        640,
+        640,
+        3
+      ],
+      "max": [
+        1,
+        2048,
+        2048,
+        3
+      ]
+    }
+  },
+  "nmsMode": "none-native-e2e",
+  "scoreThreshold": 0.25,
+  "maxDetCapacity": 100,
+  "topKCapacity": 5,
+  "maskThreshold": 0.5,
+  "keypointCount": 0,
+  "boxFormat": "xyxy",
+  "coordinates": "source-pixel",
+  "scoreOrder": "descending; equal final scores retain lower native-head index",
+  "padding": {
+    "classId": -1,
+    "score": 0,
+    "other": 0
+  },
+  "plugins": [],
+  "labels": [
+    "depth"
+  ],
+  "resourceLimits": {
+    "maxOnnxBytes": 536870912,
+    "maxMetadataValueBytes": 1048576,
+    "maxContractBytes": 1048576,
+    "maxGraphNodes": 100000,
+    "maxInitializers": 100000,
+    "maxInputs": 8,
+    "maxOutputs": 16,
+    "maxMetadataKeys": 128,
+    "maxOpsetImports": 8,
+    "maxTensorNameBytes": 512,
+    "maxRank": 8,
+    "maxDimension": 1048576,
+    "maxTensorElements": 1073741824,
+    "maxSourceHeight": 2048,
+    "maxSourceWidth": 2048,
+    "maxDetCapacity": 300,
+    "maxTopKCapacity": 1000,
+    "maxClassCount": 65536,
+    "maxKeypointCount": 1024,
+    "maxInputBytes": 12582912,
+    "maxDeviceOutputBytes": 536870912,
+    "maxHostResultBytes": 536870912
+  },
+  "depth": {
+    "unit": "meter",
+    "invalidValues": "none; finite positive required",
+    "calibrationScale": 1.0,
+    "calibrationLogOffset": -0.316650390625
+  }
+}

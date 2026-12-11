@@ -1,0 +1,74 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "records": [
+    {
+      "package": "cmake-3.31.10-py3-none-manylinux_2_17_x86_64.manylinux2014_x86_64.whl",
+      "originalArchiveSha256": "2f766bb46367e5e0559fa33184653754bce044583a06014dcaebf8e6dff8a1f1",
+      "selectedFileCount": 3779,
+      "extractedBytes": 27481112.0,
+      "criticalFiles": [
+        {
+          "path": "tools\\cmake\\bin\\cmake",
+          "bytes": 18814840,
+          "sha256": "576c050dab1e1418b6703b5cfb523330567683dad0c60a5ff9cc23128143812e"
+        },
+        {
+          "path": "tools\\cmake\\share\\cmake-3.31\\Modules\\FindCUDAToolkit.cmake",
+          "bytes": 53579,
+          "sha256": "f386acb579ea8f0953baa8ea62a1eaae57c3bb85fb3d126659f3637bc85e058a"
+        }
+      ],
+      "archiveRemovedAfterExtraction": true
+    },
+    {
+      "package": "nvidia_cuda_nvcc_cu12-12.9.86-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl",
+      "originalArchiveSha256": "5d6a0d32fdc7ea39917c20065614ae93add6f577d840233237ff08e9a38f58f0",
+      "selectedFileCount": 26,
+      "extractedBytes": 882384.0,
+      "criticalFiles": [
+        {
+          "path": "sdk\\cuda\\include\\crt\\host_config.h",
+          "bytes": 12169,
+          "sha256": "d5e922df0e71b98d3480891d61b9927d93b64a823c8226566124d120bdae16cd"
+        }
+      ],
+      "archiveRemovedAfterExtraction": true
+    },
+    {
+      "package": "nvidia_cuda_runtime_cu12-12.9.79-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl",
+      "originalArchiveSha256": "25bba2dfb01d48a9b59ca474a1ac43c6ebf7011f1b0b8cc44f54eb6ac48a96c3",
+      "selectedFileCount": 96,
+      "extractedBytes": 4946271.0,
+      "criticalFiles": [
+        {
+          "path": "sdk\\cuda\\include\\cuda.h",
+          "bytes": 1168299,
+          "sha256": "fda3285d055a9f05e40cd76352f9f073d0ab45d42fb5bb0db4bb33b0df506d28"
+        },
+        {
+          "path": "sdk\\cuda\\include\\cuda_runtime.h",
+          "bytes": 98570,
+          "sha256": "1aaa84ed2ac4086acdf908390e4f742d28ecfb1bca94766944b9691fb2d47a13"
+        },
+        {
+          "path": "sdk\\cuda\\include\\driver_types.h",
+          "bytes": 202433,
+          "sha256": "537c2198bc3a320a66ac97623283f50bb61e1f25caa317c9994f3738a85b799b"
+        },
+        {
+          "path": "sdk\\cuda\\include\\host_config.h",
+          "bytes": 3380,
+          "sha256": "06c707fc66b30196dba2d75d5732f946669f6d0f908d1c7c7fe2353b4d48056f"
+        },
+        {
+          "path": "sdk\\cuda\\lib64\\libcudart.so.12",
+          "bytes": 741088,
+          "sha256": "256e6409e4f06f618e1fb53d4844a6b81cdded1013afa8ade40c22f99eb133b7"
+        }
+      ],
+      "archiveRemovedAfterExtraction": true
+    }
+  ],
+  "scope": "Full official archive digests identify all selected files; retain counts/bytes and critical binary/header hashes instead of redundant CMake documentation file inventory"
+}

@@ -1,0 +1,57 @@
+{
+  "schemaVersion": 1,
+  "status": "rejected",
+  "recordedAtUtc": "2026-12-09T03:48:39.2010715+00:00",
+  "os": "Ubuntu 24.04.5 LTS",
+  "runtime": ".NET 8.0.31",
+  "stage": "BridgeAbiCompatibility",
+  "code": "BridgeAbiMismatch",
+  "message": "Expected Bridge ABI 1, actual 999",
+  "nextAction": "Install the Bridge built for the exact Core API and TensorRT line.",
+  "expected": {
+    "tensorRt": "10.11",
+    "bridgeAbi": 1,
+    "vendorRuntimeBundled": false
+  },
+  "actual": {
+    "bridgeAbi": 999,
+    "tensorRt": null,
+    "coreVersion": "4.0.1.0",
+    "coreSha256": "4d525b980e637eae26d5816233da93a9f3a084950b6ecec89f6e3aef82d0c2c1"
+  },
+  "stages": null,
+  "bridgeCandidates": [
+    {
+      "Source": 0,
+      "Name": "libjyppxtrtbridge.so",
+      "Path": "/fixtures/abi-mismatch/libjyppxtrtbridge.so",
+      "Exists": false,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    },
+    {
+      "Source": 0,
+      "Name": "libjyppxtrtbridge.so",
+      "Path": "/fixtures/abi-mismatch/runtimes/linux-x64/native/libjyppxtrtbridge.so",
+      "Exists": true,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    }
+  ],
+  "loadedModules": [
+    {
+      "Source": 1,
+      "Name": "libjyppxtrtbridge.so",
+      "Path": "/fixtures/abi-mismatch/runtimes/linux-x64/native/libjyppxtrtbridge.so",
+      "Exists": true,
+      "FileVersion": "",
+      "ProductVersion": "",
+      "Diagnostic": ""
+    }
+  ],
+  "dependencyDiagnostics": [],
+  "containsInputPayload": false,
+  "releaseGatesPromoted": false
+}

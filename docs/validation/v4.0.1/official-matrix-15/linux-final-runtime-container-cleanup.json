@@ -1,0 +1,44 @@
+{
+  "ownedContainersRemaining": 0,
+  "bindMountedEDriveDataRemoved": false,
+  "recordedAtUtc": "2026-12-10T13:05:55.1936578+00:00",
+  "status": "removed",
+  "hostFileCleanupStillBlockedByPolicy": true,
+  "otherTaskContainersUntouched": true,
+  "schemaVersion": 1,
+  "preflight": {
+    "processes": [
+      "PID                 COMMAND",
+      "19718               tail"
+    ],
+    "mounts": [
+      {
+        "Type": "bind",
+        "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15",
+        "Destination": "/work",
+        "Mode": "",
+        "RW": true,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\official-matrix-15",
+        "Destination": "/evidence",
+        "Mode": "",
+        "RW": true,
+        "Propagation": "rprivate"
+      },
+      {
+        "Type": "bind",
+        "Source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0",
+        "Destination": "/repo",
+        "Mode": "",
+        "RW": false,
+        "Propagation": "rprivate"
+      }
+    ],
+    "containerId": "682b64ff223d1aa593fc373e2a7289ac3a9a779616c7809f56d7c1899026af0c",
+    "metadataWritableLayerBytes": 94208,
+    "owner": "48f40ef27f8c48e1be021ade71c59f6b"
+  }
+}

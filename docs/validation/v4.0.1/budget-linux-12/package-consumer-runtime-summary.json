@@ -1,0 +1,51 @@
+{
+  "gpuInventory": [
+    "NVIDIA GeForce RTX 3060 Laptop GPU, 576.02, 6144 MiB"
+  ],
+  "schemaVersion": 1,
+  "candidate": "4.0.1-dev.20261210.12",
+  "reports": [
+    {
+      "report": "core-numeric.json",
+      "status": "passed",
+      "sha256": "5e3e4459e7407013c8568201fd60487b73d6718013482c24ffb4ed8235a30454"
+    },
+    {
+      "report": "core-dynamic.json",
+      "status": "passed",
+      "sha256": "dcdbbdb4f8ec95510e86a1a339ff40c41c75530dd028af01721026a662115c29"
+    },
+    {
+      "report": "budget-diagnostics.json",
+      "status": "passed",
+      "sha256": "17f999240f2c96e361c23166eb7a09896d5615cb4dc40b8ab502a57de7628116"
+    },
+    {
+      "report": "result-validation-recovery.json",
+      "status": "passed",
+      "sha256": "abda4cc15a8b0abf74cb827c32664f523ca379f169462b42ae6c5f8a184f4097"
+    }
+  ],
+  "strictBudgetCases": 12,
+  "actualOs": [
+    "PRETTY_NAME=\"Ubuntu 22.04.5 LTS\"",
+    "NAME=\"Ubuntu\"",
+    "VERSION_ID=\"22.04\"",
+    "VERSION=\"22.04.5 LTS (Jammy Jellyfish)\"",
+    "VERSION_CODENAME=jammy",
+    "ID=ubuntu",
+    "ID_LIKE=debian",
+    "HOME_URL=\"https://www.ubuntu.com/\"",
+    "SUPPORT_URL=\"https://help.ubuntu.com/\"",
+    "BUG_REPORT_URL=\"https://bugs.launchpad.net/ubuntu/\"",
+    "PRIVACY_POLICY_URL=\"https://www.ubuntu.com/legal/terms-and-policies/privacy-policy\"",
+    "UBUNTU_CODENAME=jammy"
+  ],
+  "bridgeOverrideUnsetDuringConsumerRuns": true,
+  "formalGatesPromoted": false,
+  "missingByteDiagnostics": 0,
+  "originalCoreDynamicWindowsFixturesStillPendingOnLinux": true,
+  "status": "passed",
+  "officialModelAccuracyClaimed": false,
+  "privateUbuntu2204Bridge": true
+}

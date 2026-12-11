@@ -1,0 +1,115 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T04:06:42.1030819+00:00",
+  "status": "windows-targeted-validation-passed-linux-pending",
+  "candidate": "4.0.1-dev.20261210.12",
+  "diagnosticCodeFirstCandidate": "4.0.1-dev.20261210.11",
+  "scope": "Windows x64 actual source and PackageReference regression for existing budget failure paths; no new seven-task official accuracy matrix or Linux run claimed",
+  "baselineReproduction": {
+    "allocationAndFailureBehaviorPassed": true,
+    "missingExpectedAndLimitByteDiagnostics": 11,
+    "paths": 11,
+    "candidate": "4.0.1-dev.20261209.10"
+  },
+  "fixedChecks": {
+    "borrowedMemoryAndStreamPreserved": true,
+    "exactBoundariesPassed": true,
+    "sharedExceptionTypesAndCodesUnchanged": 11,
+    "missingByteDiagnostics": 0,
+    "nativeByteArithmeticIndependentlyChecked": true,
+    "numberFormattingInvariant": true,
+    "smallerRunAfterPreflightRejectionPassed": true,
+    "disposeOwnedOutputLiveBytes": 0,
+    "strictBudgetPaths": 12,
+    "culture": "ar-SA"
+  },
+  "nativeObservedBytes": {
+    "alignmentCaseLimit": 65536,
+    "alignmentCasePeak": 66047,
+    "growthCaseLive": 4607,
+    "alignmentCaseLive": 0,
+    "requested": 65536,
+    "allocation": 66047,
+    "growthCasePeak": 70654,
+    "alignment": 512,
+    "growthCaseLimit": 66560
+  },
+  "nativeBridges": {
+    "status": "passed",
+    "schemaVersion": 1,
+    "testFaultExportPresent": true,
+    "productionFaultExportAbsent": true,
+    "productionBridgeSha256": "96e118d4a979568c2bc8bf0589500a9e1535fac16e2e69e71b94f469382e0759",
+    "nativeBuildLogSha256": "a2007961077e18ca76054a4ac756d702491ce8c063a5c24b9c823147eb5a7a2b",
+    "productionBuildWarnings": [
+      {
+        "Name": "C4100",
+        "Count": 5
+      },
+      {
+        "Name": "C4127",
+        "Count": 228
+      },
+      {
+        "Name": "C4244",
+        "Count": 9
+      },
+      {
+        "Name": "C4702",
+        "Count": 18
+      }
+    ],
+    "testBridgeSha256": "51a91a508bcedb1a52ac4f3ca2bc1de922bfc9ad4b5f86d431eab8d4e944eca0"
+  },
+  "quality": {
+    "candidate": "4.0.1-dev.20261210.11",
+    "scope": "Focused unchanged repository test subset; not a new full 2388-test run",
+    "failed": 0,
+    "skipped": 0,
+    "actualGpuAndCudaCallBoundaryFaultOptIns": true,
+    "passed": 130,
+    "hardwareFaultsTriggered": false,
+    "sourceRuntimeSameInCandidate12": true,
+    "initialHarnessFailuresRetained": true
+  },
+  "publicApi": {
+    "candidate": "4.0.1-dev.20261210.11",
+    "comparisonNotRerunForReadmeChange": true,
+    "candidate12ManagedSourcesIdentical": true,
+    "cleanupCompleted": true,
+    "assemblies": 45,
+    "removedPropertyNegativeControl": "CP0002 Probe.Value",
+    "targetFrameworks": 15,
+    "baseline": "actual 4.0.0 Core NuGet",
+    "status": "passed"
+  },
+  "candidate12Packages": {
+    "nativeOverrideUnset": true,
+    "resultFailures": 128,
+    "managedDllBytesChecked": 46,
+    "projectReferences": false,
+    "coreOnlyConsumerNumericAndDynamicPassed": true,
+    "resultRecoveries": 128,
+    "packageContentsPassed": true,
+    "coreAndBridgeReadmeMatchCurrent": true,
+    "packPassed": true,
+    "blockedGpuConcurrentDisposePassed": true,
+    "allConsumerCachesStartedEmpty": true,
+    "toolsConsumerBudgetAndResultRecoveryPassed": true
+  },
+  "licenseDecision": "Additional manual review waived by direct user; root bilingual README and actual package README corrected; no review claimed performed",
+  "unchanged": [
+    "Public API signatures and original 15 target frameworks",
+    "Exception classes and Yolo26 error codes",
+    "Budget defaults and allocation predicates",
+    "FP32/TF32/FP16 model computation and accuracy thresholds"
+  ],
+  "remaining": [
+    "Linux native compile and package budget/runtime regression for new diagnostic source; exact managed package inputs staged on E",
+    "Second physical CUDA device negative-affinity case pending per user confirmation",
+    "Official seven-task accuracy and older soak/scale/migration reports retain original candidate scope; no fresh candidate12 full qualification claim"
+  ],
+  "cleanup": "Completed native builds, baseline/fixed fixtures, quality caches and candidate11 already removed; candidate12 and remaining Windows root removed after retaining evidence; only two exact packages needed for the next Linux stage are preserved on E",
+  "formalGatesPromoted": false,
+  "publicationAttempted": false
+}

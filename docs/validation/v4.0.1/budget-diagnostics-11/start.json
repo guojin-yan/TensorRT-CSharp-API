@@ -1,0 +1,17 @@
+{
+  "baselineSourceMatches": true,
+  "previousGoalTurn": "progress: GPU result-validation failure recovery and independent processes",
+  "owner": "6df9aae0f55b435e96cbbbb5a80e9847",
+  "scope": "Observed missing expected/limit bytes in Tools and Core budget errors; preserve exception types, error categories and allocation decisions; exercise CPU preflight and native alignment/growth budgets",
+  "baseline": "4.0.1-dev.20261209.10",
+  "currentSecondDevice": "pending-user-confirmed-unavailable",
+  "root": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11",
+  "newArtifactsOnlyOnE": true,
+  "schemaVersion": 1,
+  "startedAtUtc": "2026-12-10T03:40:42.2249509+00:00",
+  "noDownloads": true,
+  "gpu": [
+    "NVIDIA GeForce RTX 3060 Laptop GPU, 576.02, 6144 MiB"
+  ],
+  "formalGatesPromoted": false
+}

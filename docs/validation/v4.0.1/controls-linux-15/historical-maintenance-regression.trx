@@ -1,0 +1,34 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<TestRun id="95f9caa3-8e82-469d-b046-e2bed54c1673" name="guoji@JYPPX 2026-12-10 19:02:58" runUser="JYPPX\guoji" xmlns="http://microsoft.com/schemas/VisualStudio/TeamTest/2010">
+  <Times creation="2026-12-10T19:02:58.8884717+08:00" queuing="2026-12-10T19:02:58.8884724+08:00" start="2026-12-10T19:02:57.8364467+08:00" finish="2026-12-10T19:02:58.8970585+08:00" />
+  <TestSettings name="default" id="89cfe184-b460-44a4-a033-fe9d4cd465e7">
+    <Deployment runDeploymentRoot="guoji_JYPPX_2026-12-10_19_02_58" />
+  </TestSettings>
+  <Results>
+    <UnitTestResult executionId="1bde982c-0111-4713-9183-124b6dff71e7" testId="7c7437d8-6e18-20f2-cc83-52b15e65285e" testName="JYPPX.ProjectQuality.Tests.TensorRtExecCurrentRuntimeEvidenceTests.ExternalYoloPrecisionPolicyEvidenceKeepsRuntimeAndReleaseBoundariesSeparate" computerName="JYPPX" duration="00:00:00.0248010" startTime="2026-12-10T19:02:58.7840313+08:00" endTime="2026-12-10T19:02:58.7840480+08:00" testType="13cdc9d9-ddb5-4fa4-a97d-d965ccfc6d4b" outcome="Passed" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" relativeResultsDirectory="1bde982c-0111-4713-9183-124b6dff71e7" />
+  </Results>
+  <TestDefinitions>
+    <UnitTest name="JYPPX.ProjectQuality.Tests.TensorRtExecCurrentRuntimeEvidenceTests.ExternalYoloPrecisionPolicyEvidenceKeepsRuntimeAndReleaseBoundariesSeparate" storage="e:\gitspace\tensorrt-csharp-api-4.0\.codex-tmp\v401-controls-linux-15\full-quality\artifacts\bin\jyppx.projectquality.tests\release\jyppx.projectquality.tests.dll" id="7c7437d8-6e18-20f2-cc83-52b15e65285e">
+      <Execution id="1bde982c-0111-4713-9183-124b6dff71e7" />
+      <TestMethod codeBase="E:\GitSpace\TensorRT-CSharp-API-4.0\.codex-tmp\v401-controls-linux-15\full-quality\artifacts\bin\JYPPX.ProjectQuality.Tests\release\JYPPX.ProjectQuality.Tests.dll" adapterTypeName="executor://xunit/VsTestRunner2/netcoreapp" className="JYPPX.ProjectQuality.Tests.TensorRtExecCurrentRuntimeEvidenceTests" name="ExternalYoloPrecisionPolicyEvidenceKeepsRuntimeAndReleaseBoundariesSeparate" />
+    </UnitTest>
+  </TestDefinitions>
+  <TestEntries>
+    <TestEntry testId="7c7437d8-6e18-20f2-cc83-52b15e65285e" executionId="1bde982c-0111-4713-9183-124b6dff71e7" testListId="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+  </TestEntries>
+  <TestLists>
+    <TestList name="列表中未列出的结果" id="8c84fa94-04c1-424b-9868-57a2d4851a1d" />
+    <TestList name="所有已加载的结果" id="19431567-8539-422a-85d7-44ee4e166bda" />
+  </TestLists>
+  <ResultSummary outcome="Completed">
+    <Counters total="1" executed="1" passed="1" failed="0" error="0" timeout="0" aborted="0" inconclusive="0" passedButRunAborted="0" notRunnable="0" notExecuted="0" disconnected="0" warning="0" completed="0" inProgress="0" pending="0" />
+    <Output>
+      <StdOut>[xUnit.net 00:00:00.00] xUnit.net VSTest Adapter v2.5.4.1+b9eacec401 (64-bit .NET 8.0.31)&#xD;
+[xUnit.net 00:00:00.11]   Discovering: JYPPX.ProjectQuality.Tests&#xD;
+[xUnit.net 00:00:00.42]   Discovered:  JYPPX.ProjectQuality.Tests&#xD;
+[xUnit.net 00:00:00.43]   Starting:    JYPPX.ProjectQuality.Tests&#xD;
+[xUnit.net 00:00:00.49]   Finished:    JYPPX.ProjectQuality.Tests&#xD;
+</StdOut>
+    </Output>
+  </ResultSummary>
+</TestRun>

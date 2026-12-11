@@ -1,0 +1,21 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T09:30:30.3021860+00:00",
+  "candidateVersion": "4.0.1-dev.20261209.7",
+  "runtimeCodeUnchangedSinceCandidate": true,
+  "changedSnapshotFiles": [
+    {
+      "path": "README.md",
+      "candidateSha256": "06404ee0d47c44d8c97b22e1ab4c93958872c62a523115769b9c7e6bf638a426",
+      "currentSha256": "ef3903c714d610b7717d889d93e0489ed6735976e746132f29796b1dc806d4fc",
+      "kind": "documentation-only"
+    }
+  ],
+  "rootReadmesUpdated": [
+    "README.md",
+    "README.zh-CN.md"
+  ],
+  "embeddedCandidateReadmeIsHistorical": true,
+  "nextPackageMustEmbedUpdatedReadme": true,
+  "scope": "Source documentation update after candidate .7; no new binary or runtime result claimed"
+}

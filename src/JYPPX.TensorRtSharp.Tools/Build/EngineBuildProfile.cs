@@ -4,8 +4,10 @@ using System.Linq;
 
 namespace JYPPX.TensorRtSharp.Tools;
 
+/// <summary>Contains named minimum, optimum and maximum runtime shapes.</summary>
 public sealed class EngineBuildProfile
 {
+    /// <summary>Creates engine build profile from the supplied values.</summary>
     public EngineBuildProfile(IReadOnlyList<EngineBuildShape> minShapes, IReadOnlyList<EngineBuildShape> optShapes, IReadOnlyList<EngineBuildShape> maxShapes)
     {
         MinShapes = minShapes ?? Array.Empty<EngineBuildShape>();
@@ -14,14 +16,19 @@ public sealed class EngineBuildProfile
         ValidateNames(MinShapes, OptShapes, MaxShapes);
     }
 
+    /// <summary>Gets min shapes.</summary>
     public IReadOnlyList<EngineBuildShape> MinShapes { get; }
 
+    /// <summary>Gets opt shapes.</summary>
     public IReadOnlyList<EngineBuildShape> OptShapes { get; }
 
+    /// <summary>Gets max shapes.</summary>
     public IReadOnlyList<EngineBuildShape> MaxShapes { get; }
 
+    /// <summary>Gets whether the profile contains no shape entries.</summary>
     public bool IsEmpty => MinShapes.Count == 0 && OptShapes.Count == 0 && MaxShapes.Count == 0;
 
+    /// <summary>Finds a tensor's minimum, optimum and maximum shape entries.</summary>
     public bool TryGetShapeTriple(string tensorName, out EngineBuildShape min, out EngineBuildShape opt, out EngineBuildShape max)
     {
         min = Find(MinShapes, tensorName);
@@ -30,6 +37,7 @@ public sealed class EngineBuildProfile
         return min != null && opt != null && max != null;
     }
 
+    /// <summary>Parses the supported textual options and rejects invalid values.</summary>
     public static EngineBuildProfile Parse(string minShapes, string optShapes, string maxShapes)
     {
         return new EngineBuildProfile(

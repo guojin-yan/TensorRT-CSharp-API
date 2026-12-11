@@ -1,0 +1,28 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T09:08:42.489497+00:00",
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.14",
+  "sourceCommit": "c2329392ff4871696a5a49fda9b1d4aba4629f24",
+  "scope": "Current completion indices,stage summary/product manifest,original evidence/six copies and local links;historical reports retain their own run versions",
+  "sha256ReferencesChecked": 414,
+  "uniqueReferencedPaths": 142,
+  "productSourceFilesChecked": 941,
+  "nativeSourceFilesChecked": 6,
+  "protectedUserCopiesChecked": 6,
+  "originalEvidenceFilesChecked": 2281,
+  "localMarkdownLinksChecked": 59,
+  "planningAndCurrentGateCounts": [
+    24,
+    24
+  ],
+  "formalPending": 24,
+  "artifactAndDocsSnapshotByteIdentical": true,
+  "releaseReadiness": "expected-rejection",
+  "remainingTemporaryEntries": [],
+  "sourceGeneratedDirectories": [],
+  "gitDiffCheckExitCode": 0,
+  "gitTrackedChanged": 94,
+  "gitUntrackedEntries": 74,
+  "errors": []
+}

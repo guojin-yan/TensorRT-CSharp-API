@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-07T07:19:28.7060315+00:00",
+  "status": "passed",
+  "injectionKind": "owner-scoped-native-cuda-call-boundary-test-build",
+  "testBridgeSha256": "e4c139d94450d6abba753871ba03452bfd699ce749300cb304b9488757a9b439",
+  "passed": 35,
+  "failed": 0,
+  "skipped": 0,
+  "faultCases": [
+    "cudaMalloc-return-code",
+    "D2H-return-code",
+    "completion-sync-retry-and-caller-lease-retention",
+    "detach-sync-retry-and-output-ledger-retention"
+  ],
+  "hardwareFaultsTriggered": false,
+  "temporaryDirectoryRemoved": true
+}

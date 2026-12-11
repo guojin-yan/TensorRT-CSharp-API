@@ -1,0 +1,86 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T11:38:07.754836+00:00",
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "scope": "Exact package net8.0 DLL/XML API metadata and current Chinese/English articles; generated local site only",
+  "docfxVersion": "2.78.5",
+  "metadataExitCode": 0,
+  "metadataWarnings": 0,
+  "buildExitCode": 0,
+  "buildWarnings": 0,
+  "warningsAsErrors": true,
+  "siteFiles": 2602,
+  "requiredPages": [
+    "api/JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Session.html",
+    "api/JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26RunOptions.html",
+    "articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.html",
+    "articles/en/04-api/api-008-v401-tensors-and-yolo26.html",
+    "releases/4.0.1-unreleased.html",
+    "eng/Test-V401PublicApiCompatibility.ps1"
+  ],
+  "assemblies": [
+    {
+      "name": "JYPPX.Shared",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "dllSha256": "6617e7a7ac40a940d9194ac9b408ceb189ff59c7ba70f7c2f9caa53e3505c1bc",
+      "xmlSha256": "46066878ed0a578c6c896a798d28f4ee03deb4320558973f1006260dfa9ff5a4",
+      "documentedMembers": 95
+    },
+    {
+      "name": "JYPPX.CudaSharp",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "dllSha256": "7c9022f14b680d1c8af3cf9171531867f75881837e502f33f821abce399e2179",
+      "xmlSha256": "b652b9665f4384ded891dc9ed54bfcbd7ed691122d778fa958392d7a045b683f",
+      "documentedMembers": 1591
+    },
+    {
+      "name": "JYPPX.TensorRtSharp",
+      "package": "JYPPX.TensorRT.CSharp.API.4.0.1-dev.20261210.15.nupkg",
+      "dllSha256": "dee46f407a79b934a9cb7c8351f986083e363049c1ac36b1509b9b60581d391a",
+      "xmlSha256": "f07e3d13788dcc9c7e9d475a10aabeb1650828275ca8b372a397cc95d09e6f5b",
+      "documentedMembers": 5188
+    },
+    {
+      "name": "JYPPX.TensorRtSharp.Tools",
+      "package": "JYPPX.TensorRT.CSharp.API.Tools.4.0.1-dev.20261210.15.nupkg",
+      "dllSha256": "bdda99f98a67a6141f2eae4ef08f10af2a278c178f1f47fac44656b6f4d3f551",
+      "xmlSha256": "a9d549a630ed40b6818e9a23c22fdc5249a93fa548e5a430aa92ed3e6d68ef12",
+      "documentedMembers": 913
+    }
+  ],
+  "engineeringLink": {
+    "originalRelativeLink": "../../../../eng/Test-V401PublicApiCompatibility.ps1",
+    "generatedHref": "../../../eng/Test-V401PublicApiCompatibility.ps1",
+    "resolvedInsideSite": true,
+    "copiedScriptSha256": "f811469fcf3b885346a414ace68e81e1e9c34bdb378df76041a7566858bc462c"
+  },
+  "originalHistoricalValidationReadmeModified": false,
+  "firstBuildFailure": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/docfx-build-before-engineering-resource.json",
+    "sha256": "38c31f594a1a2cccd153846b84cbdfaf7f7cf5124f25ef7d1410a1e9a78d8a6e"
+  },
+  "sourceFiles": [
+    {
+      "path": "docs/docfx.json",
+      "sha256": "631cc7f793a2d5c49d60233571b27df0657a0fe280e1a2276e3758ec7f2cd54b"
+    },
+    {
+      "path": "eng/Test-V401Documentation.ps1",
+      "sha256": "f998ad45c88968c538ab010a28c45652ae0c030556e13b4035ddf72eaca2bbd4"
+    }
+  ],
+  "logs": {
+    "metadata": {
+      "path": "docs/validation/v4.0.1/controls-linux-15/docfx-metadata.json",
+      "sha256": "466d79c030086d2b9ef6edfb6165c46d1997afc66328b13ede61dd6fc1e3268b"
+    },
+    "build-current": {
+      "path": "docs/validation/v4.0.1/controls-linux-15/docfx-build.json",
+      "sha256": "61d354511bbca4348cc4e2a1667854a434f6b34e3fce313471952c73b256b241"
+    }
+  },
+  "validationIndexBookkeepingMayUpdateAfterSiteBuild": true,
+  "published": false,
+  "cleanupStatus": "host deletion policy rejected; owned E-drive temporary site retained"
+}

@@ -31,7 +31,7 @@
 [![Documentation](https://img.shields.io/badge/docs-DocFX-2f80ed)](https://guojin-yan.github.io/TensorRT-CSharp-API/)
 [![License](https://img.shields.io/github/license/guojin-yan/TensorRT-CSharp-API.svg)](LICENSE)
 
-TensorRT CSharp API v4.0 provides a .NET API for TensorRT inference, CUDA runtime compilation, memory, streams, callbacks, and the TensorRtExec desktop workflow. The stable `4.0.0` release is public; development now focuses on package-consuming examples, applications, and complete technical articles.
+TensorRT CSharp API v4.0 provides a .NET API for TensorRT inference, CUDA runtime compilation, memory, streams, callbacks, and the TensorRtExec desktop workflow. Version `4.0.1` adds general typed tensor I/O, dynamic output ownership and optional YOLO26 Tools alongside package-consuming examples and applications.
 
 ## 📖 Introduction
 
@@ -51,7 +51,18 @@ CUDA, cuDNN, TensorRT, and NVRTC are user-installed prerequisites. NVIDIA runtim
 - NuGet branding is fixed: <code>nuget/logo.jpg</code> is the package logo and the English root README is embedded as the package README.
 - The release license is Apache-2.0.
 
-## 📢 Latest Update: 4.0.0
+## 📢 Latest Update: 4.0.1
+
+- Adds typed UInt8, Int32 and Float32 transfers, reusable host destinations and dynamic-output sessions while preserving the existing managed API and target frameworks.
+- Keeps the general Core package independent of model-specific tools and validates named multi-input numerical models with dynamic shapes.
+- Adds the optional .NET 8 Tools package with seven end-to-end YOLO26 tasks, bounded ONNX contracts, verified Engine/Timing Cache handling and structured results.
+- Provides a YoloVision path for decoded UInt8 image input; YOLO26 preprocessing and task semantics remain inside the contract ONNX graph.
+- Supports the recorded Windows x64 and Ubuntu 22.04.5 WSL GPU TensorRT 10.11 qualification. NVIDIA runtimes and model assets remain separately installed or supplied.
+- FP32 qualification disables TF32. Explicit mixed FP16 passed the recorded task matrix; optional TF32-enabled mode is not qualified at the fixed accuracy thresholds.
+
+Read the [4.0.1 release notes](docs/releases/4.0.1.md), the [API guide](docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md) and the [complete version index](docs/releases/README.md).
+
+## 📢 Previous Stable Release: 4.0.0
 
 - Finalizes the stable `JYPPX.TensorRtSharp` and `JYPPX.CudaSharp` namespace roots and the 4.0 managed API surface.
 - Publishes one managed package plus 6 Windows and 12 Linux project-owned Bridge packages; consumers install the matching NVIDIA runtime themselves.
@@ -67,11 +78,11 @@ Create a console project, reference the managed package, and install the bridge 
 ~~~powershell
 dotnet new console -n TrtQuickstart
 cd TrtQuickstart
-dotnet add package JYPPX.TensorRT.CSharp.API --version 4.0.0
-dotnet add package JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge --version 4.0.0
+dotnet add package JYPPX.TensorRT.CSharp.API --version 4.0.1
+dotnet add package JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge --version 4.0.1
 ~~~
 
-The exact `4.0.0` version keeps restores reproducible without selecting API-incompatible historical 4.x packages such as `4.0.6170`. Replace the Bridge package ID with the RID and NVIDIA-runtime matrix installed on the target machine.
+The exact `4.0.1` version keeps restores reproducible without selecting API-incompatible historical 4.x packages such as `4.0.6170`. Replace the Bridge package ID with the RID and NVIDIA-runtime matrix installed on the target machine.
 
 Then create a runtime, load an engine, bind input/output tensors, execute, and read the result. The bridge package is not a replacement for the user-installed NVIDIA runtime. See the [inference bindings tutorial](docs/articles/zh-cn/inference-bindings-tutorial.md) and [Windows installation guide](docs/articles/zh-cn/windows-installation-and-troubleshooting-guide.md).
 
@@ -81,6 +92,7 @@ Then create a runtime, load an engine, bind input/output tensors, execute, and r
 | --- | --- |
 | <code>JYPPX.TensorRT.CSharp.API</code> | Managed TensorRT and CUDA-facing C# API |
 | <code>JYPPX.TensorRT.CSharp.API.Runtime.*.Bridge</code> | Project-owned native bridge only; select one by RID/TensorRT/CUDA/cuDNN |
+| <code>JYPPX.TensorRT.CSharp.API.Tools</code> | Optional .NET 8 ONNX/YOLO26 tools, published separately at version 4.0.1 |
 
 `Classification` at `samples/ComputerVision/01.Classification` and `YoloVision` at `applications/YoloVision` are runnable examples. They consume the public 4-series managed package and are deliberately excluded from all public package feeds and Release assets.
 
@@ -100,10 +112,12 @@ CUDA RTC roadmap: [English](docs/articles/en/cuda-runtime-compilation-roadmap.md
 
 ## 🌐 Public Packages And Release Assets
 
-The stable `4.0.0` release is available through GitHub Releases, NuGet.org, and GitHub Packages. The compatible managed-package maintenance revision is `4.0.0.1`; the Bridge matrix remains at `4.0.0`. Package README content is the English root README, package branding uses <code>nuget/logo.jpg</code>, and the core managed package uses the Apache-2.0 SPDX license expression.
+The `4.0.1` publication workflow delivers matching Core and Bridge package versions through GitHub Releases, NuGet.org and GitHub Packages. Tools has a separate optional package ID and NuGet.org publication workflow. Check the linked package feeds and Release pages for publication status. Core and Bridge packages embed the English root README; Tools embeds its own package README. Package branding uses <code>nuget/logo.jpg</code>, and managed packages use the Apache-2.0 SPDX license expression.
 
 | Package | Version | NuGet.org | GitHub Packages | Purpose |
 | --- | --- | --- | --- | --- |
+| Core managed API | `4.0.1` | [NuGet](https://www.nuget.org/packages/JYPPX.TensorRT.CSharp.API/4.0.1) | GitHub Packages | General TensorRT/CUDA managed API |
+| Optional Tools | `4.0.1` | [NuGet](https://www.nuget.org/packages/JYPPX.TensorRT.CSharp.API.Tools/4.0.1) | Published separately to NuGet.org | ONNX build/cache tools and optional YOLO26 |
 | <code>JYPPX.TensorRT.CSharp.API</code> | [![version](https://img.shields.io/nuget/v/JYPPX.TensorRT.CSharp.API.svg?label=version)](https://www.nuget.org/packages/JYPPX.TensorRT.CSharp.API/) | [Gallery](https://www.nuget.org/packages/JYPPX.TensorRT.CSharp.API/) | [Package feed](https://github.com/users/guojin-yan/packages/nuget/package/jyppx.tensorrt.csharp.api) | Core managed TensorRT/CUDA API |
 
 | Release channel | Link | Assets |

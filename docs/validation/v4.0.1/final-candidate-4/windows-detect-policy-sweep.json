@@ -1,0 +1,3805 @@
+{
+  "schemaVersion": 1,
+  "status": "observations-recorded",
+  "recordedAtUtc": "2026-12-09T05:13:43.1523852+00:00",
+  "scope": "Exact-layer mixed FP16 qualification with unchanged per-task thresholds",
+  "variants": [
+    {
+      "requested": "default",
+      "task": "detect",
+      "status": "passed",
+      "CacheKey": "732e4423689d9e90be9dd3e9223dd5eb70f8bf0f154a3577006e2dd5c46cc867",
+      "EngineSha256": "e1114179ad0951db6ac6d5b64ca98382b79ce1ce1a9d14dbfab4576d644855e6",
+      "CacheHit": true,
+      "identity": {
+        "contractSha256": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "4d525b980e637eae26d5816233da93a9f3a084950b6ecec89f6e3aef82d0c2c1",
+          "coreVersion": "4.0.1-dev.20261209.4",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.4",
+          "fp16ConvolutionLayers": [],
+          "fp16LayerSelection": "first-model-convolution",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "53238f50ae5f0da338ea5a6bb0c8400edc06618d3eb8dc94570d89411243b661",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "mixed-fp16-explicit-convolution-casts-v1",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "tf32": false,
+          "toolsAssemblySha256": "9b0241b652aed8e1b208da5b9f6628d986a52d5eaaa479b29ee5f45ab794af34",
+          "toolsVersion": "4.0.1-dev.20261209.4",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "12a91291ee9136a32fbb38f409ef16e93f704a8b595c914e258ccfa79e4fdc52",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 1,
+        "timingCacheInputSha256": ""
+      },
+      "build": {
+        "State": "external-onnx-build-only",
+        "ParserPreflightSnapshot": {
+          "Line": 10,
+          "ParseAttempted": true,
+          "ParseSucceeded": true,
+          "DiagnosticsState": "copied-readback",
+          "ErrorCount": 0,
+          "CopiedDiagnosticCount": 0,
+          "DiagnosticSummary": "ONNX parser reported no errors.",
+          "IdentityOperatorSupported": true,
+          "ModelSupportAttempted": true,
+          "ModelSupportState": "copied-readback",
+          "ModelSupported": false,
+          "SupportedSubgraphCount": 0,
+          "UnsupportedSubgraphCount": 1,
+          "CopiedSubgraphCount": 1,
+          "CopiedSupportedSubgraphCount": 0,
+          "CopiedUnsupportedSubgraphCount": 1,
+          "CopiedNodeCount": 702,
+          "EvidenceKind": "copied-parser-preflight",
+          "EvidenceBoundary": "copied parser diagnostics and support counters are build/preflight evidence only; they do not prove real-model-runtime or package-consumer-runtime.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false,
+          "CanDeleteDeferredRecord": false
+        },
+        "BindingMetadata": {
+          "Attempted": true,
+          "Succeeded": true,
+          "State": "build-engine-readback",
+          "EngineName": "Unnamed Network 0",
+          "ProfileIndex": 0,
+          "ContextReadinessAttached": false,
+          "IsReadyForEnqueue": false,
+          "TensorCount": 5,
+          "InputCount": 1,
+          "OutputCount": 4,
+          "Tensors": [
+            {
+              "Index": 0,
+              "Name": "images",
+              "IOMode": "Input",
+              "DataType": "UInt8",
+              "EngineShape": [
+                1,
+                -1,
+                -1,
+                3
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 1,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear UINT8 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": [
+                1,
+                32,
+                32,
+                3
+              ],
+              "ProfileOptShape": [
+                1,
+                640,
+                640,
+                3
+              ],
+              "ProfileMaxShape": [
+                1,
+                2048,
+                2048,
+                3
+              ],
+              "Diagnostics": []
+            },
+            {
+              "Index": 1,
+              "Name": "num_detections",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            },
+            {
+              "Index": 2,
+              "Name": "boxes",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100,
+                4
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            },
+            {
+              "Index": 3,
+              "Name": "scores",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            },
+            {
+              "Index": 4,
+              "Name": "class_ids",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            }
+          ],
+          "Diagnostics": [
+            "num_detections: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "num_detections: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "num_detections: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "boxes: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "boxes: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "boxes: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "scores: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "scores: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "scores: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "class_ids: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "class_ids: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "class_ids: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+          ],
+          "EvidenceKind": "copied-pointer-free-TensorRtEngineBindingReport",
+          "EvidenceBoundary": "Copied pointer-free engine binding metadata is deployment diagnostics only. It does not validate tensor semantics, output correctness, real-model-runtime, package-consumer-runtime, or release readiness.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "LayerInfoArtifact": {
+          "Requested": true,
+          "Collected": true,
+          "Source": "Build",
+          "State": "export-written",
+          "InformationFormat": "Json",
+          "ContentKind": "json-document",
+          "RequestedProfilingVerbosity": "detailed",
+          "LayerCount": 231,
+          "DumpRequested": false,
+          "ExportRequested": true,
+          "ExportWritten": true,
+          "ExportPath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4\\engines-fp16\\detect\\.732e4423689d9e90be9dd3e9223dd5eb70f8bf0f154a3577006e2dd5c46cc867.build-53266a1d42ac423eb94fd4fbf13b8332\\layer-info.json",
+          "LengthBytes": 434765,
+          "Sha256": "2969801324729665dc218ade2b74fb8e89be5d0197d0bb60d901f5321633120a",
+          "Diagnostics": [],
+          "EvidenceBoundary": "Copied TensorRT engine-inspector layer metadata only. It cannot promote runtime, model, package-consumer, or release proof.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "TimingCacheArtifact": {
+          "InputRequested": false,
+          "InputApplied": true,
+          "InputPath": "",
+          "InputLengthBytes": 0,
+          "InputSha256": "",
+          "OutputRequested": true,
+          "OutputWritten": true,
+          "OutputPath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4\\engines-fp16\\detect\\.732e4423689d9e90be9dd3e9223dd5eb70f8bf0f154a3577006e2dd5c46cc867.build-53266a1d42ac423eb94fd4fbf13b8332\\timing.cache",
+          "OutputLengthBytes": 908107,
+          "OutputSha256": "0e4df44447be9bc896592f1a4c1488c3459731c87eba289788997ead3a4d3c90",
+          "State": "imported-and-exported",
+          "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+        },
+        "fingerprint": {
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "cudaRuntime": 12090,
+          "cudaDriver": 12090,
+          "gpu": {
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "Major": 8,
+            "Minor": 6,
+            "TotalGlobalMemory": 6441926656
+          },
+          "os": "Microsoft Windows 10.0.26300",
+          "architecture": "X64",
+          "coreVersion": "4.0.1-dev.20261209.4",
+          "cudaVersion": "4.0.1-dev.20261209.4",
+          "toolsVersion": "4.0.1-dev.20261209.4",
+          "coreAssemblySha256": "4d525b980e637eae26d5816233da93a9f3a084950b6ecec89f6e3aef82d0c2c1",
+          "toolsAssemblySha256": "9b0241b652aed8e1b208da5b9f6628d986a52d5eaaa479b29ee5f45ab794af34",
+          "nativeBridgeSha256": "53238f50ae5f0da338ea5a6bb0c8400edc06618d3eb8dc94570d89411243b661",
+          "bridgeAbiVersion": 1,
+          "precision": "mixed-fp16-explicit-convolution-casts-v1",
+          "tf32": false,
+          "workspaceBytes": 536870912,
+          "builderOptimizationLevel": 3,
+          "fp16LayerSelection": "first-model-convolution",
+          "fp16ConvolutionLayers": [],
+          "tacticSources": "TensorRT-default",
+          "plugins": []
+        },
+        "precisionEvidence": {
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 224,
+          "integerOrOtherOutputLayers": 6,
+          "fp16Convolutions": [
+            {
+              "name": "/model.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Half"
+            }
+          ],
+          "fp32Layers": [
+            {
+              "name": "[ShapeHostToDeviceCopy 0]",
+              "type": "ShapeHostToDevice",
+              "formats": "Int64 Int64 Int64 Int64 Int64 Float Int64",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMoveMoveMoveIotaCastIotaCastMulAddMulAddMulSubCastMulSubCastMulDivCastMulSubCastCastDivEtc_myl1_3",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.0/conv/Conv/precision/output-fp32",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl5_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.1/conv/Conv \u002B PWN(PWN(/model.1/act/Sigmoid), PWN(/model.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/cv1/conv/Conv \u002B PWN(PWN(/model.2/cv1/act/Sigmoid), PWN(/model.2/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/Slice_1",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.2/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.2/m.0/cv1/act/Sigmoid), PWN(/model.2/m.0/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.2/m.0/cv1/act/Sigmoid), PWN(/model.2/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 1 to /model.2/m.0/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.2/m.0/cv2/act/Sigmoid), PWN(/model.2/m.0/cv2/act/Mul)), PWN(/model.2/m.0/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/m.0/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.2/m.0/cv2/act/Sigmoid), PWN(/model.2/m.0/cv2/act/Mul)), PWN(/model.2/m.0/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/m.0/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/cv2/conv/Conv \u002B PWN(PWN(/model.2/cv2/act/Sigmoid), PWN(/model.2/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.3/conv/Conv \u002B PWN(PWN(/model.3/act/Sigmoid), PWN(/model.3/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/cv1/conv/Conv \u002B PWN(PWN(/model.4/cv1/act/Sigmoid), PWN(/model.4/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/Slice_1",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.4/m.0/cv1/act/Sigmoid), PWN(/model.4/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/m.0/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.4/m.0/cv2/act/Sigmoid), PWN(/model.4/m.0/cv2/act/Mul)), PWN(/model.4/m.0/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/m.0/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.4/cv2/conv/Conv \u002B PWN(PWN(/model.4/cv2/act/Sigmoid), PWN(/model.4/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/cv2/conv/Conv \u002B PWN(PWN(/model.4/cv2/act/Sigmoid), PWN(/model.4/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.5/conv/Conv \u002B PWN(PWN(/model.5/act/Sigmoid), PWN(/model.5/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/cv1/conv/Conv \u002B PWN(PWN(/model.6/cv1/act/Sigmoid), PWN(/model.6/cv1/act/Mul))",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.6/cv1/conv/Conv \u002B PWN(PWN(/model.6/cv1/act/Sigmoid), PWN(/model.6/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/cv1/conv/Conv || /model.6/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.6/m.0/cv1/conv/Conv || /model.6/m.0/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl32_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.6/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.6/m.0/m/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.0/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.6/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.0/cv2/act/Mul)), PWN(/model.6/m.0/m/m.0/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.1/cv1/conv/Conv \u002B PWN(PWN(/model.6/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.6/m.0/m/m.1/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.1/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.6/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.1/cv2/act/Mul)), PWN(/model.6/m.0/m/m.1/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl37_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.1/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.6/m.0/cv3/act/Sigmoid), PWN(/model.6/m.0/cv3/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/cv2/conv/Conv \u002B PWN(PWN(/model.6/cv2/act/Sigmoid), PWN(/model.6/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.7/conv/Conv \u002B PWN(PWN(/model.7/act/Sigmoid), PWN(/model.7/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/cv1/conv/Conv \u002B PWN(PWN(/model.8/cv1/act/Sigmoid), PWN(/model.8/cv1/act/Mul))",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/cv1/conv/Conv \u002B PWN(PWN(/model.8/cv1/act/Sigmoid), PWN(/model.8/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/m.0/cv1/conv/Conv || /model.8/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.8/m.0/cv1/conv/Conv || /model.8/m.0/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl48_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.0/m/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.8/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.0/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/m.0/m/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.8/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/m.0/m/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.8/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.0/cv2/act/Mul)), PWN(/model.8/m.0/m/m.0/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMulAdd_myl53_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.0/m/m.1/cv1/conv/Conv \u002B PWN(PWN(/model.8/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/m.0/m/m.1/cv1/conv/Conv \u002B PWN(PWN(/model.8/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/m.0/m/m.1/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.8/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv2/act/Mul)), PWN(/model.8/m.0/m/m.1/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMulAdd_myl58_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl59_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.8/m.0/cv3/act/Sigmoid), PWN(/model.8/m.0/cv3/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.8/m.0/cv3/act/Sigmoid), PWN(/model.8/m.0/cv3/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/cv2/conv/Conv \u002B PWN(PWN(/model.8/cv2/act/Sigmoid), PWN(/model.8/cv2/act/Mul))",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/cv2/conv/Conv \u002B PWN(PWN(/model.8/cv2/act/Sigmoid), PWN(/model.8/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/cv1/conv/Conv",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.9/m/MaxPool",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/m/MaxPool",
+              "type": "CaskPooling",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/m_1/MaxPool",
+              "type": "CaskPooling",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/m_2/MaxPool",
+              "type": "CaskPooling",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/cv1/conv/Conv_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/m/MaxPool_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/m_1/MaxPool_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.9/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/cv2/conv/Conv",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.9/cv2/act/Sigmoid), PWN(/model.9/cv2/act/Mul)), PWN(/model.9/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.9/cv2/act/Sigmoid), PWN(/model.9/cv2/act/Mul)), PWN(/model.9/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMulAdd_myl78_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.10/cv1/conv/Conv \u002B PWN(PWN(/model.10/cv1/act/Sigmoid), PWN(/model.10/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/cv1/conv/Conv \u002B PWN(PWN(/model.10/cv1/act/Sigmoid), PWN(/model.10/cv1/act/Mul))",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.10/cv1/conv/Conv \u002B PWN(PWN(/model.10/cv1/act/Sigmoid), PWN(/model.10/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/Split_375",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/qkv/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/Reshape",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/Split_381",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/Reshape_2",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/pe/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveSlicSlicTran_myl88_0",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model_10/m/m_0/attn/MatMul_myl88_1",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MaxrSubExpSum_myl88_2",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_DivMulTran_myl88_3",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model_10/m/m_0/attn/MatMul_1_myl88_4",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_Add_myl88_5",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/proj/conv/Conv \u002B /model.10/m/m.0/Add",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/ffn/ffn.0/conv/Conv \u002B PWN(PWN(/model.10/m/m.0/ffn/ffn.0/act/Sigmoid), PWN(/model.10/m/m.0/ffn/ffn.0/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/ffn/ffn.1/conv/Conv \u002B /model.10/m/m.0/Add_1",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/Split_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/Add_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/cv2/conv/Conv \u002B PWN(PWN(/model.10/cv2/act/Sigmoid), PWN(/model.10/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.11/Resize",
+              "type": "Resize",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.11/Resize_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/cv1/conv/Conv \u002B PWN(PWN(/model.13/cv1/act/Sigmoid), PWN(/model.13/cv1/act/Mul))",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.13/cv1/conv/Conv \u002B PWN(PWN(/model.13/cv1/act/Sigmoid), PWN(/model.13/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/cv1/conv/Conv || /model.13/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.13/m.0/cv1/conv/Conv || /model.13/m.0/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl101_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.13/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.13/m.0/m/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.0/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.13/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.0/cv2/act/Mul)), PWN(/model.13/m.0/m/m.0/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.1/cv1/conv/Conv \u002B PWN(PWN(/model.13/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.13/m.0/m/m.1/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.1/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.13/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.1/cv2/act/Mul)), PWN(/model.13/m.0/m/m.1/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl106_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.1/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.13/m.0/cv3/act/Sigmoid), PWN(/model.13/m.0/cv3/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/cv2/conv/Conv \u002B PWN(PWN(/model.13/cv2/act/Sigmoid), PWN(/model.13/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.13/cv2/conv/Conv \u002B PWN(PWN(/model.13/cv2/act/Sigmoid), PWN(/model.13/cv2/act/Mul))",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.14/Resize",
+              "type": "Resize",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.14/Resize_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/cv1/conv/Conv \u002B PWN(PWN(/model.16/cv1/act/Sigmoid), PWN(/model.16/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/cv1/conv/Conv || /model.16/m.0/cv2/conv/Conv",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.16/m.0/cv1/conv/Conv || /model.16/m.0/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl118_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.16/m.0/cv1/act/Sigmoid), PWN(/model.16/m.0/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.16/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.0/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.16/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv2/act/Mul)), PWN(/model.16/m.0/m/m.0/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.1/cv1/conv/Conv \u002B PWN(PWN(/model.16/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.1/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.16/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv2/act/Mul)), PWN(/model.16/m.0/m/m.1/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl124_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.1/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.16/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.16/m.0/cv3/act/Sigmoid), PWN(/model.16/m.0/cv3/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.16/m.0/cv3/act/Sigmoid), PWN(/model.16/m.0/cv3/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.16/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.16/m.0/cv3/act/Sigmoid), PWN(/model.16/m.0/cv3/act/Mul))",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/cv2/conv/Conv \u002B PWN(PWN(/model.16/cv2/act/Sigmoid), PWN(/model.16/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.17/conv/Conv \u002B PWN(PWN(/model.17/act/Sigmoid), PWN(/model.17/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/cv2/act/Mul_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/cv1/conv/Conv \u002B PWN(PWN(/model.19/cv1/act/Sigmoid), PWN(/model.19/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/cv1/conv/Conv || /model.19/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.19/m.0/cv1/conv/Conv || /model.19/m.0/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl137_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.19/m.0/cv1/act/Sigmoid), PWN(/model.19/m.0/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.19/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.19/m.0/m/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.0/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.19/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.19/m.0/m/m.0/cv2/act/Mul)), PWN(/model.19/m.0/m/m.0/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.1/cv1/conv/Conv \u002B PWN(PWN(/model.19/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.19/m.0/m/m.1/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.1/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.19/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.19/m.0/m/m.1/cv2/act/Mul)), PWN(/model.19/m.0/m/m.1/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl143_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.1/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.19/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.19/m.0/cv3/act/Sigmoid), PWN(/model.19/m.0/cv3/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.19/m.0/cv3/act/Sigmoid), PWN(/model.19/m.0/cv3/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/cv2/conv/Conv \u002B PWN(PWN(/model.19/cv2/act/Sigmoid), PWN(/model.19/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.20/conv/Conv \u002B PWN(PWN(/model.20/act/Sigmoid), PWN(/model.20/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/cv2/act/Mul_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/cv1/conv/Conv \u002B PWN(PWN(/model.22/cv1/act/Sigmoid), PWN(/model.22/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.0/cv1/conv/Conv \u002B PWN(PWN(/model.22/m.0/m.0.0/cv1/act/Sigmoid), PWN(/model.22/m.0/m.0.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMulAdd_myl155_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/qkv/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/Reshape",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/Split_656",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/Reshape_2",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/pe/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveSlicSlicTran_myl161_0",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model_22/m_0/m_0_1/attn/MatMul_myl161_1",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MaxrSubExpSum_myl161_2",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_DivMulTran_myl161_3",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model_22/m_0/m_0_1/attn/MatMul_1_myl161_4",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_Add_myl161_5",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/proj/conv/Conv \u002B /model.22/m.0/m.0.1/Add",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/ffn/ffn.0/conv/Conv \u002B PWN(PWN(/model.22/m.0/m.0.1/ffn/ffn.0/act/Sigmoid), PWN(/model.22/m.0/m.0.1/ffn/ffn.0/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/ffn/ffn.1/conv/Conv \u002B /model.22/m.0/m.0.1/Add_1",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/Add_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/cv2/conv/Conv \u002B PWN(PWN(/model.22/cv2/act/Sigmoid), PWN(/model.22/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.2/one2one_cv2.2.0/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv2.2/one2one_cv2.2.0/act/Sigmoid), PWN(/model.23/one2one_cv2.2/one2one_cv2.2.0/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.2/one2one_cv2.2.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv2.2/one2one_cv2.2.1/act/Sigmoid), PWN(/model.23/one2one_cv2.2/one2one_cv2.2.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.2/one2one_cv2.2.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl173_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.0/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl177_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.1/one2one_cv2.1.0/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv2.1/one2one_cv2.1.0/act/Sigmoid), PWN(/model.23/one2one_cv2.1/one2one_cv2.1.0/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.1/one2one_cv2.1.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv2.1/one2one_cv2.1.1/act/Sigmoid), PWN(/model.23/one2one_cv2.1/one2one_cv2.1.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.1/one2one_cv2.1.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.0/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl186_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.0/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl191_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.0/one2one_cv2.0.0/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv2.0/one2one_cv2.0.0/act/Sigmoid), PWN(/model.23/one2one_cv2.0/one2one_cv2.0.0/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.0/one2one_cv2.0.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv2.0/one2one_cv2.0.1/act/Sigmoid), PWN(/model.23/one2one_cv2.0/one2one_cv2.0.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl200_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl204_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_ConcSigmConcSlicSubSlicAddConcMulConcTranSlicMaxrReshSlic_myl207_0",
+              "type": "kgen",
+              "formats": "Float Float Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_Topk_myl207_1",
+              "type": "kgen",
+              "formats": "Float Int32",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_CastReshCastReplGathResh_myl207_2",
+              "type": "kgen",
+              "formats": "Float Int64",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_Topk_myl207_3",
+              "type": "kgen",
+              "formats": "Float Int32",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_CastReshCastDivFlooCastMulSubReshCastDivReshGathCastReplGathConc_myl207_4",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_SlicReshGtrSele_myl207_5",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_Topk_myl207_6",
+              "type": "kgen",
+              "formats": "Float Int32",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_Cast_myl207_7",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_CastConcReshGathCastConcReshSlicSubDivMulSlicReshMaxMinCastCastGathCastReshCastReplGathGtrEtc_myl207_8",
+              "type": "kgen",
+              "formats": "Int32 Int32 Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            }
+          ],
+          "layerInfoSha256": "2969801324729665dc218ade2b74fb8e89be5d0197d0bb60d901f5321633120a",
+          "accumulatorPrecisionExposed": false
+        },
+        "selectedFp16Convolutions": [
+          "/model.0/conv/Conv"
+        ],
+        "runtimeAccuracyValidated": false
+      },
+      "cases": [
+        {
+          "fixture": "detect.00.min.json",
+          "shape": [
+            32,
+            32
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 0
+        },
+        {
+          "fixture": "detect.01.opt.json",
+          "shape": [
+            640,
+            640
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 0.9998595282230688,
+              "maximumScoreError": 0.0007905066013336182,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 0.9998604256810284,
+              "maximumScoreError": 0.0007911920547485352,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 6
+        },
+        {
+          "fixture": "detect.02.max.json",
+          "shape": [
+            2048,
+            2048
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 0.9993617052594862,
+              "maximumScoreError": 7.128715515136719E-05,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 0.9993634884579314,
+              "maximumScoreError": 7.37905502319336E-05,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 5
+        },
+        {
+          "fixture": "detect.03.return-min.json",
+          "shape": [
+            32,
+            32
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 0
+        },
+        {
+          "fixture": "detect.04.zero.json",
+          "shape": [
+            640,
+            640
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 0
+        },
+        {
+          "fixture": "detect.10.landscape-non32.json",
+          "shape": [
+            35,
+            67
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 0.9997863157435909,
+              "maximumScoreError": 0.0007651448249816895,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 0.9997868595080641,
+              "maximumScoreError": 0.0007541477680206299,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 1
+        },
+        {
+          "fixture": "detect.11.portrait-non32.json",
+          "shape": [
+            67,
+            35
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 0.9997735835666083,
+              "maximumScoreError": 0.004318058490753174,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 0.999773354580006,
+              "maximumScoreError": 0.004317879676818848,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 1
+        },
+        {
+          "fixture": "detect.12.white-square-non32.json",
+          "shape": [
+            641,
+            641
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 0
+        },
+        {
+          "fixture": "detect.13.noise-non32.json",
+          "shape": [
+            257,
+            513
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 0
+        }
+      ]
+    },
+    {
+      "requested": "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv",
+      "task": "detect",
+      "status": "passed",
+      "CacheKey": "859352de71555a89ac120501298f4ece80037c926a4ccb30559d2b1d8258e814",
+      "EngineSha256": "1b2de257ef36da7549434aafba1c3d0b83862bc0ec177b1193d6d60f075ed041",
+      "CacheHit": false,
+      "identity": {
+        "contractSha256": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4",
+        "environment": {
+          "architecture": "X64",
+          "bridgeAbiVersion": 1,
+          "builderOptimizationLevel": 3,
+          "coreAssemblySha256": "4d525b980e637eae26d5816233da93a9f3a084950b6ecec89f6e3aef82d0c2c1",
+          "coreVersion": "4.0.1-dev.20261209.4",
+          "cudaDriver": 12090,
+          "cudaRuntime": 12090,
+          "cudaVersion": "4.0.1-dev.20261209.4",
+          "fp16ConvolutionLayers": [
+            "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv"
+          ],
+          "fp16LayerSelection": "exact-layer-names",
+          "gpu": {
+            "Major": 8,
+            "Minor": 6,
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "TotalGlobalMemory": 6441926656
+          },
+          "nativeBridgeSha256": "53238f50ae5f0da338ea5a6bb0c8400edc06618d3eb8dc94570d89411243b661",
+          "os": "Microsoft Windows 10.0.26300",
+          "plugins": [],
+          "precision": "mixed-fp16-explicit-convolution-casts-v1",
+          "tacticSources": "TensorRT-default",
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "tf32": false,
+          "toolsAssemblySha256": "9b0241b652aed8e1b208da5b9f6628d986a52d5eaaa479b29ee5f45ab794af34",
+          "toolsVersion": "4.0.1-dev.20261209.4",
+          "workspaceBytes": 536870912
+        },
+        "onnxSha256": "12a91291ee9136a32fbb38f409ef16e93f704a8b595c914e258ccfa79e4fdc52",
+        "profile": {
+          "max": [
+            1,
+            2048,
+            2048,
+            3
+          ],
+          "min": [
+            1,
+            32,
+            32,
+            3
+          ],
+          "opt": [
+            1,
+            640,
+            640,
+            3
+          ]
+        },
+        "schemaVersion": 1,
+        "timingCacheInputSha256": ""
+      },
+      "build": {
+        "State": "external-onnx-build-only",
+        "ParserPreflightSnapshot": {
+          "Line": 10,
+          "ParseAttempted": true,
+          "ParseSucceeded": true,
+          "DiagnosticsState": "copied-readback",
+          "ErrorCount": 0,
+          "CopiedDiagnosticCount": 0,
+          "DiagnosticSummary": "ONNX parser reported no errors.",
+          "IdentityOperatorSupported": true,
+          "ModelSupportAttempted": true,
+          "ModelSupportState": "copied-readback",
+          "ModelSupported": false,
+          "SupportedSubgraphCount": 0,
+          "UnsupportedSubgraphCount": 1,
+          "CopiedSubgraphCount": 1,
+          "CopiedSupportedSubgraphCount": 0,
+          "CopiedUnsupportedSubgraphCount": 1,
+          "CopiedNodeCount": 702,
+          "EvidenceKind": "copied-parser-preflight",
+          "EvidenceBoundary": "copied parser diagnostics and support counters are build/preflight evidence only; they do not prove real-model-runtime or package-consumer-runtime.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false,
+          "CanDeleteDeferredRecord": false
+        },
+        "BindingMetadata": {
+          "Attempted": true,
+          "Succeeded": true,
+          "State": "build-engine-readback",
+          "EngineName": "Unnamed Network 0",
+          "ProfileIndex": 0,
+          "ContextReadinessAttached": false,
+          "IsReadyForEnqueue": false,
+          "TensorCount": 5,
+          "InputCount": 1,
+          "OutputCount": 4,
+          "Tensors": [
+            {
+              "Index": 0,
+              "Name": "images",
+              "IOMode": "Input",
+              "DataType": "UInt8",
+              "EngineShape": [
+                1,
+                -1,
+                -1,
+                3
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 1,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear UINT8 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": [
+                1,
+                32,
+                32,
+                3
+              ],
+              "ProfileOptShape": [
+                1,
+                640,
+                640,
+                3
+              ],
+              "ProfileMaxShape": [
+                1,
+                2048,
+                2048,
+                3
+              ],
+              "Diagnostics": []
+            },
+            {
+              "Index": 1,
+              "Name": "num_detections",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            },
+            {
+              "Index": 2,
+              "Name": "boxes",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100,
+                4
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            },
+            {
+              "Index": 3,
+              "Name": "scores",
+              "IOMode": "Output",
+              "DataType": "Float",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear FP32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            },
+            {
+              "Index": 4,
+              "Name": "class_ids",
+              "IOMode": "Output",
+              "DataType": "Int32",
+              "EngineShape": [
+                1,
+                100
+              ],
+              "Location": "Device",
+              "IsShapeInferenceIO": false,
+              "BytesPerComponent": -1,
+              "ComponentsPerElement": -1,
+              "EffectiveBytesPerComponent": 4,
+              "EffectiveComponentsPerElement": 1,
+              "UsesDataTypeSizeFallback": true,
+              "Format": "Linear",
+              "FormatDescription": "Row major linear INT32 format (kLINEAR)",
+              "VectorizedDimension": -1,
+              "ProfileIndex": 0,
+              "ProfileMinShape": null,
+              "ProfileOptShape": null,
+              "ProfileMaxShape": null,
+              "Diagnostics": [
+                "Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+                "Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+              ]
+            }
+          ],
+          "Diagnostics": [
+            "num_detections: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "num_detections: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "num_detections: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "boxes: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "boxes: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "boxes: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "scores: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "scores: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "scores: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "class_ids: Min: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "class_ids: Opt: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)",
+            "class_ids: Max: Native TensorRT dimensions contain an invalid rank. (Parameter \u0027native\u0027)"
+          ],
+          "EvidenceKind": "copied-pointer-free-TensorRtEngineBindingReport",
+          "EvidenceBoundary": "Copied pointer-free engine binding metadata is deployment diagnostics only. It does not validate tensor semantics, output correctness, real-model-runtime, package-consumer-runtime, or release readiness.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "LayerInfoArtifact": {
+          "Requested": true,
+          "Collected": true,
+          "Source": "Build",
+          "State": "export-written",
+          "InformationFormat": "Json",
+          "ContentKind": "json-document",
+          "RequestedProfilingVerbosity": "detailed",
+          "LayerCount": 220,
+          "DumpRequested": false,
+          "ExportRequested": true,
+          "ExportWritten": true,
+          "ExportPath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4\\engines-fp16\\detect\\.859352de71555a89ac120501298f4ece80037c926a4ccb30559d2b1d8258e814.build-b9ceccfbfdac446ca6e2c190f9970381\\layer-info.json",
+          "LengthBytes": 423178,
+          "Sha256": "b64a6194dfb1c918a30c0256a89904f0c161a394445da51f22da185d8e990680",
+          "Diagnostics": [],
+          "EvidenceBoundary": "Copied TensorRT engine-inspector layer metadata only. It cannot promote runtime, model, package-consumer, or release proof.",
+          "PointerFreeCopiedSnapshot": true,
+          "CanPromoteRuntimeProof": false,
+          "CanPromoteReleaseProof": false
+        },
+        "TimingCacheArtifact": {
+          "InputRequested": false,
+          "InputApplied": true,
+          "InputPath": "",
+          "InputLengthBytes": 0,
+          "InputSha256": "",
+          "OutputRequested": true,
+          "OutputWritten": true,
+          "OutputPath": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-candidate-20261209-4\\engines-fp16\\detect\\.859352de71555a89ac120501298f4ece80037c926a4ccb30559d2b1d8258e814.build-b9ceccfbfdac446ca6e2c190f9970381\\timing.cache",
+          "OutputLengthBytes": 898376,
+          "OutputSha256": "e9b30989b95eb68a10b6643d37b371eb3e70e7f6935f9bca6c4a8dc821e62e7d",
+          "State": "imported-and-exported",
+          "EvidenceBoundary": "timing-cache import/export evidence is build-cache lifecycle metadata only; it is not model accuracy, runtime execution, real-model-runtime, or package-consumer-runtime proof."
+        },
+        "fingerprint": {
+          "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=False",
+          "cudaRuntime": 12090,
+          "cudaDriver": 12090,
+          "gpu": {
+            "Name": "NVIDIA GeForce RTX 3060 Laptop GPU",
+            "Major": 8,
+            "Minor": 6,
+            "TotalGlobalMemory": 6441926656
+          },
+          "os": "Microsoft Windows 10.0.26300",
+          "architecture": "X64",
+          "coreVersion": "4.0.1-dev.20261209.4",
+          "cudaVersion": "4.0.1-dev.20261209.4",
+          "toolsVersion": "4.0.1-dev.20261209.4",
+          "coreAssemblySha256": "4d525b980e637eae26d5816233da93a9f3a084950b6ecec89f6e3aef82d0c2c1",
+          "toolsAssemblySha256": "9b0241b652aed8e1b208da5b9f6628d986a52d5eaaa479b29ee5f45ab794af34",
+          "nativeBridgeSha256": "53238f50ae5f0da338ea5a6bb0c8400edc06618d3eb8dc94570d89411243b661",
+          "bridgeAbiVersion": 1,
+          "precision": "mixed-fp16-explicit-convolution-casts-v1",
+          "tf32": false,
+          "workspaceBytes": 536870912,
+          "builderOptimizationLevel": 3,
+          "fp16LayerSelection": "exact-layer-names",
+          "fp16ConvolutionLayers": [
+            "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv"
+          ],
+          "tacticSources": "TensorRT-default",
+          "plugins": []
+        },
+        "precisionEvidence": {
+          "fp16ConvolutionOutputLayers": 1,
+          "fp32OutputLayers": 214,
+          "integerOrOtherOutputLayers": 5,
+          "fp16Convolutions": [
+            {
+              "name": "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Half"
+            }
+          ],
+          "fp32Layers": [
+            {
+              "name": "[ShapeHostToDeviceCopy 0]",
+              "type": "ShapeHostToDevice",
+              "formats": "Int64 Int64 Int64 Int64 Int64 Float Int64",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMoveMoveMoveIotaCastIotaCastMulAddMulAddMulSubCastMulSubCastMulDivCastMulSubCastCastDivEtc_myl1_2",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl3_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.1/conv/Conv \u002B PWN(PWN(/model.1/act/Sigmoid), PWN(/model.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/cv1/conv/Conv \u002B PWN(PWN(/model.2/cv1/act/Sigmoid), PWN(/model.2/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/Slice_1",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.2/m.0/cv1/act/Sigmoid), PWN(/model.2/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/m.0/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.2/m.0/cv2/act/Sigmoid), PWN(/model.2/m.0/cv2/act/Mul)), PWN(/model.2/m.0/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/m.0/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.2/cv2/conv/Conv \u002B PWN(PWN(/model.2/cv2/act/Sigmoid), PWN(/model.2/cv2/act/Mul))",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.3/conv/Conv \u002B PWN(PWN(/model.3/act/Sigmoid), PWN(/model.3/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/cv1/conv/Conv \u002B PWN(PWN(/model.4/cv1/act/Sigmoid), PWN(/model.4/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.4/cv1/conv/Conv \u002B PWN(PWN(/model.4/cv1/act/Sigmoid), PWN(/model.4/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/Slice_1",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.4/m.0/cv1/act/Sigmoid), PWN(/model.4/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/m.0/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.4/m.0/cv2/act/Sigmoid), PWN(/model.4/m.0/cv2/act/Mul)), PWN(/model.4/m.0/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/m.0/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.4/cv2/conv/Conv \u002B PWN(PWN(/model.4/cv2/act/Sigmoid), PWN(/model.4/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.5/conv/Conv \u002B PWN(PWN(/model.5/act/Sigmoid), PWN(/model.5/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/cv1/conv/Conv \u002B PWN(PWN(/model.6/cv1/act/Sigmoid), PWN(/model.6/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/cv1/conv/Conv || /model.6/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl26_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.6/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.6/m.0/m/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.0/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.6/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.0/cv2/act/Mul)), PWN(/model.6/m.0/m/m.0/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.1/cv1/conv/Conv \u002B PWN(PWN(/model.6/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.6/m.0/m/m.1/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.1/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.6/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.6/m.0/m/m.1/cv2/act/Mul)), PWN(/model.6/m.0/m/m.1/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl31_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/m/m.1/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.6/m.0/cv3/act/Sigmoid), PWN(/model.6/m.0/cv3/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.6/cv2/conv/Conv \u002B PWN(PWN(/model.6/cv2/act/Sigmoid), PWN(/model.6/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.7/conv/Conv \u002B PWN(PWN(/model.7/act/Sigmoid), PWN(/model.7/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/cv1/conv/Conv \u002B PWN(PWN(/model.8/cv1/act/Sigmoid), PWN(/model.8/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/m.0/cv1/conv/Conv || /model.8/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.8/m.0/cv1/conv/Conv || /model.8/m.0/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl41_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to PWN(PWN(/model.8/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/m.0/m/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.8/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/m.0/m/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMulAdd_myl45_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/m.0/m/m.1/cv1/conv/Conv \u002B PWN(PWN(/model.8/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/m.0/m/m.1/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.8/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv2/act/Mul)), PWN(/model.8/m.0/m/m.1/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.8/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.8/m.0/m/m.1/cv2/act/Mul)), PWN(/model.8/m.0/m/m.1/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMulAdd_myl50_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl51_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.8/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.8/m.0/cv3/act/Sigmoid), PWN(/model.8/m.0/cv3/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.8/m.0/cv3/act/Sigmoid), PWN(/model.8/m.0/cv3/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.8/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.8/m.0/cv3/act/Sigmoid), PWN(/model.8/m.0/cv3/act/Mul))",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.8/cv2/conv/Conv \u002B PWN(PWN(/model.8/cv2/act/Sigmoid), PWN(/model.8/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/cv1/conv/Conv",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.9/m/MaxPool",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/m/MaxPool",
+              "type": "CaskPooling",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/m_1/MaxPool",
+              "type": "CaskPooling",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/m_2/MaxPool",
+              "type": "CaskPooling",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/cv1/conv/Conv_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/m/MaxPool_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/m_1/MaxPool_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.9/cv2/conv/Conv",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.9/cv2/conv/Conv",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(PWN(/model.9/cv2/act/Sigmoid), PWN(/model.9/cv2/act/Mul)), PWN(/model.9/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 1 to PWN(PWN(PWN(/model.9/cv2/act/Sigmoid), PWN(/model.9/cv2/act/Mul)), PWN(/model.9/Add))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMulAdd_myl70_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.10/cv1/conv/Conv \u002B PWN(PWN(/model.10/cv1/act/Sigmoid), PWN(/model.10/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/cv1/conv/Conv \u002B PWN(PWN(/model.10/cv1/act/Sigmoid), PWN(/model.10/cv1/act/Mul))",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.10/cv1/conv/Conv \u002B PWN(PWN(/model.10/cv1/act/Sigmoid), PWN(/model.10/cv1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/Split_375",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/qkv/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/Reshape",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/Split_381",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/Reshape_2",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/pe/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveSlicSlicTran_myl80_0",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model_10/m/m_0/attn/MatMul_myl80_1",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MaxrSubExpSum_myl80_2",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_DivMulTran_myl80_3",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model_10/m/m_0/attn/MatMul_1_myl80_4",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_Add_myl80_5",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/attn/proj/conv/Conv \u002B /model.10/m/m.0/Add",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/ffn/ffn.0/conv/Conv \u002B PWN(PWN(/model.10/m/m.0/ffn/ffn.0/act/Sigmoid), PWN(/model.10/m/m.0/ffn/ffn.0/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/ffn/ffn.1/conv/Conv \u002B /model.10/m/m.0/Add_1",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/Split_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/m/m.0/Add_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.10/cv2/conv/Conv \u002B PWN(PWN(/model.10/cv2/act/Sigmoid), PWN(/model.10/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/cv2/conv/Conv \u002B PWN(PWN(/model.10/cv2/act/Sigmoid), PWN(/model.10/cv2/act/Mul))",
+              "type": "CaskGemmConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Output Tensor 0 to /model.10/cv2/conv/Conv \u002B PWN(PWN(/model.10/cv2/act/Sigmoid), PWN(/model.10/cv2/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.11/Resize",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.11/Resize",
+              "type": "Resize",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.11/Resize_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/cv1/conv/Conv \u002B PWN(PWN(/model.13/cv1/act/Sigmoid), PWN(/model.13/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/cv1/conv/Conv || /model.13/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl94_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.13/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.13/m.0/m/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.0/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.13/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.0/cv2/act/Mul)), PWN(/model.13/m.0/m/m.0/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.1/cv1/conv/Conv \u002B PWN(PWN(/model.13/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.13/m.0/m/m.1/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.1/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.13/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.13/m.0/m/m.1/cv2/act/Mul)), PWN(/model.13/m.0/m/m.1/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl99_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/m/m.1/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.13/m.0/cv3/act/Sigmoid), PWN(/model.13/m.0/cv3/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/cv2/conv/Conv \u002B PWN(PWN(/model.13/cv2/act/Sigmoid), PWN(/model.13/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.14/Resize",
+              "type": "Resize",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.14/Resize_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/cv1/conv/Conv \u002B PWN(PWN(/model.16/cv1/act/Sigmoid), PWN(/model.16/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/cv1/conv/Conv || /model.16/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl109_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.16/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.0/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.16/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.0/cv2/act/Mul)), PWN(/model.16/m.0/m/m.0/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.1/cv1/conv/Conv \u002B PWN(PWN(/model.16/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.1/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.16/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.16/m.0/m/m.1/cv2/act/Mul)), PWN(/model.16/m.0/m/m.1/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl114_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/m/m.1/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.16/m.0/cv3/act/Sigmoid), PWN(/model.16/m.0/cv3/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.16/cv2/conv/Conv \u002B PWN(PWN(/model.16/cv2/act/Sigmoid), PWN(/model.16/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.17/conv/Conv \u002B PWN(PWN(/model.17/act/Sigmoid), PWN(/model.17/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.13/cv2/act/Mul_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/cv1/conv/Conv \u002B PWN(PWN(/model.19/cv1/act/Sigmoid), PWN(/model.19/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/cv1/conv/Conv || /model.19/m.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl124_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.0/cv1/conv/Conv \u002B PWN(PWN(/model.19/m.0/m/m.0/cv1/act/Sigmoid), PWN(/model.19/m.0/m/m.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.0/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.19/m.0/m/m.0/cv2/act/Sigmoid), PWN(/model.19/m.0/m/m.0/cv2/act/Mul)), PWN(/model.19/m.0/m/m.0/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.1/cv1/conv/Conv \u002B PWN(PWN(/model.19/m.0/m/m.1/cv1/act/Sigmoid), PWN(/model.19/m.0/m/m.1/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.1/cv2/conv/Conv \u002B PWN(PWN(PWN(/model.19/m.0/m/m.1/cv2/act/Sigmoid), PWN(/model.19/m.0/m/m.1/cv2/act/Mul)), PWN(/model.19/m.0/m/m.1/Add))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl129_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/m/m.1/Add_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/m.0/cv3/conv/Conv \u002B PWN(PWN(/model.19/m.0/cv3/act/Sigmoid), PWN(/model.19/m.0/cv3/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.19/cv2/conv/Conv \u002B PWN(PWN(/model.19/cv2/act/Sigmoid), PWN(/model.19/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.20/conv/Conv \u002B PWN(PWN(/model.20/act/Sigmoid), PWN(/model.20/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.10/cv2/act/Mul_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/cv1/conv/Conv \u002B PWN(PWN(/model.22/cv1/act/Sigmoid), PWN(/model.22/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.0/cv1/conv/Conv \u002B PWN(PWN(/model.22/m.0/m.0.0/cv1/act/Sigmoid), PWN(/model.22/m.0/m.0.0/cv1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.0/cv2/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMulAdd_myl140_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/qkv/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/Reshape",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/Split_656",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/Reshape_2",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/pe/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveSlicSlicTran_myl146_0",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model_22/m_0/m_0_1/attn/MatMul_myl146_1",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MaxrSubExpSum_myl146_2",
+              "type": "kgen",
+              "formats": "Float Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_DivMulTran_myl146_3",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model_22/m_0/m_0_1/attn/MatMul_1_myl146_4",
+              "type": "gemm",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_Add_myl146_5",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/attn/proj/conv/Conv \u002B /model.22/m.0/m.0.1/Add",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/ffn/ffn.0/conv/Conv \u002B PWN(PWN(/model.22/m.0/m.0.1/ffn/ffn.0/act/Sigmoid), PWN(/model.22/m.0/m.0.1/ffn/ffn.0/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/ffn/ffn.1/conv/Conv \u002B /model.22/m.0/m.0.1/Add_1",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/Slice_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/Slice_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/m.0/m.0.1/Add_1_output_0 copy",
+              "type": "Reformat",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.22/cv2/conv/Conv \u002B PWN(PWN(/model.22/cv2/act/Sigmoid), PWN(/model.22/cv2/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.2/one2one_cv2.2.0/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv2.2/one2one_cv2.2.0/act/Sigmoid), PWN(/model.23/one2one_cv2.2/one2one_cv2.2.0/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.2/one2one_cv2.2.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv2.2/one2one_cv2.2.1/act/Sigmoid), PWN(/model.23/one2one_cv2.2/one2one_cv2.2.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.2/one2one_cv2.2.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.0/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl159_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.0/one2one_cv3.2.0.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.0/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl164_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.2/one2one_cv3.2.1/one2one_cv3.2.1.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.2/one2one_cv3.2.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.1/one2one_cv2.1.0/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv2.1/one2one_cv2.1.0/act/Sigmoid), PWN(/model.23/one2one_cv2.1/one2one_cv2.1.0/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.1/one2one_cv2.1.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv2.1/one2one_cv2.1.1/act/Sigmoid), PWN(/model.23/one2one_cv2.1/one2one_cv2.1.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.1/one2one_cv2.1.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.0/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl173_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.0/one2one_cv3.1.0.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.0/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl178_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.1/one2one_cv3.1.1/one2one_cv3.1.1.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.1/one2one_cv3.1.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.0/one2one_cv2.0.0/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv2.0/one2one_cv2.0.0/act/Sigmoid), PWN(/model.23/one2one_cv2.0/one2one_cv2.0.0/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv2.0/one2one_cv2.0.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv2.0/one2one_cv2.0.1/act/Sigmoid), PWN(/model.23/one2one_cv2.0/one2one_cv2.0.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl189_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.0/one2one_cv3.0.0.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/conv/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.0/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_MoveMulTanhMulAddMul_myl194_0",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "Reformatting CopyNode for Input Tensor 0 to /model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul))",
+              "type": "NoOp",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/conv/Conv \u002B PWN(PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Sigmoid), PWN(/model.23/one2one_cv3.0/one2one_cv3.0.1/one2one_cv3.0.1.1/act/Mul))",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "/model.23/one2one_cv3.0/one2one_cv3.0.2/Conv",
+              "type": "CaskConvolution",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_ConcSigmCastConcSlicSubSlicAddConcMulConcTranSlicMaxrReshSlic_myl199_0",
+              "type": "kgen",
+              "formats": "Float Float Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_Topk_myl199_1",
+              "type": "kgen",
+              "formats": "Float Int32",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_CastReshCastReplGathResh_myl199_2",
+              "type": "kgen",
+              "formats": "Float Int64",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_Topk_myl199_3",
+              "type": "kgen",
+              "formats": "Float Int32",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_CastReshCastDivFlooCastMulSubReshCastDivReshGathCastReplGathConc_myl199_4",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_SlicReshGtrSele_myl199_5",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_Topk_myl199_6",
+              "type": "kgen",
+              "formats": "Float Int32",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_Cast_myl199_7",
+              "type": "kgen",
+              "formats": "Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            },
+            {
+              "name": "__myl_CastConcReshGathCastConcReshSlicSubDivMulSlicReshMaxMinCastCastGathCastReshCastReplGathGtrEtc_myl199_8",
+              "type": "kgen",
+              "formats": "Int32 Int32 Float",
+              "reason": "explicit FP32 graph boundary; reference accuracy requires separate validation"
+            }
+          ],
+          "layerInfoSha256": "b64a6194dfb1c918a30c0256a89904f0c161a394445da51f22da185d8e990680",
+          "accumulatorPrecisionExposed": false
+        },
+        "selectedFp16Convolutions": [
+          "/model.23/one2one_cv2.0/one2one_cv2.0.2/Conv"
+        ],
+        "runtimeAccuracyValidated": false
+      },
+      "cases": [
+        {
+          "fixture": "detect.00.min.json",
+          "shape": [
+            32,
+            32
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 0
+        },
+        {
+          "fixture": "detect.01.opt.json",
+          "shape": [
+            640,
+            640
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 0.9999943556257432,
+              "maximumScoreError": 1.2785196304321289E-05,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 0.9999925050160874,
+              "maximumScoreError": 3.230571746826172E-05,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 6
+        },
+        {
+          "fixture": "detect.02.max.json",
+          "shape": [
+            2048,
+            2048
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 0.9999949445585347,
+              "maximumScoreError": 1.385807991027832E-05,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 0.9999942835343624,
+              "maximumScoreError": 1.6361474990844727E-05,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 5
+        },
+        {
+          "fixture": "detect.03.return-min.json",
+          "shape": [
+            32,
+            32
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 0
+        },
+        {
+          "fixture": "detect.04.zero.json",
+          "shape": [
+            640,
+            640
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 0
+        },
+        {
+          "fixture": "detect.10.landscape-non32.json",
+          "shape": [
+            35,
+            67
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 0.99999700917368,
+              "maximumScoreError": 3.7342309951782227E-05,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 0.9999970091750353,
+              "maximumScoreError": 2.6345252990722656E-05,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 1
+        },
+        {
+          "fixture": "detect.11.portrait-non32.json",
+          "shape": [
+            67,
+            35
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 0.9999985119207737,
+              "maximumScoreError": 1.1801719665527344E-05,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 0.9999982829851151,
+              "maximumScoreError": 1.1980533599853516E-05,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 1
+        },
+        {
+          "fixture": "detect.12.white-square-non32.json",
+          "shape": [
+            641,
+            641
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 0
+        },
+        {
+          "fixture": "detect.13.noise-non32.json",
+          "shape": [
+            257,
+            513
+          ],
+          "status": "passed",
+          "metrics": {
+            "onnxRuntime": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "pytorch": {
+              "minimumBoxIoU": 1,
+              "maximumScoreError": 0,
+              "taskError": 0
+            },
+            "directPytorchComparison": true
+          },
+          "failure": null,
+          "detections": null,
+          "expectedCount": 0
+        }
+      ]
+    }
+  ],
+  "releaseGatesPromoted": false
+}

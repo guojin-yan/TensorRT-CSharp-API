@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "developmentOnly": true,
+  "status": "fixture-repaired-awaiting-rerun",
+  "firstRun": "failed",
+  "completedRecords": 2,
+  "finding": "TensorRT10.11 rejects intermediate UInt8; fixture now performs final UInt8 Cast after Float Expand",
+  "productWorkaroundAdded": false,
+  "failure": "System.InvalidOperationException: ONNX parser errors: 1\r\n#0 code=8 line=324 file=ModelImporter.cpp node=byte_mask-node op=Cast: Assertion failed: legalUINT8: TensorRT does not support UINT8 types for intermediate tensors. For UINT8 quantization, the kIMPORT_UINT8_QUANTIZATION flag must be set. (DLA version >= 3.16 only)\r\n   at JYPPX.TensorRtSharp.Tools.OnnxEngineBuildService.ExecuteCore(OnnxEngineBuildOptions options, Action`1 validateParsedNetwork, Action`1 configureProfile) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Build\\OnnxEngineBuildService.cs:line 307\r\n   at JYPPX.TensorRtSharp.Tools.OnnxEngineBuildService.ExecuteValidated(OnnxEngineBuildOptions options, Action`1 validateParsedNetwork, Action`1 configureProfile) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Build\\OnnxEngineBuildService.cs:line 61\r\n   at JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26EngineBuilder.<>c__DisplayClass0_0.<Build>b__1(String directory) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Models\\Yolo26\\Build\\Yolo26EngineBuilder.cs:line 193\r\n   at JYPPX.TensorRtSharp.Tools.EngineArtifactCache.GetOrBuild(String key, Action`1 build, CancellationToken cancellationToken) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Core\\Cache\\EngineArtifactCache.cs:line 123\r\n   at JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26EngineBuilder.Build(String onnxPath, Yolo26EngineBuildOptions options) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\src\\JYPPX.TensorRtSharp.Tools\\Models\\Yolo26\\Build\\Yolo26EngineBuilder.cs:line 169\r\n   at ControlInputChecks.Run(String[] args) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\smoke\\Yolo26BuildSmokeRunner\\ControlInputChecks.cs:line 26",
+  "logSha256": "3749913676f1c22a172219a6365d8b7ae5b9e3b6299eac609bbc64d5ad0c648f"
+}

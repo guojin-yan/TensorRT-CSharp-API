@@ -685,6 +685,9 @@ function Get-RestorePackagesPath {
   )
 
   $safeKey = Get-SafePathName -Value $RuntimeKey
+  if (-not [string]::IsNullOrWhiteSpace($env:RUNNER_TEMP)) {
+    return [System.IO.Path]::Combine($env:RUNNER_TEMP, "jyppx-pkgcache", "bridge-$safeKey")
+  }
   if ($env:OS -eq "Windows_NT") {
     $root = Join-Path $env:SystemDrive "jyppx-pkgcache"
     return Join-Path $root "bridge-$safeKey"

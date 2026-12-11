@@ -1,0 +1,670 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T02:23:47.710863+00:00",
+  "status": "current-prerelease-technical-scope-qualified-user-exceptions-recorded",
+  "originalRiskPlanUnmodified": true,
+  "formalGateStatesUnchanged": true,
+  "riskCount": 18,
+  "risks": [
+    {
+      "id": "R-001",
+      "decision": "Seven complete graphs use standard ONNX opset20; parser/build/reload recorded",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/yolo26-export/yolo26-export-compatibility-matrix.json",
+          "sha256": "1a0b0316a73d6c4824b4ffffe6120380d00510c2bcaa12b841c6435570d4b07f"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/precision-matrix-summary.json",
+          "sha256": "a85c0d990deaf6dd9b340e9e2c360fc24e5568c1cb97897c2a9aefeaa7877bd6"
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "id": "R-002",
+      "decision": "Verified graphs require no custom plugin; default empty allowlist rejects plugin claims",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/yolo26-export/yolo26-export-compatibility-matrix.json",
+          "sha256": "1a0b0316a73d6c4824b4ffffe6120380d00510c2bcaa12b841c6435570d4b07f"
+        },
+        {
+          "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Contract/Yolo26OnnxInspector.cs",
+          "sha256": "2441bc538136370f8afe480a2ae3e2d23c5fe18846bd933ae58ed78c7cdff78d"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/windows-package-static.trx",
+          "sha256": "9b1a7ef7233fd5a720a07b98efe64935952bbadd2e6f781c1d5b8e26d83cab2f"
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "id": "R-003",
+      "decision": "Frozen native one-to-one output mapped in development full-graph wrapper; runtime consumes self-described final outputs",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "eng/yolo26/export.py",
+          "sha256": "117017f904258f5e30329da59f377c1a7bd992b04c30d8f689d2f52c15df0a26"
+        },
+        {
+          "path": "eng/yolo26/onnx_graph.py",
+          "sha256": "85dbbaef3c0cefee591d41dc9182574d6bff19f467ba37789fed652f9b1c4139"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/reference-provenance-audit.json",
+          "sha256": "9c60f8f931ecb9b464af50c998611b79c300fdf6cb3a74ed7485d47ad3ec4fb1"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/precision-matrix-summary.json",
+          "sha256": "a85c0d990deaf6dd9b340e9e2c360fc24e5568c1cb97897c2a9aefeaa7877bd6"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/declared-control-gap.json",
+          "sha256": "89a20ef1de5876797c6bbf3f7c12a3f47344053c18acdc31b4e1f88032053845"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-controls.json",
+          "sha256": "1377790aa890309eee6638e7da0633b5a6830b019cb807e9d94d7ed731bf2628"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/focused-quality-summary.json",
+          "sha256": "fcdc380a6024e67785186e61ddf79664e01aaed5f4a2fef96f2c43a726ff1199"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/package-consumer-runtime-summary.json",
+          "sha256": "4bf0bc45527a7fe462cad45920b011818ccbf97f0f6d16a603a1dbaac1ba1dc4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/precision-matrix-summary.json",
+          "sha256": "56196e501c8440e211778c6fe755c9d43a7dbb88c9e2edec60cb1eb14ac94e1f"
+        }
+      ],
+      "limitation": "Current official252-case and synthetic-control matrices passed; original capacity/scale evidence retains its named assets/profile/platform scope."
+    },
+    {
+      "id": "R-004",
+      "decision": "Task-specific preprocessing frozen in graph composition, current reference outputs passed",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "eng/yolo26/onnx_graph.py",
+          "sha256": "85dbbaef3c0cefee591d41dc9182574d6bff19f467ba37789fed652f9b1c4139"
+        },
+        {
+          "path": "docs/validation/v4.0.1/yolo26-export/environment.json",
+          "sha256": "dbb1c62f04571aa885bf709c711e5fc518a6ecc3a9ed2a395c846f15cc3d0acf"
+        },
+        {
+          "path": "docs/validation/v4.0.1/yolo26-export/two-fresh-exports.json",
+          "sha256": "b31c3b7bbdce6f8ebce910486c350ff0400590b17af0065aedf84aa5feaeb8e7"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/precision-matrix-summary.json",
+          "sha256": "a85c0d990deaf6dd9b340e9e2c360fc24e5568c1cb97897c2a9aefeaa7877bd6"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/declared-control-gap.json",
+          "sha256": "89a20ef1de5876797c6bbf3f7c12a3f47344053c18acdc31b4e1f88032053845"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-controls.json",
+          "sha256": "1377790aa890309eee6638e7da0633b5a6830b019cb807e9d94d7ed731bf2628"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/focused-quality-summary.json",
+          "sha256": "fcdc380a6024e67785186e61ddf79664e01aaed5f4a2fef96f2c43a726ff1199"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/package-consumer-runtime-summary.json",
+          "sha256": "4bf0bc45527a7fe462cad45920b011818ccbf97f0f6d16a603a1dbaac1ba1dc4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/precision-matrix-summary.json",
+          "sha256": "56196e501c8440e211778c6fe755c9d43a7dbb88c9e2edec60cb1eb14ac94e1f"
+        }
+      ],
+      "limitation": "Current official252-case and synthetic-control matrices passed; original capacity/scale evidence retains its named assets/profile/platform scope."
+    },
+    {
+      "id": "R-005",
+      "decision": "Keep capacity100default and2048max; higher capacity requires explicit boundedProfile; original300x2048refused by existing limits; additional300x1280nine-case measurement passed",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/windows-public-soak-segment.json",
+          "sha256": "e1324bb38cb58b368d72df8570a544b30541ec6c96b92f094f22532504585c0c"
+        },
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/planned-capacity-budget-grid.json",
+          "sha256": "0acae6614b11ffe9e74caa154f6c5642a3ddcbdd219f2778814e0aabed7d6174"
+        },
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/start.json",
+          "sha256": "c69c7f4bbe994437eda63ec6bca602150c3e4a3823de532f7b5e9000a235ead8"
+        },
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/stage-summary.json",
+          "sha256": "c967fe70d668808804604a8c8d18b3a8e71ebc710d66170f92b75685cbcd1801"
+        },
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/csharp-inspector-capacity.json",
+          "sha256": "d43d6b239d684972e0fc297bdabd664a69c3d11eb667abf8eec767c0dfcaea4e"
+        },
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/native-runtime-summary.json",
+          "sha256": "d41b5df79f964bbca1127b1393026ac119c27a117c79c4ccd2a5af252ef520e5"
+        },
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/final-preservation-audit.json",
+          "sha256": "22f9cc15ef73fe3a2b508c741a3db79bd0566156e8d2cb8f1b2269958287ed15"
+        }
+      ],
+      "limitation": "Recorded Windows native capacity measurements supplement original C#Session/package runs; no untested profile claimed"
+    },
+    {
+      "id": "R-006",
+      "decision": "Current candidate15 synchronous completion, pinned Host-shape storage, real async callbacks, borrowed input leases and retryable CUDA API-boundary failures passed on Windows/Linux; second physical device subcase is explicitly user-waived.",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "src/JYPPX.TensorRtSharp/Inference/TensorRtDynamicOutputSession.cs",
+          "sha256": "5328407bc0d716279b3b5b9866fdebafeff504075c3c8344095940ad15405d9f",
+          "originalCandidate10Sha256": "4880c5af8c0c933222be31a2a58c354b88a43f02ff268da1be812011f3197884",
+          "sourceScope": "Current candidate14 Host-shape implementation;historical reports retain original versions",
+          "candidate12Sha256": "3c8b595950566c966bd6234fae85d23b13e6abf4bb554b7816cea190ba646140",
+          "candidate13Sha256": "c7e70935b03ab8c1d5326febad019fa306432b74a92c84e243c89e5af53623dc"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/windows-core-dynamic.json",
+          "sha256": "8bb5e0063b267f935265af50d0b61a6e6c712878d4cdbb41385e1c2c56aef90a"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/candidate5-public-soak-semantic.json",
+          "sha256": "7cf1177e81b561a958fd861741bb41300421c429e340bad8fd1da4db0ff364f4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/windows-public-soak-depth.json",
+          "sha256": "e8b009ae888a6afd0a52d0c1c8f98fa958d7d9c3dd00ddbecfd8b13d567362ae"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/stage-summary.json",
+          "sha256": "092910bdda9c7e3c50845210b2461fb09c001979dcb69ef9ce1b46c7b3349041"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/core-dynamic.json",
+          "sha256": "d9e125348be630f5eb7eee6ccbbb70f32acbd3f771c1e4eb1318b7035fe0275f"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/focused-quality-summary.json",
+          "sha256": "d8b1ae2b3ca939105f374cddba69eb648a3d90dfa679128ec8bf2fce7b9f494e"
+        }
+      ],
+      "limitation": "CUDA fault injection covers API-call boundaries rather than physical hardware failures; second physical device was not executed or passed."
+    },
+    {
+      "id": "R-007",
+      "decision": "Metric calibrated depth from pinned head cal_a/cal_b, direct PT/ORT and TensorRT errors recorded",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/yolo26-export/depth.contract.json",
+          "sha256": "2edfbccbb5340af38b8fc52b1c6f35a66bdb6519bcf4b7e374bb71a8b8f8c6fd"
+        },
+        {
+          "path": "docs/validation/v4.0.1/yolo26-export/depth.json",
+          "sha256": "50a770a70b51800a7e8e2ed4c5f0cd407cc67454df1f07879e3c4714f7a545c8"
+        },
+        {
+          "path": "eng/yolo26/export.py",
+          "sha256": "117017f904258f5e30329da59f377c1a7bd992b04c30d8f689d2f52c15df0a26"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/precision-matrix-summary.json",
+          "sha256": "a85c0d990deaf6dd9b340e9e2c360fc24e5568c1cb97897c2a9aefeaa7877bd6"
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "id": "R-008",
+      "decision": "Semantic contract labels/ignore255 and restore-logits-before-argmax, per-class IoU and pixel agreement recorded",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/yolo26-export/semantic.contract.json",
+          "sha256": "9e1fdce1e9a8bdc29ef6cf629160eac22621f2a3668e0059e617e9310ff4f0e3"
+        },
+        {
+          "path": "eng/yolo26/onnx_graph.py",
+          "sha256": "85dbbaef3c0cefee591d41dc9182574d6bff19f467ba37789fed652f9b1c4139"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/windows-fp32-seven.json",
+          "sha256": "e2e9aed3a7cf403ea2d41cf7a3107e7cca66b3c9397df8caa1ed7feaee8f8ae2"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/linux-fp16-seven.json",
+          "sha256": "8cf9e6e08ead2dbfbf44ef5816dbee1e5050ca44592feb0d8dbab61d709ced2f"
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "id": "R-009",
+      "decision": "Long-side canonical clockwise[0,pi) boxes and periodic angle/rotated IoU",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/yolo26-export/obb.contract.json",
+          "sha256": "6dafef00fd7584901ab0fd585b0b3208d48315fa0d42892feeab0395479df246"
+        },
+        {
+          "path": "eng/yolo26/test_rotated_iou.py",
+          "sha256": "f0959c0c049f0adba1df17fc874dbbe17d6ad53c28577631de3e07df248abe40"
+        },
+        {
+          "path": "docs/validation/v4.0.1/yolo26-input-matrix/obb.centered-opencv-comparison.json",
+          "sha256": "e45f8b5b92471e9b5413c46e6f818672515754c4fc25af1001f3715e8027a849"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/precision-matrix-summary.json",
+          "sha256": "a85c0d990deaf6dd9b340e9e2c360fc24e5568c1cb97897c2a9aefeaa7877bd6"
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "id": "R-010",
+      "decision": "User explicitly waived additional manual asset review; retain terms and no-payload package controls",
+      "state": "user-exception-recorded",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/upstream-asset-owner-review.json",
+          "sha256": "49b1b7d4eb57032c5b05bf85bca6f5a947d0600f0e0540208efe08b69837f8e1"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/package-license-readiness.json",
+          "sha256": "43026f89b80b55574f9ed2066b1dc7ada87fdc7fb43d2843d67b94bfeefd1729"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/package-provenance-audit.json",
+          "sha256": "ca790cecc7df1fed1a96ac7770ba814dd575f653f011ca1bde08a0377899141b"
+        }
+      ],
+      "limitation": "No manual review performed or publication permission inferred"
+    },
+    {
+      "id": "R-011",
+      "decision": "Internal bounded protobuf reader; no runtime ONNX/Python dependency",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Contract/Yolo26OnnxProtoReader.cs",
+          "sha256": "7e92d24645e8928c0e26141eb004c40415d094cdf6786bacfb90973dc7e67c7b"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/package-provenance-audit.json",
+          "sha256": "ca790cecc7df1fed1a96ac7770ba814dd575f653f011ca1bde08a0377899141b"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/windows-package-static.trx",
+          "sha256": "9b1a7ef7233fd5a720a07b98efe64935952bbadd2e6f781c1d5b8e26d83cab2f"
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "id": "R-012",
+      "decision": "ApplicationTools no longer links Tools source; real source/package identity selected explicitly",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "applications/_shared/JYPPX.TensorRtSharp.ApplicationTools/JYPPX.TensorRtSharp.ApplicationTools.csproj",
+          "sha256": "979eb0829e9fcb319a1d8450fbdebe722dcc04893bc931ee34acbba9b5086f37"
+        },
+        {
+          "path": "applications/YoloVision/YoloVision.csproj",
+          "sha256": "05f88c2751d0d20e3c33ee22db76d31d378dacd36f45a2e984ae30916cdaed14"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/project-quality-final.trx",
+          "sha256": "717d312949d811f7ee9d781a90dae9756e6670b6a8bc1106e8a78098cad91dc2"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/yolovision-package-isolation.json",
+          "sha256": "0e871c582f083f524d2ffef6ebbb387442127baa44abca838467140ca3dd4634"
+        }
+      ],
+      "limitation": ""
+    },
+    {
+      "id": "R-013",
+      "decision": "Version1 canonical JSON, duplicate/invalid numeric rejection and metadata SHA verification",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "eng/yolo26/contract.py",
+          "sha256": "deabbc7c145e2cb1edc8a0f4d073e183a02881fc961f9d33417b7a1974c4fa44"
+        },
+        {
+          "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Contract/Yolo26CanonicalJson.cs",
+          "sha256": "734c5a133635ac30c2c12710d147fbc8465ed1ed6e381d946c8a7a705fd56d39"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/windows-package-static.trx",
+          "sha256": "9b1a7ef7233fd5a720a07b98efe64935952bbadd2e6f781c1d5b8e26d83cab2f"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/linux-package-static.trx",
+          "sha256": "c84e15ee286b76fa8b98bc9ff8459c52f40c0fd436acbbadf52e42656ba4ec44"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/declared-control-gap.json",
+          "sha256": "89a20ef1de5876797c6bbf3f7c12a3f47344053c18acdc31b4e1f88032053845"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-controls.json",
+          "sha256": "1377790aa890309eee6638e7da0633b5a6830b019cb807e9d94d7ed731bf2628"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/focused-quality-summary.json",
+          "sha256": "fcdc380a6024e67785186e61ddf79664e01aaed5f4a2fef96f2c43a726ff1199"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/package-consumer-runtime-summary.json",
+          "sha256": "4bf0bc45527a7fe462cad45920b011818ccbf97f0f6d16a603a1dbaac1ba1dc4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/precision-matrix-summary.json",
+          "sha256": "56196e501c8440e211778c6fe755c9d43a7dbb88c9e2edec60cb1eb14ac94e1f"
+        }
+      ],
+      "limitation": "Current official252-case and synthetic-control matrices passed; original capacity/scale evidence retains its named assets/profile/platform scope."
+    },
+    {
+      "id": "R-014",
+      "decision": "Per-key process locks, staging/marker/hash atomic publish, integrity on hit and owned retirement recovery",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "src/JYPPX.TensorRtSharp.Tools/Core/Cache/EngineArtifactCache.cs",
+          "sha256": "fb7887a1686b02d5d537286eba64a3aeb7c830a1d5c498fbe5d2156ce83a92de"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/windows-real-cache-matrix.json",
+          "sha256": "20d6d1e97d0d700a761b52a012cd24754c926e40fb005d7d666ffd2a39ea09bc"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/candidate5-real-cache-matrix.json",
+          "sha256": "6253d5b244eeb4c531c4185264411f1de75135ba913430a47212cd6439bb96fb"
+        },
+        {
+          "path": "docs/validation/v4.0.1/cache-retirement/stage-summary.json",
+          "sha256": "4fa7dc593b70fcdb504a27ce07ad15dea13a460e6da2350afdb33117cb8dede4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/linux-runtime-and-cache-summary.json",
+          "sha256": "407d4b3191b034bbf6e6195af2c51c57d7999c8546a93c2c4492ccb102812084"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/windows-real-cache-matrix.json",
+          "sha256": "c2c025cd2bf3bd60610cd10aa935997133dfb47590b68ea9b381a370fd7de298"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/linux-real-cache-matrix.json",
+          "sha256": "cffd84e8658dc46c8841b8d324b5e754a2f730f8d6cdd9bd43e08e66240f9454"
+        }
+      ],
+      "limitation": "Engine bytes need not be bitwise deterministic; identities and numeric outputs verified independently"
+    },
+    {
+      "id": "R-015",
+      "decision": "Candidate15 Windows and actual Ubuntu22.04.5 independent packages passed same-device foreign-context refusal, caller Device/Stream ownership, blocked GPU Run/Dispose and real async allocator/fault tests. Second physical device negative subcase waived by explicit user instruction.",
+      "state": "current-platform-subcases-and-user-waiver-recorded",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/windows-core-dynamic.json",
+          "sha256": "8bb5e0063b267f935265af50d0b61a6e6c712878d4cdbb41385e1c2c56aef90a"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/windows-tools-lifecycle.json",
+          "sha256": "80bdad6a7afbee17a37acdc71916a4d855d020b89f51c2e56d673e56d90e0001"
+        },
+        {
+          "path": "docs/validation/v4.0.1/final-candidate-5/candidate5-tools-lifecycle.json",
+          "sha256": "0c8e14dc2d15a71785e804d913ea35286d19442164757f54e6d794968e1d432e"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/final-source-git-and-preservation-audit.json",
+          "sha256": "0ffc5ebfdbd055aa1cde63b64c752103c84f49b71be5d26a520aeb61880ea6f4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/result-failure-10/stage-summary.json",
+          "sha256": "75ac7a90dce79bb36f0cf9b20443c782e867b06fac87b7c260f77c1c7bf40fdf"
+        },
+        {
+          "path": "docs/validation/v4.0.1/result-failure-10/bounded-exit-convergence/process-repeat.json",
+          "sha256": "f12f4d737da3620f2b1d9d8e7dbd5c974d3515a694e535cdf12f85ed71c87ad7"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/stage-summary.json",
+          "sha256": "5b85e25899a7a8177c27ab4a91590d3c495d2f60442f441af97d076d8b7c13c4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/candidate12/package-budget-diagnostics.json",
+          "sha256": "42a5de79043182144db12096879ed7fc90cc466376c88518e87d2619a5ccb0f6"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/stage-summary.json",
+          "sha256": "c68cb577499c389d9c75d867b5f2e631579fea9ec815dad73646eae0d4ebc800"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/budget-diagnostics.json",
+          "sha256": "17f999240f2c96e361c23166eb7a09896d5615cb4dc40b8ab502a57de7628116"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/focused-quality-summary.json",
+          "sha256": "46bb5fdd4f337d0218166e0eb90c4341c6cf748be99bbf6d7e6c95f0d6b0f701"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/package-core-mixed.json",
+          "sha256": "5189ee9f1bd102e2b6357511ba5e55e293cce209ece57330c4d89d3b0cfe3cc3"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/focused-quality-summary.json",
+          "sha256": "b5df9d2c538ecbba0a6e5b0e86aab73903a0c53cc2bb5e20dfbc07199ea9141f"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/stage-summary.json",
+          "sha256": "092910bdda9c7e3c50845210b2461fb09c001979dcb69ef9ce1b46c7b3349041"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-core-dynamic.json",
+          "sha256": "848e652b51cbe15b5c1c31e91709cae55deea85336efaa60cf2433d71fc73c38"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/focused-quality-summary.json",
+          "sha256": "fcdc380a6024e67785186e61ddf79664e01aaed5f4a2fef96f2c43a726ff1199"
+        },
+        {
+          "path": "docs/validation/v4.0.1/completion-audit/second-device-user-waiver.json",
+          "sha256": "980e450eb7855e29165ccd65b785af3c9cfed67fdab90aa570a1d60477d48e5b"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/core-dynamic.json",
+          "sha256": "d9e125348be630f5eb7eee6ccbbb70f32acbd3f771c1e4eb1318b7035fe0275f"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/focused-quality-summary.json",
+          "sha256": "d8b1ae2b3ca939105f374cddba69eb648a3d90dfa679128ec8bf2fce7b9f494e"
+        }
+      ],
+      "limitation": "Second physical device test was neither executed nor passed. Native fault tests inject CUDA API-boundary failures; no physical hardware fault claim."
+    },
+    {
+      "id": "R-016",
+      "decision": "Hard parse/profile/input/output resource budgets, checked arithmetic and pre-allocation refusal",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Contract/Yolo26OnnxInspector.cs",
+          "sha256": "2441bc538136370f8afe480a2ae3e2d23c5fe18846bd933ae58ed78c7cdff78d"
+        },
+        {
+          "path": "docs/validation/v4.0.1/output-faults/dynamic-output-runtime.json",
+          "sha256": "d7a99f848641740ba50e363b037e3e5bd998a5ff4ea139407261d598bb162eaf"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/windows-package-static.trx",
+          "sha256": "9b1a7ef7233fd5a720a07b98efe64935952bbadd2e6f781c1d5b8e26d83cab2f"
+        },
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/planned-capacity-budget-grid.json",
+          "sha256": "0acae6614b11ffe9e74caa154f6c5642a3ddcbdd219f2778814e0aabed7d6174"
+        },
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/stage-summary.json",
+          "sha256": "c967fe70d668808804604a8c8d18b3a8e71ebc710d66170f92b75685cbcd1801"
+        },
+        {
+          "path": "docs/validation/v4.0.1/segment-capacity-10/csharp-inspector-capacity.json",
+          "sha256": "d43d6b239d684972e0fc297bdabd664a69c3d11eb667abf8eec767c0dfcaea4e"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/stage-summary.json",
+          "sha256": "5b85e25899a7a8177c27ab4a91590d3c495d2f60442f441af97d076d8b7c13c4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-diagnostics-11/candidate12/package-budget-diagnostics.json",
+          "sha256": "42a5de79043182144db12096879ed7fc90cc466376c88518e87d2619a5ccb0f6"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/stage-summary.json",
+          "sha256": "c68cb577499c389d9c75d867b5f2e631579fea9ec815dad73646eae0d4ebc800"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/budget-diagnostics.json",
+          "sha256": "17f999240f2c96e361c23166eb7a09896d5615cb4dc40b8ab502a57de7628116"
+        },
+        {
+          "path": "docs/validation/v4.0.1/budget-linux-12/focused-quality-summary.json",
+          "sha256": "46bb5fdd4f337d0218166e0eb90c4341c6cf748be99bbf6d7e6c95f0d6b0f701"
+        },
+        {
+          "path": "docs/validation/v4.0.1/mixed-inputs-13/declared-control-gap.json",
+          "sha256": "89a20ef1de5876797c6bbf3f7c12a3f47344053c18acdc31b4e1f88032053845"
+        },
+        {
+          "path": "docs/validation/v4.0.1/host-shapes-14/stage-summary.json",
+          "sha256": "092910bdda9c7e3c50845210b2461fb09c001979dcb69ef9ce1b46c7b3349041"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/package-controls.json",
+          "sha256": "1377790aa890309eee6638e7da0633b5a6830b019cb807e9d94d7ed731bf2628"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tools-controls-15/focused-quality-summary.json",
+          "sha256": "fcdc380a6024e67785186e61ddf79664e01aaed5f4a2fef96f2c43a726ff1199"
+        },
+        {
+          "path": "docs/validation/v4.0.1/controls-linux-15/package-consumer-runtime-summary.json",
+          "sha256": "4bf0bc45527a7fe462cad45920b011818ccbf97f0f6d16a603a1dbaac1ba1dc4"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/precision-matrix-summary.json",
+          "sha256": "56196e501c8440e211778c6fe755c9d43a7dbb88c9e2edec60cb1eb14ac94e1f"
+        }
+      ],
+      "limitation": "Current official252-case and synthetic-control matrices passed; original capacity/scale evidence retains its named assets/profile/platform scope."
+    },
+    {
+      "id": "R-017",
+      "decision": "Default FP32 disables TF32; explicit mixed FP16 inspected; TF32 independent results and identities",
+      "state": "evidence-recorded-with-qualification-limit",
+      "evidence": [
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/precision-matrix-summary.json",
+          "sha256": "a85c0d990deaf6dd9b340e9e2c360fc24e5568c1cb97897c2a9aefeaa7877bd6"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/windows-override-cache-summary.json",
+          "sha256": "ddfb38e2e1f069eea227f1bd96a7f0025930e0251320f237e9db3b0cceface2d"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/linux-override-cache-summary.json",
+          "sha256": "6ef965829bfbf5aa3c970a085cec215b0363abf320186cb9e02d6ced6c4b1da1"
+        },
+        {
+          "path": "docs/validation/v4.0.1/official-matrix-15/precision-matrix-summary.json",
+          "sha256": "56196e501c8440e211778c6fe755c9d43a7dbb88c9e2edec60cb1eb14ac94e1f"
+        }
+      ],
+      "limitation": "TF3236/126accuracy failures retained; does not qualify that optional mode; no all-FP16 claim"
+    },
+    {
+      "id": "R-018",
+      "decision": "Stable structured runtime/assembly/native hashes, OS/arch/GPU/config/precision compatibility; mismatches refuse reuse",
+      "state": "evidence-recorded",
+      "evidence": [
+        {
+          "path": "src/JYPPX.TensorRtSharp.Tools/Models/Yolo26/Build/Yolo26EngineBuilder.cs",
+          "sha256": "567ffe7324d3072a39703b84a7275d969c8aedf8eda4ef19363c4242f7eb61bf"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/package-provenance-audit.json",
+          "sha256": "ca790cecc7df1fed1a96ac7770ba814dd575f653f011ca1bde08a0377899141b"
+        },
+        {
+          "path": "docs/validation/v4.0.1/tf32-audit-10/linux-runtime-and-cache-summary.json",
+          "sha256": "407d4b3191b034bbf6e6195af2c51c57d7999c8546a93c2c4492ccb102812084"
+        },
+        {
+          "path": "docs/validation/v4.0.1/cache-compatibility/stage-summary.json",
+          "sha256": "81553ae1e7be67d037412720566067a548c8dd50f15955fdc6f40b4bb76412ad"
+        }
+      ],
+      "limitation": ""
+    }
+  ],
+  "interpretation": "Evidence overlay links actual decisions/implementation and their version scopes. It does not rewrite original planning open states to decided or permit pending external/local cases to pass.",
+  "activeLocal": [],
+  "externalPending": [
+    "Awaiting user manual deletion of E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15; 13263126473 logical bytes remain in v401-controls-linux-15 (64429 regular files; 150 link entries not followed). v401-tools-controls-15 and both original temporary paths are absent."
+  ],
+  "secondPhysicalDeviceWaiver": {
+    "path": "docs/validation/v4.0.1/completion-audit/second-device-user-waiver.json",
+    "sha256": "980e450eb7855e29165ccd65b785af3c9cfed67fdab90aa570a1d60477d48e5b"
+  },
+  "finalCleanup": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/final-cleanup.json",
+    "sha256": "8e4bc20aade758270e308b53f7f858ca5f64a3bdf265e0d2a7f89d15e5214b4b"
+  },
+  "finalBookkeepingAtUtc": "2026-12-11T09:29:59.759599+08:00",
+  "remainingExternal": [
+    "Awaiting user manual deletion of E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15; 13263126473 logical bytes remain in v401-controls-linux-15 (64429 regular files; 150 link entries not followed). v401-tools-controls-15 and both original temporary paths are absent."
+  ],
+  "cleanupPolicyBlocked": true,
+  "blockedAudit": {
+    "status": "same-external-cleanup-blocker-repeated-three-consecutive-goal-turns",
+    "condition": "Automatic approval refuses already-authorized deletion of verified task-owned E-drive temporary files",
+    "observations": 3,
+    "thresholdReached": true,
+    "lastRejectedAction": "Remove-Item -LiteralPath 'E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tools-controls-15' -Recurse -Force",
+    "alternateDeletionBypassUsed": false,
+    "validationAndPublicationStateUnchanged": true
+  },
+  "manualDeleteBundle": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/manual-delete-bundle.json",
+    "sha256": "38bc2fcb8d6acbdf6fca04b28e8a6e0e3700e3dfd96e7f74f224acf667ebac1c"
+  },
+  "manualDeleteBundleRecheck": {
+    "path": "docs/validation/v4.0.1/official-matrix-15/manual-delete-bundle-recheck-20261211.json",
+    "sha256": "7b7ca99f15bf9a4f43bea885d5187d99784257164d48dd0b571c758333ba0557"
+  },
+  "lastResumedCheckAtUtc": "2026-12-11T03:30:08.2331417Z"
+}

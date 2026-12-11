@@ -1,0 +1,26 @@
+[
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-segment-capacity-10\\onnx",
+    "files": 2,
+    "logicalBytes": 22371607.0,
+    "removed": false
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-segment-capacity-10\\models",
+    "files": 1,
+    "logicalBytes": 6719965.0,
+    "removed": false
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-segment-capacity-10\\upstream",
+    "files": 2,
+    "logicalBytes": 187846.0,
+    "removed": false
+  },
+  {
+    "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-segment-capacity-10\\inspector",
+    "files": 53,
+    "logicalBytes": 27400377.0,
+    "removed": false
+  }
+]

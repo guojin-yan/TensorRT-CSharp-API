@@ -1,0 +1,146 @@
+{
+  "schemaVersion": 2,
+  "workPackage": "WP9",
+  "recordedAtUtc": "2026-12-09T10:26:26.8511468+00:00",
+  "status": "passed-for-recorded-current-candidate-core-and-detect-workloads",
+  "runtimeEvidenceVersion": "4.0.1-dev.20261209.8",
+  "latestRuntimeCodeCandidate": "4.0.1-dev.20261209.8",
+  "isNewRuntimeExecution": true,
+  "fullWp9RequirementSatisfiedForRecordedEnvironment": true,
+  "networkEvidence": {
+    "positiveConsumerInterfaces": [
+      "lo"
+    ],
+    "positiveConsumerNetwork": "none",
+    "negativeDeploymentNetwork": "none",
+    "readOnlyContainerRoot": true,
+    "allPersistentTaskArtifacts": "E drive bind mounts"
+  },
+  "packageConsumers": {
+    "corePackages": 2,
+    "toolsPackages": 3,
+    "projectReferences": false,
+    "startedWithEmptyPackageCaches": true,
+    "sources": [
+      "/work/candidate/feed"
+    ],
+    "isolationReportIsBuildMetadataOnly": true,
+    "runtimeProofIsSeparatelyLinked": true
+  },
+  "numeric": {
+    "status": "passed",
+    "model": "named-left-right-sum-difference-add-sub",
+    "shapeSequence": [
+      1,
+      2,
+      8,
+      1
+    ],
+    "allElementsExact": true,
+    "toolsDependency": false
+  },
+  "tools": {
+    "task": "official-yolo26n-detect",
+    "inputContract": "UInt8 NHWC decoded pixels",
+    "tf32": false,
+    "referenceFixtures": 9,
+    "references": [
+      "ONNX Runtime",
+      "direct frozen Ultralytics 8.4.120 .pt"
+    ],
+    "coldBuild": "passed",
+    "secondProcessVerifiedHit": "passed",
+    "corruptReadOnlyUnchanged": "passed",
+    "fingerprintReadOnlyUnchanged": "passed",
+    "corruptReadWriteRebuild": "passed",
+    "retiredDirectoriesAfterRebuild": 0
+  },
+  "dependencyFaults": [
+    "NativeBridgeUnavailable",
+    "BridgeAbiMismatch",
+    "VendorRuntimeUnavailable"
+  ],
+  "dependencyFaultScope": "Copied sealed negative deployments; separate from positive PackageReference consumption",
+  "actualEnvironment": {
+    "os": "Ubuntu 22.04.5 LTS",
+    "framework": ".NET 8.0.34",
+    "sdk": "8.0.428",
+    "tensorRt": "10.11.0.33",
+    "cudaRuntime": "12.9.79",
+    "gpu": "RTX 3060 Laptop 6 GiB",
+    "driver": "576.02",
+    "localBridgePackageIdIncludesUbuntu2404": true,
+    "bridgeBuildOs": "Ubuntu 22.04.5",
+    "ubuntu2404RunClaimed": false
+  },
+  "tf32": {
+    "independentEvidence": "offline-candidate-8/tf32-qualification-failure.json",
+    "status": "failed-accuracy-on-windows",
+    "maximumScoreAbsoluteError": 0.002459287643432617,
+    "limit": 0.001,
+    "notPartOfPassedFp32OfflineCohort": true
+  },
+  "historicalIndex": "offline-candidate-8/historical-candidate5-index.json",
+  "evidence": [
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-offline-container-attestation.json",
+      "sha256": "973c1886a061fbef86896aec5305b604606f71e36e23f31dba003bd4bf44bcb8"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-consumer-isolation.json",
+      "sha256": "6488344d5d383c351e58bd390eda2b76e729d7f168ff0fbcfc8d4b03e910d0dc"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-core-numeric.json",
+      "sha256": "562c6d8007c27fc4b5fd64acec786005f223c802e3a73cdf803b9d3053b32b62"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-core-diagnostic-probe.json",
+      "sha256": "531baa4ec0a249250b2439a53be1bc9713c22e32a2066f3bad27a6b80eeae96f"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-detect-fp32-cold.json",
+      "sha256": "889e6ed29323b751f3b81dbd9e25299fa6e20d4663171b1e4dcf3393b68791d7"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-detect-fp32-hit.json",
+      "sha256": "bac9905a3ee5bf73ebf682a0e0f4daa02c56a035e9debd9f2c45f646f65a9114"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-detect-fp32-fingerprint-readonly.json",
+      "sha256": "e27ab71c7351d56498565b4d0f53540ccb5827187b7ddc992c4b1b082420f6d6"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-detect-fp32-corrupt-readonly.json",
+      "sha256": "45c7bc4721af190b47c1c9a285aff81bf07b86a16ed93ccb5eb2db79cd1f73e0"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-detect-fp32-repair.json",
+      "sha256": "d52a9e547a3b5f2dba588c92184ff474f14e561df0d5939df8e202fe0f518dbb"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/linux-negative-diagnostics-summary.json",
+      "sha256": "0fe4d0697d4237151c2372cf1f84968cadf399634e5627a4c21fab97f83e7810"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/runtime-summary.json",
+      "sha256": "dd9b2dc8c7214396d249122778cf944e38dc0d1ea0f1a0558334f955ebc89926"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/tf32-qualification-failure.json",
+      "sha256": "e31d3237a67de854a3347b89b873b7d3de594863fae52b565b7a18351972d544"
+    },
+    {
+      "path": "docs/validation/v4.0.1/offline-candidate-8/historical-candidate5-index.json",
+      "sha256": "0e34f50e9000910037bcf9027a5b2f957e01902d24d13d4ce8f79b96e6ea050d"
+    }
+  ],
+  "currentCandidateLimitations": [
+    "Fresh current-candidate seven-task FP32/mixed-FP16 matrix was not rerun; complete seven-task evidence remains version-scoped to .5",
+    "TF32 opt-in failed the unchanged Detect FP32 score gate; public support qualification remains unresolved",
+    "Actual Linux OS is Ubuntu 22.04.5; this does not establish an Ubuntu 24.04 run despite the local Bridge package ID",
+    "Second physical GPU pending by direct user confirmation; asset owner review and official publication remain pending"
+  ],
+  "canPromoteReleaseGate": false,
+  "canCreateReleaseTag": false
+}

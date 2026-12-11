@@ -1,0 +1,70 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T12:59:43.4970766+00:00",
+  "owner": "9d3c2175d7994731b3e78f246f26df04",
+  "reason": "Completed Linux GPU/package/cache checks and audited all 7 graphs and 63 ORT/PT references",
+  "preflightLinkHandling": "Windows LinkType is null for LX symlinks; fsutil tag, data length, version and UTF8 target explicitly validated",
+  "sourceAudit": "reference-provenance-audit.json",
+  "runtimeAudit": "linux-runtime-and-cache-summary.json",
+  "noTaskContainersRemain": true,
+  "targets": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux",
+      "files": 6345,
+      "logicalBytes": 4662777982.0,
+      "links": [
+        {
+          "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\tensorrt\\lib\\libnvinfer_plugin.so",
+          "tag": "0xa000001d",
+          "target": "/work/linux/vendor/tensorrt_libs/libnvinfer_plugin.so.10",
+          "directory": false,
+          "removed": false
+        },
+        {
+          "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\tensorrt\\lib\\libnvonnxparser.so",
+          "tag": "0xa000001d",
+          "target": "/work/linux/vendor/tensorrt_libs/libnvonnxparser.so.10",
+          "directory": false,
+          "removed": false
+        },
+        {
+          "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\tensorrt\\lib\\libnvinfer.so",
+          "tag": "0xa000001d",
+          "target": "/work/linux/vendor/tensorrt_libs/libnvinfer.so.10",
+          "directory": false,
+          "removed": false
+        },
+        {
+          "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\cuda\\lib\\libcudart.so",
+          "tag": "0xa000001d",
+          "target": "libcudart.so.12",
+          "directory": false,
+          "removed": false
+        },
+        {
+          "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\linux\\TensorRT-10.11.0",
+          "tag": "0xa000001d",
+          "target": "tensorrt",
+          "directory": true,
+          "removed": false
+        }
+      ],
+      "removed": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\onnx",
+      "files": 7,
+      "logicalBytes": 81729359.0,
+      "links": [],
+      "removed": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\profile",
+      "files": 606,
+      "logicalBytes": 1319207496.0,
+      "links": [],
+      "removed": false
+    }
+  ],
+  "preservedQualityTestInputs": true
+}

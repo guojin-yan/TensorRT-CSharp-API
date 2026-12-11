@@ -1,0 +1,157 @@
+[
+  {
+    "name": "LeftAssemblies",
+    "type": "System.String[]",
+    "required": true
+  },
+  {
+    "name": "RightAssemblies",
+    "type": "System.String[]",
+    "required": true
+  },
+  {
+    "name": "RoslynAssembliesPath",
+    "type": "System.String",
+    "required": true
+  },
+  {
+    "name": "GenerateSuppressionFile",
+    "type": "System.Boolean",
+    "required": false
+  },
+  {
+    "name": "PreserveUnnecessarySuppressions",
+    "type": "System.Boolean",
+    "required": false
+  },
+  {
+    "name": "PermitUnnecessarySuppressions",
+    "type": "System.Boolean",
+    "required": false
+  },
+  {
+    "name": "SuppressionFiles",
+    "type": "System.String[]",
+    "required": false
+  },
+  {
+    "name": "SuppressionOutputFile",
+    "type": "System.String",
+    "required": false
+  },
+  {
+    "name": "NoWarn",
+    "type": "System.String",
+    "required": false
+  },
+  {
+    "name": "RespectInternals",
+    "type": "System.Boolean",
+    "required": false
+  },
+  {
+    "name": "EnableRuleAttributesMustMatch",
+    "type": "System.Boolean",
+    "required": false
+  },
+  {
+    "name": "ExcludeAttributesFiles",
+    "type": "System.String[]",
+    "required": false
+  },
+  {
+    "name": "EnableRuleCannotChangeParameterName",
+    "type": "System.Boolean",
+    "required": false
+  },
+  {
+    "name": "EnableStrictMode",
+    "type": "System.Boolean",
+    "required": false
+  },
+  {
+    "name": "LeftAssembliesReferences",
+    "type": "System.String[]",
+    "required": false
+  },
+  {
+    "name": "RightAssembliesReferences",
+    "type": "System.String[]",
+    "required": false
+  },
+  {
+    "name": "SemaphoreFile",
+    "type": "System.String",
+    "required": false
+  },
+  {
+    "name": "CreateWorkItemPerAssembly",
+    "type": "System.Boolean",
+    "required": false
+  },
+  {
+    "name": "LeftAssembliesTransformationPattern",
+    "type": "Microsoft.Build.Framework.ITaskItem[]",
+    "required": false
+  },
+  {
+    "name": "RightAssembliesTransformationPattern",
+    "type": "Microsoft.Build.Framework.ITaskItem[]",
+    "required": false
+  },
+  {
+    "name": "BuildEngine",
+    "type": "Microsoft.Build.Framework.IBuildEngine",
+    "required": false
+  },
+  {
+    "name": "BuildEngine2",
+    "type": "Microsoft.Build.Framework.IBuildEngine2",
+    "required": false
+  },
+  {
+    "name": "BuildEngine3",
+    "type": "Microsoft.Build.Framework.IBuildEngine3",
+    "required": false
+  },
+  {
+    "name": "BuildEngine4",
+    "type": "Microsoft.Build.Framework.IBuildEngine4",
+    "required": false
+  },
+  {
+    "name": "BuildEngine5",
+    "type": "Microsoft.Build.Framework.IBuildEngine5",
+    "required": false
+  },
+  {
+    "name": "BuildEngine6",
+    "type": "Microsoft.Build.Framework.IBuildEngine6",
+    "required": false
+  },
+  {
+    "name": "BuildEngine7",
+    "type": "Microsoft.Build.Framework.IBuildEngine7",
+    "required": false
+  },
+  {
+    "name": "BuildEngine8",
+    "type": "Microsoft.Build.Framework.IBuildEngine8",
+    "required": false
+  },
+  {
+    "name": "BuildEngine9",
+    "type": "Microsoft.Build.Framework.IBuildEngine9",
+    "required": false
+  },
+  {
+    "name": "HostObject",
+    "type": "Microsoft.Build.Framework.ITaskHost",
+    "required": false
+  },
+  {
+    "name": "Log",
+    "type": "Microsoft.Build.Utilities.TaskLoggingHelper",
+    "required": false
+  }
+]

@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T15:33:14.7617327+00:00",
+  "taskRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-result-failure-10",
+  "owner": "c55a8efaeaa54cc4ace990e1c473db08",
+  "productCandidate": "4.0.1-dev.20261209.10",
+  "goalTurn": "progress: prior turn added actual API/documentation and Segment capacity matrices; this turn found result-materialization GPU recovery evidence gap",
+  "scope": "Synthetic image-dependent contract graph; GPU then managed result failure, retained results, caller resources, recovery/dispose and independent processes",
+  "newArtifactsOnlyOnE": true,
+  "noOfficialModelDownloads": true,
+  "modelAccuracyClaimed": false,
+  "formalGatesPromoted": false
+}

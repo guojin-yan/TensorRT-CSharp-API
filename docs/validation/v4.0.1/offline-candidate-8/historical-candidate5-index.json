@@ -1,0 +1,198 @@
+{
+  "schemaVersion": 1,
+  "workPackage": "WP9",
+  "recordedAtUtc": "2026-12-09T09:24:58.0370952+00:00",
+  "status": "historical-evidence-index-current-release-pending",
+  "runtimeEvidenceVersion": "4.0.1-dev.20261209.5",
+  "latestRuntimeCodeCandidate": "4.0.1-dev.20261209.7",
+  "isNewRuntimeExecution": false,
+  "fullRequirementSatisfiedForCurrentCandidate": false,
+  "networkEvidence": {
+    "positiveConsumerInterfaces": [
+      "lo"
+    ],
+    "negativeDeploymentNetwork": "none",
+    "separateScopes": true
+  },
+  "packageConsumers": {
+    "core": [
+      {
+        "packages": [
+          "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261209.5",
+          "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261209.5"
+        ],
+        "projectReferences": false,
+        "sources": [
+          "/opt/jyppx-candidate-feed-5"
+        ]
+      }
+    ],
+    "tools": [
+      {
+        "packages": [
+          "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261209.5",
+          "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261209.5",
+          "JYPPX.TensorRT.CSharp.API.Tools/4.0.1-dev.20261209.5"
+        ],
+        "projectReferences": false,
+        "sources": [
+          "/opt/jyppx-candidate-feed-5"
+        ]
+      }
+    ],
+    "isolationReportIsBuildMetadataOnly": true
+  },
+  "numeric": {
+    "status": "passed",
+    "model": "core-builder-named-add-sub-fp32-no-tf32",
+    "lengths": [
+      1,
+      2,
+      8,
+      1
+    ],
+    "allElementsExact": true,
+    "hostDeviceDynamicEquivalent": true
+  },
+  "tools": {
+    "sevenTaskCases": 126,
+    "referenceMatrixStatus": "passed",
+    "cacheBuildProcesses": 4,
+    "actualBuildCount": 1,
+    "verifiedWaiterHits": 3,
+    "diagnostics": [
+      {
+        "name": "input-shape-profile-diagnostic",
+        "code": "InputShapeOutsideProfile",
+        "stage": "InputValidation",
+        "message": "Image H/W lies outside the verified engine Profile.",
+        "nextAction": "Provide decoded UInt8 image dimensions inside the verified engine Profile; rebuild if a different supported Profile is required.",
+        "containsInputPayload": false
+      },
+      {
+        "name": "corrupt-engine-readonly-rejected-without-write-diagnostic",
+        "code": "EngineCacheCorrupted",
+        "stage": "EngineCacheValidation",
+        "message": "Read-only cache entry failed integrity checks: /opt/jyppx-candidate5-cache-matrix/engine-cache/3a3815d09cc51623890e422f2470ba97f4558e87516e12d528bc344d0c0260e0",
+        "nextAction": "Restore the matching intact cache assets or permit an explicit verified rebuild; read-only mode performs no repair.",
+        "containsInputPayload": false
+      },
+      {
+        "name": "profile-change-invalidates-key-diagnostic",
+        "code": "EngineCacheIncompatible",
+        "stage": "EngineCacheValidation",
+        "message": "Read-only key lock is missing.",
+        "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration.",
+        "containsInputPayload": false
+      },
+      {
+        "name": "workspace-change-invalidates-key-diagnostic",
+        "code": "EngineCacheIncompatible",
+        "stage": "EngineCacheValidation",
+        "message": "Read-only key lock is missing.",
+        "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration.",
+        "containsInputPayload": false
+      },
+      {
+        "name": "precision-change-invalidates-key-diagnostic",
+        "code": "EngineCacheIncompatible",
+        "stage": "EngineCacheValidation",
+        "message": "Read-only key lock is missing.",
+        "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration.",
+        "containsInputPayload": false
+      },
+      {
+        "name": "tf32-change-invalidates-key-diagnostic",
+        "code": "EngineCacheIncompatible",
+        "stage": "EngineCacheValidation",
+        "message": "Read-only key lock is missing.",
+        "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration.",
+        "containsInputPayload": false
+      },
+      {
+        "name": "optimization-change-invalidates-key-diagnostic",
+        "code": "EngineCacheIncompatible",
+        "stage": "EngineCacheValidation",
+        "message": "Read-only key lock is missing.",
+        "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration.",
+        "containsInputPayload": false
+      },
+      {
+        "name": "model-bytes-change-invalidates-key-diagnostic",
+        "code": "EngineCacheIncompatible",
+        "stage": "EngineCacheValidation",
+        "message": "Read-only key lock is missing.",
+        "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration.",
+        "containsInputPayload": false
+      },
+      {
+        "name": "timing-input-hash-mismatch-diagnostic",
+        "code": "EngineCacheCorrupted",
+        "stage": "EngineCacheValidation",
+        "message": "Timing cache input SHA256 mismatch.",
+        "nextAction": "Restore the matching intact cache assets or permit an explicit verified rebuild; read-only mode performs no repair.",
+        "containsInputPayload": false
+      },
+      {
+        "name": "timing-environment-mismatch-diagnostic",
+        "code": "EngineCacheIncompatible",
+        "stage": "EngineCacheValidation",
+        "message": "Timing cache environment/hash mismatch; ignoreMismatch is false.",
+        "nextAction": "Use the cache matching this model, Profile, precision and runtime fingerprint, or rebuild for the requested configuration.",
+        "containsInputPayload": false
+      }
+    ]
+  },
+  "dependencyFaults": [
+    {
+      "mode": "missing-bridge",
+      "code": "NativeBridgeUnavailable",
+      "status": "passed"
+    },
+    {
+      "mode": "abi-mismatch",
+      "code": "BridgeAbiMismatch",
+      "status": "passed"
+    },
+    {
+      "mode": "missing-vendor",
+      "code": "VendorRuntimeUnavailable",
+      "status": "passed"
+    }
+  ],
+  "dependencyFaultScope": "Copied negative deployments, explicitly not PackageReference runtime proof",
+  "evidence": [
+    {
+      "path": "docs/validation/v4.0.1/final-candidate-5/candidate5-linux-consumer-isolation.json",
+      "sha256": "8e7021e6759d7bf04e981d26f137d498cabcba39360a0af9a70f4a2a9013d257"
+    },
+    {
+      "path": "docs/validation/v4.0.1/final-candidate-5/candidate5-core-numeric.json",
+      "sha256": "a409fd0e52016f0307c5d4ca5113edea6fc15e52e05d202d6ec57151996ba605"
+    },
+    {
+      "path": "docs/validation/v4.0.1/final-candidate-5/candidate5-core-dynamic.json",
+      "sha256": "5c772620c36da55e1f5f4b2ade97f028b87a546bad67c3e32ef258cc781aacc6"
+    },
+    {
+      "path": "docs/validation/v4.0.1/final-candidate-5/linux-seven-task-matrix-summary.json",
+      "sha256": "0aab07e15bc34e38e87beb19ab6bd0af2ba473a52725bbc35e6976c286e1ea19"
+    },
+    {
+      "path": "docs/validation/v4.0.1/final-candidate-5/candidate5-real-cache-matrix.json",
+      "sha256": "6253d5b244eeb4c531c4185264411f1de75135ba913430a47212cd6439bb96fb"
+    },
+    {
+      "path": "docs/validation/v4.0.1/final-candidate-5/offline-negative-diagnostics.json",
+      "sha256": "9912ad14b0f4a7837f3a4ea788b6804b7995af6d0448ab8fea85b25930ce84c9"
+    }
+  ],
+  "currentCandidateLimitations": [
+    "Candidate .5 offline GPU evidence predates the Logger-fingerprint fix and owned-cache retirement fix",
+    "Candidate .7 native cache checks ran on Windows; Linux .7 only ran pure managed packages with network none",
+    "No evidence in this index establishes an official post-publish consumer",
+    "Second physical GPU is pending per user confirmation; license owner review and publication authorization are pending"
+  ],
+  "canPromoteReleaseGate": false,
+  "canCreateReleaseTag": false
+}

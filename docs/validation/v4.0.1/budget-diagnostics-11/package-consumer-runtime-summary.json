@@ -1,0 +1,46 @@
+{
+  "checks": [
+    {
+      "report": "package-core-numeric.json",
+      "status": "passed",
+      "sha256": "b71cfda50d5a1318ecbe14afc6cf3843fa52bb8962459b0b0d79dae44475fb9c"
+    },
+    {
+      "report": "package-core-dynamic.json",
+      "status": "passed",
+      "sha256": "69a8b82fe06c3d4fa102d059f0e277509de6d0b3e1d0f6365aee875794b80e3d"
+    },
+    {
+      "report": "package-budget-diagnostics.json",
+      "status": "passed",
+      "sha256": "ee7019a80f9ec2a6360c73cb1ab87823795a0e069497b4eadb9ced6d8d8f0a7d"
+    },
+    {
+      "report": "package-result-validation-recovery.json",
+      "status": "passed",
+      "sha256": "4c8fd7b01a597f50ea887aaabd945b3c7700885bd56997a0867b49f963e15f5d"
+    }
+  ],
+  "version": "4.0.1-dev.20261210.11",
+  "sourceAndOfficialReferenceScope": "Core Add/Sub and NonZero plus synthetic image/error paths; not official YOLO accuracy",
+  "consumers": [
+    {
+      "kind": "core",
+      "projectSha256": "04fc10f5d38b529a85dc5fbfa9f65b13b5be4c029559d56a9aca62c134cc7e97",
+      "projectAssetsSha256": "e7b0a5222b245efbe2008a177bbd66c9c04c6170e073385f12eb64c092c78d92",
+      "runtimeValidated": true,
+      "bridgeOverrideUnset": true
+    },
+    {
+      "kind": "tools",
+      "projectSha256": "538471a2e9d187bd03de86713210ed96529eda891ad5122ea98adf46cdac5636",
+      "projectAssetsSha256": "e8afcdc2d6dc639fa0a0ae12ed0713cbbed56e5dfdf526202052f8fcb97584bb",
+      "runtimeValidated": true,
+      "bridgeOverrideUnset": true
+    }
+  ],
+  "formalGatesPromoted": false,
+  "published": false,
+  "status": "passed",
+  "schemaVersion": 1
+}

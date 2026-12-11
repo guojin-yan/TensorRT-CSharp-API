@@ -1,0 +1,16 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T09:55:31.694Z",
+  "status": "passed",
+  "productionTestSeparatelyCompiled": true,
+  "production": {
+    "sha256": "c0967ca0da769075d517d95d314fbdd687e080be636538fbc2a56934342e30ce",
+    "hostShapeExport": true,
+    "testFaultExport": false
+  },
+  "test": {
+    "sha256": "594dfd94f1471f640f23e0bcfa6a42d099e5c2b58db3d1b0e42acb109c8e6300",
+    "hostShapeExport": true,
+    "testFaultExport": true
+  }
+}

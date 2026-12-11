@@ -1,0 +1,123 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T01:47:29.6657336+00:00",
+  "status": "passed",
+  "records": [
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-feed",
+      "bytes": 16650378.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-feed-2",
+      "bytes": 17251970.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\consumer-packages-2",
+      "bytes": 114286579.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\package-consumer-2",
+      "bytes": 6129339.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\package-mixed-engines-2",
+      "bytes": 158685115.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\package-profile-fp32-engines-2",
+      "bytes": 152367579.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\package-soak-engines-2",
+      "bytes": 18178160.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\package-source-2",
+      "bytes": 311610373.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\pack-packages-2",
+      "bytes": 274315172.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\bridge-pack",
+      "bytes": 59674.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\bridge-assets",
+      "bytes": 1188864.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\bridge-assets-2",
+      "bytes": 1190912.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\engines",
+      "bytes": 156099987.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\native-precision",
+      "bytes": 23360409.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\tools-api-docs-final",
+      "bytes": 33414986.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\managed-scale-inspector",
+      "bytes": 42097725.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\linux\\deployment-probe-fixtures",
+      "bytes": 13898294.0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\scale-exports",
+      "bytes": 0,
+      "removed": true,
+      "failure": null
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\scale-exports-retry",
+      "bytes": 0,
+      "removed": true,
+      "failure": null
+    }
+  ],
+  "protectedSixCopiesUnchanged": true,
+  "activeCandidate3CpuReferencesAndGpuAssetsPreserved": true
+}

@@ -1,0 +1,49 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "scope": "Exact executable and assembly bytes used by the new Windows source-snapshot runner; not a new package-consumer run",
+  "files": [
+    {
+      "name": "JYPPX.CudaSharp.dll",
+      "bytes": 328704,
+      "sha256": "4b29b62d5acae11a11d385e967abefcaf21d2ff91e3ae072e555b08863ffe70e"
+    },
+    {
+      "name": "JYPPX.Shared.dll",
+      "bytes": 1790464,
+      "sha256": "dfe482aadc1da22e21bdd95b3d5f3e87b5247eb0ac7bed2fe7df8923f7cb2013"
+    },
+    {
+      "name": "JYPPX.TensorRtSharp.dll",
+      "bytes": 1622016,
+      "sha256": "d75babf44aa5f2039fd1b680cd374287211390a1f5ed383250a6302387919447"
+    },
+    {
+      "name": "JYPPX.TensorRtSharp.Tools.dll",
+      "bytes": 586240,
+      "sha256": "b88da12e5fb1bfda565e51d7f6355a9544d27a8b30d01bd04c75f9c07ed399e9"
+    },
+    {
+      "name": "Yolo26BuildSmokeRunner.deps.json",
+      "bytes": 2832,
+      "sha256": "a5ef0938bd593814134ec3e256c0d74038d5ffd2273975180147004ddeff0371"
+    },
+    {
+      "name": "Yolo26BuildSmokeRunner.dll",
+      "bytes": 265216,
+      "sha256": "d410bb173ef3efd41d8c639ab79254e837d59af315a058b86db97afb6725449c"
+    },
+    {
+      "name": "Yolo26BuildSmokeRunner.exe",
+      "bytes": 151552,
+      "sha256": "6ba2b8d4126eec5a0b16ecfd376377e3aa00f589c7105cde0a1538864ffb17b5"
+    },
+    {
+      "name": "Yolo26BuildSmokeRunner.runtimeconfig.json",
+      "bytes": 340,
+      "sha256": "28329cf08f6505e73806b17558b187c02f0c1c516fe47ebfb7a013d082aaa306"
+    }
+  ],
+  "productCandidate": "4.0.1-dev.20261209.10",
+  "bridgeSha256": "7d688b44c5af5e726338b77a2d69b73a793b49aff5251c8d1eb6bb2ba0921869"
+}

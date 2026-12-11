@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T07:22:12.6354189+00:00",
+  "status": "passed",
+  "directoriesRemoved": 18,
+  "fileCountRemoved": 494,
+  "bytesRemoved": 185879639,
+  "remainingDirectories": [],
+  "scope": "Obsolete samples and pack project bin/obj only; all pure rebuildable outputs, no tracked assets or links",
+  "forceUsed": false
+}

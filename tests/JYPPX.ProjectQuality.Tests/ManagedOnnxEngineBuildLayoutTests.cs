@@ -7,16 +7,18 @@ namespace JYPPX.ProjectQuality.Tests;
 
 public sealed class ManagedOnnxEngineBuildLayoutTests
 {
+    // Reviewed 4.0.1 source snapshot includes parsed-network and shape-value Profile callbacks.
+    // Real Parser/Builder/control execution is covered by ControlInputChecks.
     private const string BuildServiceOriginalNormalizedSha256 =
-        "0d3051196bf561cb62f69da7185d65e7120461c46b64e35c39e0291434589271";
+        "d7b0ff7b2e599f6de2c9a6620886fa01f92c393720f7e8b6f29049f6d2e0012a";
     private const string BuildResultOriginalNormalizedSha256 =
-        "2b8c17af2550480d39da9e7c944b4830b3ec908e8b652bc85bd83c8402487200";
+        "c8b6422609bdd70e439d86d7af734f3a184638b8e8cd63aa179d6a8d7d5208cb";
 
     public static TheoryData<string, string[], string[]> ServiceFeatureMembers => new()
     {
         {
             "OnnxEngineBuildService.cs",
-            new[] { "Execute", "ExecuteCore" },
+            new[] { "Execute", "ExecuteValidated", "ExecuteCore" },
             Array.Empty<string>()
         },
         {

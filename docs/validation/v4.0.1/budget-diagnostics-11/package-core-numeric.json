@@ -1,0 +1,172 @@
+{
+  "schemaVersion": 1,
+  "stage": "pinned-float32-after",
+  "status": "passed",
+  "recordedAtUtc": "2026-12-10T03:55:24.5364437+00:00",
+  "runtime": ".NET 8.0.31",
+  "os": "Microsoft Windows 10.0.26300",
+  "warmup": 32,
+  "checks": [
+    "invalid-allocation",
+    "exact-float32-bits",
+    "non-aligned-capacity-tail",
+    "empty-arrays",
+    "null-arrays",
+    "capacity-rejection-without-mutation",
+    "negative-count",
+    "checked-overflow",
+    "materialization",
+    "dispose-and-double-dispose"
+  ],
+  "measurements": [
+    {
+      "elementCount": 1,
+      "payloadBytes": 4,
+      "iterations": 256,
+      "allocatedBytes": 0,
+      "bytesPerRoundTrip": 0,
+      "exact": true
+    },
+    {
+      "elementCount": 256,
+      "payloadBytes": 1024,
+      "iterations": 256,
+      "allocatedBytes": 0,
+      "bytesPerRoundTrip": 0,
+      "exact": true
+    },
+    {
+      "elementCount": 16384,
+      "payloadBytes": 65536,
+      "iterations": 256,
+      "allocatedBytes": 0,
+      "bytesPerRoundTrip": 0,
+      "exact": true
+    },
+    {
+      "elementCount": 262144,
+      "payloadBytes": 1048576,
+      "iterations": 256,
+      "allocatedBytes": 0,
+      "bytesPerRoundTrip": 0,
+      "exact": true
+    }
+  ],
+  "numeric": {
+    "status": "passed",
+    "tensorRt": "10.11.0",
+    "cuda": "12.9",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cudaRuntimeVersion": 12090,
+    "cudaDriverApiVersion": 12090,
+    "engineSha256": "53a2ecf1489df0e604880957d20c4cba30db9c9ae86fc4d77f8d508b5955ad83",
+    "controlTensors": {
+      "uint8": "passed",
+      "int32": "passed",
+      "float32Scalar": "passed",
+      "repeatedRuns": 2,
+      "dynamicReadback": false,
+      "borrowedDeviceEquivalent": false
+    },
+    "model": "core-builder-named-add-sub-fp32-no-tf32",
+    "profileL": {
+      "min": 1,
+      "opt": 2,
+      "max": 8
+    },
+    "allocationMeasurementBoundary": "Current-thread managed bytes for two typed H2D copies, synchronous enqueue/readiness, two typed D2H reads and exact CPU checks; not a zero-allocation inference claim.",
+    "submissionOrder": [
+      "right",
+      "left"
+    ],
+    "runs": [
+      {
+        "length": 1,
+        "elementCount": 4,
+        "shape": [
+          1,
+          4
+        ],
+        "activeBytesPerTensor": 16,
+        "capacityBytesPerTensor": 16,
+        "allocationCount": 4,
+        "inferenceWarmup": 8,
+        "inferenceIterations": 64,
+        "managedAllocatedBytes": 1523712,
+        "managedBytesPerInference": 23808,
+        "exact": true,
+        "inactiveTailUnchanged": true,
+        "synchronized": true
+      },
+      {
+        "length": 2,
+        "elementCount": 8,
+        "shape": [
+          2,
+          4
+        ],
+        "activeBytesPerTensor": 32,
+        "capacityBytesPerTensor": 32,
+        "allocationCount": 8,
+        "inferenceWarmup": 8,
+        "inferenceIterations": 64,
+        "managedAllocatedBytes": 1523712,
+        "managedBytesPerInference": 23808,
+        "exact": true,
+        "inactiveTailUnchanged": true,
+        "synchronized": true
+      },
+      {
+        "length": 8,
+        "elementCount": 32,
+        "shape": [
+          8,
+          4
+        ],
+        "activeBytesPerTensor": 128,
+        "capacityBytesPerTensor": 128,
+        "allocationCount": 12,
+        "inferenceWarmup": 8,
+        "inferenceIterations": 64,
+        "managedAllocatedBytes": 1523712,
+        "managedBytesPerInference": 23808,
+        "exact": true,
+        "inactiveTailUnchanged": true,
+        "synchronized": true
+      },
+      {
+        "length": 1,
+        "elementCount": 4,
+        "shape": [
+          1,
+          4
+        ],
+        "activeBytesPerTensor": 16,
+        "capacityBytesPerTensor": 128,
+        "allocationCount": 12,
+        "inferenceWarmup": 8,
+        "inferenceIterations": 64,
+        "managedAllocatedBytes": 1524536,
+        "managedBytesPerInference": 23820.875,
+        "exact": true,
+        "inactiveTailUnchanged": true,
+        "synchronized": true
+      }
+    ],
+    "exact": true,
+    "gpuSkipped": false,
+    "missingDynamicAbiRejected": false,
+    "checks": [
+      "typed-device-byte-int32-float32",
+      "wrong-dtype",
+      "short-source",
+      "short-destination",
+      "missing-input",
+      "profile-out-of-range",
+      "shape-shrink-no-stale-tail",
+      "borrowed-buffer-preserved",
+      "disposed-buffer",
+      "disposed-bindings"
+    ]
+  }
+}

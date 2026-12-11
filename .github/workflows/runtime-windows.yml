@@ -276,7 +276,7 @@ jobs:
             (Join-Path $workspace 'artifacts\runtime'),
             (Join-Path $workspace 'artifacts\runtime-split'),
             (Join-Path $workspace 'build-out'),
-            (Join-Path $env:SystemDrive 'jyppx-pkgcache'),
+            (Join-Path $env:RUNNER_TEMP 'jyppx-pkgcache'),
             (Join-Path $env:RUNNER_TEMP 'jyppx-split-packages')
           )
 
@@ -617,7 +617,7 @@ jobs:
             '.\artifacts\runtime',
             '.\artifacts\runtime-split',
             '.\build-out',
-            (Join-Path $env:SystemDrive 'jyppx-pkgcache'),
+            (Join-Path $env:RUNNER_TEMP 'jyppx-pkgcache'),
             (Join-Path $env:RUNNER_TEMP 'jyppx-split-packages')
           )
 

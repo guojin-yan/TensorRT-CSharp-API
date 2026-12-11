@@ -1,0 +1,83 @@
+{
+  "logs": [
+    {
+      "name": "managed-before-build.log",
+      "sha256": "fb20be436823bcadbd3b8de8fdc4ad9aa40ef3f2e2ae6570b4d99fdd853f37cb",
+      "bytes": 2472,
+      "lastLines": [
+        "    0 个警告",
+        "    0 个错误",
+        "",
+        "已用时间 00:00:20.95"
+      ]
+    },
+    {
+      "name": "managed-after-build.log",
+      "sha256": "a9accfc4aa267e8aa5a04a1370f4c2cd8a70cb282f203599a7028d0d192efa63",
+      "bytes": 933,
+      "lastLines": [
+        "    0 个警告",
+        "    0 个错误",
+        "",
+        "已用时间 00:00:19.81"
+      ]
+    },
+    {
+      "name": "native-before-build.log",
+      "sha256": "9ca72ff78e445ae393090d46cfd48ec8a37c96c6f8367f65afdd39206f8ea217",
+      "bytes": 126224,
+      "lastLines": [
+        "      考虑改用 \"if constexpr\" 语句",
+        "  ",
+        "    正在创建库 E:/GitSpace/TensorRT-CSharp-API-4.0/.codex-tmp/v401-budget-diagnostics-11/native-before/lib/Release/jyppxtrtbridge.lib 和对象 E:/GitSpace/TensorRT-CSharp-API-4.0/.codex-tmp/v401-budget-diagnostics-11/native-before/lib/Release/jyppxtrtbridge.exp",
+        "  jyppxtrtbridge.vcxproj -> E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\native-before\\bin\\Release\\jyppxtrtbridge.dll"
+      ]
+    },
+    {
+      "name": "native-after-build.log",
+      "sha256": "a2007961077e18ca76054a4ac756d702491ce8c063a5c24b9c823147eb5a7a2b",
+      "bytes": 123753,
+      "lastLines": [
+        "      考虑改用 \"if constexpr\" 语句",
+        "  ",
+        "    正在创建库 E:/GitSpace/TensorRT-CSharp-API-4.0/.codex-tmp/v401-budget-diagnostics-11/native-before/lib/Release/jyppxtrtbridge.lib 和对象 E:/GitSpace/TensorRT-CSharp-API-4.0/.codex-tmp/v401-budget-diagnostics-11/native-before/lib/Release/jyppxtrtbridge.exp",
+        "  jyppxtrtbridge.vcxproj -> E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\native-before\\bin\\Release\\jyppxtrtbridge.dll"
+      ]
+    },
+    {
+      "name": "native-hooks-build.log",
+      "sha256": "a5e24c7d1ab7b2c5c4b6b6a9ae4a9398895af9e07375bc5bea71dd544109909b",
+      "bytes": 126224,
+      "lastLines": [
+        "      考虑改用 \"if constexpr\" 语句",
+        "  ",
+        "    正在创建库 E:/GitSpace/TensorRT-CSharp-API-4.0/.codex-tmp/v401-budget-diagnostics-11/native-before/lib/Release/jyppxtrtbridge.lib 和对象 E:/GitSpace/TensorRT-CSharp-API-4.0/.codex-tmp/v401-budget-diagnostics-11/native-before/lib/Release/jyppxtrtbridge.exp",
+        "  jyppxtrtbridge.vcxproj -> E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\native-before\\bin\\Release\\jyppxtrtbridge.dll"
+      ]
+    },
+    {
+      "name": "focused-quality-executed.log",
+      "sha256": "afdb10a622c9ceb96fd376202f874e7db221573488ec47e7012d13e445e53599",
+      "bytes": 540,
+      "lastLines": [
+        "总共 1 个测试文件与指定模式相匹配。",
+        "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-budget-diagnostics-11\\quality-managed\\bin\\Focused.Quality\\release_net8.0\\JYPPX.ProjectQuality.Tests.dll 中没有可用测试。请确保已注册测试发现器和执行器且平台和框架版本设置合理，然后重试。",
+        "结果文件: E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\budget-diagnostics-11\\focused-quality.trx",
+        ""
+      ]
+    },
+    {
+      "name": "focused-quality-final.log",
+      "sha256": "eacda87ea744f5ca779b94f271e15702ad6059dd762c3e501df0b64938438c4a",
+      "bytes": 1539,
+      "lastLines": [
+        "总共 1 个测试文件与指定模式相匹配。",
+        "结果文件: E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\docs\\validation\\v4.0.1\\budget-diagnostics-11\\focused-quality.trx",
+        "",
+        "已通过! - 失败:     0，通过:   130，已跳过:     0，总计:   130，持续时间: 24 s - JYPPX.ProjectQuality.Tests.dll (net8.0)"
+      ]
+    }
+  ],
+  "schemaVersion": 1,
+  "scope": "Log hashes and bounded final lines retained before removing intermediate builds"
+}

@@ -1,0 +1,128 @@
+{
+  "schemaVersion": 1,
+  "status": "failed-before-maintenance-and-isolation-fixes",
+  "recordedAtUtc": "2026-12-10T11:13:18.693224+00:00",
+  "counters": {
+    "total": 2402,
+    "executed": 2396,
+    "passed": 2378,
+    "failed": 18,
+    "error": 0,
+    "timeout": 0,
+    "aborted": 0,
+    "inconclusive": 0,
+    "passedButRunAborted": 0,
+    "notRunnable": 0,
+    "notExecuted": 0,
+    "disconnected": 0,
+    "warning": 0,
+    "completed": 0,
+    "inProgress": 0,
+    "pending": 0
+  },
+  "failures": [
+    {
+      "name": "JYPPX.ProjectQuality.Tests.ReleaseCandidateReadinessTests.PostPublishVerificationInputDraftComputesLogHashesButStaysNonProof",
+      "message": "Assert.Contains() Failure: Sub-string not found\r\nString:    \"Post-publish verification record input dr\"\u00b7\u00b7\u00b7\r\nNot found: \"CleanConsumerProjectScanPassed=True\"",
+      "stack": "   at JYPPX.ProjectQuality.Tests.ReleaseCandidateReadinessTests.PostPublishVerificationInputDraftComputesLogHashesButStaysNonProof() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\ReleaseCandidateReadinessTests.cs:line 3933\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.TensorRt10And11ManifestsExposeTheSameOwnerSafeAbi",
+      "message": "System.InvalidOperationException : Repository root was not found.",
+      "stack": "   at JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.FindRepositoryRoot() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\DebugListenerRealRuntimeOwnerTests.cs:line 285\r\n   at JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.TensorRt10And11ManifestsExposeTheSameOwnerSafeAbi() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\DebugListenerRealRuntimeOwnerTests.cs:line 15\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.AllocatorOwnerLedgerSafetyGateTests.SafetyGateSourceDocsSmokeAndReadinessKeepProofBoundary",
+      "message": "System.InvalidOperationException : Repository root was not found.",
+      "stack": "   at JYPPX.ProjectQuality.Tests.AllocatorOwnerLedgerSafetyGateTests.FindRepositoryRoot() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\AllocatorOwnerLedgerSafetyGateTests.cs:line 190\r\n   at JYPPX.ProjectQuality.Tests.AllocatorOwnerLedgerSafetyGateTests.ReadSource(String[] pathParts) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\AllocatorOwnerLedgerSafetyGateTests.cs:line 166\r\n   at JYPPX.ProjectQuality.Tests.AllocatorOwnerLedgerSafetyGateTests.SafetyGateSourceDocsSmokeAndReadinessKeepProofBoundary() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\AllocatorOwnerLedgerSafetyGateTests.cs:line 89\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.OptInSmokeBuildsDebugTensorAndRequiresRealInvocation",
+      "message": "System.InvalidOperationException : Repository root was not found.",
+      "stack": "   at JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.FindRepositoryRoot() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\DebugListenerRealRuntimeOwnerTests.cs:line 285\r\n   at JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.OptInSmokeBuildsDebugTensorAndRequiresRealInvocation() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\DebugListenerRealRuntimeOwnerTests.cs:line 154\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.ProjectQualityShardRunnerTests.MissingOnlyPreviewUsesExactClassesAndFailsClosedOnStaleInventory",
+      "message": "Assert.Equal() Failure: Values differ\r\nExpected: 0\r\nActual:   1",
+      "stack": "   at JYPPX.ProjectQuality.Tests.ProjectQualityShardRunnerTests.RunPowerShell(String scriptPath, String[] arguments) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\ProjectQualityShardRunnerTests.cs:line 399\r\n   at JYPPX.ProjectQuality.Tests.ProjectQualityShardRunnerTests.MissingOnlyPreviewUsesExactClassesAndFailsClosedOnStaleInventory() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\ProjectQualityShardRunnerTests.cs:line 208\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.Trt11VersionCompatibleRefitEvidenceTests.StrictEvidenceValidationPassesEveryCheck",
+      "message": "System.IO.FileNotFoundException : Could not locate source file: artifacts\\interface-coverage\\trt11-version-compatible-refit-runtime-validation.json",
+      "stack": "   at JYPPX.ProjectQuality.Tests.Trt11VersionCompatibleRefitEvidenceTests.ReadSource(String[] parts) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\Trt11VersionCompatibleRefitEvidenceTests.cs:line 73\r\n   at JYPPX.ProjectQuality.Tests.Trt11VersionCompatibleRefitEvidenceTests.StrictEvidenceValidationPassesEveryCheck() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\Trt11VersionCompatibleRefitEvidenceTests.cs:line 42\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.ManagedContextOwnsDetachBeforeReleaseLifecycle",
+      "message": "System.InvalidOperationException : Repository root was not found.",
+      "stack": "   at JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.FindRepositoryRoot() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\DebugListenerRealRuntimeOwnerTests.cs:line 285\r\n   at JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.ManagedContextOwnsDetachBeforeReleaseLifecycle() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\DebugListenerRealRuntimeOwnerTests.cs:line 108\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.NativeOwnerHasStableNoThrowVTableAndCopiedMetadataBoundary",
+      "message": "System.InvalidOperationException : Repository root was not found.",
+      "stack": "   at JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.FindRepositoryRoot() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\DebugListenerRealRuntimeOwnerTests.cs:line 285\r\n   at JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.NativeOwnerHasStableNoThrowVTableAndCopiedMetadataBoundary() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\DebugListenerRealRuntimeOwnerTests.cs:line 46\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.Trt8WindowsOnnxParserSehBoundaryTests.StrictEvidenceValidationPassesEveryCheck",
+      "message": "System.IO.FileNotFoundException : Could not locate source file: artifacts\\interface-coverage\\trt8-windows-onnx-parser-seh-boundary-validation.json",
+      "stack": "   at JYPPX.ProjectQuality.Tests.Trt8WindowsOnnxParserSehBoundaryTests.ReadSource(String[] parts) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\Trt8WindowsOnnxParserSehBoundaryTests.cs:line 66\r\n   at JYPPX.ProjectQuality.Tests.Trt8WindowsOnnxParserSehBoundaryTests.StrictEvidenceValidationPassesEveryCheck() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\Trt8WindowsOnnxParserSehBoundaryTests.cs:line 35\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.ManagedSourceModuleLayoutTests.TensorRtInteropFilesAreGroupedIntoFeatureModules(module: \"Execution\", expectedFiles: [\"NativeBridgeApi.Dims64ExecutionContext.cs\", \"NativeBridgeApi.ExecutionContextAddressAndAuxStrea\"\u00b7\u00b7\u00b7, \"NativeBridgeApi.ExecutionContextBindingsAndEnqueue\"\u00b7\u00b7\u00b7, \"NativeBridgeApi.ExecutionContextBoundaryControls.c\"\u00b7\u00b7\u00b7, \"NativeBridgeApi.ExecutionContextCore.cs\", \u00b7\u00b7\u00b7])",
+      "message": "Assert.Equal() Failure: Collections differ\r\nExpected: [\u00b7\u00b7\u00b7, \"NativeBridgeApi.ExecutionContextDeploymentMetadata\"\u00b7\u00b7\u00b7, \"NativeBridgeApi.ExecutionContextDiagnostics.cs\", \"NativeBridgeApi.ExecutionContextEngineMetadata.cs\", \"NativeBridgeApi.ExecutionContextRuntimeControls.cs\"]\r\nActual:   [\u00b7\u00b7\u00b7, \"NativeBridgeApi.ExecutionContextDeploymentMetadata\"\u00b7\u00b7\u00b7, \"NativeBridgeApi.ExecutionContextDiagnostics.cs\", \"NativeBridgeApi.ExecutionContextEngineMetadata.cs\", \"NativeBridgeApi.ExecutionContextRuntimeControls.cs\", \"NativeBridgeApi.HostShapeInput.cs\"]\r\n                                                                                                                                                                                                                                      \u2191 (pos 10)",
+      "stack": "   at JYPPX.ProjectQuality.Tests.ManagedSourceModuleLayoutTests.TensorRtInteropFilesAreGroupedIntoFeatureModules(String module, String[] expectedFiles) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\ManagedSourceModuleLayoutTests.cs:line 352\r\n   at InvokeStub_ManagedSourceModuleLayoutTests.TensorRtInteropFilesAreGroupedIntoFeatureModules(Object, Span`1)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithFewArgs(Object obj, BindingFlags invokeAttr, Binder binder, Object[] parameters, CultureInfo culture)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.Trt8WindowsOnnxParserSehBoundaryTests.CompactEvidenceKeepsSyntheticRuntimeAndReleaseBoundariesExplicit",
+      "message": "System.IO.FileNotFoundException : Could not locate source file: artifacts\\interface-coverage\\trt8-windows-onnx-parser-seh-boundary-evidence.json",
+      "stack": "   at JYPPX.ProjectQuality.Tests.Trt8WindowsOnnxParserSehBoundaryTests.ReadSource(String[] parts) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\Trt8WindowsOnnxParserSehBoundaryTests.cs:line 66\r\n   at JYPPX.ProjectQuality.Tests.Trt8WindowsOnnxParserSehBoundaryTests.CompactEvidenceKeepsSyntheticRuntimeAndReleaseBoundariesExplicit() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\Trt8WindowsOnnxParserSehBoundaryTests.cs:line 11\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.ReleaseCandidateReadinessTests.PostPublishCleanConsumerScanClassifiesProjectBoundaries",
+      "message": "Assert.Equal() Failure: Strings differ\r\n           \u2193 (pos 0)\r\nExpected: \"clean-consumer-project-scan-passed\"\r\nActual:   \"blocked-local-package-source-present\"\r\n           \u2191 (pos 0)",
+      "stack": "   at JYPPX.ProjectQuality.Tests.ReleaseCandidateReadinessTests.PostPublishCleanConsumerScanClassifiesProjectBoundaries() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\ReleaseCandidateReadinessTests.cs:line 3785\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.Trt11VersionCompatibleRefitEvidenceTests.CompactEvidenceRecordsTwoProcessRuntimeWithoutPromotingReleaseProof",
+      "message": "System.IO.FileNotFoundException : Could not locate source file: artifacts\\interface-coverage\\trt11-version-compatible-refit-runtime-evidence.json",
+      "stack": "   at JYPPX.ProjectQuality.Tests.Trt11VersionCompatibleRefitEvidenceTests.ReadSource(String[] parts) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\Trt11VersionCompatibleRefitEvidenceTests.cs:line 73\r\n   at JYPPX.ProjectQuality.Tests.Trt11VersionCompatibleRefitEvidenceTests.CompactEvidenceRecordsTwoProcessRuntimeWithoutPromotingReleaseProof() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\Trt11VersionCompatibleRefitEvidenceTests.cs:line 11\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.TensorRtExecCurrentRuntimeEvidenceTests.ExternalYoloPrecisionPolicyEvidenceKeepsRuntimeAndReleaseBoundariesSeparate",
+      "message": "Assert.Equal() Failure: Strings differ\r\n           \u2193 (pos 0)\r\nExpected: \"d80a8b76960d899aa20a46b84a3576113de3ed2c6\"\u00b7\u00b7\u00b7\r\nActual:   \"ae86dbc71709b5eb5f883230015a5b4d5e034ff59\"\u00b7\u00b7\u00b7\r\n           \u2191 (pos 0)",
+      "stack": "   at JYPPX.ProjectQuality.Tests.TensorRtExecCurrentRuntimeEvidenceTests.ExternalYoloPrecisionPolicyEvidenceKeepsRuntimeAndReleaseBoundariesSeparate() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\TensorRtExecCurrentRuntimeEvidenceTests.cs:line 101\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.EngineeringAndArticleCatalogTests.EngineeringReadmeSeparatesSupportedEntrypointsFromInternalEvidencePipelines",
+      "message": "Assert.Contains() Failure: Sub-string not found\r\nString:    \"# eng \u5de5\u7a0b\u811a\u672c\u76ee\u5f55\\n\\n`eng` \u4e0d\u662f\u9762\u5411\u6700\u7ec8\u7528\u6237\u7684\u547d\u4ee4\u96c6\u5408\u3002\u5b83\u540c\u65f6\u627f\u8f7d\u6784\u5efa\"\u00b7\u00b7\u00b7\r\nNot found: \"\u4fdd\u7559 642 \u4e2a PowerShell \u811a\u672c\"",
+      "stack": "   at JYPPX.ProjectQuality.Tests.EngineeringAndArticleCatalogTests.EngineeringReadmeSeparatesSupportedEntrypointsFromInternalEvidencePipelines() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\EngineeringAndArticleCatalogTests.cs:line 162\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.ProjectQualityShardRunnerTests.InventoryExporterAndShardPreviewRemainBoundedAndNonPublishing",
+      "message": "Assert.Equal() Failure: Values differ\r\nExpected: 0\r\nActual:   1",
+      "stack": "   at JYPPX.ProjectQuality.Tests.ProjectQualityShardRunnerTests.RunPowerShell(String scriptPath, String[] arguments) in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\ProjectQualityShardRunnerTests.cs:line 399\r\n   at JYPPX.ProjectQuality.Tests.ProjectQualityShardRunnerTests.InventoryExporterAndShardPreviewRemainBoundedAndNonPublishing() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\ProjectQualityShardRunnerTests.cs:line 12\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.RuntimeEvidenceMatchesCapturedArtifactsAndTutorial",
+      "message": "System.InvalidOperationException : Repository root was not found.",
+      "stack": "   at JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.FindRepositoryRoot() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\DebugListenerRealRuntimeOwnerTests.cs:line 285\r\n   at JYPPX.ProjectQuality.Tests.DebugListenerRealRuntimeOwnerTests.RuntimeEvidenceMatchesCapturedArtifactsAndTutorial() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\DebugListenerRealRuntimeOwnerTests.cs:line 178\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    },
+    {
+      "name": "JYPPX.ProjectQuality.Tests.TechnicalArticleRoadmapTests.ProjectReleaseStoryUsesCurrentManifestCountsWithoutClaimingNewPublication",
+      "message": "Assert.Contains() Failure: Sub-string not found\r\nString:    \"# TensorRtSharp4.0\uff1a\u9879\u76ee\u80fd\u529b\u3001\u5de5\u7a0b\u5b8c\u6210\u5ea6\u4e0e\u53d1\u5e03\u8fb9\u754c\\n\\n## \u9879\u76ee\"\u00b7\u00b7\u00b7\r\nNot found: \"\u5f53\u524d tracked manifest API count\uff1a4061\"",
+      "stack": "   at JYPPX.ProjectQuality.Tests.TechnicalArticleRoadmapTests.ProjectReleaseStoryUsesCurrentManifestCountsWithoutClaimingNewPublication() in E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\TechnicalArticleRoadmapTests.cs:line 131\r\n   at System.RuntimeMethodHandle.InvokeMethod(Object target, Void** arguments, Signature sig, Boolean isConstructor)\r\n   at System.Reflection.MethodBaseInvoker.InvokeWithNoArgs(Object obj, BindingFlags invokeAttr)"
+    }
+  ],
+  "skipped": [
+    "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.AllocationD2HCompletionAndDetachFailuresPreserveOwnershipUntilRetry",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.MixedInputFaultsPreserveCallerOwnershipAndRetryableCompletion",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.HostShapePinnedStorageSurvivesCompletionFailureUntilDisposeCanRetry",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.NativeHostShapeBindingRejectsWrongNamesCountsCapacityAndValues",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.HostShapeInputsRunWithHostAndBorrowedDeviceDataWithinValueProfiles",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.ReadbackRejectsOldGenerationsShortDestinationsAndReadsAfterDetach"
+  ],
+  "trxSha256": "853c3e2c02f792e61f220724f8d5e20616014fb95383c4ca428b3f46829c1486",
+  "originalTestAssemblySha256": "9be1936f6e2055f9e966ff111ff7865ef8fbd4344bb2c195a9be5ffde7558d43",
+  "scope": "First complete source-host run. Failures are retained; no release qualification is claimed. Actual GPU/fault tests separately passed on Linux.",
+  "skippedCount": 6,
+  "skipCounterNote": "The adapter omits skipped test results in TRX; skips are total minus executed, with names retained from the original xUnit log."
+}

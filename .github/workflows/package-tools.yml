@@ -1,0 +1,150 @@
+name: Package optional Tools
+
+on:
+  workflow_dispatch:
+    inputs:
+      version:
+        description: Exact candidate version for both managed packages
+        required: true
+        default: 4.0.1-dev.ci.1
+      publish_to_nuget:
+        description: Publish Tools only after all 4.0.1 pre-release evidence passes
+        type: boolean
+        default: false
+      owner_publish_approved:
+        description: Explicit owner authorization for this publication
+        type: boolean
+        default: false
+      release_evidence_run_id:
+        description: Run containing the reviewed v4.0.1-release-readiness artifact for this commit
+        type: string
+        default: ''
+  workflow_call:
+    inputs:
+      version:
+        type: string
+        required: true
+      publish_to_nuget:
+        type: boolean
+        default: false
+      owner_publish_approved:
+        type: boolean
+        default: false
+      release_evidence_run_id:
+        type: string
+        default: ''
+
+permissions:
+  contents: read
+
+env:
+  TOOLS_VERSION: ${{ inputs.version }}
+
+jobs:
+  package:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: |
+            8.0.x
+            10.0.x
+      - name: Configure isolated candidate feed
+        shell: pwsh
+        env:
+          RELEASE_EVIDENCE_RUN_ID: ${{ inputs.release_evidence_run_id }}
+        run: |
+          if ($env:TOOLS_VERSION -notmatch '^4\.0\.1(?:-[0-9A-Za-z]+(?:[.-][0-9A-Za-z]+)*)?$') { throw 'Expected an exact 4.0.1 version.' }
+          if ('${{ inputs.publish_to_nuget }}' -eq 'true' -and '${{ inputs.owner_publish_approved }}' -ne 'true') { throw 'Publication requires explicit owner authorization.' }
+          if ('${{ inputs.publish_to_nuget }}' -eq 'true' -and $env:RELEASE_EVIDENCE_RUN_ID -notmatch '^[1-9][0-9]*$') { throw 'Publication requires a reviewed evidence artifact run.' }
+          New-Item -ItemType Directory -Path artifacts/tools -Force | Out-Null
+          $feed = [Security.SecurityElement]::Escape((Join-Path $PWD 'artifacts/tools'))
+          "<configuration><packageSources><clear/><add key=`"local`" value=`"$feed`"/><add key=`"nuget.org`" value=`"https://api.nuget.org/v3/index.json`"/></packageSources></configuration>" |
+            Set-Content -LiteralPath artifacts/tools.NuGet.Config -Encoding utf8
+      - name: Pack matching core candidate
+        shell: pwsh
+        run: |
+          dotnet pack pack/JYPPX.TensorRT.CSharp.API/JYPPX.TensorRT.CSharp.API.csproj -c Release -o artifacts/tools `
+            -p:JYPPXPackageVersion=$env:TOOLS_VERSION -p:RestoreConfigFile=$PWD/artifacts/tools.NuGet.Config
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - name: Pack independent Tools and symbols
+        shell: pwsh
+        run: |
+          dotnet pack pack/JYPPX.TensorRT.CSharp.API.Tools/JYPPX.TensorRT.CSharp.API.Tools.csproj -c Release -o artifacts/tools `
+            -p:JYPPXPackageVersion=$env:TOOLS_VERSION -p:RestoreConfigFile=$PWD/artifacts/tools.NuGet.Config
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+          ./eng/Test-ToolsPackageContent.ps1 -PackagePath "artifacts/tools/JYPPX.TensorRT.CSharp.API.Tools.$env:TOOLS_VERSION.nupkg" `
+            -ExpectedVersion $env:TOOLS_VERSION
+      - name: Test static contract and cache mechanics
+        shell: pwsh
+        run: |
+          dotnet test tests/JYPPX.ProjectQuality.Tests/JYPPX.ProjectQuality.Tests.csproj -c Release `
+            --filter 'FullyQualifiedName~Yolo26OnnxInspectorTests|FullyQualifiedName~Yolo26CacheFingerprintTests|FullyQualifiedName~EngineArtifactCacheTests|FullyQualifiedName~Yolo26ReleaseReadinessTests' `
+            --logger 'trx;LogFileName=tools-static.trx' --results-directory artifacts/tools-tests
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+      - uses: actions/upload-artifact@v7
+        with:
+          name: optional-tools-candidate
+          path: |
+            artifacts/tools/*.nupkg
+            artifacts/tools/*.snupkg
+            artifacts/tools-tests/*.trx
+
+  publish-nuget:
+    if: ${{ inputs.publish_to_nuget && inputs.owner_publish_approved && github.repository_owner == 'guojin-yan' }}
+    needs: package
+    runs-on: windows-latest
+    environment:
+      name: production-release
+    permissions:
+      contents: read
+      actions: read
+      id-token: write
+    steps:
+      - uses: actions/checkout@v6
+      - uses: actions/setup-dotnet@v5
+        with:
+          dotnet-version: 10.0.x
+      - name: Download reviewed runtime evidence for this source commit
+        uses: actions/download-artifact@v8
+        with:
+          name: v4.0.1-release-readiness
+          run-id: ${{ inputs.release_evidence_run_id }}
+          github-token: ${{ github.token }}
+          path: artifacts/release-proof
+      - name: Validate environment and reviewed 4.0.1 evidence
+        shell: pwsh
+        env:
+          PRODUCTION_RELEASE_READY: ${{ secrets.PRODUCTION_RELEASE_READY }}
+        run: |
+          ./eng/Test-ProductionReleaseEnvironment.ps1 -ReadyMarker $env:PRODUCTION_RELEASE_READY
+          ./eng/Test-Yolo26ReleaseReadiness.ps1 -RepositoryRoot "$PWD/artifacts/release-proof" -EvidencePath release-readiness.json -ExpectedVersion $env:TOOLS_VERSION -ExpectedCommit '${{ github.sha }}'
+          ./eng/Test-NuGetTrustedPublishingConfiguration.ps1 -NuGetUser '${{ vars.NUGET_USER }}' -RequireUser
+      - uses: actions/download-artifact@v8
+        with:
+          name: optional-tools-candidate
+          path: artifacts/candidate
+      - name: Validate exact Tools publication payload
+        shell: pwsh
+        run: |
+          $package = "artifacts/candidate/JYPPX.TensorRT.CSharp.API.Tools.$env:TOOLS_VERSION.nupkg"
+          ./eng/Test-ToolsPackageContent.ps1 -PackagePath $package -ExpectedVersion $env:TOOLS_VERSION
+          New-Item -ItemType Directory -Path artifacts/publish -Force | Out-Null
+          Copy-Item -LiteralPath $package -Destination artifacts/publish
+          Copy-Item -LiteralPath ([IO.Path]::ChangeExtension($package, '.snupkg')) -Destination artifacts/publish
+          ./eng/Test-ExternalVendorRuntimePackagePolicy.ps1 -PackagePath artifacts/publish `
+            -ExpectedPackageId 'JYPPX.TensorRT.CSharp.API.Tools' -ExpectedPackageVersion $env:TOOLS_VERSION -RequireExactPackageSet
+          ./eng/Test-PublicationLicenseReadiness.ps1 -ArtifactPath artifacts/publish
+      - uses: NuGet/login@v1
+        id: nuget-login
+        with:
+          user: ${{ vars.NUGET_USER }}
+      - name: Publish verified Tools only
+        shell: pwsh
+        env:
+          NUGET_API_KEY: ${{ steps.nuget-login.outputs.NUGET_API_KEY }}
+        run: |
+          ./eng/Test-PublishPrerequisites.ps1 -Target nuget.org -ApiKey $env:NUGET_API_KEY
+          ./eng/Push-NuGetPackages.ps1 -PackageRoot artifacts/publish -Source https://api.nuget.org/v3/index.json `
+            -ApiKeyEnvironmentVariable NUGET_API_KEY -RequireApiKey -TimeoutSeconds 1800 -MaxAttempts 2 -RetryDelaySeconds 15

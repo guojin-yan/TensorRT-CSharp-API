@@ -1,0 +1,565 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-10T04:12:22.898845+00:00",
+  "localLinksChecked": 124,
+  "links": [
+    {
+      "source": "README.md",
+      "target": "docs/releases/4.0.0.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/releases/4.0.0.1.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/releases/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/releases/4.0.1-unreleased.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/validation/v4.0.1/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/inference-bindings-tutorial.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/windows-installation-and-troubleshooting-guide.md"
+    },
+    {
+      "source": "README.md",
+      "target": "samples/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "applications/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/en/cuda-runtime-compilation-roadmap.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/cuda-runtime-compilation-roadmap.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/cuda-runtime-compilation-technical-article.md"
+    },
+    {
+      "source": "README.md",
+      "target": "samples/assets/demo-model-inventory.json"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/demo-model-acquisition-and-onnx-conversion.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/index.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/01-release/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/02-samples/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/03-applications/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/04-api/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/05-installation/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/06-source-build/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/07-misc/README.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/01-release/2026/2026-08-10-tensorrtsharp-4.0.0.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/05-installation/windows/msc-003-windows-installation.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/05-installation/packages/msc-004-managed-and-bridge-package-selection.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/02-samples/smp-001-sample-series-overview.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/project-overview.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/source-organization.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/demo-model-acquisition-and-onnx-conversion.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/inference-bindings-tutorial.md"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/articles/zh-cn/tensorrtexec-gui-user-guide.md"
+    },
+    {
+      "source": "README.md",
+      "target": "applications/YoloVision/yolo-model-matrix.json"
+    },
+    {
+      "source": "README.md",
+      "target": "applications/TensorRtExec/tensor-rt-exec-feature-matrix.json"
+    },
+    {
+      "source": "README.md",
+      "target": "applications/OnnxToEngine/trtexec-parity-matrix.json"
+    },
+    {
+      "source": "README.md",
+      "target": "docs/nuget-trusted-publishing.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/releases/4.0.0.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/releases/4.0.0.1.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/releases/README.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/releases/4.0.1-unreleased.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/validation/v4.0.1/README.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/inference-bindings-tutorial.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/windows-installation-and-troubleshooting-guide.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "samples/README.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "applications/README.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/en/cuda-runtime-compilation-roadmap.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/cuda-runtime-compilation-roadmap.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/cuda-runtime-compilation-technical-article.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "samples/assets/demo-model-inventory.json"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/demo-model-acquisition-and-onnx-conversion.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/index.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/README.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/01-release/README.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/02-samples/README.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/03-applications/README.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/04-api/README.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/05-installation/README.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/06-source-build/README.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/07-misc/README.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/01-release/2026/2026-08-10-tensorrtsharp-4.0.0.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/05-installation/windows/msc-003-windows-installation.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/05-installation/packages/msc-004-managed-and-bridge-package-selection.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/02-samples/smp-001-sample-series-overview.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/project-overview.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/source-organization.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/demo-model-acquisition-and-onnx-conversion.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/inference-bindings-tutorial.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/articles/zh-cn/tensorrtexec-gui-user-guide.md"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "applications/YoloVision/yolo-model-matrix.json"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "applications/TensorRtExec/tensor-rt-exec-feature-matrix.json"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "applications/OnnxToEngine/trtexec-parity-matrix.json"
+    },
+    {
+      "source": "README.zh-CN.md",
+      "target": "docs/nuget-trusted-publishing.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "dynamic-output/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "borrowed-inputs/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "output-faults/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-export/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-contract/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "linux-runtime/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-precision/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-scale-preflight/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "yolo26-input-matrix/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "tf32-audit-10/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "api-baseline-10/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "segment-capacity-10/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "result-failure-10/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "budget-diagnostics-11/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "final-candidate-5/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "cache-compatibility/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "cache-retirement/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "offline-candidate-8/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/README.md",
+      "target": "offline-consumer-diagnostics.json"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../articles/en/04-api/api-008-v401-tensors-and-yolo26.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/final-candidate-5/README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/cache-compatibility/README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/cache-retirement/README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/offline-candidate-8/README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/tf32-audit-10/README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/api-baseline-10/README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/segment-capacity-10/README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/result-failure-10/README.md"
+    },
+    {
+      "source": "docs/releases/4.0.1-unreleased.md",
+      "target": "../validation/v4.0.1/budget-diagnostics-11/README.md"
+    },
+    {
+      "source": "docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../zh-cn/04-api/api-008-v401-tensors-and-yolo26.md"
+    },
+    {
+      "source": "docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../../validation/v4.0.1/README.md"
+    },
+    {
+      "source": "docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../../releases/4.0.1-unreleased.md"
+    },
+    {
+      "source": "docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../../validation/v4.0.1/tf32-audit-10/README.md"
+    },
+    {
+      "source": "docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../en/04-api/api-008-v401-tensors-and-yolo26.md"
+    },
+    {
+      "source": "docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../../validation/v4.0.1/README.md"
+    },
+    {
+      "source": "docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../../releases/4.0.1-unreleased.md"
+    },
+    {
+      "source": "docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "target": "../../../validation/v4.0.1/tf32-audit-10/README.md"
+    },
+    {
+      "source": "docs/validation/v4.0.1/budget-diagnostics-11/README.md",
+      "target": "stage-summary.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/budget-diagnostics-11/README.md",
+      "target": "before-budget-diagnostics.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/budget-diagnostics-11/README.md",
+      "target": "after-budget-diagnostics.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/budget-diagnostics-11/README.md",
+      "target": "before-after-comparison.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/budget-diagnostics-11/README.md",
+      "target": "focused-quality-summary.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/budget-diagnostics-11/README.md",
+      "target": "api-compat/public-api-compatibility.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/budget-diagnostics-11/README.md",
+      "target": "candidate12/package-consumer-runtime-summary.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/budget-diagnostics-11/README.md",
+      "target": "candidate12/package-payload-audit.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/budget-diagnostics-11/README.md",
+      "target": "final-windows-cleanup.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/budget-diagnostics-11/README.md",
+      "target": "linux-next-stage-inputs.json"
+    },
+    {
+      "source": "docs/validation/v4.0.1/budget-diagnostics-11/README.md",
+      "target": "final-preservation-audit.json"
+    }
+  ],
+  "hashedEvidenceAndCurrentSourceReferencesChecked": 1237,
+  "currentProductSourceFilesChecked": 940,
+  "indexInputs": [
+    {
+      "path": "docs\\validation\\v4.0.1\\completion-audit\\plan-requirements-evidence-map.json",
+      "sha256": "3c0be62853423b029f0e8e37a4e04a35f63853cbcba4c07dbd31bbac3d9d587c"
+    },
+    {
+      "path": "docs\\validation\\v4.0.1\\completion-audit\\risk-decision-evidence-map.json",
+      "sha256": "6ef2b4214084a7e0c79601effd600de86962ad2c8f3a77be7c4b1d4037d50cb8"
+    },
+    {
+      "path": "docs\\validation\\v4.0.1\\completion-audit\\current-requirements-audit.json",
+      "sha256": "8e5efd8b67acdddbb4978b2c1af3a0d68e4b058619c21f945b308a5ba9fe76a2"
+    },
+    {
+      "path": "docs\\validation\\v4.0.1\\completion-audit\\yolo26-release-gate-summary.json",
+      "sha256": "b645d49814fcf03ae29377fecdd9507e92b594c41996fc78199322310ec9c45f"
+    }
+  ],
+  "finalDocumentationFiles": [
+    {
+      "path": "README.md",
+      "sha256": "aaaaed0bbdd59b8abf2ed98662c3dc1c1a93af47a2d7fd0147778c726365ea51"
+    },
+    {
+      "path": "README.zh-CN.md",
+      "sha256": "609ad9effac41a114f45c83b163c38b1615ae1f65471e46693892b287888bc64"
+    },
+    {
+      "path": "smoke/README.md",
+      "sha256": "3d64e2a8c701365b578fada355606b9a4d1f20f9397334d8be415c67a1cb783b"
+    },
+    {
+      "path": "docs/validation/v4.0.1/README.md",
+      "sha256": "c59fc3a9afd1fd3f540bdc0f9f076e954d27b47d59d589eb6a65376ee97112a6"
+    },
+    {
+      "path": "docs/releases/4.0.1-unreleased.md",
+      "sha256": "5ccfd96781fafc5f22c9fbb0ff8a6a62759042e1fe6ee8132eaf77e3f2648c6a"
+    },
+    {
+      "path": "docs/articles/en/04-api/api-008-v401-tensors-and-yolo26.md",
+      "sha256": "cc396c5f7b81cc4d922639005474beb548985fec8b599566e763f9b0d3f86ee3"
+    },
+    {
+      "path": "docs/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.md",
+      "sha256": "c685f5946657b6df23ccea92eb416c7f2b51ae1d0d1f8b315920c8c58bbab93d"
+    },
+    {
+      "path": "docs/validation/v4.0.1/budget-diagnostics-11/README.md",
+      "sha256": "c4a428e736dd7ea855a108b761431dc057dc54b001503768bc89b8c6b5bc4095"
+    }
+  ],
+  "plannedArtifactMatchesRetainedSnapshot": true,
+  "formalGatesPending": 24,
+  "sourceComparedToCandidate": "4.0.1-dev.20261210.12",
+  "docfxRebuiltThisStage": false,
+  "linuxNewSourceValidationClaimed": false,
+  "nextLinuxInputsRemainOnE": true,
+  "publicationAttempted": false
+}

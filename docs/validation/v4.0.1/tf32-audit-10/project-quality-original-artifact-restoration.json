@@ -1,0 +1,66 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-09T13:06:25.9051019+00:00",
+  "status": "passed",
+  "originalArtifactFolders": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\test-analysis",
+      "files": 702,
+      "allOriginalFileHashesPreserved": true
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\final-release",
+      "files": 1425,
+      "allOriginalFileHashesPreserved": true
+    }
+  ],
+  "interfaceCoverageOriginalFiles": 154,
+  "interfaceFilesChangedByTests": [
+    "cross-task-reference-provenance-matrix.json",
+    "deferred-btier-alias-proof-closure-record.json",
+    "deferred-btier-alias-proof-closure-record.md",
+    "deferred-btier-proof-closure-dashboard.json",
+    "deferred-btier-proof-closure-dashboard.md",
+    "deferred-candidate-safety-triage.json",
+    "deferred-candidate-safety-triage.md",
+    "deferred-readonly-api-candidate-plan.json",
+    "deferred-readonly-api-candidate-plan.md"
+  ],
+  "interfaceFilesRestored": 9,
+  "trackedMatrixOnlyGeneratedDateChanged": true,
+  "trackedMatrixOriginalSha256": "d9ee6d389862a5afa955aae5a8a54bb649133f4b8f53df53e1a898352b866d23",
+  "links": [
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\test-analysis",
+      "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\working-artifacts\\test-analysis",
+      "removed": true,
+      "recursiveDelete": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\final-release",
+      "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\working-artifacts\\final-release",
+      "removed": true,
+      "recursiveDelete": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\.codex-qa-v401-10",
+      "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\artifacts\\bin\\JYPPX.ProjectQuality.Tests\\release",
+      "removed": true,
+      "recursiveDelete": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\bin\\Debug\\net8.0",
+      "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\artifacts\\bin\\JYPPX.ProjectQuality.Tests\\release",
+      "removed": true,
+      "recursiveDelete": false
+    },
+    {
+      "path": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\tests\\JYPPX.ProjectQuality.Tests\\obj",
+      "target": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-tf32-9\\project-quality10\\artifacts\\obj\\JYPPX.ProjectQuality.Tests",
+      "removed": true,
+      "recursiveDelete": false
+    }
+  ],
+  "allOriginalsRestored": true,
+  "defaultBinObjRemoved": true
+}

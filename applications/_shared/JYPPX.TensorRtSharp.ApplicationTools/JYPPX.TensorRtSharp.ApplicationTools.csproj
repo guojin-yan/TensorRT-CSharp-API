@@ -13,7 +13,7 @@
 
   <ItemGroup>
     <Compile Include="..\..\..\src\JYPPX.TensorRtSharp.Tools\**\*.cs"
-             Exclude="..\..\..\src\JYPPX.TensorRtSharp.Tools\bin\**\*;..\..\..\src\JYPPX.TensorRtSharp.Tools\obj\**\*">
+             Exclude="..\..\..\src\JYPPX.TensorRtSharp.Tools\bin\**\*;..\..\..\src\JYPPX.TensorRtSharp.Tools\obj\**\*;..\..\..\src\JYPPX.TensorRtSharp.Tools\Models\**\*">
       <Link>Tools\%(RecursiveDir)%(Filename)%(Extension)</Link>
     </Compile>
   </ItemGroup>

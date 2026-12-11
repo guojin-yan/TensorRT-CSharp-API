@@ -1,0 +1,690 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T06:25:47.7178994+00:00",
+  "warmup": 32,
+  "iterations": 10000,
+  "workloads": [
+    {
+      "workload": "numeric-add-sub",
+      "status": "passed",
+      "engineSha256": "744fb0529c4a90bd1408d2cf6110c03c511d025405627449fa1dec6c3e802058",
+      "shapeSequence": "L=1,2,8,1",
+      "warmup": 32,
+      "iterations": 10000,
+      "timing": [
+        {
+          "name": "h2dGpuMilliseconds",
+          "count": 10000,
+          "meanMilliseconds": 0.026983638418419286,
+          "maximumMilliseconds": 1.8632639646530151,
+          "quantiles": [
+            {
+              "probability": 0.5,
+              "exactMilliseconds": 0.01692800037562847,
+              "bucket": {
+                "LowerMilliseconds": 0.01684226240762025,
+                "UpperMilliseconds": 0.01751595290392506,
+                "Rank": 5000
+              }
+            },
+            {
+              "probability": 0.95,
+              "exactMilliseconds": 0.11151999980211258,
+              "bucket": {
+                "LowerMilliseconds": 0.11066256080425685,
+                "UpperMilliseconds": 0.1150890632364271,
+                "Rank": 9500
+              }
+            },
+            {
+              "probability": 0.99,
+              "exactMilliseconds": 0.18028800189495087,
+              "bucket": {
+                "LowerMilliseconds": 0.17717432523682028,
+                "UpperMilliseconds": 0.1842612982462931,
+                "Rank": 9900
+              }
+            }
+          ]
+        },
+        {
+          "name": "executionGpuMilliseconds",
+          "count": 10000,
+          "meanMilliseconds": 0.09567213761042803,
+          "maximumMilliseconds": 6.496384143829346,
+          "quantiles": [
+            {
+              "probability": 0.5,
+              "exactMilliseconds": 0.07295999675989151,
+              "bucket": {
+                "LowerMilliseconds": 0.07188428933640593,
+                "UpperMilliseconds": 0.07475966090986218,
+                "Rank": 5000
+              }
+            },
+            {
+              "probability": 0.95,
+              "exactMilliseconds": 0.2287359982728958,
+              "bucket": {
+                "LowerMilliseconds": 0.22418204331134456,
+                "UpperMilliseconds": 0.23314932504379834,
+                "Rank": 9500
+              }
+            },
+            {
+              "probability": 0.99,
+              "exactMilliseconds": 0.4177919924259186,
+              "bucket": {
+                "LowerMilliseconds": 0.4037391949528363,
+                "UpperMilliseconds": 0.4198887627509497,
+                "Rank": 9900
+              }
+            }
+          ]
+        },
+        {
+          "name": "d2hGpuMilliseconds",
+          "count": 10000,
+          "meanMilliseconds": 0.07369157763067632,
+          "maximumMilliseconds": 0.8399040102958679,
+          "quantiles": [
+            {
+              "probability": 0.5,
+              "exactMilliseconds": 0.06435199826955795,
+              "bucket": {
+                "LowerMilliseconds": 0.06390487146571135,
+                "UpperMilliseconds": 0.0664610663243398,
+                "Rank": 5000
+              }
+            },
+            {
+              "probability": 0.95,
+              "exactMilliseconds": 0.14448000490665436,
+              "bucket": {
+                "LowerMilliseconds": 0.14002344282109622,
+                "UpperMilliseconds": 0.14562438053394008,
+                "Rank": 9500
+              }
+            },
+            {
+              "probability": 0.99,
+              "exactMilliseconds": 0.2489279955625534,
+              "bucket": {
+                "LowerMilliseconds": 0.2424752980455503,
+                "UpperMilliseconds": 0.2521743099673723,
+                "Rank": 9900
+              }
+            }
+          ]
+        },
+        {
+          "name": "endToEndHostMilliseconds",
+          "count": 10000,
+          "meanMilliseconds": 0.7105623816000011,
+          "maximumMilliseconds": 14.950311,
+          "quantiles": [
+            {
+              "probability": 0.5,
+              "exactMilliseconds": 0.632665,
+              "bucket": {
+                "LowerMilliseconds": 0.6215379413635279,
+                "UpperMilliseconds": 0.6463994590180692,
+                "Rank": 5000
+              }
+            },
+            {
+              "probability": 0.95,
+              "exactMilliseconds": 1.181675,
+              "bucket": {
+                "LowerMilliseconds": 1.164128907681776,
+                "UpperMilliseconds": 1.210694063989047,
+                "Rank": 9500
+              }
+            },
+            {
+              "probability": 0.99,
+              "exactMilliseconds": 1.633951,
+              "bucket": {
+                "LowerMilliseconds": 1.5931907937353766,
+                "UpperMilliseconds": 1.656918425484792,
+                "Rank": 9900
+              }
+            }
+          ]
+        },
+        {
+          "name": "submissionHostMilliseconds",
+          "count": 10000,
+          "meanMilliseconds": 0.1588678460000002,
+          "maximumMilliseconds": 8.59401,
+          "quantiles": [
+            {
+              "probability": 0.5,
+              "exactMilliseconds": 0.122203,
+              "bucket": {
+                "LowerMilliseconds": 0.1196926257658842,
+                "UpperMilliseconds": 0.12448033079651957,
+                "Rank": 5000
+              }
+            },
+            {
+              "probability": 0.95,
+              "exactMilliseconds": 0.40819,
+              "bucket": {
+                "LowerMilliseconds": 0.4037391949528363,
+                "UpperMilliseconds": 0.4198887627509497,
+                "Rank": 9500
+              }
+            },
+            {
+              "probability": 0.99,
+              "exactMilliseconds": 0.679308,
+              "bucket": {
+                "LowerMilliseconds": 0.6722554373787919,
+                "UpperMilliseconds": 0.6991456548739436,
+                "Rank": 9900
+              }
+            }
+          ]
+        }
+      ],
+      "totalWallSeconds": 7.170569551,
+      "throughputPerSecond": 1394.5893598654811,
+      "managedAllocatedBytes": 515181512,
+      "failures": 0,
+      "histogramBuckets": 512,
+      "perCallSamplesRetainedByCollector": false,
+      "offlineAuditSamplesPreallocated": true,
+      "transferBudgetBytes": 16777216,
+      "ownedTransferBytes": 1024,
+      "resources": [
+        {
+          "iteration": 0,
+          "transferAllocationCount": 8,
+          "ownedTransferBytes": 1024,
+          "sample": {
+            "processWorkingSetBytes": 5272059904,
+            "processPrivateBytes": 5497835520,
+            "deviceFreeBytes": 4903141376,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 2510952
+          }
+        },
+        {
+          "iteration": 1000,
+          "transferAllocationCount": 8,
+          "ownedTransferBytes": 1024,
+          "sample": {
+            "processWorkingSetBytes": 5277040640,
+            "processPrivateBytes": 5505110016,
+            "deviceFreeBytes": 4903141376,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 8023272
+          }
+        },
+        {
+          "iteration": 2000,
+          "transferAllocationCount": 8,
+          "ownedTransferBytes": 1024,
+          "sample": {
+            "processWorkingSetBytes": 5277564928,
+            "processPrivateBytes": 5505142784,
+            "deviceFreeBytes": 4903141376,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 1592240
+          }
+        },
+        {
+          "iteration": 3000,
+          "transferAllocationCount": 8,
+          "ownedTransferBytes": 1024,
+          "sample": {
+            "processWorkingSetBytes": 5277696000,
+            "processPrivateBytes": 5505138688,
+            "deviceFreeBytes": 4903141376,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 2452264
+          }
+        },
+        {
+          "iteration": 4000,
+          "transferAllocationCount": 8,
+          "ownedTransferBytes": 1024,
+          "sample": {
+            "processWorkingSetBytes": 5278089216,
+            "processPrivateBytes": 5505138688,
+            "deviceFreeBytes": 4903141376,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 3328320
+          }
+        },
+        {
+          "iteration": 5000,
+          "transferAllocationCount": 8,
+          "ownedTransferBytes": 1024,
+          "sample": {
+            "processWorkingSetBytes": 5278089216,
+            "processPrivateBytes": 5505138688,
+            "deviceFreeBytes": 4903141376,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 4196560
+          }
+        },
+        {
+          "iteration": 6000,
+          "transferAllocationCount": 8,
+          "ownedTransferBytes": 1024,
+          "sample": {
+            "processWorkingSetBytes": 5278089216,
+            "processPrivateBytes": 5505138688,
+            "deviceFreeBytes": 4903141376,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 5070904
+          }
+        },
+        {
+          "iteration": 7000,
+          "transferAllocationCount": 8,
+          "ownedTransferBytes": 1024,
+          "sample": {
+            "processWorkingSetBytes": 5278220288,
+            "processPrivateBytes": 5505138688,
+            "deviceFreeBytes": 4903141376,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 5946768
+          }
+        },
+        {
+          "iteration": 8000,
+          "transferAllocationCount": 8,
+          "ownedTransferBytes": 1024,
+          "sample": {
+            "processWorkingSetBytes": 5278220288,
+            "processPrivateBytes": 5505138688,
+            "deviceFreeBytes": 4903141376,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 6810408
+          }
+        },
+        {
+          "iteration": 9000,
+          "transferAllocationCount": 8,
+          "ownedTransferBytes": 1024,
+          "sample": {
+            "processWorkingSetBytes": 5278220288,
+            "processPrivateBytes": 5505138688,
+            "deviceFreeBytes": 4903141376,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 7681720
+          }
+        }
+      ],
+      "before": {
+        "processWorkingSetBytes": 5264719872,
+        "processPrivateBytes": 5495476224,
+        "deviceFreeBytes": 4905238528,
+        "deviceTotalBytes": 6441926656,
+        "managedBytes": 192472
+      },
+      "after": {
+        "processWorkingSetBytes": 5276377088,
+        "processPrivateBytes": 5504643072,
+        "deviceFreeBytes": 4905238528,
+        "deviceTotalBytes": 6441926656,
+        "managedBytes": 568472
+      },
+      "trackedTransferAllocationsAfterDispose": 0,
+      "trackedTransferBytesAfterDispose": 0,
+      "engineContextVendorInternalAllocationsSeparatelyUnobservable": true,
+      "modelDigestReusedWithoutPerCallReads": true,
+      "API": "explicit bindings with reusable pinned/device buffers and CUDA Events; full Yolo26Session contract checked before soak"
+    },
+    {
+      "workload": "yolo26-detect",
+      "status": "passed",
+      "engineSha256": "20bac49317f752e02833d560d85bc77f1f01a20a232fb56d980d73aad941f905",
+      "shapeSequence": "fixed raw-reference image",
+      "warmup": 32,
+      "iterations": 10000,
+      "timing": [
+        {
+          "name": "h2dGpuMilliseconds",
+          "count": 10000,
+          "meanMilliseconds": 0.40178784301877024,
+          "maximumMilliseconds": 3.7622079849243164,
+          "quantiles": [
+            {
+              "probability": 0.5,
+              "exactMilliseconds": 0.3975040018558502,
+              "bucket": {
+                "LowerMilliseconds": 0.38821076437772717,
+                "UpperMilliseconds": 0.4037391949528363,
+                "Rank": 5000
+              }
+            },
+            {
+              "probability": 0.95,
+              "exactMilliseconds": 0.42287999391555786,
+              "bucket": {
+                "LowerMilliseconds": 0.4198887627509497,
+                "UpperMilliseconds": 0.4366843132609877,
+                "Rank": 9500
+              }
+            },
+            {
+              "probability": 0.99,
+              "exactMilliseconds": 0.4705280065536499,
+              "bucket": {
+                "LowerMilliseconds": 0.4541516857914273,
+                "UpperMilliseconds": 0.4723177532230844,
+                "Rank": 9900
+              }
+            }
+          ]
+        },
+        {
+          "name": "executionGpuMilliseconds",
+          "count": 10000,
+          "meanMilliseconds": 4.997979298615456,
+          "maximumMilliseconds": 33.493377685546875,
+          "quantiles": [
+            {
+              "probability": 0.5,
+              "exactMilliseconds": 4.547967910766602,
+              "bucket": {
+                "LowerMilliseconds": 4.417073336968294,
+                "UpperMilliseconds": 4.593756270447026,
+                "Rank": 5000
+              }
+            },
+            {
+              "probability": 0.95,
+              "exactMilliseconds": 7.150815963745117,
+              "bucket": {
+                "LowerMilliseconds": 7.071876724262499,
+                "UpperMilliseconds": 7.3547517932329995,
+                "Rank": 9500
+              }
+            },
+            {
+              "probability": 0.99,
+              "exactMilliseconds": 12.985407829284668,
+              "bucket": {
+                "LowerMilliseconds": 12.736050458306076,
+                "UpperMilliseconds": 13.245492476638319,
+                "Rank": 9900
+              }
+            }
+          ]
+        },
+        {
+          "name": "d2hGpuMilliseconds",
+          "count": 10000,
+          "meanMilliseconds": 0.0876726464200765,
+          "maximumMilliseconds": 0.830623984336853,
+          "quantiles": [
+            {
+              "probability": 0.5,
+              "exactMilliseconds": 0.0751039981842041,
+              "bucket": {
+                "LowerMilliseconds": 0.07475966090986218,
+                "UpperMilliseconds": 0.07775004734625666,
+                "Rank": 5000
+              }
+            },
+            {
+              "probability": 0.95,
+              "exactMilliseconds": 0.15929600596427917,
+              "bucket": {
+                "LowerMilliseconds": 0.1575073299855096,
+                "UpperMilliseconds": 0.16380762318492997,
+                "Rank": 9500
+              }
+            },
+            {
+              "probability": 0.99,
+              "exactMilliseconds": 0.3312320113182068,
+              "bucket": {
+                "LowerMilliseconds": 0.31908095037782164,
+                "UpperMilliseconds": 0.33184418839293456,
+                "Rank": 9900
+              }
+            }
+          ]
+        },
+        {
+          "name": "endToEndHostMilliseconds",
+          "count": 10000,
+          "meanMilliseconds": 5.576869229199979,
+          "maximumMilliseconds": 34.34109,
+          "quantiles": [
+            {
+              "probability": 0.5,
+              "exactMilliseconds": 5.123566,
+              "bucket": {
+                "LowerMilliseconds": 4.968606782115503,
+                "UpperMilliseconds": 5.1673510534001235,
+                "Rank": 5000
+              }
+            },
+            {
+              "probability": 0.95,
+              "exactMilliseconds": 7.747599,
+              "bucket": {
+                "LowerMilliseconds": 7.648941864962319,
+                "UpperMilliseconds": 7.954899539560813,
+                "Rank": 9500
+              }
+            },
+            {
+              "probability": 0.99,
+              "exactMilliseconds": 13.61944,
+              "bucket": {
+                "LowerMilliseconds": 13.245492476638319,
+                "UpperMilliseconds": 13.775312175703851,
+                "Rank": 9900
+              }
+            }
+          ]
+        },
+        {
+          "name": "submissionHostMilliseconds",
+          "count": 10000,
+          "meanMilliseconds": 3.7791208591000083,
+          "maximumMilliseconds": 33.028231,
+          "quantiles": [
+            {
+              "probability": 0.5,
+              "exactMilliseconds": 3.272681,
+              "bucket": {
+                "LowerMilliseconds": 3.2275122220981594,
+                "UpperMilliseconds": 3.356612710982086,
+                "Rank": 5000
+              }
+            },
+            {
+              "probability": 0.95,
+              "exactMilliseconds": 6.168528,
+              "bucket": {
+                "LowerMilliseconds": 6.045069862345152,
+                "UpperMilliseconds": 6.286872656838958,
+                "Rank": 9500
+              }
+            },
+            {
+              "probability": 0.99,
+              "exactMilliseconds": 13.494102,
+              "bucket": {
+                "LowerMilliseconds": 13.245492476638319,
+                "UpperMilliseconds": 13.775312175703851,
+                "Rank": 9900
+              }
+            }
+          ]
+        }
+      ],
+      "totalWallSeconds": 55.910083477,
+      "throughputPerSecond": 178.8586132967186,
+      "managedAllocatedBytes": 2966904,
+      "failures": 0,
+      "histogramBuckets": 512,
+      "perCallSamplesRetainedByCollector": false,
+      "offlineAuditSamplesPreallocated": true,
+      "transferBudgetBytes": 16777216,
+      "ownedTransferBytes": 5253608,
+      "resources": [
+        {
+          "iteration": 0,
+          "transferAllocationCount": 10,
+          "ownedTransferBytes": 5253608,
+          "sample": {
+            "processWorkingSetBytes": 5421830144,
+            "processPrivateBytes": 5616926720,
+            "deviceFreeBytes": 5226102784,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 45647736
+          }
+        },
+        {
+          "iteration": 1000,
+          "transferAllocationCount": 10,
+          "ownedTransferBytes": 5253608,
+          "sample": {
+            "processWorkingSetBytes": 5421830144,
+            "processPrivateBytes": 5616914432,
+            "deviceFreeBytes": 5226102784,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 45949376
+          }
+        },
+        {
+          "iteration": 2000,
+          "transferAllocationCount": 10,
+          "ownedTransferBytes": 5253608,
+          "sample": {
+            "processWorkingSetBytes": 5421830144,
+            "processPrivateBytes": 5616914432,
+            "deviceFreeBytes": 5226102784,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 46243296
+          }
+        },
+        {
+          "iteration": 3000,
+          "transferAllocationCount": 10,
+          "ownedTransferBytes": 5253608,
+          "sample": {
+            "processWorkingSetBytes": 5421830144,
+            "processPrivateBytes": 5616926720,
+            "deviceFreeBytes": 5226102784,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 46548192
+          }
+        },
+        {
+          "iteration": 4000,
+          "transferAllocationCount": 10,
+          "ownedTransferBytes": 5253608,
+          "sample": {
+            "processWorkingSetBytes": 5421830144,
+            "processPrivateBytes": 5616902144,
+            "deviceFreeBytes": 5226102784,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 46844256
+          }
+        },
+        {
+          "iteration": 5000,
+          "transferAllocationCount": 10,
+          "ownedTransferBytes": 5253608,
+          "sample": {
+            "processWorkingSetBytes": 5421830144,
+            "processPrivateBytes": 5616902144,
+            "deviceFreeBytes": 5226102784,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 47135528
+          }
+        },
+        {
+          "iteration": 6000,
+          "transferAllocationCount": 10,
+          "ownedTransferBytes": 5253608,
+          "sample": {
+            "processWorkingSetBytes": 5421830144,
+            "processPrivateBytes": 5616902144,
+            "deviceFreeBytes": 5226102784,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 47439192
+          }
+        },
+        {
+          "iteration": 7000,
+          "transferAllocationCount": 10,
+          "ownedTransferBytes": 5253608,
+          "sample": {
+            "processWorkingSetBytes": 5421830144,
+            "processPrivateBytes": 5616902144,
+            "deviceFreeBytes": 5226102784,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 47735256
+          }
+        },
+        {
+          "iteration": 8000,
+          "transferAllocationCount": 10,
+          "ownedTransferBytes": 5253608,
+          "sample": {
+            "processWorkingSetBytes": 5421830144,
+            "processPrivateBytes": 5616914432,
+            "deviceFreeBytes": 5226102784,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 48031320
+          }
+        },
+        {
+          "iteration": 9000,
+          "transferAllocationCount": 10,
+          "ownedTransferBytes": 5253608,
+          "sample": {
+            "processWorkingSetBytes": 5421830144,
+            "processPrivateBytes": 5616902144,
+            "deviceFreeBytes": 5226102784,
+            "deviceTotalBytes": 6441926656,
+            "managedBytes": 48327384
+          }
+        }
+      ],
+      "before": {
+        "processWorkingSetBytes": 5441220608,
+        "processPrivateBytes": 5643145216,
+        "deviceFreeBytes": 5293211648,
+        "deviceTotalBytes": 6441926656,
+        "managedBytes": 110729640
+      },
+      "after": {
+        "processWorkingSetBytes": 5416370176,
+        "processPrivateBytes": 5617766400,
+        "deviceFreeBytes": 5293211648,
+        "deviceTotalBytes": 6441926656,
+        "managedBytes": 41860808
+      },
+      "trackedTransferAllocationsAfterDispose": 0,
+      "trackedTransferBytesAfterDispose": 0,
+      "engineContextVendorInternalAllocationsSeparatelyUnobservable": true,
+      "modelDigestReusedWithoutPerCallReads": true,
+      "API": "explicit bindings with reusable pinned/device buffers and CUDA Events; full Yolo26Session contract checked before soak"
+    }
+  ],
+  "environment": {
+    "os": "Ubuntu 24.04.5 LTS",
+    "gpu": "NVIDIA GeForce RTX 3060 Laptop GPU",
+    "cudaRuntime": 12090,
+    "cudaDriver": 12090,
+    "tensorRt": "TensorRt10:10.11.0.33:packed=101100:onnx=100:globalLogger=True",
+    "coreVersion": "4.0.1.0",
+    "toolsVersion": "4.0.1.0"
+  },
+  "failure": null,
+  "releaseGatesPromoted": false
+}

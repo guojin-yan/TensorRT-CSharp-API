@@ -1,0 +1,129 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-10T11:52:57.405658+00:00",
+  "status": "passed",
+  "candidate": "4.0.1-dev.20261210.15",
+  "scope": "Complete current Windows net8.0 ProjectQuality source suite; exact-package Linux GPU/fault proof remains a separate execution",
+  "counters": {
+    "total": 2402,
+    "executed": 2396,
+    "passed": 2396,
+    "failed": 0,
+    "error": 0,
+    "timeout": 0,
+    "aborted": 0,
+    "inconclusive": 0,
+    "passedButRunAborted": 0,
+    "notRunnable": 0,
+    "notExecuted": 0,
+    "disconnected": 0,
+    "warning": 0,
+    "completed": 0,
+    "inProgress": 0,
+    "pending": 0
+  },
+  "skippedCount": 6,
+  "skipped": [
+    "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.AllocationD2HCompletionAndDetachFailuresPreserveOwnershipUntilRetry",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.MixedInputFaultsPreserveCallerOwnershipAndRetryableCompletion",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.HostShapePinnedStorageSurvivesCompletionFailureUntilDisposeCanRetry",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.NativeHostShapeBindingRejectsWrongNamesCountsCapacityAndValues",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.HostShapeInputsRunWithHostAndBorrowedDeviceDataWithinValueProfiles",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.ReadbackRejectsOldGenerationsShortDestinationsAndReadsAfterDetach"
+  ],
+  "skipCounterNote": "The adapter omits skipped result entries; count is total minus executed, with names from xUnit log.",
+  "sameSixOptInTestsActuallyPassedOnLinux": [
+    "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.NativeHostShapeBindingRejectsWrongNamesCountsCapacityAndValues",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.HostShapeInputsRunWithHostAndBorrowedDeviceDataWithinValueProfiles",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.AllocationD2HCompletionAndDetachFailuresPreserveOwnershipUntilRetry",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.MixedInputFaultsPreserveCallerOwnershipAndRetryableCompletion",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputFaultInjectionRuntimeTests.HostShapePinnedStorageSurvivesCompletionFailureUntilDisposeCanRetry",
+    "JYPPX.ProjectQuality.Tests.DynamicOutputNativeRuntimeTests.ReadbackRejectsOldGenerationsShortDestinationsAndReadsAfterDetach"
+  ],
+  "linuxGpuExecution": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/focused-quality-summary.json",
+    "sha256": "d8b1ae2b3ca939105f374cddba69eb648a3d90dfa679128ec8bf2fce7b9f494e"
+  },
+  "testAssemblySha256": "1a10703700011aff34687e4c22da81459ad4016ae8f43012d861a66f2ad3569e",
+  "firstCompleteAttempt": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/full-project-quality-first-summary.json",
+    "sha256": "91fba7dab4235c35b2b8e166e3951adedda60eb3d5dec1da876b3b094e3a3563"
+  },
+  "finalTrx": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/full-project-quality-final.trx",
+    "sha256": "c26d8304d7c4502be767c458f1869eebbad0bfbd6b6b1f1f549bcfe7cc812037"
+  },
+  "execution": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/full-project-quality-final-execution.json",
+    "sha256": "d41fbb6b2ae4da03ae4691b39d475473e7240038f54f7bbaa0043990a08ad35f"
+  },
+  "finalLogSha256": "3901769edd3e9b844e04f869622a86dae99700bc6f5f298599aac049717e3607",
+  "maintenanceRegression": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/historical-maintenance-regression.trx",
+    "sha256": "1e8865d1daca72af370239ea4f45fa2cf65cd6f5500bf227950af5919537502a"
+  },
+  "locationAndCatalogRegressions": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/quality-fix-regressions.trx",
+    "sha256": "d6463e7901541c73a52773fd796aa8dff681efab8096bc214a147e798eafcb30"
+  },
+  "shardRegressions": {
+    "path": "docs/validation/v4.0.1/controls-linux-15/quality-shard-regressions.trx",
+    "sha256": "4a42a89bc8abf312d18532d737c9bc9b87450c3e0a9530b5eb1a69b202e8c292"
+  },
+  "fixes": [
+    "Use RepositoryPaths.Root for external build outputs",
+    "Discover inventory from the explicitly built assembly and record its SHA256",
+    "Keep clean-public-consumer fixture TEMP outside the Linux local NuGet.Config ancestor",
+    "Update current source/catalog counts and maintenance-only source hashes without replaying historical GPU runs"
+  ],
+  "changedEngineeringAndTestInputs": [
+    {
+      "path": "eng/Export-ProjectQualityTestInventory.ps1",
+      "sha256": "8a01e4ef03b9d9775c4451f6e5f922dc55a778aa962b2e79abc4d5dc5e9ad8c3"
+    },
+    {
+      "path": "eng/Test-V401Documentation.ps1",
+      "sha256": "f998ad45c88968c538ab010a28c45652ae0c030556e13b4035ddf72eaca2bbd4"
+    },
+    {
+      "path": "eng/README.md",
+      "sha256": "f3a1ccb31447e0f80f7f329ca029081699a8e7d43bcd15f8c8ed6e97f9aa39eb"
+    },
+    {
+      "path": "docs/docfx.json",
+      "sha256": "631cc7f793a2d5c49d60233571b27df0657a0fe280e1a2276e3758ec7f2cd54b"
+    },
+    {
+      "path": "docs/articles/zh-cn/project-release-story-and-boundaries.md",
+      "sha256": "f2946274c7a2be9ea8dd1531964936c37971851bd6ee09fc77cc7567fdf98b4e"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ProjectQualityShardRunnerTests.cs",
+      "sha256": "2806fac2eb9a92303a811a6dabab19b0b323f51586f08b6c92e4c3e9742638c2"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/ManagedSourceModuleLayoutTests.cs",
+      "sha256": "5a6ab8408420a79e869e07fdf770e000f1b8f8a4c93cf855738c5b23357c7ecd"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/DebugListenerRealRuntimeOwnerTests.cs",
+      "sha256": "7286d5e25a1eee1f61eac688dc5035e667052d09ab16ad0fe8b40560775a67ff"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/AllocatorOwnerLedgerSafetyGateTests.cs",
+      "sha256": "8cbd96c73af78027e67fe278ff23e83e36ba9ece7d909d406787087bbcfa78aa"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Trt11VersionCompatibleRefitEvidenceTests.cs",
+      "sha256": "ef81a9fab3980f81f5cfce1f07683781f986041ee88f3dd570de1dcbcd3abbc4"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Trt8WindowsOnnxParserSehBoundaryTests.cs",
+      "sha256": "919f3216c261fc7ff383455b9faae11745bb5d247afc5db3ff55c2873168e904"
+    }
+  ],
+  "temporaryRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-controls-linux-15\\full-quality",
+  "allNewOutputsOnEDrive": true,
+  "formalGatesPromoted": false,
+  "published": false
+}

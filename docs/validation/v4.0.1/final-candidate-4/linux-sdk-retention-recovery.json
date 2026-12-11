@@ -1,0 +1,26 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-09T03:47:37.1804238+00:00",
+  "scope": "restore same previously pinned Linux SDK/runtime after historical timestamp payload removal",
+  "networkInContainer": false,
+  "archives": [
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\linux\\dotnet-sdk.tar.gz",
+      "sha512": "51c8b999af9e8dd9998c9edc5944e19a90788862068acd38694e098889054ce8c23d4f0c5cccfa16bf187d044562359e5ee69a9f8ad0bbe913ba90311fbce25b",
+      "bytes": 240059572
+    },
+    {
+      "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\TensorRtSharp401-wp0-20261208\\linux\\dotnet-runtime.tar.gz",
+      "sha512": "f336bdec58d54bf50d74a1b38efa82f7290d976bd2ed98b845ebcbac42cf0d8cef504684fc088d4b05f98737b996bf3302e52bd9c23005deae7c60780b2652fb",
+      "bytes": 31298876
+    }
+  ],
+  "archivesRemoved": true,
+  "extractionUsesCurrentTimestamps": true,
+  "runtimeVersions": [
+    "10.0.401",
+    "8.0.31"
+  ],
+  "releaseGatesPromoted": false
+}

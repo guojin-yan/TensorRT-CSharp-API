@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "status": "passed-targeted-verifier-maintenance",
+  "recordedAtUtc": "2026-12-11T01:22:48.521Z",
+  "candidate": "4.0.1-dev.20261210.15",
+  "scope": "Verifier-only support for the explicitly recorded license-review exception; no product or package changes",
+  "tests": {
+    "passed": 18,
+    "failed": 0,
+    "skipped": 0,
+    "evidence": {
+      "path": "docs/validation/v4.0.1/official-matrix-15/recorded-user-waiver-tests.trx",
+      "sha256": "46b167969c23b12b1b7ca522340d5780c8c832e7d4f1b5e30826b50145ef9936"
+    }
+  },
+  "sources": [
+    {
+      "path": "eng/Test-Yolo26ReleaseReadiness.ps1",
+      "sha256": "6c2017df3be2d16c09fe95f2d797ed4dc758b2256cae280bce1ac868b6630acc"
+    },
+    {
+      "path": "tests/JYPPX.ProjectQuality.Tests/Yolo26ReleaseReadinessTests.cs",
+      "sha256": "459209e6e24cb008967d3ed36cf31a84177e402e08b09a815743707f5e1cae72"
+    }
+  ],
+  "publicationAuthorized": false
+}

@@ -1,4 +1,5 @@
 using System.Diagnostics;
+using System.Reflection;
 using System.Text.Json;
 using Xunit;
 
@@ -6,15 +7,21 @@ namespace JYPPX.ProjectQuality.Tests;
 
 public sealed class ProjectQualityShardRunnerTests
 {
+    private static string CurrentConfiguration => typeof(ProjectQualityShardRunnerTests).Assembly
+        .GetCustomAttribute<AssemblyConfigurationAttribute>()!.Configuration;
+
     [Fact]
     public void InventoryExporterAndShardPreviewRemainBoundedAndNonPublishing()
     {
         string inventoryOutput = RunPowerShell(
-            Path.Combine(RepositoryPaths.Root, "eng", "Export-ProjectQualityTestInventory.ps1"));
+            Path.Combine(RepositoryPaths.Root, "eng", "Export-ProjectQualityTestInventory.ps1"),
+            "-Configuration", CurrentConfiguration,
+            "-TestAssemblyPath", typeof(ProjectQualityShardRunnerTests).Assembly.Location);
         Assert.Contains("ProjectQuality test inventory written.", inventoryOutput, StringComparison.Ordinal);
 
         string previewOutput = RunPowerShell(
             Path.Combine(RepositoryPaths.Root, "eng", "Invoke-ProjectQualityTestShards.ps1"),
+            "-Configuration", CurrentConfiguration,
             "-Shard",
             "G-M,T-Z",
             "-TimeoutSeconds",
@@ -42,6 +49,12 @@ public sealed class ProjectQualityShardRunnerTests
         using JsonDocument inventoryDocument = JsonDocument.Parse(File.ReadAllText(inventoryPath));
         JsonElement inventory = inventoryDocument.RootElement;
         Assert.Equal("project-quality-test-inventory", inventory.GetProperty("recordKind").GetString());
+        Assert.Equal(CurrentConfiguration, inventory.GetProperty("configuration").GetString());
+        Assert.Equal("explicit-built-assembly", inventory.GetProperty("discoveryMode").GetString());
+        Assert.Equal(typeof(ProjectQualityShardRunnerTests).Assembly.Location, inventory.GetProperty("testAssemblyPath").GetString());
+        Assert.Equal(Convert.ToHexString(System.Security.Cryptography.SHA256.HashData(
+            File.ReadAllBytes(typeof(ProjectQualityShardRunnerTests).Assembly.Location))).ToLowerInvariant(),
+            inventory.GetProperty("testAssemblySha256").GetString());
         Assert.True(inventory.GetProperty("testCount").GetInt32() >= 1000);
         Assert.True(inventory.GetProperty("classCount").GetInt32() >= 300);
         Assert.Equal(0, inventory.GetProperty("unassignedClassCount").GetInt32());
@@ -112,6 +125,7 @@ public sealed class ProjectQualityShardRunnerTests
 
         string batchPreviewOutput = RunPowerShell(
             Path.Combine(RepositoryPaths.Root, "eng", "Invoke-ProjectQualityTestShards.ps1"),
+            "-Configuration", CurrentConfiguration,
             "-Shard",
             "A-F",
             "-TimeoutSeconds",
@@ -206,7 +220,9 @@ public sealed class ProjectQualityShardRunnerTests
     public void MissingOnlyPreviewUsesExactClassesAndFailsClosedOnStaleInventory()
     {
         string inventoryOutput = RunPowerShell(
-            Path.Combine(RepositoryPaths.Root, "eng", "Export-ProjectQualityTestInventory.ps1"));
+            Path.Combine(RepositoryPaths.Root, "eng", "Export-ProjectQualityTestInventory.ps1"),
+            "-Configuration", CurrentConfiguration,
+            "-TestAssemblyPath", typeof(ProjectQualityShardRunnerTests).Assembly.Location);
         Assert.Contains("ProjectQuality test inventory written.", inventoryOutput, StringComparison.Ordinal);
 
         string inventoryPath = Path.Combine(
@@ -233,6 +249,7 @@ public sealed class ProjectQualityShardRunnerTests
 
             string previewOutput = RunPowerShell(
                 Path.Combine(RepositoryPaths.Root, "eng", "Invoke-ProjectQualityTestShards.ps1"),
+                "-Configuration", CurrentConfiguration,
                 "-Shard",
                 shardId,
                 "-CoveragePath",
@@ -270,6 +287,7 @@ public sealed class ProjectQualityShardRunnerTests
             }));
             string failure = RunPowerShellExpectFailure(
                 Path.Combine(RepositoryPaths.Root, "eng", "Invoke-ProjectQualityTestShards.ps1"),
+                "-Configuration", CurrentConfiguration,
                 "-Shard",
                 shardId,
                 "-CoveragePath",
@@ -396,7 +414,7 @@ public sealed class ProjectQualityShardRunnerTests
         string stdout = process.StandardOutput.ReadToEnd();
         string stderr = process.StandardError.ReadToEnd();
         Assert.True(process.WaitForExit(180_000), $"PowerShell timed out.{Environment.NewLine}{stdout}{Environment.NewLine}{stderr}");
-        Assert.Equal(0, process.ExitCode);
+        Assert.True(process.ExitCode == 0, $"PowerShell exited with {process.ExitCode}.{Environment.NewLine}{stdout}{Environment.NewLine}{stderr}");
         Assert.True(string.IsNullOrWhiteSpace(stderr), stderr);
         return stdout;
     }

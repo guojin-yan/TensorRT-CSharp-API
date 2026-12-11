@@ -1,0 +1,80 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "version": "4.0.1-dev.20261210.12",
+  "records": [
+    {
+      "consumer": "core",
+      "packageSources": [
+        "/work/feed"
+      ],
+      "packageFolders": [
+        "/work/packages-core"
+      ],
+      "libraries": [
+        "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261210.12",
+        "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261210.12"
+      ],
+      "startedWithEmptyPackageCache": true,
+      "projectReferences": false,
+      "packageBytesAndOutputDllsVerified": [
+        {
+          "path": "lib/net8.0/JYPPX.CudaSharp.dll",
+          "sha256": "146f676ef9c53005d300b7b1fb8c165d873903ae1d1f6a4d63102aad4af5c778"
+        },
+        {
+          "path": "lib/net8.0/JYPPX.Shared.dll",
+          "sha256": "14ce85b968e82235861a39488ad4c4a558d7c564fb4a1e38a0ee6b07500d83a5"
+        },
+        {
+          "path": "lib/net8.0/JYPPX.TensorRtSharp.dll",
+          "sha256": "7e5a9dac7eb02999710574cb8189e5be418db82f43e8415126368ceee24ffff9"
+        },
+        {
+          "path": "runtimes/linux-x64/native/libjyppxtrtbridge.so",
+          "sha256": "1d9318db8d3d11b7e0142f5f250bef7e81ff9d5a802fd9f7b6ba3138251fe182"
+        }
+      ]
+    },
+    {
+      "consumer": "tools",
+      "packageSources": [
+        "/work/feed"
+      ],
+      "packageFolders": [
+        "/work/packages-tools"
+      ],
+      "libraries": [
+        "JYPPX.TensorRT.CSharp.API/4.0.1-dev.20261210.12",
+        "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1-dev.20261210.12",
+        "JYPPX.TensorRT.CSharp.API.Tools/4.0.1-dev.20261210.12"
+      ],
+      "startedWithEmptyPackageCache": true,
+      "projectReferences": false,
+      "packageBytesAndOutputDllsVerified": [
+        {
+          "path": "lib/net8.0/JYPPX.CudaSharp.dll",
+          "sha256": "146f676ef9c53005d300b7b1fb8c165d873903ae1d1f6a4d63102aad4af5c778"
+        },
+        {
+          "path": "lib/net8.0/JYPPX.Shared.dll",
+          "sha256": "14ce85b968e82235861a39488ad4c4a558d7c564fb4a1e38a0ee6b07500d83a5"
+        },
+        {
+          "path": "lib/net8.0/JYPPX.TensorRtSharp.dll",
+          "sha256": "7e5a9dac7eb02999710574cb8189e5be418db82f43e8415126368ceee24ffff9"
+        },
+        {
+          "path": "runtimes/linux-x64/native/libjyppxtrtbridge.so",
+          "sha256": "1d9318db8d3d11b7e0142f5f250bef7e81ff9d5a802fd9f7b6ba3138251fe182"
+        },
+        {
+          "path": "lib/net8.0/JYPPX.TensorRtSharp.Tools.dll",
+          "sha256": "39622fe7353fa0ee6bdffda76dcf1171198e14dc2fc8fb2e19004e310812b423"
+        }
+      ]
+    }
+  ],
+  "vendorRuntimeBundled": false,
+  "officialModelAccuracyClaimed": false
+}

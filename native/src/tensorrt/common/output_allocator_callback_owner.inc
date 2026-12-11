@@ -6,6 +6,7 @@
 #include <atomic>
 #include <condition_variable>
 #include <cstdint>
+#include <cstdio>
 #include <cstring>
 #include <limits>
 #include <mutex>
@@ -18,6 +19,9 @@
 #ifndef JYPPX_HAS_CUDA_TOOLKIT
 #define JYPPX_HAS_CUDA_TOOLKIT 0
 #endif
+#ifndef JYPPX_DYNAMIC_OUTPUT_TEST_HOOKS
+#define JYPPX_DYNAMIC_OUTPUT_TEST_HOOKS 0
+#endif
 
 #if JYPPX_HAS_CUDA_TOOLKIT
 #include <cuda_runtime_api.h>
@@ -25,6 +29,22 @@
 
 namespace
 {
+class OutputAllocatorContextScope final
+{
+public:
+    explicit OutputAllocatorContextScope(void* context) : active_(context != nullptr)
+    {
+        status = active_ ? jyppx::cuda::push_driver_context(context) : JYPPX_STATUS_OK;
+    }
+    ~OutputAllocatorContextScope() noexcept
+    {
+        if (active_ && status == JYPPX_STATUS_OK) (void)jyppx::cuda::pop_driver_context();
+    }
+    JYPPX_StatusCode status{JYPPX_STATUS_OK};
+private:
+    bool active_;
+};
+
 constexpr const char* kOutputAllocatorOwnerFeature = "output allocator callback owner";
 static std::atomic<uint64_t> g_output_allocator_owner_next_id{1U};
 
@@ -127,6 +147,7 @@ public:
         uint64_t size,
         uint64_t alignment) noexcept override
     {
+        sync_reallocate_count_.fetch_add(1U);
         return reallocate_output(tensor_name, current_memory, size, alignment, false);
     }
 
@@ -138,6 +159,18 @@ public:
         uint64_t alignment,
         cudaStream_t stream) noexcept override
     {
+        async_reallocate_count_.fetch_add(1U);
+        if (stream != nullptr) nondefault_async_stream_count_.fetch_add(1U);
+        if (readback_enabled_ && stream != nullptr)
+        {
+            void* callback_context = nullptr;
+            const auto status = jyppx::cuda::get_driver_stream_context(stream, &callback_context);
+            if (status != JYPPX_STATUS_OK || callback_context != driver_context_)
+            {
+                record_failure("Async output allocation callback stream CUDA context mismatch.");
+                return nullptr;
+            }
+        }
         return reallocate_output(tensor_name, current_memory, size, alignment, stream != nullptr);
     }
 #endif
@@ -163,6 +196,19 @@ public:
             for (int32_t index = 0; index < shape_rank; ++index)
             {
                 copied_shape[static_cast<size_t>(index)] = static_cast<int64_t>(shape.d[index]);
+            }
+
+            if (readback_enabled_)
+            {
+                std::lock_guard<std::mutex> lock(state_mutex_);
+                bool valid = shape.nbDims >= 0 && shape.nbDims <= 8 &&
+                    tensor_name != nullptr && attached_tensor_name_ == tensor_name;
+                for (int32_t i = 0; i < shape_rank; ++i)
+                    valid = valid && copied_shape[static_cast<size_t>(i)] >= 0 && copied_shape[static_cast<size_t>(i)] <= INT32_MAX;
+                output_shape_ready_ = valid;
+                output_rank_ = shape_rank;
+                output_shape_ = copied_shape;
+                if (!valid) failure_count_.fetch_add(1U);
             }
 
             JYPPX_Boolean ignored_should_allocate = JYPPX_TRUE;
@@ -256,6 +302,12 @@ public:
 
         attached_context_ = context;
         attached_tensor_name_ = tensor_name;
+        if (readback_enabled_)
+        {
+            const auto type = context->getEngine().getTensorDataType(tensor_name);
+            output_element_bytes_ = type == nvinfer1::DataType::kFLOAT || type == nvinfer1::DataType::kINT32 ? 4U :
+                type == nvinfer1::DataType::kUINT8 ? 1U : 0U;
+        }
         detaching_ = false;
         attach_count_.fetch_add(1U);
         last_status_ = JYPPX_STATUS_OK;
@@ -266,6 +318,8 @@ public:
 
     JYPPX_StatusCode detach(JYPPX_Boolean* out_detached)
     {
+        OutputAllocatorContextScope context_scope(readback_enabled_ ? driver_context_ : nullptr);
+        if (context_scope.status != JYPPX_STATUS_OK) return context_scope.status;
         std::unique_lock<std::mutex> lock(state_mutex_);
         detaching_ = true;
         if (attached_context_ != nullptr)
@@ -314,11 +368,16 @@ public:
             detach_count_.fetch_add(1U);
         }
 
-        *out_detached = JYPPX_TRUE;
         callback_drained_.wait(lock, [this]() noexcept { return in_flight_callback_count_.load() == 0U; });
         release_allocations_after_synchronization_locked();
+        output_pointer_ = nullptr;
+        output_shape_ready_ = false;
+        if (readback_enabled_ && !allocations_.empty()) return last_status_;
+        *out_detached = JYPPX_TRUE;
         return JYPPX_STATUS_OK;
     }
+
+#include "output_allocator_readback_methods.inc"
 
     void copy_info(JYPPX_TensorRtOutputAllocatorOwnerInfo* out_info) const
     {
@@ -446,11 +505,17 @@ private:
     {
         std::lock_guard<std::mutex> lock(state_mutex_);
         const uint64_t safe_alignment = alignment == 0U ? 1U : alignment;
+        if (readback_enabled_ && validate_readback_affinity() != JYPPX_STATUS_OK)
+        {
+            record_allocation_failure_locked(tensor_name, size, alignment, current_memory != nullptr, has_stream, "Output allocation CUDA device/context mismatch.");
+            return nullptr;
+        }
         auto current = allocations_.find(current_memory);
         if (current != allocations_.end() &&
             current->second.capacity >= size &&
             (reinterpret_cast<uintptr_t>(current_memory) % safe_alignment) == 0U)
         {
+            output_pointer_ = current_memory;
             reuse_count_.fetch_add(1U);
             record_request_locked(
                 JYPPX_TENSORRT_OUTPUT_ALLOCATOR_CALLBACK_REALLOCATE_OUTPUT,
@@ -483,8 +548,35 @@ private:
             return nullptr;
         }
 
+        // Include both allocations during growth, and CUDA alignment padding, in the hard budget.
+        const bool peak_overflows = allocation_size > (std::numeric_limits<uint64_t>::max)() - live_allocation_bytes_;
+        if (peak_overflows ||
+            (readback_enabled_ && (live_allocation_bytes_ > maximum_live_bytes_ || allocation_size > maximum_live_bytes_ - live_allocation_bytes_)))
+        {
+            char diagnostic[512]{};
+            if (peak_overflows)
+            {
+                std::snprintf(diagnostic, sizeof(diagnostic),
+                    "Dynamic output device budget exceeded, including alignment and growth peak: requestedBytes=%llu, alignmentBytes=%llu, allocationBytes=%llu, liveBytes=%llu, peakBytes=overflow, limitBytes=%llu.",
+                    static_cast<unsigned long long>(size), static_cast<unsigned long long>(safe_alignment),
+                    static_cast<unsigned long long>(allocation_size), static_cast<unsigned long long>(live_allocation_bytes_),
+                    static_cast<unsigned long long>(maximum_live_bytes_));
+            }
+            else
+            {
+                std::snprintf(diagnostic, sizeof(diagnostic),
+                    "Dynamic output device budget exceeded, including alignment and growth peak: requestedBytes=%llu, alignmentBytes=%llu, allocationBytes=%llu, liveBytes=%llu, peakBytes=%llu, limitBytes=%llu.",
+                    static_cast<unsigned long long>(size), static_cast<unsigned long long>(safe_alignment),
+                    static_cast<unsigned long long>(allocation_size), static_cast<unsigned long long>(live_allocation_bytes_),
+                    static_cast<unsigned long long>(live_allocation_bytes_ + allocation_size), static_cast<unsigned long long>(maximum_live_bytes_));
+            }
+            record_allocation_failure_locked(tensor_name, size, alignment, current_memory != nullptr, has_stream, diagnostic);
+            return nullptr;
+        }
+
         void* base_pointer = nullptr;
-        const cudaError_t allocation_status = cudaMalloc(&base_pointer, static_cast<size_t>(allocation_size));
+        const cudaError_t allocation_status = consume_test_fault(1) ? cudaErrorMemoryAllocation :
+            cudaMalloc(&base_pointer, static_cast<size_t>(allocation_size));
         if (allocation_status != cudaSuccess || base_pointer == nullptr)
         {
             record_allocation_failure_locked(tensor_name, size, alignment, current_memory != nullptr, has_stream, cudaGetErrorString(allocation_status));
@@ -497,20 +589,25 @@ private:
             ? base_address
             : base_address + static_cast<uintptr_t>(safe_alignment) - remainder;
         void* aligned_pointer = reinterpret_cast<void*>(aligned_address);
+        try
+        {
+            allocations_.emplace(aligned_pointer, AllocationRecord{base_pointer, aligned_pointer, size, allocation_size});
+        }
+        catch (...)
+        {
+            (void)cudaFree(base_pointer);
+            throw;
+        }
+        live_allocation_bytes_ += allocation_size;
+        if (live_allocation_bytes_ > peak_live_allocation_bytes_) peak_live_allocation_bytes_ = live_allocation_bytes_;
+        // emplace may rehash the ledger, so look up the previous allocation again.
+        current = allocations_.find(current_memory);
         if (current != allocations_.end())
         {
             release_allocation_locked(current);
         }
 
-        allocations_.emplace(
-            aligned_pointer,
-            AllocationRecord{base_pointer, aligned_pointer, size, allocation_size});
-        live_allocation_bytes_ += allocation_size;
-        if (live_allocation_bytes_ > peak_live_allocation_bytes_)
-        {
-            peak_live_allocation_bytes_ = live_allocation_bytes_;
-        }
-
+        output_pointer_ = aligned_pointer;
         allocation_count_.fetch_add(1U);
 
         record_request_locked(
@@ -717,7 +814,7 @@ private:
             return;
         }
 
-        const cudaError_t synchronize_status = cudaDeviceSynchronize();
+        const cudaError_t synchronize_status = consume_test_fault(4) ? cudaErrorUnknown : cudaDeviceSynchronize();
         if (synchronize_status != cudaSuccess)
         {
             failure_count_.fetch_add(1U);
@@ -778,9 +875,28 @@ private:
     std::string attached_tensor_name_;
     bool detaching_{false};
     std::unordered_map<void*, AllocationRecord> allocations_;
+    bool readback_enabled_{false};
+    int device_ordinal_{-1};
+    void* driver_context_{nullptr};
+    cudaStream_t readback_stream_{nullptr};
+    uint64_t maximum_live_bytes_{0U};
+    uint64_t output_generation_{0U};
+    uint64_t run_failure_baseline_{0U};
+    void* output_pointer_{nullptr};
+    uint32_t output_element_bytes_{0U};
+    bool output_shape_ready_{false};
+    int32_t output_rank_{0};
+    std::array<int64_t, 8> output_shape_{};
     std::atomic<uint64_t> invocation_count_{0U};
     std::atomic<uint64_t> notify_shape_count_{0U};
     std::atomic<uint64_t> reallocate_output_count_{0U};
+    std::atomic<uint64_t> sync_reallocate_count_{0U};
+    std::atomic<uint64_t> async_reallocate_count_{0U};
+    std::atomic<uint64_t> nondefault_async_stream_count_{0U};
+#if JYPPX_DYNAMIC_OUTPUT_TEST_HOOKS
+    std::atomic<int32_t> test_fault_kind_{0};
+    std::atomic<uint32_t> test_fault_remaining_{0U};
+#endif
     std::atomic<uint64_t> failure_count_{0U};
     std::atomic<uint64_t> in_flight_callback_count_{0U};
     std::atomic<uint64_t> max_in_flight_callback_count_{0U};
