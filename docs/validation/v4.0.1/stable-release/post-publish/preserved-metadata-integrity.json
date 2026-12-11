@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:36:15.8701112+00:00",
+  "status": "passed",
+  "publicToolsSummary": "tools-1/public-tools-summary.json",
+  "publicToolsSummarySha256": "d572dcf7a2e0d776315ac6b4f2554983d9d7f84a2949e48015738d1c4d7aa76e",
+  "engineMetadataSets": 14,
+  "metadataFilesVerified": 98,
+  "metadataBytesAndHashesMatched": true,
+  "copiedMetadataValidationAfterRuntimeAssetsMoved": true
+}

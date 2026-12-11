@@ -1,0 +1,17 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:34:56.8982654+00:00",
+  "releaseId": 477840422,
+  "releaseUrl": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/tag/v4.0.1",
+  "status": "public-with-both-post-publish-gates-passed",
+  "draft": false,
+  "prerelease": false,
+  "attachments": 20,
+  "notesSource": "docs/releases/4.0.1.md",
+  "notesSourceSha256": "18d6f897693d6d96be2b64987674d067ac303758d5ced8e6367b49c7540eb908",
+  "publicBodySha256": "81ae4daded2ebe63193a50086574a694901d6307962ad1618bc41d7479753ecf",
+  "relativeEvidenceLinkExpanded": true,
+  "attachmentsReplaced": false,
+  "tagMoved": false,
+  "postPublishGates": "post-publish-gates.json"
+}

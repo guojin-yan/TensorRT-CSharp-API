@@ -1,0 +1,45 @@
+build	Validate public API bilingual documentation	﻿2026-12-11T09:37:19.3134493Z ##[group]Run pwsh -NoProfile -File .\eng\Test-PublicApiBilingualDocumentation.ps1
+build	Validate public API bilingual documentation	2026-12-11T09:37:19.3135242Z ^[[36;1mpwsh -NoProfile -File .\eng\Test-PublicApiBilingualDocumentation.ps1^[[0m
+build	Validate public API bilingual documentation	2026-12-11T09:37:19.3207495Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+build	Validate public API bilingual documentation	2026-12-11T09:37:19.3207855Z env:
+build	Validate public API bilingual documentation	2026-12-11T09:37:19.3208067Z   DOTNET_ROOT: C:\Program Files\dotnet
+build	Validate public API bilingual documentation	2026-12-11T09:37:19.3208324Z ##[endgroup]
+build	Validate public API bilingual documentation	2026-12-11T09:37:27.0397317Z   Determining projects to restore...
+build	Validate public API bilingual documentation	2026-12-11T09:37:27.0405857Z   All projects are up-to-date for restore.
+build	Validate public API bilingual documentation	2026-12-11T09:37:27.0412816Z   JYPPX.Shared -> D:\a\TensorRT-CSharp-API\TensorRT-CSharp-API\src\JYPPX.Shared\bin\Release\net8.0\JYPPX.Shared.dll
+build	Validate public API bilingual documentation	2026-12-11T09:37:27.0418646Z
+build	Validate public API bilingual documentation	2026-12-11T09:37:27.0425753Z Build succeeded.
+build	Validate public API bilingual documentation	2026-12-11T09:37:27.0432327Z     0 Warning(s)
+build	Validate public API bilingual documentation	2026-12-11T09:37:27.0438800Z     0 Error(s)
+build	Validate public API bilingual documentation	2026-12-11T09:37:27.0445629Z
+build	Validate public API bilingual documentation	2026-12-11T09:37:27.0452464Z Time Elapsed 00:00:04.96
+build	Validate public API bilingual documentation	2026-12-11T09:37:35.9138661Z   Determining projects to restore...
+build	Validate public API bilingual documentation	2026-12-11T09:37:35.9145672Z   All projects are up-to-date for restore.
+build	Validate public API bilingual documentation	2026-12-11T09:37:35.9153811Z   JYPPX.Shared -> D:\a\TensorRT-CSharp-API\TensorRT-CSharp-API\src\JYPPX.Shared\bin\Release\net8.0\JYPPX.Shared.dll
+build	Validate public API bilingual documentation	2026-12-11T09:37:35.9162559Z   JYPPX.CudaSharp -> D:\a\TensorRT-CSharp-API\TensorRT-CSharp-API\src\JYPPX.CudaSharp\bin\Release\net8.0\JYPPX.CudaSharp.dll
+build	Validate public API bilingual documentation	2026-12-11T09:37:35.9169648Z
+build	Validate public API bilingual documentation	2026-12-11T09:37:35.9178692Z Build succeeded.
+build	Validate public API bilingual documentation	2026-12-11T09:37:35.9189553Z     0 Warning(s)
+build	Validate public API bilingual documentation	2026-12-11T09:37:35.9198780Z     0 Error(s)
+build	Validate public API bilingual documentation	2026-12-11T09:37:35.9203896Z
+build	Validate public API bilingual documentation	2026-12-11T09:37:35.9208882Z Time Elapsed 00:00:05.89
+build	Validate public API bilingual documentation	2026-12-11T09:37:50.0248885Z   Determining projects to restore...
+build	Validate public API bilingual documentation	2026-12-11T09:37:50.0255144Z   All projects are up-to-date for restore.
+build	Validate public API bilingual documentation	2026-12-11T09:37:50.0263328Z   JYPPX.Shared -> D:\a\TensorRT-CSharp-API\TensorRT-CSharp-API\src\JYPPX.Shared\bin\Release\net8.0\JYPPX.Shared.dll
+build	Validate public API bilingual documentation	2026-12-11T09:37:50.0270897Z   JYPPX.CudaSharp -> D:\a\TensorRT-CSharp-API\TensorRT-CSharp-API\src\JYPPX.CudaSharp\bin\Release\net8.0\JYPPX.CudaSharp.dll
+build	Validate public API bilingual documentation	2026-12-11T09:37:50.0279138Z   JYPPX.TensorRtSharp -> D:\a\TensorRT-CSharp-API\TensorRT-CSharp-API\src\JYPPX.TensorRtSharp\bin\Release\net8.0\JYPPX.TensorRtSharp.dll
+build	Validate public API bilingual documentation	2026-12-11T09:37:50.0283880Z
+build	Validate public API bilingual documentation	2026-12-11T09:37:50.0290353Z Build succeeded.
+build	Validate public API bilingual documentation	2026-12-11T09:37:50.0297928Z     0 Warning(s)
+build	Validate public API bilingual documentation	2026-12-11T09:37:50.0305330Z     0 Error(s)
+build	Validate public API bilingual documentation	2026-12-11T09:37:50.0312645Z
+build	Validate public API bilingual documentation	2026-12-11T09:37:50.0321451Z Time Elapsed 00:00:10.31
+build	Validate public API bilingual documentation	2026-12-11T09:37:50.0839522Z Public API documentation audit written to D:\a\TensorRT-CSharp-API\TensorRT-CSharp-API\artifacts\api-doc-audit\public-api-documentation-audit.json
+build	Validate public API bilingual documentation	2026-12-11T09:37:50.0845864Z Public API documentation audit written to D:\a\TensorRT-CSharp-API\TensorRT-CSharp-API\artifacts\api-doc-audit\public-api-documentation-audit.md
+build	Validate public API bilingual documentation	2026-12-11T09:37:52.2835911Z Public API bilingual documentation audit written to D:\a\TensorRT-CSharp-API\TensorRT-CSharp-API\artifacts\api-doc-audit\public-api-bilingual-documentation-audit.json
+build	Validate public API bilingual documentation	2026-12-11T09:37:52.2842404Z Public API bilingual documentation audit written to D:\a\TensorRT-CSharp-API\TensorRT-CSharp-API\artifacts\api-doc-audit\public-api-bilingual-documentation-audit.md
+build	Build docs	2026-12-11T09:39:00.6913585Z ^[[38;5;2mBuild succeeded.^[[0m
+build	Build docs	2026-12-11T09:39:00.6923997Z ^[[38;5;15m    0 warning(s)^[[0m
+build	Build docs	2026-12-11T09:39:00.6924753Z ^[[38;5;15m    0 error(s)^[[0m
+build	Upload Pages artifact	2026-12-11T09:39:02.9221232Z ./validation/v4.0.1/yolo26-contract/candidate-bilingual-2.json
+build	Upload Pages artifact	2026-12-11T09:39:02.9230411Z ./validation/v4.0.1/yolo26-contract/core-api-bilingual.json

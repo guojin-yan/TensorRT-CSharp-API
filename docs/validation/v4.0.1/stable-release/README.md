@@ -6,7 +6,7 @@
 
 [云端 readiness](cloud-readiness-run.json)通过。当前电脑的单次 Windows Runner 完成六个 Bridge 目标，[Windows 构建](windows-build-success.json)与两个 Linux 构建通道全部成功。Runner 已自动注销；`E:\v401w` 已移入手动删除目录，原路径已不存在。[Windows 证书核对](windows-consumer-certificate-preservation.json)确认用户原有签名证书没有变化。
 
-[主发布工作流](https://github.com/guojin-yan/TensorRT-CSharp-API/actions/runs/48733311481)第二次执行完成全部打包及 19 包上传，随后用 Tag 查询刚创建的 draft 返回 404，使工作流保持失败。核对 Tag、20 个附件与既有 draft ID 后，通过数字 ID 公开原 Release，[恢复记录](release-publication-recovery.json)保留完整边界。工作流已修正 draft ID 查询，[回归测试](release-draft-id-regression.trx)为 35/35；没有重跑或替换已公开发布物。API 文档由独立的 [docs-release 工作流](https://github.com/guojin-yan/TensorRT-CSharp-API/actions/workflows/docs-release.yml)部署。
+[主发布工作流](https://github.com/guojin-yan/TensorRT-CSharp-API/actions/runs/48733311481)第二次执行完成全部打包及 19 包上传，随后用 Tag 查询刚创建的 draft 返回 404，使工作流保持失败。核对 Tag、20 个附件与既有 draft ID 后，通过数字 ID 公开原 Release，[恢复记录](release-publication-recovery.json)保留完整边界。工作流已修正 draft ID 查询，[回归测试](release-draft-id-regression.trx)为 35/35；没有重跑或替换已公开发布物。独立的 [docs-release 运行](https://github.com/guojin-yan/TensorRT-CSharp-API/actions/runs/48755286797)已部署 [API 文档站点](https://guojin-yan.github.io/TensorRT-CSharp-API/)，构建零警告、零错误。[部署证据](post-publish/documentation-deployment.json)和 [6 项公开页面检查](post-publish/documentation-site-probe.json)通过，包括新 API、中英文指南、版本说明以及与本地 SHA256 一致的公开验证汇总。
 
 [Tools 工作流](tools-cloud-package-run.json)完成打包及 106/106 静态测试。初次 [OIDC 登录](tools-oidc-initial-failure.txt)因策略未匹配 `package-tools.yml` 被 NuGet 拒绝；用户确认后建立限定正式仓库、该工作流、`production-release` 环境及精确 Tools 包 ID 的[策略](post-publish/tools-trusted-publishing-request.json)。第二次执行完成真实 OIDC 登录、Tools 和符号包上传，[成功记录](post-publish/tools-publish-success.json)保留，未使用长期 API key。NuGet 公共源已可恢复 Tools，HEAD 与 GET 的可见性差异另见[探针修正](post-publish/tools-feed-probe-correction.json)。
 
@@ -16,7 +16,7 @@ Tools 发布后验证使用七个新导出的端到端 ONNX 和 13 个 direct `.
 
 本次发布后 GPU 验证在 Windows x64、TensorRT 10.11、CUDA 12.9 执行，没有重新执行 Linux 发布后矩阵。历史双平台矩阵继续按原环境和输入限定。mixed-FP16 的每个新 Engine 均有一个实际 FP16 卷积输出，其余 FP32 层的完整 Inspector 记录可查；不把该路径描述为全 FP16。TF32 均禁用。第二物理 GPU 和额外许可评审继续按用户豁免记录，未标记为已执行测试或已完成评审。
 
-已用完的导出环境、Windows 工作区、Runner、包缓存和 Core 临时消费者已按绝对路径及归属核对后移入用户手动删除目录。[最新清单](post-publish/manual-delete-bundle-current.json)记录位于 `E:\GitSpace\TensorRT-CSharp-API-4.0\.codex-tmp\v401-delete-bundle-15` 的目录大小；[本轮移动](post-publish/used-publication-files-cleanup.json)及 [Tools 数值消费者归并](post-publish/numeric-consumer-consolidation.json)保留来源。曾因自动审批拒绝删除而采用用户指定的集中移动方式，本轮没有重试递归删除。同盘移动尚未释放空间，需用户手动删除集中目录。六份用户副本哈希保持一致，代码及验收证据保留。以下段落保留发布准备阶段的验证范围和清理记录。
+所有本次已用完的导出环境、Windows 工作区、Runner、包缓存、临时消费者、Engine 和最终任务目录均已按绝对路径及归属核对后移入用户手动删除目录。[最新清单](post-publish/manual-delete-bundle-current.json)记录 60,584 个文件、8,925,908,052 字节（约 8.31 GiB），统一位于 `E:\GitSpace\TensorRT-CSharp-API-4.0\.codex-tmp\v401-delete-bundle-15`；[Tools 运行产物归并](post-publish/public-tools-runtime-consolidation.json)和 [最终归并](post-publish/final-local-cleanup.json)保留来源。原活动任务目录及 `E:\v401w` 均已不存在。曾因自动审批拒绝递归删除（`blocked by policy`）而采用用户指定的集中移动方式，本轮没有重试删除。同盘移动尚未释放空间，需用户手动删除集中目录。六份用户副本哈希保持一致，代码、验收证据及用户原有目录保留。以下段落保留发布准备阶段的验证范围和清理记录。
 
 本轮本地正式版本号 `4.0.1` 已重新打包 Core、可选 Tools、符号包及 Windows TensorRT 10.11/CUDA 12.9 Bridge。两份包 README 与被审查源码字节一致。独立消费者从空缓存和单一本地源恢复，Core 只引用 Core/Bridge，Tools 额外引用 Tools，没有项目引用。
 

@@ -1,8 +1,8 @@
 {
   "schemaVersion": 1,
   "version": "4.0.1",
-  "recordedAtUtc": "2026-12-11T09:30:35.2790609+00:00",
-  "status": "all-packages-public-both-post-gates-passed-docs-pending",
+  "recordedAtUtc": "2026-12-11T09:44:48.6316333+00:00",
+  "status": "published-and-verified-local-temporaries-consolidated",
   "sourceCommit": "84085a308b08e9810874411d7fce407c94679de8",
   "publicationAuthorized": true,
   "authorizationQuote": "那接下来可以发布了",
@@ -115,15 +115,30 @@
     }
   ],
   "documentationDeployment": {
-    "status": "pending",
-    "reason": "Main release workflow skipped docs after draft lookup failure; dispatch docs-release.yml independently."
+    "status": "success",
+    "runId": 48755286797,
+    "runUrl": "https://github.com/guojin-yan/TensorRT-CSharp-API/actions/runs/48755286797",
+    "sourceCommit": "55f574eedca700e8a519fe94cc9ab250e6075be0",
+    "evidence": "documentation-deployment.json",
+    "livePageChecksPassed": 6
   },
   "cleanup": {
-    "status": "used-files-moved-for-user-deletion",
-    "evidence": "manual-delete-bundle-current.json",
+    "status": "all-used-files-consolidated-user-manual-deletion-pending",
+    "evidence": "final-local-cleanup.json",
+    "bundleEvidence": "manual-delete-bundle-current.json",
+    "manualDeleteRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15",
+    "regularFiles": 60584,
+    "logicalBytes": 8925908052,
+    "GiB": 8.31,
     "newIntermediateDrive": "E",
-    "allCleanupComplete": false
+    "agentConsolidationComplete": true,
+    "activePublicationTaskRootAbsent": true,
+    "shortWindowsWorkspaceAbsent": true,
+    "manualDeletionPending": true,
+    "allCleanupComplete": false,
+    "diskBytesFreedBySameDriveMove": 0
   },
-  "allPublicationAndPostGatesComplete": false,
-  "currentPostPublishGateEvidence": "post-publish-gates.json"
+  "allPublicationAndPostGatesComplete": true,
+  "currentPostPublishGateEvidence": "post-publish-gates.json",
+  "remainingPublicationBlockers": []
 }

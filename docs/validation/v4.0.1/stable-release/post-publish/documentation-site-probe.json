@@ -1,0 +1,69 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:41:59.2558973+00:00",
+  "status": "passed",
+  "runId": 48755286797,
+  "sourceCommit": "55f574eedca700e8a519fe94cc9ab250e6075be0",
+  "checks": [
+    {
+      "path": "api/JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Session.html",
+      "url": "https://guojin-yan.github.io/TensorRT-CSharp-API/api/JYPPX.TensorRtSharp.Tools.Models.Yolo26.Yolo26Session.html?deployment=48755286797",
+      "httpStatus": 200,
+      "markerMatched": true,
+      "contentSha256": "20f5531b6497a6b2617378fd3d8e2b16988d4bdf85e644cea648881cc79d4b46",
+      "expectedSha256": null,
+      "hashMatched": true,
+      "checkedAtUtc": "2026-12-11T09:41:57.9034911+00:00"
+    },
+    {
+      "path": "api/JYPPX.TensorRtSharp.TensorRtDynamicOutputSession.html",
+      "url": "https://guojin-yan.github.io/TensorRT-CSharp-API/api/JYPPX.TensorRtSharp.TensorRtDynamicOutputSession.html?deployment=48755286797",
+      "httpStatus": 200,
+      "markerMatched": true,
+      "contentSha256": "89b240c70f162a881161701384ad92448fb431bc353f558162ea41dc7b26b725",
+      "expectedSha256": null,
+      "hashMatched": true,
+      "checkedAtUtc": "2026-12-11T09:41:58.0175592+00:00"
+    },
+    {
+      "path": "releases/4.0.1.html",
+      "url": "https://guojin-yan.github.io/TensorRT-CSharp-API/releases/4.0.1.html?deployment=48755286797",
+      "httpStatus": 200,
+      "markerMatched": true,
+      "contentSha256": "122731a91b235ca298d4db405e74a8447457e62dec80ad4fc2ff13ede8c3bfb3",
+      "expectedSha256": null,
+      "hashMatched": true,
+      "checkedAtUtc": "2026-12-11T09:41:58.1742659+00:00"
+    },
+    {
+      "path": "articles/en/04-api/api-008-v401-tensors-and-yolo26.html",
+      "url": "https://guojin-yan.github.io/TensorRT-CSharp-API/articles/en/04-api/api-008-v401-tensors-and-yolo26.html?deployment=48755286797",
+      "httpStatus": 200,
+      "markerMatched": true,
+      "contentSha256": "00ff9debc43848463f1769045b8eedda6ffd2c445d1af7bce48db7b4691ffa2b",
+      "expectedSha256": null,
+      "hashMatched": true,
+      "checkedAtUtc": "2026-12-11T09:41:58.5122724+00:00"
+    },
+    {
+      "path": "articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.html",
+      "url": "https://guojin-yan.github.io/TensorRT-CSharp-API/articles/zh-cn/04-api/api-008-v401-tensors-and-yolo26.html?deployment=48755286797",
+      "httpStatus": 200,
+      "markerMatched": true,
+      "contentSha256": "551cdd71e9a6c542465ad805fad96ca66b4b252cde5945e9f7e131d95052936e",
+      "expectedSha256": null,
+      "hashMatched": true,
+      "checkedAtUtc": "2026-12-11T09:41:58.8142740+00:00"
+    },
+    {
+      "path": "validation/v4.0.1/stable-release/post-publish/tools-1/public-tools-summary.json",
+      "url": "https://guojin-yan.github.io/TensorRT-CSharp-API/validation/v4.0.1/stable-release/post-publish/tools-1/public-tools-summary.json?deployment=48755286797",
+      "httpStatus": 200,
+      "markerMatched": true,
+      "contentSha256": "d572dcf7a2e0d776315ac6b4f2554983d9d7f84a2949e48015738d1c4d7aa76e",
+      "expectedSha256": "d572dcf7a2e0d776315ac6b4f2554983d9d7f84a2949e48015738d1c4d7aa76e",
+      "hashMatched": true,
+      "checkedAtUtc": "2026-12-11T09:41:59.2305613+00:00"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:34:54.5146129+00:00",
+  "status": "approved",
+  "runId": 48755286797,
+  "environment": "production-release",
+  "environmentId": 19593737819,
+  "ownerPublishApproved": true,
+  "authorizationQuote": "那接下来可以发布了",
+  "protectionRulesChanged": false,
+  "request": {
+    "environment_ids": [
+      19593737819
+    ],
+    "state": "approved",
+    "comment": "Owner authorized the 4.0.1 publication in this chat; approve the matching API documentation deployment after both public-package GPU gates passed."
+  }
+}

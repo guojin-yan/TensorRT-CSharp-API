@@ -2,6 +2,8 @@
 
 这些脚本使用任务专属 E 盘目录，执行前核对 `owner.txt`。所有缓存、下载、Engine 和构建输出均定向该目录。源码、固定上游清单和锁定依赖仍来自正式仓库；脚本不会安装 NVIDIA 厂商运行库。
 
+本次任务目录已完成归并，原路径不再存在。重放时须先在 E 盘建立新的任务目录及其归属标记，并同步调整脚本内的绝对路径、Attempt 和本机厂商运行库目录，不能直接重复执行已清理的旧路径。
+
 - `prepare-public-consumer-assets.ps1`：从固定上游及依赖哈希准备七任务 ONNX 与 direct `.pt` 原始图像参考。本次导出实际完成后，direct `.pt` 步骤另行执行；脚本随后合并了这一步，不能把合并后的文本当作旧进程的执行记录。实际结果见上一层 `asset-preparation.json`、`exports` 和 `direct-pytorch-reference.json`。
 - `test-public-consumers.ps1 -Kind core -Attempt 2`：独立 Core 公开包 GPU 消费。该次已通过；原目录已用完并移入手动删除目录，不直接在同一目录重复运行。
 - `test-public-consumers.ps1 -Kind tools`：Tools 发布后从空缓存恢复 Core、Bridge、Tools，先运行通用数值回归，再运行七任务 FP32-no-TF32 与显式 mixed-FP16 图像验证。数值及两种精度的七任务均已通过，本次新建 14 个 Engine，并验证其缓存重载。

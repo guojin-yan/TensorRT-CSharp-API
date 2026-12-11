@@ -1,0 +1,18 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:42:29.6957542+00:00",
+  "status": "success",
+  "runId": 48755286797,
+  "runUrl": "https://github.com/guojin-yan/TensorRT-CSharp-API/actions/runs/48755286797",
+  "sourceCommit": "55f574eedca700e8a519fe94cc9ab250e6075be0",
+  "workflow": "docs-release.yml",
+  "pageUrl": "https://guojin-yan.github.io/TensorRT-CSharp-API/",
+  "buildAndDeploySucceeded": true,
+  "livePageChecksPassed": 6,
+  "publishedEvidenceSha256Matched": true,
+  "siteEvidence": "documentation-site-probe.json",
+  "siteEvidenceSha256": "4782c86e0aad0b326044c11bff9abf4f8f5bebf657c5795ed351bce254438860",
+  "workflowEvidence": "documentation-workflow-success.json",
+  "buildLogSummary": "documentation-build-summary.txt",
+  "ownerApproval": "documentation-production-approval.json"
+}

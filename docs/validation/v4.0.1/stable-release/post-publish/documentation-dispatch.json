@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "dispatchedAtUtc": "2026-12-11T17:33:59.6372944+08:00",
+  "status": "production-approved",
+  "workflow": "docs-release.yml",
+  "sourceRef": "TensorRtSharp4.0",
+  "sourceCommit": "55f574eedca700e8a519fe94cc9ab250e6075be0",
+  "ownerPublishApproved": true,
+  "authorizationQuote": "那接下来可以发布了",
+  "note": "Independent deployment recovers the docs step skipped after the main release draft lookup failure.",
+  "runId": 48755286797,
+  "runUrl": "https://github.com/guojin-yan/TensorRT-CSharp-API/actions/runs/48755286797"
+}

@@ -1,0 +1,20 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:43:46.4625089+00:00",
+  "status": "all-used-task-files-consolidated-for-user-manual-deletion",
+  "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211",
+  "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\final-publication-task-20261211",
+  "sourceAbsent": true,
+  "taskOwnerVerified": true,
+  "absoluteBoundariesChecked": true,
+  "linksFollowed": false,
+  "filesMoved": 679,
+  "bytesMoved": 284547665,
+  "automaticDeletionPreviouslyRejected": true,
+  "recursiveDeleteAttempted": false,
+  "diskBytesFreedBySameDriveMove": 0,
+  "protectedCopies": 6,
+  "productAndEvidencePreserved": true,
+  "shortWindowsWorkspaceAbsent": true,
+  "remainingActiveTaskRoot": null
+}
