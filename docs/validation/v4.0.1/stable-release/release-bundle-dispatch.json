@@ -1,0 +1,23 @@
+{
+  "ref": "TensorRtSharp4.0",
+  "inputs": {
+    "version": "4.0.1",
+    "configuration": "Release",
+    "owner_publish_approved": "true",
+    "run_docs_release": "true",
+    "runtime_version": "4.0.1",
+    "run_windows_runtime_packaging": "true",
+    "run_linux_runtime_packaging": "true",
+    "linux_runtime_key_set": "hosted-all",
+    "linux_runner_mode": "hosted",
+    "run_linux_ubuntu20_runtime_packaging": "true",
+    "run_windows_smoke": "true",
+    "run_linux_smoke": "false",
+    "publish_managed_to_nuget": "true",
+    "publish_managed_to_github_packages": "true",
+    "publish_runtime_to_github_packages": "true",
+    "publish_runtime_to_nuget": "true",
+    "attach_runtime_to_github_release": "true",
+    "release_config_json": "{\"release_evidence_run_id\":\"48732954248\"}"
+  }
+}

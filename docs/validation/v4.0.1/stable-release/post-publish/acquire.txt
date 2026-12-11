@@ -1,0 +1,7 @@
+Verified detect
+Verified segment
+Verified semantic
+Verified depth
+Verified classify
+Verified pose
+Verified obb

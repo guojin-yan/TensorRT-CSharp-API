@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "status": "failed-fixture-preparation",
+  "gpuExecuted": false,
+  "packageRestoreExecuted": false,
+  "reason": "Historical inline source string did not reproduce the recorded exact tested file bytes",
+  "recordedOriginalFileSha256": "ac71571ab2f7a495e2ed1c52c4e357524efb450e516ea2fbbb7613c45cba0671",
+  "actualHistoricalInlineSourceSha256": "f53d03a24a20b773009fdeffc4088ad6be10b3479707a57118213efe2487126b",
+  "originalTestedFileVerified": true,
+  "recoveryAttempt": "core-2",
+  "productChanged": false
+}

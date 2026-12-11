@@ -1,0 +1,21 @@
+Creating new Ultralytics Settings v0.0.7 file  
+View Ultralytics Settings with 'yolo settings' or at 'E:\GitSpace\TensorRT-CSharp-API-4.0\.codex-tmp\v401-release-20261211\post-publish-official\ultralytics-config\Ultralytics\settings.json'
+Update Settings with 'yolo settings key=value', i.e. 'yolo settings runs_dir=path/to/dir'. For help see https://docs.ultralytics.com/quickstart/#ultralytics-settings.
+Starting detect
+E:\GitSpace\TensorRT-CSharp-API-4.0\TensorRtSharp4.0\eng\yolo26\export.py:122: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter will be the default. To switch now, set dynamo=True in torch.onnx.export. This new exporter supports features like exporting LLMs with DynamicCache. We encourage you to try it and share feedback to help improve the experience. Learn more about the new export logic: https://pytorch.org/docs/stable/onnx_dynamo.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html.
+  torch.onnx.export(model, sample, str(native_path), input_names=["model_input"], output_names=names,
+detect ort-reference-passed
+Starting segment
+segment ort-reference-passed
+Starting semantic
+semantic ort-reference-passed
+Starting depth
+E:\GitSpace\TensorRT-CSharp-API-4.0\TensorRtSharp4.0\eng\yolo26\export.py:122: DeprecationWarning: You are using the legacy TorchScript-based ONNX export. Starting in PyTorch 2.9, the new torch.export-based ONNX exporter will be the default. To switch now, set dynamo=True in torch.onnx.export. This new exporter supports features like exporting LLMs with DynamicCache. We encourage you to try it and share feedback to help improve the experience. Learn more about the new export logic: https://pytorch.org/docs/stable/onnx_dynamo.html. For exporting control flow: https://pytorch.org/tutorials/beginner/onnx/export_control_flow_model_to_onnx_tutorial.html.
+  torch.onnx.export(model, sample, str(native_path), input_names=["model_input"], output_names=names,
+depth ort-reference-passed
+Starting classify
+classify ort-reference-passed
+Starting pose
+pose ort-reference-passed
+Starting obb
+obb ort-reference-passed

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "version": "4.0.1",
+  "status": "official-assets-prepared",
+  "recordedAtUtc": "2026-12-11T07:36:19.8468923+00:00",
+  "temporaryRoot": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official",
+  "requirementsLockSha256": "ff46f28f51a7563951f146f15e360e4e1ba35a2a76830d16d9d16ee6950d115d",
+  "packageInstallRequiredHashes": true,
+  "newDataDrive": "E",
+  "gpuRunExecuted": false,
+  "postPublishValidated": false
+}

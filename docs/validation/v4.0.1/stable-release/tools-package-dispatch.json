@@ -1,0 +1,9 @@
+{
+  "ref": "TensorRtSharp4.0",
+  "inputs": {
+    "version": "4.0.1",
+    "publish_to_nuget": "true",
+    "owner_publish_approved": "true",
+    "release_evidence_run_id": "48732954248"
+  }
+}

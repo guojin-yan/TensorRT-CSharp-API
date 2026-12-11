@@ -1,0 +1,10 @@
+publish-nuget	Run NuGet/login@v1	﻿2026-12-11T07:59:48.7756565Z ##[group]Run NuGet/login@v1
+publish-nuget	Run NuGet/login@v1	2026-12-11T07:59:48.7756850Z with:
+publish-nuget	Run NuGet/login@v1	2026-12-11T07:59:48.7757004Z   user: GuojinYan
+publish-nuget	Run NuGet/login@v1	2026-12-11T07:59:48.7757400Z   token-service-url: https://www.nuget.org/api/v2/token
+publish-nuget	Run NuGet/login@v1	2026-12-11T07:59:48.7757694Z   audience: https://www.nuget.org
+publish-nuget	Run NuGet/login@v1	2026-12-11T07:59:48.7757888Z env:
+publish-nuget	Run NuGet/login@v1	2026-12-11T07:59:48.7758030Z   TOOLS_VERSION: 4.0.1
+publish-nuget	Run NuGet/login@v1	2026-12-11T07:59:48.7758209Z   DOTNET_ROOT: C:\Program Files\dotnet
+publish-nuget	Run NuGet/login@v1	2026-12-11T07:59:48.7758504Z ##[endgroup]
+publish-nuget	Run NuGet/login@v1	2026-12-11T07:59:50.7058937Z ##[error]Token exchange failed (HTTP 401) at https://www.nuget.org/api/v2/token. Make sure you are using the username of the policy creator, not the policy owner: Workflow mismatch for policy 'TensorRT-CSharp-API-核心包': expected 'package-managed.yml', actual 'package-tools.yml'. Workflow mismatch for policy 'TensorRT-CSharp-API-完整版本': expected 'release-bundle.yml', actual 'package-tools.yml'. Workflow mismatch for policy 'TensorRT-CSharp-API-Windows Bridg': expected 'release-bundle.yml', actual 'package-tools.yml'. Workflow mismatch for policy 'TensorRT-CSharp-API-Linux Bridge': expected 'release-bundle.yml', actual 'package-tools.yml'

@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "phase": "release-preflight",
+  "status": "moved-to-user-manual-delete-bundle",
+  "automaticDeletionPreviouslyRejected": true,
+  "pathsCheckedAgainstTaskOwnership": true,
+  "records": [
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\committed-source",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\release-preflight-20261211\\committed-source",
+      "files": 5124,
+      "bytes": 152614872.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\committed-source.zip",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\release-preflight-20261211\\committed-source.zip",
+      "files": 1,
+      "bytes": 28965713.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\actions-runner-win-x64-2.339.0.zip",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\release-preflight-20261211\\actions-runner-win-x64-2.339.0.zip",
+      "files": 1,
+      "bytes": 74895163.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\v401-release-readiness",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\release-preflight-20261211\\v401-release-readiness",
+      "files": 123,
+      "bytes": 9473978.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\workflow-contracts",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\release-preflight-20261211\\workflow-contracts",
+      "files": 2,
+      "bytes": 102882.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\linux-target-coverage",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\release-preflight-20261211\\linux-target-coverage",
+      "files": 2,
+      "bytes": 12073.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\TensorRtSharp4.0\\artifacts\\runtime-publication-target-coverage",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\release-preflight-20261211\\runtime-publication-target-coverage",
+      "files": 2,
+      "bytes": 58524.0,
+      "originalAbsent": true
+    }
+  ]
+}

@@ -1,0 +1,34 @@
+-- Selecting Windows SDK version 10.0.26100.0 to target Windows 10.0.26300.
+-- The C compiler identification is MSVC 19.44.35227.0
+-- The CXX compiler identification is MSVC 19.44.35227.0
+-- Detecting C compiler ABI info
+-- Detecting C compiler ABI info - done
+-- Check for working C compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting C compile features
+-- Detecting C compile features - done
+-- Detecting CXX compiler ABI info
+-- Detecting CXX compiler ABI info - done
+-- Check for working CXX compiler: C:/Program Files/Microsoft Visual Studio/2022/Community/VC/Tools/MSVC/14.44.35207/bin/Hostx64/x64/cl.exe - skipped
+-- Detecting CXX compile features
+-- Detecting CXX compile features - done
+-- JYPPX_ENABLE_TENSORRT_BINDINGS=ON
+-- JYPPX_ENABLE_CUDA_BINDINGS=ON
+-- Selected TensorRT_ROOT=D:/Program Files/TensorRT-8.6.1.6-cu11
+-- Selected CUDAToolkit_ROOT=C:/Program Files/NVIDIA GPU Computing Toolkit/CUDA/v11.8
+-- Selected CUDNN_ROOT=D:/Program Files/cuDNN-8.9.7.29-cuda11
+-- TensorRT_FOUND=TRUE
+-- TensorRT_VERSION=8.6.1
+-- JYPPX_HAS_TENSORRT_ONNXPARSER=1
+-- JYPPX_HAS_TENSORRT_LEGACY_PARSERS=1
+-- JYPPX_HAS_TENSORRT_ONNX_CONFIG=1
+-- CUDAToolkit_FOUND=TRUE
+-- CUDAToolkit_VERSION=11.8.89
+-- Configuring done (20.1s)
+-- Generating done (0.2s)
+CMake Warning:
+  Manually-specified variables were not used by the project:
+
+    JYPPX_CUDA_LINE
+
+
+-- Build files have been written to: E:/v401w/TensorRT-CSharp-API/TensorRT-CSharp-API/build-out/win-x64-trt8-cuda11-release

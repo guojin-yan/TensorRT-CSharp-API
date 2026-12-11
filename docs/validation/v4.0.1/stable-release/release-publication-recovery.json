@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "84085a308b08e9810874411d7fce407c94679de8",
+  "tag": "v4.0.1",
+  "releaseId": 477840422,
+  "releaseAssetCount": 20,
+  "recoveryMethod": "PATCH existing verified draft by numeric ID after by-tag draft lookup returned 404",
+  "packagePublishAlreadySucceeded": true,
+  "workflowFix": "Use gh release view databaseId for drafts; verify the published Release by numeric ID",
+  "readyRunId": 48732954248,
+  "bundleRunId": 48733311481,
+  "bundleAttempt": 2
+}

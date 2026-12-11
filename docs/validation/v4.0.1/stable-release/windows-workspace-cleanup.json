@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T07:56:44.4603775+00:00",
+  "status": "completed-workspace-moved-to-user-manual-delete-bundle",
+  "source": "E:\\v401w",
+  "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\windows-success-workspace-20261211",
+  "regularFiles": 11799,
+  "logicalBytes": 1035384615.0,
+  "originalAbsent": true,
+  "ephemeralRunnerRemovedFromGitHub": true,
+  "certificatePreservationReport": "windows-consumer-certificate-preservation.json"
+}

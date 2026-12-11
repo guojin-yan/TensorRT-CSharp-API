@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "status": "passed",
+  "recordedAtUtc": "2026-12-11T08:22:36.3063475+00:00",
+  "localMarkdownFiles": [
+    "docs/releases/README.md",
+    "docs/releases/4.0.1.md",
+    "docs/validation/v4.0.1/stable-release/README.md",
+    "docs/validation/v4.0.1/stable-release/post-publish/recipes/README.md"
+  ],
+  "missingLocalLinks": 0,
+  "qualityTestsPassed": 42,
+  "qualityTestsFailed": 0,
+  "qualityTestsSkipped": 0,
+  "qualityEvidence": "publication-docs-regression.trx",
+  "currentCoreBridgePublicMetadataVerified": 19,
+  "expectedTotalIncludingTools": 20,
+  "toolsPublic": false
+}

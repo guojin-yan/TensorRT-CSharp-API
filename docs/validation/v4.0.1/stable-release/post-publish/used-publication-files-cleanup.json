@@ -1,0 +1,55 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T08:12:40.0575273+00:00",
+  "status": "moved-to-user-manual-delete-bundle",
+  "automaticDeletionPreviouslyRejected": true,
+  "recursiveDeleteAttempted": false,
+  "taskOwnerVerified": true,
+  "absoluteBoundariesChecked": true,
+  "linksFollowed": false,
+  "moves": [
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\runner",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\used-publication-files-20261211\\runner",
+      "regularFiles": 287,
+      "logicalBytes": 183137414,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\runner-packages",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\used-publication-files-20261211\\runner-packages",
+      "regularFiles": 6212,
+      "logicalBytes": 1720623374,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\nuget-http",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\used-publication-files-20261211\\nuget-http",
+      "regularFiles": 205,
+      "logicalBytes": 263233545,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\cuda-cache",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\used-publication-files-20261211\\cuda-cache",
+      "regularFiles": 0,
+      "logicalBytes": 0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\public-core-1",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\used-publication-files-20261211\\public-core-1",
+      "regularFiles": 1,
+      "logicalBytes": 37,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\public-core-2",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\used-publication-files-20261211\\public-core-2",
+      "regularFiles": 255,
+      "logicalBytes": 124525813,
+      "originalAbsent": true
+    }
+  ],
+  "remainingPurpose": "quality-managed for final contract checks; stable/feed for payload comparison; post-publish-official ONNX/raw references and test-public-consumers.ps1 for Tools public GPU consumer"
+}

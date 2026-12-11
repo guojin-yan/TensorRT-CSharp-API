@@ -1,0 +1,78 @@
+{
+  "schemaVersion": 1,
+  "version": "4.0.1",
+  "recordedAtUtc": "2026-12-11T08:19:08.0599851+00:00",
+  "status": "core-and-bridges-published-tools-auth-blocked",
+  "sourceCommit": "84085a308b08e9810874411d7fce407c94679de8",
+  "publicationAuthorized": true,
+  "authorizationQuote": "那接下来可以发布了",
+  "historicalGateSummary": "../../completion-audit/yolo26-release-gate-summary.json",
+  "historicalGateSummarySha256": "f9fd2b3c8e4192992b44613db8be9f2d6db8d2df2dd5e4f51fe534dd4b2c3b32",
+  "historicalGateSummaryModified": false,
+  "sourceContinuityEvidence": "../source-continuity.json",
+  "cloudReadinessRun": 48732954248,
+  "preReleaseGates": {
+    "total": 22,
+    "passed": 21,
+    "waived": 1,
+    "evidenceReferences": 361
+  },
+  "secondPhysicalGpu": {
+    "status": "waived-by-user",
+    "testExecuted": false,
+    "testPassed": false,
+    "evidence": "../../completion-audit/second-device-user-waiver.json"
+  },
+  "licenseReview": {
+    "status": "additional-review-waived-by-user",
+    "reviewPerformed": false,
+    "evidence": "../../tf32-audit-10/upstream-asset-owner-review.json"
+  },
+  "publication": {
+    "releaseUrl": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/tag/v4.0.1",
+    "releasePublic": true,
+    "tagCommit": "84085a308b08e9810874411d7fce407c94679de8",
+    "coreAndBridgePackagesPublished": 19,
+    "expectedAllPackages": 20,
+    "releaseAttachments": 20,
+    "toolsPublished": false,
+    "toolsPackageJobPassed": true,
+    "toolsStaticTestsPassed": 106,
+    "toolsPublishRun": 48734809534,
+    "toolsBlocker": "NuGet OIDC HTTP 401: no policy matches package-tools.yml",
+    "policyRequest": "tools-trusted-publishing-request.json",
+    "longLivedApiKeyFallbackUsed": false,
+    "mainWorkflowConclusion": "failure",
+    "mainWorkflowRecovery": "../release-publication-recovery.json"
+  },
+  "postPublishGates": [
+    {
+      "id": "GATE-POST-PUBLISH-CONSUMER",
+      "status": "pending",
+      "assessment": "Core public package consumer passed; Tools dependency graph is blocked by Tools publication.",
+      "coreStatus": "passed",
+      "coreEvidence": "core-2/public-consumer.json",
+      "toolsStatus": "pending",
+      "bareWindowsStartupQualified": false
+    },
+    {
+      "id": "GATE-POST-PUBLISH-ALL-TASK-SMOKE",
+      "status": "pending",
+      "assessment": "Seven fresh E2E ONNX and 13 direct PyTorch references prepared; awaiting public Tools package.",
+      "assetEvidence": "asset-preparation.json",
+      "provenanceEvidence": "official-input-provenance.json",
+      "gpuTestExecuted": false
+    }
+  ],
+  "documentationDeployment": {
+    "status": "pending",
+    "reason": "Main release workflow skipped docs after draft lookup failure; dispatch docs-release.yml independently."
+  },
+  "cleanup": {
+    "status": "used-files-moved-for-user-deletion",
+    "evidence": "manual-delete-bundle-current.json",
+    "newIntermediateDrive": "E",
+    "allCleanupComplete": false
+  },
+  "allPublicationAndPostGatesComplete": false
+}

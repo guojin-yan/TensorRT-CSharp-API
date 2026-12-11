@@ -1,0 +1,102 @@
+orchestrate	Create Stable public GitHub Release	﻿2026-12-11T07:51:24.1706154Z ##[group]Run set -euo pipefail
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1706536Z ^[[36;1mset -euo pipefail^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1706773Z ^[[36;1m^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1707213Z ^[[36;1mstaging_root="$RUNNER_TEMP/release-bundle-staging"^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1707573Z ^[[36;1mtag="v$RELEASE_VERSION"^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1707876Z ^[[36;1mtitle="TensorRT-CSharp-API $RELEASE_VERSION"^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1708280Z ^[[36;1mnotes_path="$GITHUB_WORKSPACE/docs/releases/$RELEASE_VERSION.md"^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1708653Z ^[[36;1mif [ ! -f "$notes_path" ]; then^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1709016Z ^[[36;1m  echo "Release notes do not exist: $notes_path" >&2^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1709347Z ^[[36;1m  exit 1^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1709565Z ^[[36;1mfi^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1709780Z ^[[36;1m^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1710206Z ^[[36;1mmapfile -t files < <(find "$staging_root" -maxdepth 1 -type f \( -name '*.nupkg' -o -name '*.zip' \) | sort)^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1710705Z ^[[36;1mif [ "${#files[@]}" -ne 20 ]; then^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1711230Z ^[[36;1m  echo "Stable GitHub Release requires exactly 20 assets: 19 NuGet packages and 1 source archive." >&2^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1711690Z ^[[36;1m  exit 1^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1711916Z ^[[36;1mfi^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1712122Z ^[[36;1m^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1712472Z ^[[36;1mif tag_commit="$(gh api "repos/$GH_REPO/commits/$tag" --jq '.sha' 2>/dev/null)"; then^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1712884Z ^[[36;1m  :^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1713093Z ^[[36;1melse^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1713315Z ^[[36;1m  tag_commit=""^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1713623Z ^[[36;1m  gh api --method POST "repos/$GH_REPO/git/refs" \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1714074Z ^[[36;1m    -f "ref=refs/tags/$tag" \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1714348Z ^[[36;1m    -f "sha=$GH_HEAD_SHA" \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1714603Z ^[[36;1m    >/dev/null^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1714833Z ^[[36;1mfi^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1715025Z ^[[36;1m^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1715231Z ^[[36;1mif [ -z "$tag_commit" ]; then^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1715572Z ^[[36;1m  tag_commit="$(gh api "repos/$GH_REPO/commits/$tag" --jq '.sha')"^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1715920Z ^[[36;1mfi^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1716150Z ^[[36;1mif [ "$tag_commit" != "$GH_HEAD_SHA" ]; then^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1716560Z ^[[36;1m  echo "Release tag '$tag' resolves to '$tag_commit', expected '$GH_HEAD_SHA'." >&2^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1717088Z ^[[36;1m  exit 1^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1717373Z ^[[36;1mfi^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1717677Z ^[[36;1m^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1717961Z ^[[36;1mif ! gh release view "$tag" --repo "$GH_REPO" >/dev/null 2>&1; then^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1718324Z ^[[36;1m  if ! gh release create "$tag" \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1718606Z ^[[36;1m    --title "$title" \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1718869Z ^[[36;1m    --notes-file "$notes_path" \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1719147Z ^[[36;1m    --draft \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1719381Z ^[[36;1m    --repo "$GH_REPO"; then^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1719733Z ^[[36;1m    gh release view "$tag" --repo "$GH_REPO" >/dev/null 2>&1^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1720055Z ^[[36;1m  fi^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1720256Z ^[[36;1mfi^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1720444Z ^[[36;1m^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1720735Z ^[[36;1mgh release upload "$tag" "${files[@]}" --clobber --repo "$GH_REPO"^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1721071Z ^[[36;1m^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1721357Z ^[[36;1mrelease_id="$(gh api "repos/$GH_REPO/releases/tags/$tag" --jq '.id')"^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1721712Z ^[[36;1mjq -n \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1721933Z ^[[36;1m  --arg name "$title" \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1722194Z ^[[36;1m  --rawfile body "$notes_path" \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1722542Z ^[[36;1m  '{name:$name,body:$body,draft:false,prerelease:false}' \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1723001Z ^[[36;1m  | gh api --method PATCH "repos/$GH_REPO/releases/$release_id" --input - >/dev/null^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1723423Z ^[[36;1m^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1723661Z ^[[36;1mgh api "repos/$GH_REPO/releases/tags/$tag" \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1724310Z ^[[36;1m  | jq -e \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1724561Z ^[[36;1m    --arg tag "$tag" \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1724810Z ^[[36;1m    --arg title "$title" \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1725346Z ^[[36;1m    'select(.tag_name == $tag and .name == $title and .draft == false and .prerelease == false)' \^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1725753Z ^[[36;1m    >/dev/null^[[0m
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1746286Z shell: /usr/bin/bash --noprofile --norc -e -o pipefail {0}
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1746641Z env:
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1748914Z   GH_TOKEN: ***
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1749171Z   GH_REPO: guojin-yan/TensorRT-CSharp-API
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1749464Z   GH_REF_NAME: TensorRtSharp4.0
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1749753Z   GH_HEAD_SHA: 84085a308b08e9810874411d7fce407c94679de8
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1750070Z   RELEASE_VERSION: 4.0.1
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1750322Z   RELEASE_CONFIGURATION: Release
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1750588Z   OWNER_PUBLISH_APPROVED: ***
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1750839Z   RUN_DOCS_RELEASE: ***
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1751072Z   RUNTIME_VERSION: 4.0.1
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1751631Z   RUN_WINDOWS_RUNTIME_PACKAGING: ***
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1752559Z   WINDOWS_RUNTIME_KEYS: win-x64-trt8.6-cuda11.8-cudnn8.9,win-x64-trt8.6-cuda12.1-cudnn8.9,win-x64-trt10.11-cuda11.8-cudnn8.9,win-x64-trt10.11-cuda12.9-cudnn9.22,win-x64-trt11.0-cuda12.9-cudnn9.22,win-x64-trt11.0-cuda13.2-cudnn9.22
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1753529Z   WINDOWS_SPLIT_PACKAGE_ROLES: bridge
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1753810Z   WINDOWS_CUDA_CUDNN_PACKAGE_VERSION: 
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1754081Z   WINDOWS_TENSORRT_PACKAGE_VERSION: 
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1754362Z   RUN_LINUX_RUNTIME_PACKAGING: ***
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1754608Z   LINUX_RUNTIME_KEYS: 
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1754839Z   LINUX_RUNTIME_KEY_SET: hosted-all
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1755273Z   LINUX_RUNNER_MODE: hosted
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1755535Z   LINUX_SPLIT_PACKAGE_ROLES: bridge
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1755812Z   LINUX_CUDA_CUDNN_PACKAGE_VERSION: 
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1756103Z   LINUX_TENSORRT_PACKAGE_VERSION: 
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1756404Z   RUN_LINUX_UBUNTU20_RUNTIME_PACKAGING: ***
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1756700Z   LINUX_UBUNTU20_RUNTIME_KEYS: 
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1757150Z   RUN_WINDOWS_SMOKE: ***
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1757420Z   SIGN_WINDOWS_CONSUMER_OUTPUT: ***
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1757682Z   RUN_LINUX_SMOKE: false
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1757912Z   PUBLISH_MANAGED_TO_NUGET: ***
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1758158Z   PUBLISH_MANAGED_TO_GITHUB_PACKAGES: ***
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1758424Z   PUBLISH_RUNTIME_TO_GITHUB_PACKAGES: ***
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1758682Z   PUBLISH_RUNTIME_TO_NUGET: ***
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1758929Z   ATTACH_RUNTIME_TO_GITHUB_RELEASE: ***
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1759221Z   RELEASE_CONFIG_JSON: {"release_evidence_run_id":"48732954248"}
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1759512Z   RELEASE_TAG: v4.0.1
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1759722Z   NUGET_USER: GuojinYan
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1759931Z   RUNNER_AUDIT_TOKEN: 
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:24.1760134Z ##[endgroup]
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:26.9280873Z https://github.com/guojin-yan/TensorRT-CSharp-API/releases/tag/untagged-680ca685c78907c7bc2a
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:32.7557629Z gh: Not Found (HTTP 404)
+orchestrate	Create Stable public GitHub Release	2026-12-11T07:51:32.7584729Z ##[error]Process completed with exit code 1.

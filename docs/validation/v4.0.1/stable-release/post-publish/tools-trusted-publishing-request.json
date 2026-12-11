@@ -1,0 +1,19 @@
+{
+  "schemaVersion": 1,
+  "status": "prepared-not-created",
+  "nugetAccount": "GuojinYan",
+  "provider": "GitHub Actions",
+  "repositoryOwner": "guojin-yan",
+  "repository": "TensorRT-CSharp-API",
+  "workflowFile": "package-tools.yml",
+  "environment": "production-release",
+  "intendedPackageId": "JYPPX.TensorRT.CSharp.API.Tools",
+  "intendedVersion": "4.0.1",
+  "reason": "Existing NuGet Trusted Publishing policies reject the package-tools.yml OIDC identity with workflow mismatch.",
+  "failedWorkflowRun": 48734809534,
+  "failedWorkflowUrl": "https://github.com/guojin-yan/TensorRT-CSharp-API/actions/runs/48734809534",
+  "longLivedApiKeyFallbackUsed": false,
+  "persistentPermissionChangePerformed": false,
+  "nugetUiReviewed": false,
+  "loginRequiredForInspection": true
+}

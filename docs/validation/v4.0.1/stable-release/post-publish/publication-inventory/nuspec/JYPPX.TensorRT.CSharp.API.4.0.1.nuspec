@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2012/06/nuspec.xsd">
+  <metadata>
+    <id>JYPPX.TensorRT.CSharp.API</id>
+    <version>4.0.1</version>
+    <title>JYPPX.TensorRT.CSharp.API</title>
+    <authors>JYPPX</authors>
+    <license type="expression">Apache-2.0</license>
+    <licenseUrl>https://licenses.nuget.org/Apache-2.0</licenseUrl>
+    <icon>logo.jpg</icon>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/guojin-yan/TensorRT-CSharp-API</projectUrl>
+    <description>Managed TensorRT and CUDA bridge assemblies for TensorRtSharp4.0.</description>
+    <repository type="git" url="https://github.com/guojin-yan/TensorRT-CSharp-API" commit="84085a308b08e9810874411d7fce407c94679de8" />
+    <dependencies>
+      <group targetFramework="net8.0" />
+    </dependencies>
+  </metadata>
+</package>

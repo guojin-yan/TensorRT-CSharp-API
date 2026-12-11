@@ -878,14 +878,14 @@ jobs:
 
           gh release upload "$tag" "${files[@]}" --clobber --repo "$GH_REPO"
 
-          release_id="$(gh api "repos/$GH_REPO/releases/tags/$tag" --jq '.id')"
+          release_id="$(gh release view "$tag" --repo "$GH_REPO" --json databaseId --jq '.databaseId')"
           jq -n \
             --arg name "$title" \
             --rawfile body "$notes_path" \
             '{name:$name,body:$body,draft:false,prerelease:false}' \
             | gh api --method PATCH "repos/$GH_REPO/releases/$release_id" --input - >/dev/null
 
-          gh api "repos/$GH_REPO/releases/tags/$tag" \
+          gh api "repos/$GH_REPO/releases/$release_id" \
             | jq -e \
               --arg tag "$tag" \
               --arg title "$title" \

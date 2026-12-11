@@ -1,0 +1,8 @@
+{
+  "schemaVersion": 1,
+  "scope": "Cancelled helper artifact download",
+  "path": "C:\\Users\\guoji\\AppData\\Local\\Temp\\gh-artifact.1993525988.zip",
+  "bytes": 8716288,
+  "removed": true,
+  "reason": "GitHub CLI used its default process TEMP; all subsequent downloads explicitly use the E task TEMP"
+}

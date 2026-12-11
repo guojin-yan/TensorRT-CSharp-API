@@ -1,0 +1,19 @@
+
+欢迎使用 .NET 10.0!
+---------------------
+SDK 版本: 10.0.401
+
+----------------
+已安装 ASP.NET Core HTTPS 开发证书。
+若要信任该证书，请运行 "dotnet dev-certs https --trust"
+了解 HTTPS: https://aka.ms/dotnet-https
+
+----------------
+编写第一个应用: https://aka.ms/dotnet-hello-world
+了解新增功能: https://aka.ms/dotnet-whats-new
+浏览文档: https://aka.ms/dotnet-docs
+报告问题并在 GitHub 上查找来源: https://github.com/dotnet/core
+使用 "dotnet --help" 查看可用命令或访问: https://aka.ms/dotnet-cli
+--------------------------------------------------------------------------------------
+  正在确定要还原的项目…
+  已还原 E:\GitSpace\TensorRT-CSharp-API-4.0\.codex-tmp\v401-release-20261211\public-core-2\numeric\Public.PackageConsumer.csproj (用时 40.1 秒)。

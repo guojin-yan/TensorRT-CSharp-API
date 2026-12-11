@@ -1,0 +1,10 @@
+{
+  "recordedAtUtc": "2026-12-11T07:21:29.3106147+00:00",
+  "gpu": [
+    "NVIDIA GeForce RTX 3060 Laptop GPU, 576.02, 6144 MiB"
+  ],
+  "dotnetSdks": [
+    "9.0.314 [C:\\Program Files\\dotnet\\sdk]",
+    "10.0.401 [C:\\Program Files\\dotnet\\sdk]"
+  ]
+}

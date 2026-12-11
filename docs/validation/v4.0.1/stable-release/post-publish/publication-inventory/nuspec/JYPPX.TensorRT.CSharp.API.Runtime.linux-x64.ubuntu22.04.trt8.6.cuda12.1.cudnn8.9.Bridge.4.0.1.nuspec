@@ -1,0 +1,17 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2010/07/nuspec.xsd">
+  <metadata>
+    <id>JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt8.6.cuda12.1.cudnn8.9.Bridge</id>
+    <version>4.0.1</version>
+    <title>JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt8.6.cuda12.1.cudnn8.9.Bridge</title>
+    <authors>JYPPX</authors>
+    <license type="expression">Apache-2.0</license>
+    <licenseUrl>https://licenses.nuget.org/Apache-2.0</licenseUrl>
+    <icon>logo.jpg</icon>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/guojin-yan/TensorRT-CSharp-API</projectUrl>
+    <description>Native bridge library for 8.6.1.6 + CUDA 12.1 + cuDNN 8.9.7.29 on linux-x64 ubuntu22.04.</description>
+    <tags>TensorRT CUDA cuDNN runtime split-delivery bridge linux</tags>
+    <repository type="git" url="https://github.com/guojin-yan/TensorRT-CSharp-API" commit="84085a308b08e9810874411d7fce407c94679de8" />
+  </metadata>
+</package>

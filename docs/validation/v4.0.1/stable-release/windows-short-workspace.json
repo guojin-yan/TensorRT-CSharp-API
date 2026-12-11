@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T07:30:15.6899102+00:00",
+  "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\runner-work",
+  "destination": "E:\\v401w",
+  "reason": "MSVC MAX_PATH failure in CMake compiler try-compile",
+  "sourceAbsent": true,
+  "samePhysicalDrive": "E",
+  "temporaryOwnerMarker": ".v401-publication-owner",
+  "removeAfterPublication": true
+}

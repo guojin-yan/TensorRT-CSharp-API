@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T07:16:29.0151234+00:00",
+  "scope": "Task-runner environment setup for subsequent Windows job steps",
+  "reason": "User requires generated caches to remain on E",
+  "cudaCachePath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\cuda-cache",
+  "githubEnvironmentCommandFile": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\runner-work\\_temp\\_runner_file_commands\\set_env_63f8ac7f-797b-400f-a8fc-7e0bd1371185",
+  "productSourceChanged": false,
+  "gatesBypassed": false,
+  "userNuGetConfigurationModified": false,
+  "nugetConfiguration": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\runner-work\\NuGet.Config"
+}

@@ -1,0 +1,50 @@
+{
+  "schemaVersion": 1,
+  "sourceCommit": "84085a308b08e9810874411d7fce407c94679de8",
+  "workflowRunId": 48737148696,
+  "status": "passed",
+  "windowsBridgePackages": [
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg",
+      "packageSha256": "559390f3575c6873a897c6e8fac8334385451f78cdd526a81a9b8fbb5e742a7e",
+      "sizeBytes": 482669,
+      "bridgeEntry": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "bridgeSha256": "157657c8affd325973393d015ffbeae566d89c3954a05718a38953de43175c45"
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg",
+      "packageSha256": "af5b2f90404ed207eed0bae0dd1fa1a29dcb2fb6f803eaefddadf210051aa3a9",
+      "sizeBytes": 489267,
+      "bridgeEntry": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "bridgeSha256": "deea9ada8eeb4472cdb71a10ac2abccb3780f7b16069ee9291c5b4082774d9a1"
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt11.0.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg",
+      "packageSha256": "3f8d66a4cd0230ec19ce94b90c8c8f66fdeedd10b5aac301f0388920c98fce8b",
+      "sizeBytes": 402717,
+      "bridgeEntry": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "bridgeSha256": "f5a390e971806204ad731c437d4af5066cb16be30949b1ecfc815b4ffbe13564"
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt11.0.cuda13.2.cudnn9.22.Bridge.4.0.1.nupkg",
+      "packageSha256": "29205cd3c49b5c3b1416d891642ce72afef8ade43641af1ce1644da5af00fe3e",
+      "sizeBytes": 410403,
+      "bridgeEntry": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "bridgeSha256": "0150605c1f88a98dd7f1a31c1a080be4050d9d55ad24b0f2d8e6feb1d6d4576d"
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt8.6.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg",
+      "packageSha256": "7c722cfcacf61a8da337fe909f888d96118f6339323d6da130d4d6b9eecedbb6",
+      "sizeBytes": 451088,
+      "bridgeEntry": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "bridgeSha256": "713f8e92c3792cc732fff25cb806dc8ace7d17194cb62e9e2ce766a85782edf0"
+    },
+    {
+      "package": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt8.6.cuda12.1.cudnn8.9.Bridge.4.0.1.nupkg",
+      "packageSha256": "fe4ac09527600ad172c1a3fb398991d612fbafe8ca40abadcd6947cc57108b51",
+      "sizeBytes": 451415,
+      "bridgeEntry": "runtimes/win-x64/native/jyppxtrtbridge.dll",
+      "bridgeSha256": "6817142f639f55c861c6990c9c87e8934a9c005de1870e8b42f7484489e698c7"
+    }
+  ]
+}

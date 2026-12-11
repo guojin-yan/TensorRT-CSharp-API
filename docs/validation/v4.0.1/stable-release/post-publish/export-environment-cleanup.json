@@ -1,0 +1,122 @@
+{
+  "schemaVersion": 1,
+  "status": "moved-to-user-manual-delete-bundle",
+  "recordedAtUtc": "2026-12-11T15:39:45.7428662+08:00",
+  "onlyRequiredOnnxAndRawReferencesRetained": true,
+  "movedBytes": 1991041547.0,
+  "automaticDeletionPreviouslyRejected": true,
+  "moves": [
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\cases",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\cases",
+      "files": 13,
+      "bytes": 145512624.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\matplotlib",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\matplotlib",
+      "files": 1,
+      "bytes": 146914.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\models",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\models",
+      "files": 7,
+      "bytes": 48322361.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\temp",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\temp",
+      "files": 0,
+      "bytes": null,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\ultralytics-config",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\ultralytics-config",
+      "files": 1,
+      "bytes": 519.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\upstream",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\upstream",
+      "files": 378,
+      "bytes": 4308864.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\uv-cache",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\uv-cache",
+      "files": 6,
+      "bytes": 1915.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\venv",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\venv",
+      "files": 27146,
+      "bytes": 1791124118.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\acquire.log",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\acquire.log",
+      "files": 1,
+      "bytes": 118.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\boats.jpg",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\boats.jpg",
+      "files": 1,
+      "bytes": 194872.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\direct-pytorch-reference.log",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\direct-pytorch-reference.log",
+      "files": 1,
+      "bytes": 404.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\export.log",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\export.log",
+      "files": 1,
+      "bytes": 2253.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\install.log",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\install.log",
+      "files": 1,
+      "bytes": 1997.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\python-version.log",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\python-version.log",
+      "files": 1,
+      "bytes": 0.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\ultralytics-8.4.120-py3-none-any.whl",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\ultralytics-8.4.120-py3-none-any.whl",
+      "files": 1,
+      "bytes": 1424205.0,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\venv.log",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\official-export-used-inputs-20261211\\venv.log",
+      "files": 1,
+      "bytes": 383.0,
+      "originalAbsent": true
+    }
+  ]
+}
