@@ -1,0 +1,11 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:03:59.6834309+00:00",
+  "status": "passed",
+  "sourceCommit": "84085a308b08e9810874411d7fce407c94679de8",
+  "continuityManifest": "../source-continuity.json",
+  "continuityManifestSha256": "b1d1514467cd4ce941bf739bd9bed613644aa6fd942e78cefefbc1b2490808e1",
+  "inputCount": 1367,
+  "allReleaseInputBytesUnchanged": true,
+  "productRuntimeRetested": false
+}

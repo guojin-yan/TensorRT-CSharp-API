@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:12:01.2536518+00:00",
+  "status": "waiting-only-controller-stopped-after-real-get-confirmed",
+  "processId": 51408,
+  "consumerAlreadyStarted": false,
+  "publicPayloadRangeGetStatus": 206,
+  "reason": "HEAD remained 404 while Range GET returned 206; use actual download visibility instead of HEAD.",
+  "gpuProcessStopped": false
+}

@@ -1,0 +1,12 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:01:57.0163509+00:00",
+  "status": "upload-success-awaiting-public-feed-index",
+  "runId": 48734809534,
+  "attempt": 2,
+  "workflowConclusion": "success",
+  "oidcLogin": "success",
+  "upload": "success",
+  "lastObservedPublicNuspecHttpStatus": 404,
+  "consumerExecuted": false
+}

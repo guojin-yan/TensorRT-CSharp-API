@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>JYPPX.TensorRT.CSharp.API.Tools</id>
+    <version>4.0.1</version>
+    <title>JYPPX.TensorRT.CSharp.API.Tools</title>
+    <authors>JYPPX</authors>
+    <license type="expression">Apache-2.0</license>
+    <licenseUrl>https://licenses.nuget.org/Apache-2.0</licenseUrl>
+    <readme>README.md</readme>
+    <description>Optional ONNX build/cache tools and full-graph YOLO26 sessions for the TensorRT/CUDA core library.</description>
+    <repository type="git" url="https://github.com/guojin-yan/TensorRT-CSharp-API" commit="84085a308b08e9810874411d7fce407c94679de8" />
+    <dependencies>
+      <group targetFramework="net8.0">
+        <dependency id="JYPPX.TensorRT.CSharp.API" version="[4.0.1]" exclude="Build,Analyzers" />
+      </group>
+    </dependencies>
+  </metadata>
+</package>

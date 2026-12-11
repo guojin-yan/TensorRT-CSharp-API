@@ -1,0 +1,105 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:30:35.2529162+00:00",
+  "version": "4.0.1",
+  "sourceCommit": "84085a308b08e9810874411d7fce407c94679de8",
+  "status": "both-post-publication-gates-passed",
+  "publicationAuthorized": true,
+  "preReleaseSummary": {
+    "path": "../../completion-audit/yolo26-release-gate-summary.json",
+    "sha256": "f9fd2b3c8e4192992b44613db8be9f2d6db8d2df2dd5e4f51fe534dd4b2c3b32"
+  },
+  "preReleasePassed": 21,
+  "preReleaseWaived": 1,
+  "historicalPreReleaseSummaryModified": false,
+  "historicalPostPublishPendingRecordsPreserved": true,
+  "sourceContinuity": {
+    "path": "source-preservation-after-publication.json",
+    "sha256": "8fdec205c800ee58c59905b112ccc731327afd06c1d09926d15724616a45a70c"
+  },
+  "publicInventory": {
+    "path": "publication-inventory/public-package-inventory.json",
+    "sha256": "27449c7ca0f0c39e6928b5fc18cdd92198c7d6f5a42bab2a506cb7d700e94475"
+  },
+  "releaseGates": [
+    {
+      "id": "GATE-POST-PUBLISH-CONSUMER",
+      "phase": "post-publish",
+      "required": true,
+      "status": "passed",
+      "assessment": "Independent empty-cache Core-only and Tools/Core/Bridge NuGet.org graphs completed real GPU numeric roundtrips, dynamic outputs, named mixed Host/Device Add/Sub and Host Shape checks.",
+      "evidence": [
+        {
+          "path": "core-2/public-consumer.json",
+          "sha256": "620c6d0e626dad517d06bcbe00a944c5c3fbe915927453a0a5d168246c6c5c88"
+        },
+        {
+          "path": "tools-1/public-consumer.json",
+          "sha256": "8b1de8122ae0dc2e12e7f01a8ce51c176804cf31a7719e9a58f7596520b60cb2"
+        },
+        {
+          "path": "tools-1/numeric-numeric.json",
+          "sha256": "44c86d98134d85be893d9025c408d9841c445609c6a82c0089d60868ccb845b4"
+        },
+        {
+          "path": "tools-1/numeric-dynamic.json",
+          "sha256": "73670e767575d903b130fd6c3ad58f3740395240d8f3f0c025a4d412c8c3256c"
+        },
+        {
+          "path": "tools-1/numeric-mixed.json",
+          "sha256": "f79fd3e8c207f65053cab01465e13e083f62c08f97fadbf4db03d416af38282c"
+        },
+        {
+          "path": "tools-1/numeric-host-shapes.json",
+          "sha256": "2f97e021e30e31eb0474854acaccbe9c8bc5a01281b17e47101cdff61f460ed1"
+        }
+      ]
+    },
+    {
+      "id": "GATE-POST-PUBLISH-ALL-TASK-SMOKE",
+      "phase": "post-publish",
+      "required": true,
+      "status": "passed",
+      "assessment": "Public Tools consumer built/reloaded seven fresh official n-task E2E models in FP32-no-TF32 and explicit mixed FP16, validated 26 case/precision pairs against direct PyTorch and ONNX Runtime references, checked 78 Host/Device/padded-RGB image paths and 104 negative-contract cases.",
+      "evidence": [
+        {
+          "path": "tools-1/public-tools-summary.json",
+          "sha256": "d572dcf7a2e0d776315ac6b4f2554983d9d7f84a2949e48015738d1c4d7aa76e"
+        },
+        {
+          "path": "tools-1/seven-fp32.json",
+          "sha256": "4a71d3d904cca4eb5508ede2bdc56b96b4655796231e1f0bd91cc3ae754c3217"
+        },
+        {
+          "path": "tools-1/seven-fp16.json",
+          "sha256": "98cbd3acb7ed263981dc44788cf715893272b3bbefdb2006cae01313578b371b"
+        },
+        {
+          "path": "direct-pytorch-reference.json",
+          "sha256": "0f3beb1b6561815292ed59a49dc47b84b8d990927bb3d42e4b9c273342f335b2"
+        },
+        {
+          "path": "official-input-provenance.json",
+          "sha256": "e7eadc3327f10298f508c588cbb515cfbee6c672b6c12d6d8fa0860a24d45393"
+        }
+      ]
+    }
+  ],
+  "postReleaseWindowsGpuOnly": true,
+  "linuxPreReleaseMatrix": {
+    "path": "../../official-matrix-15/precision-matrix-summary.json",
+    "sha256": "56196e501c8440e211778c6fe755c9d43a7dbb88c9e2edec60cb1eb14ac94e1f"
+  },
+  "secondPhysicalGpuWaiver": {
+    "path": "../../completion-audit/second-device-user-waiver.json",
+    "sha256": "980e450eb7855e29165ccd65b785af3c9cfed67fdab90aa570a1d60477d48e5b"
+  },
+  "licenseReviewWaiver": {
+    "path": "../../tf32-audit-10/upstream-asset-owner-review.json",
+    "sha256": "49b1b7d4eb57032c5b05bf85bca6f5a947d0600f0e0540208efe08b69837f8e1"
+  },
+  "bareWindowsStartupQualified": false,
+  "explicitInstalledVendorDllDirectories": true,
+  "tf32Qualified": false,
+  "runtimeRunnerDoesNotSelfAuthorizeGatePromotion": true
+}

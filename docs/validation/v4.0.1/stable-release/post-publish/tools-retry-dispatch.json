@@ -1,0 +1,10 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T08:59:24.3347527+00:00",
+  "runId": 48734809534,
+  "requestedScope": "failed jobs only",
+  "sourceCommit": "84085a308b08e9810874411d7fce407c94679de8",
+  "priorPackageJobReused": true,
+  "trustedPublishingPolicy": "TensorRT-CSharp-API-Tools",
+  "longLivedApiKeyFallbackUsed": false
+}

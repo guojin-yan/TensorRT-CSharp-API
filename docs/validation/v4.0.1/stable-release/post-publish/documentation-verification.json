@@ -1,7 +1,7 @@
 {
   "schemaVersion": 1,
   "status": "passed",
-  "recordedAtUtc": "2026-12-11T08:22:36.3063475+00:00",
+  "recordedAtUtc": "2026-12-11T09:33:39.8122647+00:00",
   "localMarkdownFiles": [
     "docs/releases/README.md",
     "docs/releases/4.0.1.md",
@@ -12,8 +12,11 @@
   "qualityTestsPassed": 42,
   "qualityTestsFailed": 0,
   "qualityTestsSkipped": 0,
-  "qualityEvidence": "publication-docs-regression.trx",
-  "currentCoreBridgePublicMetadataVerified": 19,
+  "qualityEvidence": "publication-docs-final.trx",
+  "previousQualityEvidence": "publication-docs-regression.trx",
+  "currentPublicMetadataVerified": 20,
   "expectedTotalIncludingTools": 20,
-  "toolsPublic": false
+  "toolsPublic": true,
+  "postPublishGates": "post-publish-gates.json",
+  "powershellRecipesParsed": 8
 }

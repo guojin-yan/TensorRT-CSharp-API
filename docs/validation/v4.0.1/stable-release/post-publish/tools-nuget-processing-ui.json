@@ -1,0 +1,13 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:06:38.9334017+00:00",
+  "packageId": "JYPPX.TensorRT.CSharp.API.Tools",
+  "version": "4.0.1",
+  "status": "nuget-validation-and-indexing-pending",
+  "source": "authenticated NuGet package detail UI",
+  "url": "https://www.nuget.org/packages/JYPPX.TensorRT.CSharp.API.Tools/4.0.1",
+  "message": "This package has not been published yet. It will appear in search results and will be available for install/restore after both validation and indexing are complete. Package validation and indexing may take up to an hour.",
+  "packageReadmeAvailable": false,
+  "packageUploaded": true,
+  "testFailure": false
+}

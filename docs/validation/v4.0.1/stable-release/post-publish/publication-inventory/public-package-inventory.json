@@ -1,9 +1,9 @@
 {
   "schemaVersion": 1,
-  "recordedAtUtc": "2026-12-11T08:11:29.6461277+00:00",
+  "recordedAtUtc": "2026-12-11T09:12:59.3624023+00:00",
   "version": "4.0.1",
   "sourceCommit": "84085a308b08e9810874411d7fce407c94679de8",
-  "status": "core-and-bridges-public-tools-pending",
+  "status": "all-packages-public",
   "release": {
     "id": 477840422,
     "url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/tag/v4.0.1",
@@ -138,7 +138,7 @@
     "type": "commit",
     "commit": "84085a308b08e9810874411d7fce407c94679de8"
   },
-  "publicPackageCount": 19,
+  "publicPackageCount": 20,
   "expectedPackageCount": 20,
   "packages": [
     {
@@ -316,9 +316,10 @@
       "id": "JYPPX.TensorRT.CSharp.API.Tools",
       "version": "4.0.1",
       "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.tools/4.0.1/jyppx.tensorrt.csharp.api.tools.nuspec",
-      "statusCode": 404,
-      "status": "unavailable",
-      "repositoryCommit": null
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "8ae129935bf64f68f9cebdff49b2f3fbab077f5b52f180160c45b1f32cf10bb7"
     }
   ],
   "packagePayloadsDownloaded": false,

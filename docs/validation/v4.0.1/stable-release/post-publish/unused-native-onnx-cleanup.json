@@ -1,0 +1,58 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:01:53.3322308+00:00",
+  "status": "moved-unused-intermediate-exports-to-user-delete-bundle",
+  "reason": "Public Tools smoke reads seven *.e2e.onnx only; upstream native ONNX export intermediates are no longer consumed.",
+  "moves": [
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\onnx\\classify.native.onnx",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\post-publish-unused-native-onnx-20261211\\classify.native.onnx",
+      "bytes": 11261417,
+      "sha256": "c16ddb0fa2af2ea7f591e717095634af5c0ad667e82191b7fc2a734cae88c249",
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\onnx\\depth.native.onnx",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\post-publish-unused-native-onnx-20261211\\depth.native.onnx",
+      "bytes": 20740767,
+      "sha256": "b96f2985850cdd7ddbdeaa7b5d5a041cadc93fa64dac985e5520939f8654d025",
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\onnx\\detect.native.onnx",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\post-publish-unused-native-onnx-20261211\\detect.native.onnx",
+      "bytes": 9903054,
+      "sha256": "48595d89e23cb4d5463c3bdbeae52151f3812111dd5639018e299425fc08bebb",
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\onnx\\obb.native.onnx",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\post-publish-unused-native-onnx-20261211\\obb.native.onnx",
+      "bytes": 10163458,
+      "sha256": "8c1517e5332d79ebebb6c60ba15a78ad129bbbdf421dedc230785130aeda4e72",
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\onnx\\pose.native.onnx",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\post-publish-unused-native-onnx-20261211\\pose.native.onnx",
+      "bytes": 12085100,
+      "sha256": "16389cb06c45967778b7f3386c12ec9471a6bfd7c3360adea40701b2e1ece30d",
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\onnx\\segment.native.onnx",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\post-publish-unused-native-onnx-20261211\\segment.native.onnx",
+      "bytes": 11173638,
+      "sha256": "a1e7a4400e1c7a4aeaa5e00b047c040ddc38c5ae91c4d058c316828866697d0d",
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official\\onnx\\semantic.native.onnx",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\post-publish-unused-native-onnx-20261211\\semantic.native.onnx",
+      "bytes": 6263259,
+      "sha256": "bb43a842dd124686d1574577df903691f8c5a5b1f3c2a20d6de7e86fda1c32ee",
+      "originalAbsent": true
+    }
+  ],
+  "automaticDeletionAttempted": false
+}

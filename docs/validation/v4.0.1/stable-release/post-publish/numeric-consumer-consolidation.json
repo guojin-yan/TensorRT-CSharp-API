@@ -1,0 +1,27 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:17:36.5667292+00:00",
+  "status": "completed-numeric-consumer-moved-to-user-deletion-bundle",
+  "taskOwnerVerified": true,
+  "absoluteBoundariesChecked": true,
+  "numericGpuChecks": "passed",
+  "sevenTaskRuntimeFilesRetained": true,
+  "evidenceRetained": "tools-1/public-consumer.json",
+  "moves": [
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\public-tools-1\\numeric",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\public-tools-numeric-used-20261211\\numeric",
+      "files": 44,
+      "bytes": 6405594,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\public-tools-1\\packages-numeric",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\public-tools-numeric-used-20261211\\packages-numeric",
+      "files": 114,
+      "bytes": 114745545,
+      "originalAbsent": true
+    }
+  ],
+  "recursiveDeleteAttempted": false
+}

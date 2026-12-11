@@ -4,7 +4,7 @@
 
 | 版本 | 日期 | 类型 | 说明 |
 | --- | --- | --- | --- |
-| [4.0.1](4.0.1.md) | 2026-12-11 | 已发布，Tools 待完成 | Core、18 个 Bridge 包及 GitHub Release 已公开；Core 公开包 GPU 消费通过。Tools 等待 NuGet 发布身份配置及发布后验证。 |
+| [4.0.1](4.0.1.md) | 2026-12-11 | Stable | Core、18 个 Bridge、可选 Tools 共 20 个 NuGet 包及 GitHub Release 已公开；独立 Core/Tools 数值消费与 FP32、mixed-FP16 七任务发布后 GPU 门禁均通过。 |
 | [开发中](unreleased.md) | - | Unreleased | 已发布首版后的案例、应用、NuGet 消费与技术文档改进；尚未发布新包或 Release。 |
 | [4.0.0.1](4.0.0.1.md) | 2026-09-10 | Maintenance | 仅更新 C# 核心托管包的兼容性修订版；Bridge 包继续使用 4.0.0。 |
 | [4.0.0](4.0.0.md) | 2026-08-10 | Stable | 首个 4.0 正式稳定版，发布 1 个托管包、18 个项目自有 Bridge 包、源码归档与 API 文档。 |

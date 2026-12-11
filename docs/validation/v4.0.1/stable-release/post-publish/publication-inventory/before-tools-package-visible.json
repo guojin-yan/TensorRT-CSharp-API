@@ -1,0 +1,327 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T08:11:29.6461277+00:00",
+  "version": "4.0.1",
+  "sourceCommit": "84085a308b08e9810874411d7fce407c94679de8",
+  "status": "core-and-bridges-public-tools-pending",
+  "release": {
+    "id": 477840422,
+    "url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/tag/v4.0.1",
+    "draft": false,
+    "prerelease": false,
+    "publishedAtUtc": "2026-12-11T07:59:06Z",
+    "assets": [
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.4.0.1.nupkg",
+        "size": 15940493,
+        "digest": "sha256:b40601b84ae221207793750ad846d222e39f0eef3d611ed906ca05efe7474b10",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu20.04.trt10.11.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg",
+        "size": 647340,
+        "digest": "sha256:ae5db53936778190a74dc18b1cc7a99aa2fb68c69c13f7706c0df46a05a271d2",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu20.04.trt10.11.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu20.04.trt8.6.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg",
+        "size": 604676,
+        "digest": "sha256:f8a5e7ea3e219748b71c77e158700d3814c588c72fe61a98a9679fe2b7f66346",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu20.04.trt8.6.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu20.04.trt8.6.cuda12.1.cudnn8.9.Bridge.4.0.1.nupkg",
+        "size": 604724,
+        "digest": "sha256:d7f64a8d4d70efcee702aab0e2a38b81a219adb909b0b2fe1c38bd374932c4b1",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu20.04.trt8.6.cuda12.1.cudnn8.9.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt10.11.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg",
+        "size": 653411,
+        "digest": "sha256:a546c7d56aeccbcacc8ad349edbc9b300b201d7b3f07dfff4dc26766d7cad8e7",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt10.11.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg",
+        "size": 659566,
+        "digest": "sha256:8d96df308ef1de1bbe6e33cdc29439ea479ca7dbc3b9309dbf95055deac7aedc",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt11.0.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg",
+        "size": 528119,
+        "digest": "sha256:192f7a1e39e2e22f75c948b689293a873dcf5d044894fa9fe466e93e3ce1f070",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt11.0.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt11.0.cuda13.2.cudnn9.22.Bridge.4.0.1.nupkg",
+        "size": 530609,
+        "digest": "sha256:d6b52d6e0dc5c02d5bcf1731e1c6876b6c6b529ed45081c633ba968c89863eff",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt11.0.cuda13.2.cudnn9.22.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt8.6.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg",
+        "size": 611288,
+        "digest": "sha256:ba3e297fcdb010cd63167de999ee22c6fbc4b99b025b18a56ee628f594d0069e",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt8.6.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt8.6.cuda12.1.cudnn8.9.Bridge.4.0.1.nupkg",
+        "size": 611412,
+        "digest": "sha256:d016c2e9a41d2625f6685413798e56b8b0c3a1ea0ea2ce41289223e27cf1a07b",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt8.6.cuda12.1.cudnn8.9.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg",
+        "size": 658796,
+        "digest": "sha256:f8cefe7d47abaa800d017a597f91365b05c04dbac2e226692eccbd946d1f59ae",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt11.0.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg",
+        "size": 530211,
+        "digest": "sha256:12495f137dc9953a15e4147194baa202a15c2786e7b8e42d2b32e1adb0eee6a2",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt11.0.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt11.0.cuda13.2.cudnn9.22.Bridge.4.0.1.nupkg",
+        "size": 533157,
+        "digest": "sha256:dfec1e1bbf683af6a9702484872414f97bcec59c84fd6f6bf733b6f2275840a7",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt11.0.cuda13.2.cudnn9.22.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg",
+        "size": 482669,
+        "digest": "sha256:559390f3575c6873a897c6e8fac8334385451f78cdd526a81a9b8fbb5e742a7e",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg",
+        "size": 489267,
+        "digest": "sha256:af5b2f90404ed207eed0bae0dd1fa1a29dcb2fb6f803eaefddadf210051aa3a9",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt11.0.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg",
+        "size": 402717,
+        "digest": "sha256:3f8d66a4cd0230ec19ce94b90c8c8f66fdeedd10b5aac301f0388920c98fce8b",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt11.0.cuda12.9.cudnn9.22.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt11.0.cuda13.2.cudnn9.22.Bridge.4.0.1.nupkg",
+        "size": 410403,
+        "digest": "sha256:29205cd3c49b5c3b1416d891642ce72afef8ade43641af1ce1644da5af00fe3e",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt11.0.cuda13.2.cudnn9.22.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt8.6.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg",
+        "size": 451088,
+        "digest": "sha256:7c722cfcacf61a8da337fe909f888d96118f6339323d6da130d4d6b9eecedbb6",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt8.6.cuda11.8.cudnn8.9.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt8.6.cuda12.1.cudnn8.9.Bridge.4.0.1.nupkg",
+        "size": 451415,
+        "digest": "sha256:fe4ac09527600ad172c1a3fb398991d612fbafe8ca40abadcd6947cc57108b51",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt8.6.cuda12.1.cudnn8.9.Bridge.4.0.1.nupkg"
+      },
+      {
+        "name": "TensorRtSharp4.0-source-4.0.1.zip",
+        "size": 29221496,
+        "digest": "sha256:d91172976d3a4d45183c9e93cc9121017674cc2a0207e0b5426011fb9f206c44",
+        "browser_download_url": "https://github.com/guojin-yan/TensorRT-CSharp-API/releases/download/v4.0.1/TensorRtSharp4.0-source-4.0.1.zip"
+      }
+    ]
+  },
+  "tag": {
+    "name": "v4.0.1",
+    "type": "commit",
+    "commit": "84085a308b08e9810874411d7fce407c94679de8"
+  },
+  "publicPackageCount": 19,
+  "expectedPackageCount": 20,
+  "packages": [
+    {
+      "id": "JYPPX.TensorRT.CSharp.API",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api/4.0.1/jyppx.tensorrt.csharp.api.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "65a1b4d3f181a54c478bdf68e519a220c44bdf3528f6cc7f48981723539fb861"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu20.04.trt10.11.cuda11.8.cudnn8.9.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu20.04.trt10.11.cuda11.8.cudnn8.9.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu20.04.trt10.11.cuda11.8.cudnn8.9.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "6c1f312109c4ae867ad9e3c27e004f8b685d51eb59ab201ba4282913da9c3920"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu20.04.trt8.6.cuda11.8.cudnn8.9.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu20.04.trt8.6.cuda11.8.cudnn8.9.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu20.04.trt8.6.cuda11.8.cudnn8.9.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "011976fae1229d6c9e029c9fdd7fe6d9eff27602db1c76821ef68bcc732e2899"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu20.04.trt8.6.cuda12.1.cudnn8.9.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu20.04.trt8.6.cuda12.1.cudnn8.9.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu20.04.trt8.6.cuda12.1.cudnn8.9.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "ca3762e95db832f695c100db8f4afa616a9df45f13a69a32f16394332cdfac16"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt10.11.cuda11.8.cudnn8.9.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu22.04.trt10.11.cuda11.8.cudnn8.9.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu22.04.trt10.11.cuda11.8.cudnn8.9.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "ee1dafbe2148333e443fd06933611e35e6817d2827f997e5d9d0af5249858826"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt10.11.cuda12.9.cudnn9.22.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu22.04.trt10.11.cuda12.9.cudnn9.22.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu22.04.trt10.11.cuda12.9.cudnn9.22.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "1f9baac7c42d42c5924a85ef1796810ccacb7ba6754f058318c41e3ce74783bd"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt11.0.cuda12.9.cudnn9.22.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu22.04.trt11.0.cuda12.9.cudnn9.22.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu22.04.trt11.0.cuda12.9.cudnn9.22.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "15a9cf6f5f82cc2222858376ed7322693e11d89ec51f5c0b42f23def7d2aec88"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt11.0.cuda13.2.cudnn9.22.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu22.04.trt11.0.cuda13.2.cudnn9.22.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu22.04.trt11.0.cuda13.2.cudnn9.22.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "38996f254f2382bec985373480126c4be1334ba3df8a9a9595c824ba8f78e88a"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt8.6.cuda11.8.cudnn8.9.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu22.04.trt8.6.cuda11.8.cudnn8.9.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu22.04.trt8.6.cuda11.8.cudnn8.9.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "8c094d3a010d01ab3a78cd0b8521b17eb341a3163a8698892f30446b91764164"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu22.04.trt8.6.cuda12.1.cudnn8.9.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu22.04.trt8.6.cuda12.1.cudnn8.9.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu22.04.trt8.6.cuda12.1.cudnn8.9.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "35b0fcccb720c52c03f8bc600f36e9719902f1868cee4a1c93550ebe94ff162a"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu24.04.trt10.11.cuda12.9.cudnn9.22.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "98cbe2f3bfc1755da9fb6331cda3e2f18a544432eb433942289f3451ca4a6ec9"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt11.0.cuda12.9.cudnn9.22.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu24.04.trt11.0.cuda12.9.cudnn9.22.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu24.04.trt11.0.cuda12.9.cudnn9.22.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "606c506f7ce3da9da501f0c23b8adb2bd3998a0816437b4edc2453d1acd53e0b"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.linux-x64.ubuntu24.04.trt11.0.cuda13.2.cudnn9.22.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu24.04.trt11.0.cuda13.2.cudnn9.22.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.linux-x64.ubuntu24.04.trt11.0.cuda13.2.cudnn9.22.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "ba4a43ab4c028dc73b106ee053496e6b3833eff3b3995bb9dad57e75dba5e6f4"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda11.8.cudnn8.9.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.win-x64.trt10.11.cuda11.8.cudnn8.9.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.win-x64.trt10.11.cuda11.8.cudnn8.9.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "222638a13edd0b5eec4fa20762fd92e9c1c4d18cb0df9d1995032f7b6b206b36"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "d13c4c17ce6f2ed09efcae86b39402c5d8158fcfffdfb7916f024ede0844ab57"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt11.0.cuda12.9.cudnn9.22.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.win-x64.trt11.0.cuda12.9.cudnn9.22.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.win-x64.trt11.0.cuda12.9.cudnn9.22.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "8e3c530094de734343af66296eb23343576a137d1052a510b21e8dd9ff258278"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt11.0.cuda13.2.cudnn9.22.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.win-x64.trt11.0.cuda13.2.cudnn9.22.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.win-x64.trt11.0.cuda13.2.cudnn9.22.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "b2354a008b50d12946eb6aff34c36156c43da46a2c22687f87e30ff64d41508b"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt8.6.cuda11.8.cudnn8.9.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.win-x64.trt8.6.cuda11.8.cudnn8.9.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.win-x64.trt8.6.cuda11.8.cudnn8.9.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "8c2638dc14f6eb4edad20fa8518a432c8c21a9a8497a050ea4de7baf3df14e8b"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt8.6.cuda12.1.cudnn8.9.Bridge",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.runtime.win-x64.trt8.6.cuda12.1.cudnn8.9.bridge/4.0.1/jyppx.tensorrt.csharp.api.runtime.win-x64.trt8.6.cuda12.1.cudnn8.9.bridge.nuspec",
+      "statusCode": 200,
+      "status": "published",
+      "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+      "savedMetadataSha256": "3b4ca1dd0c8eca4047d1dcc1e8d76a832a1787d613af4db0d5c3181ed55409d3"
+    },
+    {
+      "id": "JYPPX.TensorRT.CSharp.API.Tools",
+      "version": "4.0.1",
+      "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.tools/4.0.1/jyppx.tensorrt.csharp.api.tools.nuspec",
+      "statusCode": 404,
+      "status": "unavailable",
+      "repositoryCommit": null
+    }
+  ],
+  "packagePayloadsDownloaded": false,
+  "releaseAssetDigestsSource": "GitHub API metadata; not a fresh binary download",
+  "runtimeEvidence": "../core-2/public-consumer.json"
+}

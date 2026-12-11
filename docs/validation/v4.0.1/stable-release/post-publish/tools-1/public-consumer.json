@@ -1,0 +1,549 @@
+{
+  "schemaVersion": 1,
+  "version": "4.0.1",
+  "status": "passed",
+  "graph": "tools",
+  "sourceCommit": "84085a308b08e9810874411d7fce407c94679de8",
+  "officialPackageSource": "https://api.nuget.org/v3/index.json",
+  "bareStartupQualified": false,
+  "explicitInstalledVendorDllDirectories": true,
+  "productNativeOverride": false,
+  "projectReferences": false,
+  "records": [
+    {
+      "lane": "numeric",
+      "status": "passed",
+      "startedWithEmptyCache": true,
+      "libraries": [
+        "JYPPX.TensorRT.CSharp.API/4.0.1",
+        "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1",
+        "JYPPX.TensorRT.CSharp.API.Tools/4.0.1"
+      ],
+      "sources": [
+        "https://api.nuget.org/v3/index.json"
+      ],
+      "packages": [
+        {
+          "id": "JYPPX.TensorRT.CSharp.API",
+          "version": "4.0.1",
+          "source": "https://api.nuget.org/v3/index.json",
+          "sha256": "ec4c159adcc209eeb897e0d645c2b4ac48598a4ad5b2fb675c96aa1386d0fb94",
+          "sizeBytes": 15953581,
+          "contentHash": "HcpiL4hjpjPfa22LZOF3Io+RctTA4bPccUZITUeLC3Wlk0GhekZsHHaJrugy57Yl0WecKgVIQbB1MM8yezdUlw==",
+          "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+          "packageBinaries": [
+            {
+              "path": "lib\\net10.0\\JYPPX.CudaSharp.dll",
+              "sha256": "2c9416957e5f5a143e7a4a758dd8bf14d4be024324a790f6966fbe7c31a7c3fc"
+            },
+            {
+              "path": "lib\\net10.0\\JYPPX.Shared.dll",
+              "sha256": "5ad2eaa866857f83515d8a6f66d5cb2ad6af1a81907b963193c5f5e7c9d12548"
+            },
+            {
+              "path": "lib\\net10.0\\JYPPX.TensorRtSharp.dll",
+              "sha256": "8acf6ae19a167fdfed9526f6e594a8ca524badaf39820ec2409b0d03e1dd06d8"
+            },
+            {
+              "path": "lib\\net46\\JYPPX.CudaSharp.dll",
+              "sha256": "f7e6082f93421bf3e629eba0e64c8a91143a4bd1bf0862a4fa6fe95f137ac0aa"
+            },
+            {
+              "path": "lib\\net46\\JYPPX.Shared.dll",
+              "sha256": "03f6184adedbbb5e46a698f2395a73755f580f72bcd106521a40f40d3b1d47bf"
+            },
+            {
+              "path": "lib\\net46\\JYPPX.TensorRtSharp.dll",
+              "sha256": "f55fde53b670d10392856bcbaf2d320d91b865006519163ee21347453255ff10"
+            },
+            {
+              "path": "lib\\net461\\JYPPX.CudaSharp.dll",
+              "sha256": "1f6062ca518e939a461d2df91e13b0a12866f025efeb0c68769c78fb2643f87c"
+            },
+            {
+              "path": "lib\\net461\\JYPPX.Shared.dll",
+              "sha256": "e2a0ba15319c60449057b9563162559f6b4e75f5972fce72e200c72f6f5dd9ed"
+            },
+            {
+              "path": "lib\\net461\\JYPPX.TensorRtSharp.dll",
+              "sha256": "efa1899fa474ae4042a45e6b155392b47141fd62b759ebd74d6c0f204b97b973"
+            },
+            {
+              "path": "lib\\net462\\JYPPX.CudaSharp.dll",
+              "sha256": "570919ef1e6ec265693a0e78b9afbbfb482bb02a11baf0568fd2dab986ef462c"
+            },
+            {
+              "path": "lib\\net462\\JYPPX.Shared.dll",
+              "sha256": "149ecb8451f3d2db5a4c4dcac51a92878bd1ca3f1c03c119da69adf417a70b9d"
+            },
+            {
+              "path": "lib\\net462\\JYPPX.TensorRtSharp.dll",
+              "sha256": "1c1604510a8b13ecbe26f7a0b90f0904e7b7af1e4f8fce13d74489c3f9c220d9"
+            },
+            {
+              "path": "lib\\net47\\JYPPX.CudaSharp.dll",
+              "sha256": "8ae485b178c1b77e1f95775cd67eec201f1bcceff5b74f85d083c85d8ae5a5e4"
+            },
+            {
+              "path": "lib\\net47\\JYPPX.Shared.dll",
+              "sha256": "8aa61bbd85ae0119fba1e8e0a9006cc860c2fa4e33134572791bbe6c79598bd9"
+            },
+            {
+              "path": "lib\\net47\\JYPPX.TensorRtSharp.dll",
+              "sha256": "0c22854cf4ad3d9da0cfebaba17b8b08ce5c0c6ef1104b146efb58dc26a71d0b"
+            },
+            {
+              "path": "lib\\net471\\JYPPX.CudaSharp.dll",
+              "sha256": "19c99adedd0b5437682322de940c845aadf1c9b9ee20c819514a8c75ace2b434"
+            },
+            {
+              "path": "lib\\net471\\JYPPX.Shared.dll",
+              "sha256": "6d613f829d0faf658ebb1e61c1cd87b39279f0b48998b8aee93bcbd1f8c52b51"
+            },
+            {
+              "path": "lib\\net471\\JYPPX.TensorRtSharp.dll",
+              "sha256": "e8bf0cb8de163041bfb212c5f484a26026b7b0a9b2d1e526dbeeccfb3703155d"
+            },
+            {
+              "path": "lib\\net472\\JYPPX.CudaSharp.dll",
+              "sha256": "b3307c5e59fbe6ad86bd27c6a070c9fd3386e48eddca3e34b659b0bee9fbf189"
+            },
+            {
+              "path": "lib\\net472\\JYPPX.Shared.dll",
+              "sha256": "9fe1e7711ea5f2761ad8e94a14b7feb5d65cdf7b04e865fb11492970d0862554"
+            },
+            {
+              "path": "lib\\net472\\JYPPX.TensorRtSharp.dll",
+              "sha256": "3abb00d842fdc34cc187e29aa4ac1119cb815f44ed417d7019fb7545358cff6f"
+            },
+            {
+              "path": "lib\\net48\\JYPPX.CudaSharp.dll",
+              "sha256": "982e08433278c0e6feb52841de90a2ce9643404d70f333aa399f67542ec381fd"
+            },
+            {
+              "path": "lib\\net48\\JYPPX.Shared.dll",
+              "sha256": "db9bcb9c5342d2b3d6ba383a5d9e62be09fe9ce91804c0d845d141e4735f4d08"
+            },
+            {
+              "path": "lib\\net48\\JYPPX.TensorRtSharp.dll",
+              "sha256": "44db008cfd91ad18c65a77a54c2c3f02e4aa6e4f94a66ab303cc7f9a91b03e66"
+            },
+            {
+              "path": "lib\\net481\\JYPPX.CudaSharp.dll",
+              "sha256": "3b9d7aa85fee8616c3f01a59d12e68025eaa51244088b0663c38c56b8c42d070"
+            },
+            {
+              "path": "lib\\net481\\JYPPX.Shared.dll",
+              "sha256": "75373759c3e276fc6390391739ab3a2953d371188f8e908c28b11868cd7d957c"
+            },
+            {
+              "path": "lib\\net481\\JYPPX.TensorRtSharp.dll",
+              "sha256": "12996314fa619d45516534f3748e28746f8055e3ffde18bd6ff9e5c8cf3c2cf6"
+            },
+            {
+              "path": "lib\\net5.0\\JYPPX.CudaSharp.dll",
+              "sha256": "85e820c48b6c8db6452644a6d02bdfe5981259a7dade609324d84dacc687b6e9"
+            },
+            {
+              "path": "lib\\net5.0\\JYPPX.Shared.dll",
+              "sha256": "a62652dc54f07fcb5b4bd46a881e03f6f80527669d53295defbc6529583498a0"
+            },
+            {
+              "path": "lib\\net5.0\\JYPPX.TensorRtSharp.dll",
+              "sha256": "99abe3308d0e8ac9530563c790c0b0f1b7096b69155ad5d503b8c7ba993e680f"
+            },
+            {
+              "path": "lib\\net6.0\\JYPPX.CudaSharp.dll",
+              "sha256": "560c79fea39e8b960a4fa02b2c3576466cbea795662799aa7ffb4cdf42eb54f7"
+            },
+            {
+              "path": "lib\\net6.0\\JYPPX.Shared.dll",
+              "sha256": "ba41ab355d3738b8d703cabd8eb2c65119d496b5c6117d30bc593bebbdb42e59"
+            },
+            {
+              "path": "lib\\net6.0\\JYPPX.TensorRtSharp.dll",
+              "sha256": "9535adb424dd74eb0af13815ec5f47d057b82dc57b27783dbeab86dbf9dc9d47"
+            },
+            {
+              "path": "lib\\net7.0\\JYPPX.CudaSharp.dll",
+              "sha256": "7b5026bacd6b70531e60b1c0a095304045af460adfe1faa8dfe82e9df70f23fd"
+            },
+            {
+              "path": "lib\\net7.0\\JYPPX.Shared.dll",
+              "sha256": "ecda5158650d1ada66cfe0fa0c4a1810e94d8d769a2bca2e6ffa6a2f221674f3"
+            },
+            {
+              "path": "lib\\net7.0\\JYPPX.TensorRtSharp.dll",
+              "sha256": "e8b7cdab956f1c127b7ecb7fcda033ffae97631cfe831a516f4789963702b8ad"
+            },
+            {
+              "path": "lib\\net8.0\\JYPPX.CudaSharp.dll",
+              "sha256": "4acd5230b3eae7efa94e4ae05d69c2dab96beab5fe7d4508d68e3dd734787a62"
+            },
+            {
+              "path": "lib\\net8.0\\JYPPX.Shared.dll",
+              "sha256": "0faac4942f4aa4bc7bdbb2f6ee58eda55dc6e36a96de3fd1615be5b0084407a8"
+            },
+            {
+              "path": "lib\\net8.0\\JYPPX.TensorRtSharp.dll",
+              "sha256": "969bf1bbe9addabec5da3d6aa300a74319fb1dd20f0bd5ad92f4b9d217cd0493"
+            },
+            {
+              "path": "lib\\net9.0\\JYPPX.CudaSharp.dll",
+              "sha256": "4f4c8faaec98185695dab78ec757d9b43fb65a9a62c3b64c3ffbe9f0d067a6e8"
+            },
+            {
+              "path": "lib\\net9.0\\JYPPX.Shared.dll",
+              "sha256": "7cbdbdadb94edd9d8d8c25749374ef8ff2305e5bfe62faedb10c8cddcc105865"
+            },
+            {
+              "path": "lib\\net9.0\\JYPPX.TensorRtSharp.dll",
+              "sha256": "19569592aba47218d678cbd76c30f7d00376baa40f26dd80455d71b35e8c57c3"
+            },
+            {
+              "path": "lib\\netcoreapp3.1\\JYPPX.CudaSharp.dll",
+              "sha256": "16dcb6e1f671efbbc1c45409094780ea012826fef9826fbd7e3404d9d41e08fa"
+            },
+            {
+              "path": "lib\\netcoreapp3.1\\JYPPX.Shared.dll",
+              "sha256": "cb26334caecdbcc472ac2fd324f3a5594901489536cbd2a33bc11bba869ae454"
+            },
+            {
+              "path": "lib\\netcoreapp3.1\\JYPPX.TensorRtSharp.dll",
+              "sha256": "1733480272dcdd2dc1774af83d54e3cc0490da672dbb02fe9a3bd0d10b647e90"
+            }
+          ]
+        },
+        {
+          "id": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge",
+          "version": "4.0.1",
+          "source": "https://api.nuget.org/v3/index.json",
+          "sha256": "658e74b40d47065de96fd52c37f8193dce8e67d8668fce0b7f7e762094d04ae8",
+          "sizeBytes": 502354,
+          "contentHash": "BElxyR3rmCwJrZjagmYaEsLsheGpyS5lQriec5IQWVylg9sp9d6YyfncGBTeprWXXhzlBbYqMto13nPFIKrT/w==",
+          "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+          "packageBinaries": [
+            {
+              "path": "runtimes\\win-x64\\native\\jyppxtrtbridge.dll",
+              "sha256": "deea9ada8eeb4472cdb71a10ac2abccb3780f7b16069ee9291c5b4082774d9a1"
+            }
+          ]
+        },
+        {
+          "id": "JYPPX.TensorRT.CSharp.API.Tools",
+          "version": "4.0.1",
+          "source": "https://api.nuget.org/v3/index.json",
+          "sha256": "fe03cbe6084511ad64f9a8f6cd80b96af38805053a2955937b3524b7915fc8d3",
+          "sizeBytes": 294784,
+          "contentHash": "jvzqDNY0ctzpt27B+9m4LHMAOIPT7JyJeSlGAM3M4U6KGs2CsP5wkA+j/B0hwfGcqK6iOKHtxKIeZxGjfrcfOw==",
+          "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+          "packageBinaries": [
+            {
+              "path": "lib\\net8.0\\JYPPX.TensorRtSharp.Tools.dll",
+              "sha256": "d75d515edc492e725c605568f959d08619e971a461b5f6d2a783163d765c907d"
+            }
+          ]
+        }
+      ],
+      "runtimeReports": [
+        "numeric-numeric.json",
+        "numeric-dynamic.json",
+        "numeric-mixed.json",
+        "numeric-host-shapes.json"
+      ],
+      "binaries": [
+        {
+          "path": "bin\\Release\\net8.0\\JYPPX.CudaSharp.dll",
+          "sha256": "4acd5230b3eae7efa94e4ae05d69c2dab96beab5fe7d4508d68e3dd734787a62"
+        },
+        {
+          "path": "bin\\Release\\net8.0\\JYPPX.Shared.dll",
+          "sha256": "0faac4942f4aa4bc7bdbb2f6ee58eda55dc6e36a96de3fd1615be5b0084407a8"
+        },
+        {
+          "path": "bin\\Release\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "sha256": "969bf1bbe9addabec5da3d6aa300a74319fb1dd20f0bd5ad92f4b9d217cd0493"
+        },
+        {
+          "path": "bin\\Release\\net8.0\\JYPPX.TensorRtSharp.Tools.dll",
+          "sha256": "d75d515edc492e725c605568f959d08619e971a461b5f6d2a783163d765c907d"
+        },
+        {
+          "path": "bin\\Release\\net8.0\\Public.PackageConsumer.dll",
+          "sha256": "68b6e4c9f29136e1e22ccab483c373427d5f20ff256b83cd81f890f4fce3bcac"
+        },
+        {
+          "path": "bin\\Release\\net8.0\\runtimes\\win-x64\\native\\jyppxtrtbridge.dll",
+          "sha256": "deea9ada8eeb4472cdb71a10ac2abccb3780f7b16069ee9291c5b4082774d9a1"
+        }
+      ]
+    },
+    {
+      "lane": "seven",
+      "status": "passed",
+      "startedWithEmptyCache": true,
+      "libraries": [
+        "JYPPX.TensorRT.CSharp.API/4.0.1",
+        "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1",
+        "JYPPX.TensorRT.CSharp.API.Tools/4.0.1"
+      ],
+      "sources": [
+        "https://api.nuget.org/v3/index.json"
+      ],
+      "packages": [
+        {
+          "id": "JYPPX.TensorRT.CSharp.API",
+          "version": "4.0.1",
+          "source": "https://api.nuget.org/v3/index.json",
+          "sha256": "ec4c159adcc209eeb897e0d645c2b4ac48598a4ad5b2fb675c96aa1386d0fb94",
+          "sizeBytes": 15953581,
+          "contentHash": "HcpiL4hjpjPfa22LZOF3Io+RctTA4bPccUZITUeLC3Wlk0GhekZsHHaJrugy57Yl0WecKgVIQbB1MM8yezdUlw==",
+          "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+          "packageBinaries": [
+            {
+              "path": "lib\\net10.0\\JYPPX.CudaSharp.dll",
+              "sha256": "2c9416957e5f5a143e7a4a758dd8bf14d4be024324a790f6966fbe7c31a7c3fc"
+            },
+            {
+              "path": "lib\\net10.0\\JYPPX.Shared.dll",
+              "sha256": "5ad2eaa866857f83515d8a6f66d5cb2ad6af1a81907b963193c5f5e7c9d12548"
+            },
+            {
+              "path": "lib\\net10.0\\JYPPX.TensorRtSharp.dll",
+              "sha256": "8acf6ae19a167fdfed9526f6e594a8ca524badaf39820ec2409b0d03e1dd06d8"
+            },
+            {
+              "path": "lib\\net46\\JYPPX.CudaSharp.dll",
+              "sha256": "f7e6082f93421bf3e629eba0e64c8a91143a4bd1bf0862a4fa6fe95f137ac0aa"
+            },
+            {
+              "path": "lib\\net46\\JYPPX.Shared.dll",
+              "sha256": "03f6184adedbbb5e46a698f2395a73755f580f72bcd106521a40f40d3b1d47bf"
+            },
+            {
+              "path": "lib\\net46\\JYPPX.TensorRtSharp.dll",
+              "sha256": "f55fde53b670d10392856bcbaf2d320d91b865006519163ee21347453255ff10"
+            },
+            {
+              "path": "lib\\net461\\JYPPX.CudaSharp.dll",
+              "sha256": "1f6062ca518e939a461d2df91e13b0a12866f025efeb0c68769c78fb2643f87c"
+            },
+            {
+              "path": "lib\\net461\\JYPPX.Shared.dll",
+              "sha256": "e2a0ba15319c60449057b9563162559f6b4e75f5972fce72e200c72f6f5dd9ed"
+            },
+            {
+              "path": "lib\\net461\\JYPPX.TensorRtSharp.dll",
+              "sha256": "efa1899fa474ae4042a45e6b155392b47141fd62b759ebd74d6c0f204b97b973"
+            },
+            {
+              "path": "lib\\net462\\JYPPX.CudaSharp.dll",
+              "sha256": "570919ef1e6ec265693a0e78b9afbbfb482bb02a11baf0568fd2dab986ef462c"
+            },
+            {
+              "path": "lib\\net462\\JYPPX.Shared.dll",
+              "sha256": "149ecb8451f3d2db5a4c4dcac51a92878bd1ca3f1c03c119da69adf417a70b9d"
+            },
+            {
+              "path": "lib\\net462\\JYPPX.TensorRtSharp.dll",
+              "sha256": "1c1604510a8b13ecbe26f7a0b90f0904e7b7af1e4f8fce13d74489c3f9c220d9"
+            },
+            {
+              "path": "lib\\net47\\JYPPX.CudaSharp.dll",
+              "sha256": "8ae485b178c1b77e1f95775cd67eec201f1bcceff5b74f85d083c85d8ae5a5e4"
+            },
+            {
+              "path": "lib\\net47\\JYPPX.Shared.dll",
+              "sha256": "8aa61bbd85ae0119fba1e8e0a9006cc860c2fa4e33134572791bbe6c79598bd9"
+            },
+            {
+              "path": "lib\\net47\\JYPPX.TensorRtSharp.dll",
+              "sha256": "0c22854cf4ad3d9da0cfebaba17b8b08ce5c0c6ef1104b146efb58dc26a71d0b"
+            },
+            {
+              "path": "lib\\net471\\JYPPX.CudaSharp.dll",
+              "sha256": "19c99adedd0b5437682322de940c845aadf1c9b9ee20c819514a8c75ace2b434"
+            },
+            {
+              "path": "lib\\net471\\JYPPX.Shared.dll",
+              "sha256": "6d613f829d0faf658ebb1e61c1cd87b39279f0b48998b8aee93bcbd1f8c52b51"
+            },
+            {
+              "path": "lib\\net471\\JYPPX.TensorRtSharp.dll",
+              "sha256": "e8bf0cb8de163041bfb212c5f484a26026b7b0a9b2d1e526dbeeccfb3703155d"
+            },
+            {
+              "path": "lib\\net472\\JYPPX.CudaSharp.dll",
+              "sha256": "b3307c5e59fbe6ad86bd27c6a070c9fd3386e48eddca3e34b659b0bee9fbf189"
+            },
+            {
+              "path": "lib\\net472\\JYPPX.Shared.dll",
+              "sha256": "9fe1e7711ea5f2761ad8e94a14b7feb5d65cdf7b04e865fb11492970d0862554"
+            },
+            {
+              "path": "lib\\net472\\JYPPX.TensorRtSharp.dll",
+              "sha256": "3abb00d842fdc34cc187e29aa4ac1119cb815f44ed417d7019fb7545358cff6f"
+            },
+            {
+              "path": "lib\\net48\\JYPPX.CudaSharp.dll",
+              "sha256": "982e08433278c0e6feb52841de90a2ce9643404d70f333aa399f67542ec381fd"
+            },
+            {
+              "path": "lib\\net48\\JYPPX.Shared.dll",
+              "sha256": "db9bcb9c5342d2b3d6ba383a5d9e62be09fe9ce91804c0d845d141e4735f4d08"
+            },
+            {
+              "path": "lib\\net48\\JYPPX.TensorRtSharp.dll",
+              "sha256": "44db008cfd91ad18c65a77a54c2c3f02e4aa6e4f94a66ab303cc7f9a91b03e66"
+            },
+            {
+              "path": "lib\\net481\\JYPPX.CudaSharp.dll",
+              "sha256": "3b9d7aa85fee8616c3f01a59d12e68025eaa51244088b0663c38c56b8c42d070"
+            },
+            {
+              "path": "lib\\net481\\JYPPX.Shared.dll",
+              "sha256": "75373759c3e276fc6390391739ab3a2953d371188f8e908c28b11868cd7d957c"
+            },
+            {
+              "path": "lib\\net481\\JYPPX.TensorRtSharp.dll",
+              "sha256": "12996314fa619d45516534f3748e28746f8055e3ffde18bd6ff9e5c8cf3c2cf6"
+            },
+            {
+              "path": "lib\\net5.0\\JYPPX.CudaSharp.dll",
+              "sha256": "85e820c48b6c8db6452644a6d02bdfe5981259a7dade609324d84dacc687b6e9"
+            },
+            {
+              "path": "lib\\net5.0\\JYPPX.Shared.dll",
+              "sha256": "a62652dc54f07fcb5b4bd46a881e03f6f80527669d53295defbc6529583498a0"
+            },
+            {
+              "path": "lib\\net5.0\\JYPPX.TensorRtSharp.dll",
+              "sha256": "99abe3308d0e8ac9530563c790c0b0f1b7096b69155ad5d503b8c7ba993e680f"
+            },
+            {
+              "path": "lib\\net6.0\\JYPPX.CudaSharp.dll",
+              "sha256": "560c79fea39e8b960a4fa02b2c3576466cbea795662799aa7ffb4cdf42eb54f7"
+            },
+            {
+              "path": "lib\\net6.0\\JYPPX.Shared.dll",
+              "sha256": "ba41ab355d3738b8d703cabd8eb2c65119d496b5c6117d30bc593bebbdb42e59"
+            },
+            {
+              "path": "lib\\net6.0\\JYPPX.TensorRtSharp.dll",
+              "sha256": "9535adb424dd74eb0af13815ec5f47d057b82dc57b27783dbeab86dbf9dc9d47"
+            },
+            {
+              "path": "lib\\net7.0\\JYPPX.CudaSharp.dll",
+              "sha256": "7b5026bacd6b70531e60b1c0a095304045af460adfe1faa8dfe82e9df70f23fd"
+            },
+            {
+              "path": "lib\\net7.0\\JYPPX.Shared.dll",
+              "sha256": "ecda5158650d1ada66cfe0fa0c4a1810e94d8d769a2bca2e6ffa6a2f221674f3"
+            },
+            {
+              "path": "lib\\net7.0\\JYPPX.TensorRtSharp.dll",
+              "sha256": "e8b7cdab956f1c127b7ecb7fcda033ffae97631cfe831a516f4789963702b8ad"
+            },
+            {
+              "path": "lib\\net8.0\\JYPPX.CudaSharp.dll",
+              "sha256": "4acd5230b3eae7efa94e4ae05d69c2dab96beab5fe7d4508d68e3dd734787a62"
+            },
+            {
+              "path": "lib\\net8.0\\JYPPX.Shared.dll",
+              "sha256": "0faac4942f4aa4bc7bdbb2f6ee58eda55dc6e36a96de3fd1615be5b0084407a8"
+            },
+            {
+              "path": "lib\\net8.0\\JYPPX.TensorRtSharp.dll",
+              "sha256": "969bf1bbe9addabec5da3d6aa300a74319fb1dd20f0bd5ad92f4b9d217cd0493"
+            },
+            {
+              "path": "lib\\net9.0\\JYPPX.CudaSharp.dll",
+              "sha256": "4f4c8faaec98185695dab78ec757d9b43fb65a9a62c3b64c3ffbe9f0d067a6e8"
+            },
+            {
+              "path": "lib\\net9.0\\JYPPX.Shared.dll",
+              "sha256": "7cbdbdadb94edd9d8d8c25749374ef8ff2305e5bfe62faedb10c8cddcc105865"
+            },
+            {
+              "path": "lib\\net9.0\\JYPPX.TensorRtSharp.dll",
+              "sha256": "19569592aba47218d678cbd76c30f7d00376baa40f26dd80455d71b35e8c57c3"
+            },
+            {
+              "path": "lib\\netcoreapp3.1\\JYPPX.CudaSharp.dll",
+              "sha256": "16dcb6e1f671efbbc1c45409094780ea012826fef9826fbd7e3404d9d41e08fa"
+            },
+            {
+              "path": "lib\\netcoreapp3.1\\JYPPX.Shared.dll",
+              "sha256": "cb26334caecdbcc472ac2fd324f3a5594901489536cbd2a33bc11bba869ae454"
+            },
+            {
+              "path": "lib\\netcoreapp3.1\\JYPPX.TensorRtSharp.dll",
+              "sha256": "1733480272dcdd2dc1774af83d54e3cc0490da672dbb02fe9a3bd0d10b647e90"
+            }
+          ]
+        },
+        {
+          "id": "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge",
+          "version": "4.0.1",
+          "source": "https://api.nuget.org/v3/index.json",
+          "sha256": "658e74b40d47065de96fd52c37f8193dce8e67d8668fce0b7f7e762094d04ae8",
+          "sizeBytes": 502354,
+          "contentHash": "BElxyR3rmCwJrZjagmYaEsLsheGpyS5lQriec5IQWVylg9sp9d6YyfncGBTeprWXXhzlBbYqMto13nPFIKrT/w==",
+          "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+          "packageBinaries": [
+            {
+              "path": "runtimes\\win-x64\\native\\jyppxtrtbridge.dll",
+              "sha256": "deea9ada8eeb4472cdb71a10ac2abccb3780f7b16069ee9291c5b4082774d9a1"
+            }
+          ]
+        },
+        {
+          "id": "JYPPX.TensorRT.CSharp.API.Tools",
+          "version": "4.0.1",
+          "source": "https://api.nuget.org/v3/index.json",
+          "sha256": "fe03cbe6084511ad64f9a8f6cd80b96af38805053a2955937b3524b7915fc8d3",
+          "sizeBytes": 294784,
+          "contentHash": "jvzqDNY0ctzpt27B+9m4LHMAOIPT7JyJeSlGAM3M4U6KGs2CsP5wkA+j/B0hwfGcqK6iOKHtxKIeZxGjfrcfOw==",
+          "repositoryCommit": "84085a308b08e9810874411d7fce407c94679de8",
+          "packageBinaries": [
+            {
+              "path": "lib\\net8.0\\JYPPX.TensorRtSharp.Tools.dll",
+              "sha256": "d75d515edc492e725c605568f959d08619e971a461b5f6d2a783163d765c907d"
+            }
+          ]
+        }
+      ],
+      "runtimeReports": [
+        "seven-fp32.json",
+        "seven-fp16.json"
+      ],
+      "binaries": [
+        {
+          "path": "bin\\Release\\net8.0\\JYPPX.CudaSharp.dll",
+          "sha256": "4acd5230b3eae7efa94e4ae05d69c2dab96beab5fe7d4508d68e3dd734787a62"
+        },
+        {
+          "path": "bin\\Release\\net8.0\\JYPPX.Shared.dll",
+          "sha256": "0faac4942f4aa4bc7bdbb2f6ee58eda55dc6e36a96de3fd1615be5b0084407a8"
+        },
+        {
+          "path": "bin\\Release\\net8.0\\JYPPX.TensorRtSharp.dll",
+          "sha256": "969bf1bbe9addabec5da3d6aa300a74319fb1dd20f0bd5ad92f4b9d217cd0493"
+        },
+        {
+          "path": "bin\\Release\\net8.0\\JYPPX.TensorRtSharp.Tools.dll",
+          "sha256": "d75d515edc492e725c605568f959d08619e971a461b5f6d2a783163d765c907d"
+        },
+        {
+          "path": "bin\\Release\\net8.0\\Public.PackageConsumer.dll",
+          "sha256": "3940a898577959cbfbdd362e4868e769c1825d0e0058157ba495ee0ae7c45944"
+        },
+        {
+          "path": "bin\\Release\\net8.0\\runtimes\\win-x64\\native\\jyppxtrtbridge.dll",
+          "sha256": "deea9ada8eeb4472cdb71a10ac2abccb3780f7b16069ee9291c5b4082774d9a1"
+        }
+      ]
+    }
+  ],
+  "recordedAtUtc": "2026-12-11T09:29:41.7941967+00:00"
+}

@@ -1,0 +1,120 @@
+{
+  "schemaVersion": 1,
+  "version": "4.0.1",
+  "status": "public-feed-ready",
+  "metadataUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.tools/4.0.1/jyppx.tensorrt.csharp.api.tools.nuspec",
+  "payloadUrl": "https://api.nuget.org/v3-flatcontainer/jyppx.tensorrt.csharp.api.tools/4.0.1/jyppx.tensorrt.csharp.api.tools.nupkg",
+  "sourceCommit": "84085a308b08e9810874411d7fce407c94679de8",
+  "observations": [
+    {
+      "attempt": 1,
+      "checkedAtUtc": "2026-12-11T17:02:26.8746874+08:00",
+      "nuspecStatus": 404,
+      "packageHeadStatus": null
+    },
+    {
+      "attempt": 2,
+      "checkedAtUtc": "2026-12-11T17:02:59.0046963+08:00",
+      "nuspecStatus": 404,
+      "packageHeadStatus": null
+    },
+    {
+      "attempt": 3,
+      "checkedAtUtc": "2026-12-11T17:03:30.6206289+08:00",
+      "nuspecStatus": 404,
+      "packageHeadStatus": null
+    },
+    {
+      "attempt": 4,
+      "checkedAtUtc": "2026-12-11T17:04:02.0065659+08:00",
+      "nuspecStatus": 404,
+      "packageHeadStatus": null
+    },
+    {
+      "attempt": 5,
+      "checkedAtUtc": "2026-12-11T17:04:32.9036119+08:00",
+      "nuspecStatus": 404,
+      "packageHeadStatus": null
+    },
+    {
+      "attempt": 6,
+      "checkedAtUtc": "2026-12-11T17:05:04.5929962+08:00",
+      "nuspecStatus": 404,
+      "packageHeadStatus": null
+    },
+    {
+      "attempt": 7,
+      "checkedAtUtc": "2026-12-11T17:05:36.2726226+08:00",
+      "nuspecStatus": 404,
+      "packageHeadStatus": null
+    },
+    {
+      "attempt": 8,
+      "checkedAtUtc": "2026-12-11T17:06:07.6997547+08:00",
+      "nuspecStatus": 404,
+      "packageHeadStatus": null
+    },
+    {
+      "attempt": 9,
+      "checkedAtUtc": "2026-12-11T17:06:39.3384184+08:00",
+      "nuspecStatus": 404,
+      "packageHeadStatus": null
+    },
+    {
+      "attempt": 10,
+      "checkedAtUtc": "2026-12-11T17:07:10.4441035+08:00",
+      "nuspecStatus": 404,
+      "packageHeadStatus": null
+    },
+    {
+      "attempt": 11,
+      "checkedAtUtc": "2026-12-11T17:07:42.4287441+08:00",
+      "nuspecStatus": 404,
+      "packageHeadStatus": null
+    },
+    {
+      "attempt": 12,
+      "checkedAtUtc": "2026-12-11T17:08:13.6328225+08:00",
+      "nuspecStatus": 404,
+      "packageHeadStatus": null
+    },
+    {
+      "attempt": 13,
+      "checkedAtUtc": "2026-12-11T17:08:46.317157+08:00",
+      "nuspecStatus": 200,
+      "packageHeadStatus": 404
+    },
+    {
+      "attempt": 14,
+      "checkedAtUtc": "2026-12-11T17:09:18.1099966+08:00",
+      "nuspecStatus": 200,
+      "packageHeadStatus": 404
+    },
+    {
+      "attempt": 15,
+      "checkedAtUtc": "2026-12-11T17:09:49.8200596+08:00",
+      "nuspecStatus": 200,
+      "packageHeadStatus": 404
+    },
+    {
+      "attempt": 16,
+      "checkedAtUtc": "2026-12-11T17:10:26.0574422+08:00",
+      "nuspecStatus": 200,
+      "packageHeadStatus": 404
+    },
+    {
+      "attempt": 17,
+      "checkedAtUtc": "2026-12-11T17:10:58.4002693+08:00",
+      "nuspecStatus": 200,
+      "packageHeadStatus": 404
+    },
+    {
+      "attempt": 18,
+      "checkedAtUtc": "2026-12-11T17:11:30.1734378+08:00",
+      "nuspecStatus": 200,
+      "packageHeadStatus": 404
+    }
+  ],
+  "readinessMethod": "Verified public nuspec commit plus package HTTP Range GET 206 (one byte); HEAD response did not reflect GET availability.",
+  "actualDownloadEvidence": "tools-head-method-control.json"
+}

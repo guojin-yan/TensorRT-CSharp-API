@@ -1,6 +1,6 @@
 {
   "schemaVersion": 1,
-  "status": "prepared-not-created",
+  "status": "created-active-verified-in-nuget-ui",
   "nugetAccount": "GuojinYan",
   "provider": "GitHub Actions",
   "repositoryOwner": "guojin-yan",
@@ -13,7 +13,24 @@
   "failedWorkflowRun": 48734809534,
   "failedWorkflowUrl": "https://github.com/guojin-yan/TensorRT-CSharp-API/actions/runs/48734809534",
   "longLivedApiKeyFallbackUsed": false,
-  "persistentPermissionChangePerformed": false,
-  "nugetUiReviewed": false,
-  "loginRequiredForInspection": true
+  "persistentPermissionChangePerformed": true,
+  "nugetUiReviewed": true,
+  "loginRequiredForInspection": false,
+  "preparedAtUtc": "2026-12-11T16:48:55.3603129+08:00",
+  "policyName": "TensorRT-CSharp-API-Tools",
+  "packageGlob": "JYPPX.TensorRT.CSharp.API.Tools",
+  "scopes": [
+    "Push new packages and package versions"
+  ],
+  "unlistOrRelist": false,
+  "stagePackages": false,
+  "observedGitHubRepositoryId": 626191591,
+  "observedGitHubOwnerId": 91110433,
+  "confirmationQuote": "确认",
+  "confirmationSource": "human-user-in-this-chat-at-action-time",
+  "createdAtUtc": "2026-12-11T16:59:22.3055016+08:00",
+  "verification": "NuGet UI shows Active policy, exact Tools package ID, repository IDs, package-tools.yml and production-release.",
+  "realOidcLogin": "passed",
+  "publicationRunAttempt": 2,
+  "publicationRunConclusion": "success"
 }

@@ -1,0 +1,276 @@
+{
+  "version": 4,
+  "targets": {
+    "net8.0": {
+      "JYPPX.TensorRT.CSharp.API/4.0.1": {
+        "type": "package",
+        "compile": {
+          "lib/net8.0/JYPPX.CudaSharp.dll": {
+            "related": ".xml"
+          },
+          "lib/net8.0/JYPPX.Shared.dll": {
+            "related": ".xml"
+          },
+          "lib/net8.0/JYPPX.TensorRtSharp.dll": {
+            "related": ".xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/JYPPX.CudaSharp.dll": {
+            "related": ".xml"
+          },
+          "lib/net8.0/JYPPX.Shared.dll": {
+            "related": ".xml"
+          },
+          "lib/net8.0/JYPPX.TensorRtSharp.dll": {
+            "related": ".xml"
+          }
+        }
+      },
+      "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1": {
+        "type": "package",
+        "runtimeTargets": {
+          "runtimes/win-x64/native/jyppxtrtbridge.dll": {
+            "assetType": "native",
+            "rid": "win-x64"
+          }
+        }
+      },
+      "JYPPX.TensorRT.CSharp.API.Tools/4.0.1": {
+        "type": "package",
+        "dependencies": {
+          "JYPPX.TensorRT.CSharp.API": "[4.0.1]"
+        },
+        "compile": {
+          "lib/net8.0/JYPPX.TensorRtSharp.Tools.dll": {
+            "related": ".pdb;.xml"
+          }
+        },
+        "runtime": {
+          "lib/net8.0/JYPPX.TensorRtSharp.Tools.dll": {
+            "related": ".pdb;.xml"
+          }
+        }
+      }
+    }
+  },
+  "libraries": {
+    "JYPPX.TensorRT.CSharp.API/4.0.1": {
+      "sha512": "HcpiL4hjpjPfa22LZOF3Io+RctTA4bPccUZITUeLC3Wlk0GhekZsHHaJrugy57Yl0WecKgVIQbB1MM8yezdUlw==",
+      "type": "package",
+      "path": "jyppx.tensorrt.csharp.api/4.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "jyppx.tensorrt.csharp.api.4.0.1.nupkg.sha512",
+        "jyppx.tensorrt.csharp.api.nuspec",
+        "lib/net10.0/JYPPX.CudaSharp.dll",
+        "lib/net10.0/JYPPX.CudaSharp.xml",
+        "lib/net10.0/JYPPX.Shared.dll",
+        "lib/net10.0/JYPPX.Shared.xml",
+        "lib/net10.0/JYPPX.TensorRtSharp.dll",
+        "lib/net10.0/JYPPX.TensorRtSharp.xml",
+        "lib/net46/JYPPX.CudaSharp.dll",
+        "lib/net46/JYPPX.CudaSharp.xml",
+        "lib/net46/JYPPX.Shared.dll",
+        "lib/net46/JYPPX.Shared.xml",
+        "lib/net46/JYPPX.TensorRtSharp.dll",
+        "lib/net46/JYPPX.TensorRtSharp.xml",
+        "lib/net461/JYPPX.CudaSharp.dll",
+        "lib/net461/JYPPX.CudaSharp.xml",
+        "lib/net461/JYPPX.Shared.dll",
+        "lib/net461/JYPPX.Shared.xml",
+        "lib/net461/JYPPX.TensorRtSharp.dll",
+        "lib/net461/JYPPX.TensorRtSharp.xml",
+        "lib/net462/JYPPX.CudaSharp.dll",
+        "lib/net462/JYPPX.CudaSharp.xml",
+        "lib/net462/JYPPX.Shared.dll",
+        "lib/net462/JYPPX.Shared.xml",
+        "lib/net462/JYPPX.TensorRtSharp.dll",
+        "lib/net462/JYPPX.TensorRtSharp.xml",
+        "lib/net47/JYPPX.CudaSharp.dll",
+        "lib/net47/JYPPX.CudaSharp.xml",
+        "lib/net47/JYPPX.Shared.dll",
+        "lib/net47/JYPPX.Shared.xml",
+        "lib/net47/JYPPX.TensorRtSharp.dll",
+        "lib/net47/JYPPX.TensorRtSharp.xml",
+        "lib/net471/JYPPX.CudaSharp.dll",
+        "lib/net471/JYPPX.CudaSharp.xml",
+        "lib/net471/JYPPX.Shared.dll",
+        "lib/net471/JYPPX.Shared.xml",
+        "lib/net471/JYPPX.TensorRtSharp.dll",
+        "lib/net471/JYPPX.TensorRtSharp.xml",
+        "lib/net472/JYPPX.CudaSharp.dll",
+        "lib/net472/JYPPX.CudaSharp.xml",
+        "lib/net472/JYPPX.Shared.dll",
+        "lib/net472/JYPPX.Shared.xml",
+        "lib/net472/JYPPX.TensorRtSharp.dll",
+        "lib/net472/JYPPX.TensorRtSharp.xml",
+        "lib/net48/JYPPX.CudaSharp.dll",
+        "lib/net48/JYPPX.CudaSharp.xml",
+        "lib/net48/JYPPX.Shared.dll",
+        "lib/net48/JYPPX.Shared.xml",
+        "lib/net48/JYPPX.TensorRtSharp.dll",
+        "lib/net48/JYPPX.TensorRtSharp.xml",
+        "lib/net481/JYPPX.CudaSharp.dll",
+        "lib/net481/JYPPX.CudaSharp.xml",
+        "lib/net481/JYPPX.Shared.dll",
+        "lib/net481/JYPPX.Shared.xml",
+        "lib/net481/JYPPX.TensorRtSharp.dll",
+        "lib/net481/JYPPX.TensorRtSharp.xml",
+        "lib/net5.0/JYPPX.CudaSharp.dll",
+        "lib/net5.0/JYPPX.CudaSharp.xml",
+        "lib/net5.0/JYPPX.Shared.dll",
+        "lib/net5.0/JYPPX.Shared.xml",
+        "lib/net5.0/JYPPX.TensorRtSharp.dll",
+        "lib/net5.0/JYPPX.TensorRtSharp.xml",
+        "lib/net6.0/JYPPX.CudaSharp.dll",
+        "lib/net6.0/JYPPX.CudaSharp.xml",
+        "lib/net6.0/JYPPX.Shared.dll",
+        "lib/net6.0/JYPPX.Shared.xml",
+        "lib/net6.0/JYPPX.TensorRtSharp.dll",
+        "lib/net6.0/JYPPX.TensorRtSharp.xml",
+        "lib/net7.0/JYPPX.CudaSharp.dll",
+        "lib/net7.0/JYPPX.CudaSharp.xml",
+        "lib/net7.0/JYPPX.Shared.dll",
+        "lib/net7.0/JYPPX.Shared.xml",
+        "lib/net7.0/JYPPX.TensorRtSharp.dll",
+        "lib/net7.0/JYPPX.TensorRtSharp.xml",
+        "lib/net8.0/JYPPX.CudaSharp.dll",
+        "lib/net8.0/JYPPX.CudaSharp.xml",
+        "lib/net8.0/JYPPX.Shared.dll",
+        "lib/net8.0/JYPPX.Shared.xml",
+        "lib/net8.0/JYPPX.TensorRtSharp.dll",
+        "lib/net8.0/JYPPX.TensorRtSharp.xml",
+        "lib/net9.0/JYPPX.CudaSharp.dll",
+        "lib/net9.0/JYPPX.CudaSharp.xml",
+        "lib/net9.0/JYPPX.Shared.dll",
+        "lib/net9.0/JYPPX.Shared.xml",
+        "lib/net9.0/JYPPX.TensorRtSharp.dll",
+        "lib/net9.0/JYPPX.TensorRtSharp.xml",
+        "lib/netcoreapp3.1/JYPPX.CudaSharp.dll",
+        "lib/netcoreapp3.1/JYPPX.CudaSharp.xml",
+        "lib/netcoreapp3.1/JYPPX.Shared.dll",
+        "lib/netcoreapp3.1/JYPPX.Shared.xml",
+        "lib/netcoreapp3.1/JYPPX.TensorRtSharp.dll",
+        "lib/netcoreapp3.1/JYPPX.TensorRtSharp.xml",
+        "logo.jpg"
+      ]
+    },
+    "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge/4.0.1": {
+      "sha512": "BElxyR3rmCwJrZjagmYaEsLsheGpyS5lQriec5IQWVylg9sp9d6YyfncGBTeprWXXhzlBbYqMto13nPFIKrT/w==",
+      "type": "package",
+      "path": "jyppx.tensorrt.csharp.api.runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.bridge/4.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "jyppx.tensorrt.csharp.api.runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.bridge.4.0.1.nupkg.sha512",
+        "jyppx.tensorrt.csharp.api.runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.bridge.nuspec",
+        "logo.jpg",
+        "runtimes/win-x64/native/jyppxtrtbridge.dll"
+      ]
+    },
+    "JYPPX.TensorRT.CSharp.API.Tools/4.0.1": {
+      "sha512": "jvzqDNY0ctzpt27B+9m4LHMAOIPT7JyJeSlGAM3M4U6KGs2CsP5wkA+j/B0hwfGcqK6iOKHtxKIeZxGjfrcfOw==",
+      "type": "package",
+      "path": "jyppx.tensorrt.csharp.api.tools/4.0.1",
+      "files": [
+        ".nupkg.metadata",
+        ".signature.p7s",
+        "README.md",
+        "jyppx.tensorrt.csharp.api.tools.4.0.1.nupkg.sha512",
+        "jyppx.tensorrt.csharp.api.tools.nuspec",
+        "lib/net8.0/JYPPX.TensorRtSharp.Tools.dll",
+        "lib/net8.0/JYPPX.TensorRtSharp.Tools.pdb",
+        "lib/net8.0/JYPPX.TensorRtSharp.Tools.xml"
+      ]
+    }
+  },
+  "projectFileDependencyGroups": {
+    "net8.0": [
+      "JYPPX.TensorRT.CSharp.API >= 4.0.1 <= 4.0.1",
+      "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge >= 4.0.1 <= 4.0.1",
+      "JYPPX.TensorRT.CSharp.API.Tools >= 4.0.1 <= 4.0.1"
+    ]
+  },
+  "packageFolders": {
+    "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\public-tools-1\\packages-numeric": {}
+  },
+  "project": {
+    "version": "1.0.0",
+    "restore": {
+      "projectUniqueName": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\public-tools-1\\numeric\\Public.PackageConsumer.csproj",
+      "projectName": "Public.PackageConsumer",
+      "projectPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\public-tools-1\\numeric\\Public.PackageConsumer.csproj",
+      "packagesPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\public-tools-1\\packages-numeric",
+      "outputPath": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\public-tools-1\\numeric\\obj\\",
+      "projectStyle": "PackageReference",
+      "configFilePaths": [
+        "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\public-tools-1\\numeric\\NuGet.Config"
+      ],
+      "originalTargetFrameworks": [
+        "net8.0"
+      ],
+      "sources": {
+        "https://api.nuget.org/v3/index.json": {}
+      },
+      "frameworks": {
+        "net8.0": {
+          "framework": "net8.0",
+          "targetAlias": "net8.0",
+          "projectReferences": {}
+        }
+      },
+      "warningProperties": {
+        "warnAsError": [
+          "NU1605"
+        ]
+      },
+      "restoreAuditProperties": {
+        "enableAudit": "true",
+        "auditLevel": "low",
+        "auditMode": "direct"
+      },
+      "SdkAnalysisLevel": "10.0.400"
+    },
+    "frameworks": {
+      "net8.0": {
+        "framework": "net8.0",
+        "targetAlias": "net8.0",
+        "dependencies": {
+          "JYPPX.TensorRT.CSharp.API": {
+            "target": "Package",
+            "version": "[4.0.1, 4.0.1]"
+          },
+          "JYPPX.TensorRT.CSharp.API.Runtime.win-x64.trt10.11.cuda12.9.cudnn9.22.Bridge": {
+            "target": "Package",
+            "version": "[4.0.1, 4.0.1]"
+          },
+          "JYPPX.TensorRT.CSharp.API.Tools": {
+            "target": "Package",
+            "version": "[4.0.1, 4.0.1]"
+          }
+        },
+        "imports": [
+          "net461",
+          "net462",
+          "net47",
+          "net471",
+          "net472",
+          "net48",
+          "net481"
+        ],
+        "assetTargetFallback": true,
+        "warn": true,
+        "frameworkReferences": {
+          "Microsoft.NETCore.App": {
+            "privateAssets": "all"
+          }
+        },
+        "runtimeIdentifierGraphPath": "C:\\Program Files\\dotnet\\sdk\\10.0.401/PortableRuntimeIdentifierGraph.json"
+      }
+    }
+  }
+}

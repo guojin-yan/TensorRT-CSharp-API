@@ -1,0 +1,29 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T17:33:14.9131867+08:00",
+  "status": "completed-public-tools-engines-assets-and-cache-moved-for-user-deletion",
+  "absoluteBoundariesChecked": true,
+  "taskAndSourceOwnersVerified": true,
+  "linksFollowed": false,
+  "acceptanceEvidencePreserved": true,
+  "automaticDeletionPreviouslyRejected": true,
+  "recursiveDeleteAttempted": false,
+  "diskBytesFreedBySameDriveMove": 0,
+  "moves": [
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\public-tools-1",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\public-tools-runtime-used-20261211\\public-tools-1",
+      "regularFiles": 2292,
+      "logicalBytes": 501380810,
+      "originalAbsent": true
+    },
+    {
+      "source": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-release-20261211\\post-publish-official",
+      "destination": "E:\\GitSpace\\TensorRT-CSharp-API-4.0\\.codex-tmp\\v401-delete-bundle-15\\public-tools-runtime-used-20261211\\post-publish-official",
+      "regularFiles": 131,
+      "logicalBytes": 346634574,
+      "originalAbsent": true
+    }
+  ],
+  "totalLogicalBytes": 848015384
+}

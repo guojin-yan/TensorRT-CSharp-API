@@ -1,0 +1,55 @@
+publish-nuget	Run NuGet/login@v1	﻿2026-12-11T09:00:51.9474675Z ##[group]Run NuGet/login@v1
+publish-nuget	Run NuGet/login@v1	2026-12-11T09:00:51.9474960Z with:
+publish-nuget	Run NuGet/login@v1	2026-12-11T09:00:51.9475133Z   user: GuojinYan
+publish-nuget	Run NuGet/login@v1	2026-12-11T09:00:51.9475358Z   token-service-url: https://www.nuget.org/api/v2/token
+publish-nuget	Run NuGet/login@v1	2026-12-11T09:00:51.9475628Z   audience: https://www.nuget.org
+publish-nuget	Run NuGet/login@v1	2026-12-11T09:00:51.9475832Z env:
+publish-nuget	Run NuGet/login@v1	2026-12-11T09:00:51.9475985Z   TOOLS_VERSION: 4.0.1
+publish-nuget	Run NuGet/login@v1	2026-12-11T09:00:51.9476171Z   DOTNET_ROOT: C:\Program Files\dotnet
+publish-nuget	Run NuGet/login@v1	2026-12-11T09:00:51.9476371Z ##[endgroup]
+publish-nuget	Run NuGet/login@v1	2026-12-11T09:00:53.6993562Z Successfully exchanged OIDC token for NuGet API key.
+publish-nuget	Publish verified Tools only	﻿2026-12-11T09:00:53.7229433Z ##[group]Run ./eng/Test-PublishPrerequisites.ps1 -Target nuget.org -ApiKey $env:NUGET_API_KEY
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:53.7230158Z ^[[36;1m./eng/Test-PublishPrerequisites.ps1 -Target nuget.org -ApiKey $env:NUGET_API_KEY^[[0m
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:53.7230740Z ^[[36;1m./eng/Push-NuGetPackages.ps1 -PackageRoot artifacts/publish -Source https://api.nuget.org/v3/index.json `^[[0m
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:53.7231373Z ^[[36;1m  -ApiKeyEnvironmentVariable NUGET_API_KEY -RequireApiKey -TimeoutSeconds 1800 -MaxAttempts 2 -RetryDelaySeconds 15^[[0m
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:53.7284218Z shell: C:\Program Files\PowerShell\7\pwsh.EXE -command ". '{0}'"
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:53.7284494Z env:
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:53.7284648Z   TOOLS_VERSION: 4.0.1
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:53.7284836Z   DOTNET_ROOT: C:\Program Files\dotnet
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:53.7285260Z   NUGET_API_KEY: ***
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:53.7285434Z ##[endgroup]
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.0633158Z Publish prerequisites passed for nuget.org.
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2296605Z {
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2297125Z   "policyId": "declared-license-required-before-publication",
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2298040Z   "policyPath": "D:\\a\\TensorRT-CSharp-API\\TensorRT-CSharp-API\\pack\\publication-license-policy.json",
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2298772Z   "ownerDecisionState": "approved",
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2299185Z   "selectedPackageLicenseType": "expression",
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2299628Z   "selectedPackageLicenseValue": "Apache-2.0",
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2300105Z   "selectedSourceArchiveLicenseFileName": "LICENSE",
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2300553Z   "staticOnly": false,
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2300857Z   "inspectedArtifactCount": 1,
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2301179Z   "inspectedArtifacts": [
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2301448Z     {
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2301684Z       "artifactType": "nupkg",
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2302474Z       "path": "D:\\a\\TensorRT-CSharp-API\\TensorRT-CSharp-API\\artifacts\\publish\\JYPPX.TensorRT.CSharp.API.Tools.4.0.1.nupkg",
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2303329Z       "packageId": "JYPPX.TensorRT.CSharp.API.Tools",
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2303765Z       "packageVersion": "4.0.1",
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2304135Z       "licenseType": "expression",
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2304492Z       "licenseValue": "Apache-2.0",
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2304836Z       "licenseEntry": ""
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2305096Z     }
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2305312Z   ],
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2305539Z   "failureCount": 0,
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2306301Z   "failures": [],
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2306606Z   "passed": ***,
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2306892Z   "performsPublish": false
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2307176Z }
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:54.2421717Z Pushing package attempt 1/2: D:\a\TensorRT-CSharp-API\TensorRT-CSharp-API\artifacts\publish\JYPPX.TensorRT.CSharp.API.Tools.4.0.1.nupkg (0.27 MB) Client=dotnet ApiKey=True SourceCredentials=False LocalConfigApiKey=False DisableBuffering=False
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:55.7430024Z Pushing JYPPX.TensorRT.CSharp.API.Tools.4.0.1.nupkg to 'https://www.nuget.org/api/v2/package'...
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:55.7435344Z   PUT https://www.nuget.org/api/v2/package/
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:55.7441136Z   Created https://www.nuget.org/api/v2/package/ 725ms
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:55.7446462Z Your package was pushed.
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:55.7452380Z Pushing JYPPX.TensorRT.CSharp.API.Tools.4.0.1.snupkg to 'https://www.nuget.org/api/v2/symbolpackage'...
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:55.7458842Z   PUT https://www.nuget.org/api/v2/symbolpackage/
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:55.7465170Z   Created https://www.nuget.org/api/v2/symbolpackage/ 110ms
+publish-nuget	Publish verified Tools only	2026-12-11T09:00:55.7471443Z Your package was pushed.

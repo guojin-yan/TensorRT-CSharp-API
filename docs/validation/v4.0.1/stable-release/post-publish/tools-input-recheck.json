@@ -1,0 +1,48 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T08:48:28.9738862+00:00",
+  "status": "passed",
+  "assetOwnerVerified": true,
+  "onnxCount": 7,
+  "referenceManifestCount": 13,
+  "directPyTorchReferenceStatus": "passed",
+  "models": [
+    {
+      "task": "detect",
+      "sha256": "c97fbf3d4fe4462a52d3f16f5afc81e081e15917797bc710efd8a73f703456e3",
+      "unchanged": true
+    },
+    {
+      "task": "segment",
+      "sha256": "0e60c7a2fabe7a1ac4daa7d43465089ce1b05d3552b201ebba8540eeb8cee593",
+      "unchanged": true
+    },
+    {
+      "task": "semantic",
+      "sha256": "d399bd8893762db9a1f400dbf85e8c55ca93eaed85d46a1b09cdcea2890917ef",
+      "unchanged": true
+    },
+    {
+      "task": "depth",
+      "sha256": "df988ecb0c7bdd2eb0348b709b62808e8e170dab2357303de59ee9eee51a6bd4",
+      "unchanged": true
+    },
+    {
+      "task": "classify",
+      "sha256": "de74418d6aaf667c3ba0248439fe7471209d7ac573338389e63c7860b119ad38",
+      "unchanged": true
+    },
+    {
+      "task": "pose",
+      "sha256": "c1d6e2b1ab44413331f60af485be8c97b4a52a05c11c2b5cbb1ef21c593325f2",
+      "unchanged": true
+    },
+    {
+      "task": "obb",
+      "sha256": "582d58862cb346f508f3345ae646cd004c8938ecad96c8de065f3f420b7f0028",
+      "unchanged": true
+    }
+  ],
+  "newFilesDrive": "E",
+  "toolsPublicGpuRunExecuted": false
+}

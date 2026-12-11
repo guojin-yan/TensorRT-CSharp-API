@@ -1,0 +1,841 @@
+{
+  "schemaVersion": 1,
+  "recordedAtUtc": "2026-12-11T09:30:35.1390852+00:00",
+  "version": "4.0.1",
+  "status": "passed",
+  "sourceCommit": "84085a308b08e9810874411d7fce407c94679de8",
+  "publicPackageSource": "https://api.nuget.org/v3/index.json",
+  "consumerGraphs": 2,
+  "packageReferencesPerGraph": 3,
+  "projectReferences": false,
+  "freshEngineBuilds": 14,
+  "verifiedCacheReloads": 14,
+  "referenceCasePrecisionPairs": 26,
+  "imageExecutionPaths": 78,
+  "contractNegativeChecks": 104,
+  "directPyTorchReference": true,
+  "onnxRuntimeReference": true,
+  "previousResultsRemainIndependent": true,
+  "tf32Enabled": false,
+  "platform": "Windows x64; TensorRT 10.11; CUDA 12.9",
+  "linuxFreshPostPublishExecuted": false,
+  "historicalCrossPlatformMatrix": "../../../official-matrix-15/precision-matrix-summary.json",
+  "bareWindowsStartupQualified": false,
+  "installedVendorDllDirectoriesExplicit": true,
+  "productNativeOverride": false,
+  "models": [
+    {
+      "task": "detect",
+      "precision": "fp32",
+      "cacheKey": "7e0a1767f2bf494123c0919754581c910dafc8bce9ec8b14591f6a8860a0af1a",
+      "onnxSha256": "c97fbf3d4fe4462a52d3f16f5afc81e081e15917797bc710efd8a73f703456e3",
+      "engineSha256": "18441f5582a0dbe689b5a329e302950dad8129035861e2fa4ca5e4800361541f",
+      "engineBytes": 17125052,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 0,
+        "fp32OutputLayers": 347,
+        "integerOrOtherOutputLayers": 2,
+        "layerInfoSha256": "f1957185cc2015d754b7d28970128d5fb35c6b68e7a9d080416e3f3b7d3e27e9",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp32/detect/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1389,
+          "sha256": "7e0a1767f2bf494123c0919754581c910dafc8bce9ec8b14591f6a8860a0af1a"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 66987,
+          "sha256": "3ed5940bdd561d35e60488f64255baf1588ee0152a95b099447fb65df5c6bf8d"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "b6ab69e2e6a1d3e1b145e76550f4daca8f745a921cce6ddbf6ea3c8f411b99e3"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 2603,
+          "sha256": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "16f1b88a474d4f1a36f1637f7000a001d50aab9f22b3ab8dd7af2c51f0ce2ea7"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "856fa7a417ed704a414a3031b78273bb51a61fefb5814a2af1c684a69f97fbd1"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 551879,
+          "sha256": "f1957185cc2015d754b7d28970128d5fb35c6b68e7a9d080416e3f3b7d3e27e9"
+        }
+      ]
+    },
+    {
+      "task": "classify",
+      "precision": "fp32",
+      "cacheKey": "4e21fad9f56bcdc2c14e0fb4464dd6a5fffd68dd0ee703a8b5ab965f86f4cf00",
+      "onnxSha256": "de74418d6aaf667c3ba0248439fe7471209d7ac573338389e63c7860b119ad38",
+      "engineSha256": "b4a7468689e0d2c00cce4ead27509ddd02c4126d550f3cae99ce24f3ee3e1a57",
+      "engineBytes": 15112396,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 0,
+        "fp32OutputLayers": 152,
+        "integerOrOtherOutputLayers": 14,
+        "layerInfoSha256": "3eeecde575729c33f129e9853a8b513ec65d8cd9338d3b3b3a9618aedd7adc5a",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp32/classify/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1389,
+          "sha256": "4e21fad9f56bcdc2c14e0fb4464dd6a5fffd68dd0ee703a8b5ab965f86f4cf00"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 33091,
+          "sha256": "a0f89289f0c12895dcf58a78b6c1ec4a7abd7a763b3bd1acf4d00faca4843e26"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "295575c85160977e2866a54634311a99267681f06ffeccbf40aa8f1aa55d7fe8"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 13727,
+          "sha256": "087f49b533caddb892763c0f3447cb21659963c6ec517bb8f4241ab9063daaac"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "01b7820f838766e5f9f8d906584742df78a58bd728dbd4d4eee7898bbddd2735"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "28d3219a41431eac0fb2e7bdace1374f073d8cee5dbcc51fba0473302e146d18"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 235505,
+          "sha256": "3eeecde575729c33f129e9853a8b513ec65d8cd9338d3b3b3a9618aedd7adc5a"
+        }
+      ]
+    },
+    {
+      "task": "semantic",
+      "precision": "fp32",
+      "cacheKey": "7228177fd9feef9602f865e417ba5c865261b426185b78ee17723c94f76b6fdb",
+      "onnxSha256": "d399bd8893762db9a1f400dbf85e8c55ca93eaed85d46a1b09cdcea2890917ef",
+      "engineSha256": "9fb48ad28649d62f8646ff4210b67568f48f193720b83394196b81e08052b208",
+      "engineBytes": 13693116,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 0,
+        "fp32OutputLayers": 219,
+        "integerOrOtherOutputLayers": 4,
+        "layerInfoSha256": "20828b58320247185cce85f6ec7ae4157c44be299156a58ee2187fd750336ddc",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp32/semantic/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1389,
+          "sha256": "7228177fd9feef9602f865e417ba5c865261b426185b78ee17723c94f76b6fdb"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 41414,
+          "sha256": "77c281254d5dcf0227e69ff6a623801b3584cfe4ddff5133b776d2319b207ef8"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "82edf3e5f329271ecdb97052c5d001a4ec552a745179d522dbde866002ebb909"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 1839,
+          "sha256": "2c325fc83fe00058292be2291beaec20bea75606f5793b41ce73b8513eeb2a2e"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "2adb64988af37f7e33548bd4256479766b012871bfb28c65fdbfd4e2bdfa8f9d"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "361b2b10c9c8e8c7fd226e3b17eb72242cb33384d6de5341f1ef777ec871d516"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 338161,
+          "sha256": "20828b58320247185cce85f6ec7ae4157c44be299156a58ee2187fd750336ddc"
+        }
+      ]
+    },
+    {
+      "task": "depth",
+      "precision": "fp32",
+      "cacheKey": "a62b23b04d1688b9e30ed353fae335504db5abac04d585ec1f53ecabcbfe8f4d",
+      "onnxSha256": "df988ecb0c7bdd2eb0348b709b62808e8e170dab2357303de59ee9eee51a6bd4",
+      "engineSha256": "768164677f258049ea5f0b5326746da400a7209089ee856f31e9adadbec8baa4",
+      "engineBytes": 35985132,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 0,
+        "fp32OutputLayers": 297,
+        "integerOrOtherOutputLayers": 2,
+        "layerInfoSha256": "82676a409d5b1c60d16cd2d4a5989908af5d4ea31bb6e3af6df5bae4f3475539",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp32/depth/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1389,
+          "sha256": "a62b23b04d1688b9e30ed353fae335504db5abac04d585ec1f53ecabcbfe8f4d"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 52687,
+          "sha256": "ef5f7dd5ce0f91f22861925560ccfd43083d5aa95529a99a86cd6fb0dafc2666"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "57b59746925cecee9a99b89ad56ef1c3cc8ecb398a86fef3751bc12323f54ed1"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 1722,
+          "sha256": "dbedb09bdf9de989694d1d3fea6ac9b5c2dc4cee14890bbe0a7d8e1771ec8835"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "169b18da1bca23fff64a2271e6559a3b0983c412a08f8c7b4db045bb32a40c77"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "e7bdf8c37f6e4e151d50656cf87f0ea24a5bf0f6eca927a3015d0b04972b9a65"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 467519,
+          "sha256": "82676a409d5b1c60d16cd2d4a5989908af5d4ea31bb6e3af6df5bae4f3475539"
+        }
+      ]
+    },
+    {
+      "task": "pose",
+      "precision": "fp32",
+      "cacheKey": "d044658851abbb69b28d3a4c69cdde7c0ad507cf22a2a28c47657a3a51373ff8",
+      "onnxSha256": "c1d6e2b1ab44413331f60af485be8c97b4a52a05c11c2b5cbb1ef21c593325f2",
+      "engineSha256": "03001d5eaaef072edd55f8a05714612fe8c6a1f7e9597816ef0fd03164f89d93",
+      "engineBytes": 22393324,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 0,
+        "fp32OutputLayers": 363,
+        "integerOrOtherOutputLayers": 3,
+        "layerInfoSha256": "4e1481bfc37a4a1d7eaa6456e218080a90b0fb495c6fa285369ee556d84393c1",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp32/pose/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1389,
+          "sha256": "d044658851abbb69b28d3a4c69cdde7c0ad507cf22a2a28c47657a3a51373ff8"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 71028,
+          "sha256": "3de92f24954ce940a769b597a2502a82b8b8c25e7e03fa59138af477514b8462"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "a565f7b554f0d3fd4dfed601818895ce7120c4c3dafbf494e141a4f153aef945"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 1931,
+          "sha256": "711b616f66ae052ab287d7738a436277dbb18d1b1c7f5d00a3d527117ee97aff"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "fb3485d297e6d4d83a29d8a0ccdcbae72f8d77bc782146fcb45394ce174e957b"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "3cf5900b6ce913f1155254d2b4308ecdcca6fcc3827ac21cbb0545f79430dbbf"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 583465,
+          "sha256": "4e1481bfc37a4a1d7eaa6456e218080a90b0fb495c6fa285369ee556d84393c1"
+        }
+      ]
+    },
+    {
+      "task": "obb",
+      "precision": "fp32",
+      "cacheKey": "05037230e39eb3271a920ca029bd6517f16a966c53b2a8436de1fd5ad825f1ac",
+      "onnxSha256": "582d58862cb346f508f3345ae646cd004c8938ecad96c8de065f3f420b7f0028",
+      "engineSha256": "f12b778e82b4c9cf59d58106bdac0b8cb8f52ae373bf63ff692158355b8dcd84",
+      "engineBytes": 19710604,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 0,
+        "fp32OutputLayers": 370,
+        "integerOrOtherOutputLayers": 1,
+        "layerInfoSha256": "fbbc9c9c5f1c4a910947e255eb3220cf21916c34e1419a819396e9ce5b5b0bd7",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp32/obb/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1389,
+          "sha256": "05037230e39eb3271a920ca029bd6517f16a966c53b2a8436de1fd5ad825f1ac"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 71541,
+          "sha256": "489bc8748d14037a15ccb1a5fbc58bae0cb0f3fe22b8270b6a8080f48cd7e0ca"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "7da769d85dc918d286eee6cf12cf21304c4d182959fa725fac1a85fd3818177a"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 2235,
+          "sha256": "27f98832113185fbe91068d9f5d77850b0830030c51d059195367446463b024f"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "0f644579d9c4503e079ab82fd62085aa6e007a64b405d79ec2f3a1bfbf82ffd3"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "16399a782622feb24986210b87bf17bebbe7026ab82fcba7164192dd15ba979d"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 590062,
+          "sha256": "fbbc9c9c5f1c4a910947e255eb3220cf21916c34e1419a819396e9ce5b5b0bd7"
+        }
+      ]
+    },
+    {
+      "task": "segment",
+      "precision": "fp32",
+      "cacheKey": "a7e78ce6778e20e2e600d5441a36dbd73e70d3ef9131b92631271c77ef2f4e11",
+      "onnxSha256": "0e60c7a2fabe7a1ac4daa7d43465089ce1b05d3552b201ebba8540eeb8cee593",
+      "engineSha256": "9bb8df3645b98ce43fe828b588ce9d31e286d47ea42cadb6e27ee9dc002b4397",
+      "engineBytes": 19978148,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 0,
+        "fp32OutputLayers": 406,
+        "integerOrOtherOutputLayers": 10,
+        "layerInfoSha256": "2f8f994661cfb5b55baaef8a1f1a5912c808555daa9d1251d9a0b8530251519d",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp32/segment/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1389,
+          "sha256": "a7e78ce6778e20e2e600d5441a36dbd73e70d3ef9131b92631271c77ef2f4e11"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 79063,
+          "sha256": "aead255ad021019f771b1b2b1767b36401fba354916b15ddded769d95a63a680"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "c27c7bde88c2139da13e3f8ed339b6d18554b0c6808fba51d398cf0c9f3f2d5c"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 2737,
+          "sha256": "e612482086ab270e1d55bf24566ee7f60e5d63a3e0228b4a2982b83da50388a1"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "be1ea965c3d90384f57fdd02766177aab5a6d1e0d37411f8c997d992b2044e1e"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "5e513bf80b06b1e4a6f3ec0313e4f6264c99f30ecb231dbac0a92f9ac7fe6942"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 647783,
+          "sha256": "2f8f994661cfb5b55baaef8a1f1a5912c808555daa9d1251d9a0b8530251519d"
+        }
+      ]
+    },
+    {
+      "task": "detect",
+      "precision": "fp16",
+      "cacheKey": "4d6e26fde8bfd828c9d1aabe0ba63369fb44f7080419cdbb07e4a6ba1e0f60ab",
+      "onnxSha256": "c97fbf3d4fe4462a52d3f16f5afc81e081e15917797bc710efd8a73f703456e3",
+      "engineSha256": "dd0c56a7d651c61ea9ab711fe7c41e03bb1b28e9d736bc47eb912e79df5b1a85",
+      "engineBytes": 22602612,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 1,
+        "fp32OutputLayers": 212,
+        "integerOrOtherOutputLayers": 6,
+        "layerInfoSha256": "eaa72d90a025ccb770e4322b3fdbd18a746a4a3972975ffbee40883e08629bc5",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp16/detect/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1444,
+          "sha256": "4d6e26fde8bfd828c9d1aabe0ba63369fb44f7080419cdbb07e4a6ba1e0f60ab"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 57113,
+          "sha256": "99c88a321303ec22aae2bfd203c13996b604783f41cb09397e4d850cafc33bd1"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "880c37e85a9fe253fbce94cdeda07487e9afd74b8d34840b556de659430e8d52"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 2603,
+          "sha256": "3c76119b8482db6bd5a50e56d175201c0f94c02da1862d1d975e103358685fb4"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "dec61ea21970375a0fc83c7903b45f65f4cfcfa3ed04abce69bdbebf964d9f7d"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "b453249688c9cb5986f20c3504ac73bf10e7f7a8ada263179f89922262911a7e"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 419035,
+          "sha256": "eaa72d90a025ccb770e4322b3fdbd18a746a4a3972975ffbee40883e08629bc5"
+        }
+      ]
+    },
+    {
+      "task": "classify",
+      "precision": "fp16",
+      "cacheKey": "353080dc24a9ae01e4030557a28a973e369fcb2691ce22d868f5c5fddefd60cc",
+      "onnxSha256": "de74418d6aaf667c3ba0248439fe7471209d7ac573338389e63c7860b119ad38",
+      "engineSha256": "f898e28e408d85be79732bfad2f241ab4a8e44952fb4e999f94fe176797b3655",
+      "engineBytes": 15161396,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 1,
+        "fp32OutputLayers": 96,
+        "integerOrOtherOutputLayers": 16,
+        "layerInfoSha256": "6af808fc520893966ca6e0c6a1e3ecfe41743c08993bc5c70c15d8ae3818d3b3",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp16/classify/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1464,
+          "sha256": "353080dc24a9ae01e4030557a28a973e369fcb2691ce22d868f5c5fddefd60cc"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 29569,
+          "sha256": "31d8742f6aacad65bd6f9746e42f82fbbed28804c9ee103274d5716c988db2d4"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "5aaecee75952ec3f5e5e98232c6069987ed8ab230cd785549e8e3055ecb4a71d"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 13727,
+          "sha256": "087f49b533caddb892763c0f3447cb21659963c6ec517bb8f4241ab9063daaac"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "2a5877ef9979558125fb081ff3e86cad8c4e259afdb0fb18c80606c30fed896a"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "92d5c550f13f5d89d2e9b09705ce4c2b3531d5f18b748a787a6f9fb489c49775"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 179401,
+          "sha256": "6af808fc520893966ca6e0c6a1e3ecfe41743c08993bc5c70c15d8ae3818d3b3"
+        }
+      ]
+    },
+    {
+      "task": "semantic",
+      "precision": "fp16",
+      "cacheKey": "efcdd4f4a851187a3dca511d71604efc64164387481cbaca6f2ab00c18f883f9",
+      "onnxSha256": "d399bd8893762db9a1f400dbf85e8c55ca93eaed85d46a1b09cdcea2890917ef",
+      "engineSha256": "c07dd7d7bd385d2dfaefb9aa66e7357c1444f209bf61d54ba9c12fa0d140f913",
+      "engineBytes": 12685924,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 1,
+        "fp32OutputLayers": 132,
+        "integerOrOtherOutputLayers": 8,
+        "layerInfoSha256": "ba5ceaaf1ff6abab3f7d026d6eaefe0bea9f92420f3336d9742d5ca9e7fdd104",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp16/semantic/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1444,
+          "sha256": "efcdd4f4a851187a3dca511d71604efc64164387481cbaca6f2ab00c18f883f9"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 35461,
+          "sha256": "50859b57fda26b32b9cddf97d61962daa73ddfc272563291d13506384963d41f"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "f80cd5cfc39de31d3e7760322b1fba38bbe056675adcbfe3f6d7b95f7d47489e"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 1839,
+          "sha256": "2c325fc83fe00058292be2291beaec20bea75606f5793b41ce73b8513eeb2a2e"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "19ac222ab12549e589d40622d364bbc2e079e2673a910f246e0b0e1233d3b32d"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "5d3db5c1906406e48ff6633bb4fb0e1a55b05c094e26807980b545a3b53bace2"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 257863,
+          "sha256": "ba5ceaaf1ff6abab3f7d026d6eaefe0bea9f92420f3336d9742d5ca9e7fdd104"
+        }
+      ]
+    },
+    {
+      "task": "depth",
+      "precision": "fp16",
+      "cacheKey": "2cee37cc0e8c6a27ccab91cc8dd6b0cd0f081316e5a3291f634a3ddb9ed50fa0",
+      "onnxSha256": "df988ecb0c7bdd2eb0348b709b62808e8e170dab2357303de59ee9eee51a6bd4",
+      "engineSha256": "0c38394fd7e110f8d94a0c268b1a2b3881cb908a28090e987abf95b77bcf9f13",
+      "engineBytes": 36773228,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 1,
+        "fp32OutputLayers": 188,
+        "integerOrOtherOutputLayers": 6,
+        "layerInfoSha256": "8f6bf472226465797944aed0abfc716469a48fa88d65d1e69d3833708175df40",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp16/depth/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1444,
+          "sha256": "2cee37cc0e8c6a27ccab91cc8dd6b0cd0f081316e5a3291f634a3ddb9ed50fa0"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 46859,
+          "sha256": "8970fb37386e61fbe8ce13f8ffb275c6926d2078f19f90356da0a44769510a56"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "b9ed771b8b4b3be3a38a606ed177580bead418f2737d4966527081df8ef849b9"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 1722,
+          "sha256": "dbedb09bdf9de989694d1d3fea6ac9b5c2dc4cee14890bbe0a7d8e1771ec8835"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "ff3beb4c1d8a8ba021196db01a55d908d41e63e183e2c3d87b787d0983bdb9a9"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "5310878b1b3903bcef097ad3a8aa502d6d4ed30bdd4c0fc2f2ccb7c26cbe69bd"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 364655,
+          "sha256": "8f6bf472226465797944aed0abfc716469a48fa88d65d1e69d3833708175df40"
+        }
+      ]
+    },
+    {
+      "task": "pose",
+      "precision": "fp16",
+      "cacheKey": "db081f91ea77af8cd793c6a10898179c6eba1b947a3e4c050496b5e6295c7782",
+      "onnxSha256": "c1d6e2b1ab44413331f60af485be8c97b4a52a05c11c2b5cbb1ef21c593325f2",
+      "engineSha256": "d514674420f59262c4ee602b6983f36c7fbec490e29b642c0a92979d3c4b98b2",
+      "engineBytes": 23690380,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 1,
+        "fp32OutputLayers": 244,
+        "integerOrOtherOutputLayers": 5,
+        "layerInfoSha256": "a0c9dc468f0a301c10aa60aec7496b8df767b2f2dc23c96fa3dcac5078657a6a",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp16/pose/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1473,
+          "sha256": "db081f91ea77af8cd793c6a10898179c6eba1b947a3e4c050496b5e6295c7782"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 66671,
+          "sha256": "635f560824444aa0880b8f7d4ffe930b2f5fc61dab8b76f1b27c0fbfbe5cc019"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "4f91be6368899ef6aeca19fda8b155c332d2617c71fbc01813fa065f28e8a597"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 1931,
+          "sha256": "711b616f66ae052ab287d7738a436277dbb18d1b1c7f5d00a3d527117ee97aff"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "f08ae297abf1b5ea182f18298a369550732a05cc01707e0a501872015f3e08d6"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "4327654bb596c4f9adca14377c12b27d6e19b9de5e91ca7c597704f89f0a9eb1"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 465291,
+          "sha256": "a0c9dc468f0a301c10aa60aec7496b8df767b2f2dc23c96fa3dcac5078657a6a"
+        }
+      ]
+    },
+    {
+      "task": "obb",
+      "precision": "fp16",
+      "cacheKey": "c732ee47a60006d754f66358d6bad0403fe07f18214e4282256f3e14ae967f7d",
+      "onnxSha256": "582d58862cb346f508f3345ae646cd004c8938ecad96c8de065f3f420b7f0028",
+      "engineSha256": "fa0a331605bdc802be31df5cac68a68ca47de06de47e283c51a4d532bf703ee1",
+      "engineBytes": 20508004,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 1,
+        "fp32OutputLayers": 231,
+        "integerOrOtherOutputLayers": 3,
+        "layerInfoSha256": "3e68595b44d20874b024ac41329d88f5edf9efa92e367416787b9e444fb8aa77",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp16/obb/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1484,
+          "sha256": "c732ee47a60006d754f66358d6bad0403fe07f18214e4282256f3e14ae967f7d"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 61628,
+          "sha256": "16201265896f4a8685a24754efff90816ed63724ac65426e7eaab5d845147714"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "0c4229255a0348ad6b34529d832e2b1eab7cd1a79b622bd88438bfc7aa7e4493"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 2235,
+          "sha256": "27f98832113185fbe91068d9f5d77850b0830030c51d059195367446463b024f"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "5824d33f680e42c6ce81085a897ae8911f4257a9e79e433bfbabd127513eb6e0"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "048b432fa989e6061d85d1d4f917c535a02313762adebdf739421d0deef19df5"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 448420,
+          "sha256": "3e68595b44d20874b024ac41329d88f5edf9efa92e367416787b9e444fb8aa77"
+        }
+      ]
+    },
+    {
+      "task": "segment",
+      "precision": "fp16",
+      "cacheKey": "5fce01dddfa1aa39c474df0d16f7cdac062525f81d67602fd4db594c64d6b6ef",
+      "onnxSha256": "0e60c7a2fabe7a1ac4daa7d43465089ce1b05d3552b201ebba8540eeb8cee593",
+      "engineSha256": "169d05b1f554c9b04413dfa4e03f548c583e041860d183cb15779313a69f2f04",
+      "engineBytes": 22288988,
+      "firstBuildCacheHit": false,
+      "secondBuildCacheHit": true,
+      "actualPrecisionEvidence": {
+        "fp16ConvolutionOutputLayers": 1,
+        "fp32OutputLayers": 245,
+        "integerOrOtherOutputLayers": 13,
+        "layerInfoSha256": "9d5a225d40ca74cf438233654ed1eb32b00431463c0990c4ab090478dc35e1dc",
+        "accumulatorPrecisionExposed": false,
+        "tf32Allowed": false,
+        "tf32NamedTacticLayerCount": 0,
+        "zeroNamedTf32TacticsProvesNoTf32Execution": false
+      },
+      "fullPrecisionEvidence": "cache-metadata/fp16/segment/build-report.json",
+      "metadata": [
+        {
+          "name": "identity.json",
+          "bytes": 1484,
+          "sha256": "5fce01dddfa1aa39c474df0d16f7cdac062525f81d67602fd4db594c64d6b6ef"
+        },
+        {
+          "name": "build-report.json",
+          "bytes": 66875,
+          "sha256": "cc32007582939c7618ce900c8cee58a9340291568c6db8c6d63c2f61d29ab4cf"
+        },
+        {
+          "name": "engine-manifest.json",
+          "bytes": 709,
+          "sha256": "c5f509d5cb445124af15505c046043dd05ac333fbafbc202f2f2881d4fd7b91a"
+        },
+        {
+          "name": "contract.snapshot.json",
+          "bytes": 2737,
+          "sha256": "e612482086ab270e1d55bf24566ee7f60e5d63a3e0228b4a2982b83da50388a1"
+        },
+        {
+          "name": "timing-cache.manifest.json",
+          "bytes": 233,
+          "sha256": "af7d35f86346534cfe60fdd6e7e78dbf1f1bfff8ca0ae383afe3ec2cf70505a5"
+        },
+        {
+          "name": "complete.sha256",
+          "bytes": 64,
+          "sha256": "58cb2a7dbd0acbfe64786f933d03fb5dfff0108f1df32d6aaab86925a23106bc"
+        },
+        {
+          "name": "layer-info.json",
+          "bytes": 484071,
+          "sha256": "9d5a225d40ca74cf438233654ed1eb32b00431463c0990c4ab090478dc35e1dc"
+        }
+      ]
+    }
+  ],
+  "engineOrOnnxBinariesCommitted": false
+}
